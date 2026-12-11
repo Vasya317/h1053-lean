@@ -75,10 +75,14 @@ checking the name. To try it from this checkout in a fresh external project:
 python scripts/check_git_consumer.py .restore/example-consumer --bootstrap
 ```
 
-Before a new companion release, run the **consumer** scope of
-[Lean proof checks](.github/workflows/lean.yml) on the proposed public Git SHA
-and retain the successful downstream job link. The ordinary push checks are
-lighter. The expanded project uses the same
+Before a new companion release, run the same command with `--revision`
+set to the proposed public Git SHA and save the complete build log. Use a
+fresh consumer directory and a machine with headroom: one proof module alone
+used more than 24 GB of resident memory during a clean local build. The **consumer** scope of
+[Lean proof checks](.github/workflows/lean.yml) also checks installation and
+the light rank and pairing imports from that exact Git SHA. Keep both
+results; the hosted smoke is not the worked example or a full proof build.
+The expanded project uses the same
 package and module names: use it **instead of** the compact package when you
 need Theorem 1.2 or the complete development.
 

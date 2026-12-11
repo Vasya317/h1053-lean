@@ -100,6 +100,9 @@ class ConsumerTests(unittest.TestCase):
         self.assertIn(f'rev = "{PUBLISHED_REV}"'.encode(), config)
         self.assertIn(b'github.com/Vasya317/h1053-lean.git', config)
         self.assertNotIn(b'path = ', config)
+        smoke = project_config(PUBLISHED_REV, smoke=True)
+        self.assertIn(b'defaultTargets = ["SmokeH1053"]', smoke)
+        self.assertNotIn(b'ImportH1053', smoke)
         with self.assertRaisesRegex(ValueError, "full, lowercase Git SHA"):
             project_config("main")
 

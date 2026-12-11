@@ -59,7 +59,7 @@ jobs:
 
   git-consumer:
     if: github.event_name == 'workflow_dispatch' && (inputs.scope == 'consumer' || inputs.scope == 'all')
-    name: Build the worked example against an exact public Git revision
+    name: Check downstream installation at an exact public Git revision
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
@@ -77,10 +77,10 @@ jobs:
           auto-config: "false"
           build: "false"
           use-mathlib-cache: "false"
-      - name: Resolve the Git package and build the downstream example
+      - name: Resolve the Git package and check a downstream smoke import
         run: |
           set -o pipefail
-          python scripts/check_git_consumer.py "$RUNNER_TEMP/git-consumer" --bootstrap \
+          python scripts/check_git_consumer.py "$RUNNER_TEMP/git-consumer" --bootstrap --smoke \
             --revision "$CONSUMER_REVISION" 2>&1 | tee "$RUNNER_TEMP/h1053-git-consumer.log"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: ${{ !cancelled() }}

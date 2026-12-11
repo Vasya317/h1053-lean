@@ -1,7 +1,8 @@
-"""Build the worked example in a separate Lake project using an exact Git revision."""
+"""Build a separate Lake consumer using an exact public Git revision."""
 
 import argparse
 import json
+import os
 from pathlib import Path
 import re
 import subprocess
@@ -13,12 +14,13 @@ REPO = "https://github.com/Vasya317/h1053-lean.git"
 PACKAGE = "publication_formalization"
 
 
-def project_config(revision):
+def project_config(revision, smoke=False):
     if not re.fullmatch(r"[0-9a-f]{40}", revision):
         raise ValueError("Use a full, lowercase Git SHA, not a branch or tag")
+    target = "SmokeH1053" if smoke else "ImportH1053"
     return f'''name = "h1053_external_consumer"
 reservoir = false
-defaultTargets = ["ImportH1053"]
+defaultTargets = ["{target}"]
 
 [leanOptions]
 warningAsError = true
@@ -29,7 +31,7 @@ git = "{REPO}"
 rev = "{revision}"
 
 [[lean_lib]]
-name = "ImportH1053"
+name = "{target}"
 '''.encode()
 
 
@@ -38,12 +40,14 @@ def pins(manifest):
             for entry in json.loads(manifest.read_bytes())["packages"]}
 
 
-def check(work, revision, bootstrap):
-    config = project_config(revision)
+def check(work, revision, bootstrap, smoke):
+    config = project_config(revision, smoke)
+    target = "SmokeH1053" if smoke else "ImportH1053"
+    example = f"{target}.lean"
     files = {
         "lakefile.toml": config,
         "lean-toolchain": (ROOT / "lean-toolchain").read_bytes(),
-        "ImportH1053.lean": (ROOT / "examples/consumer/ImportH1053.lean").read_bytes(),
+        example: (ROOT / "examples/consumer" / example).read_bytes(),
     }
     if work.exists() and any(work.iterdir()) and not (work / "lakefile.toml").is_file():
         raise ValueError("Choose a new or previously initialized consumer directory")
@@ -56,7 +60,9 @@ def check(work, revision, bootstrap):
             with dest.open("xb") as stream:
                 stream.write(data)
 
-    subprocess.run(["lake", "update", PACKAGE], cwd=work, check=True)
+    # Check pins before downloading the optional third-party cache, only once.
+    update_env = {**os.environ, "MATHLIB_NO_CACHE_ON_UPDATE": "1"}
+    subprocess.run(["lake", "update", PACKAGE], cwd=work, env=update_env, check=True)
     got = pins(work / "lake-manifest.json")
     package_pin = got.pop(PACKAGE, None)
     source = work / ".lake" / "packages" / PACKAGE
@@ -69,8 +75,8 @@ def check(work, revision, bootstrap):
         raise ValueError("Resolved transitive Git dependencies differ from the published lockfile")
     if bootstrap:
         subprocess.run(["lake", "exe", "cache", "get"], cwd=work, check=True)
-    subprocess.run(["lake", "build", "--fail-fast", "ImportH1053"], cwd=work, check=True)
-    print(f"PASS: worked example built in an external Lake project using {REPO}@{revision}", flush=True)
+    subprocess.run(["lake", "build", "--fail-fast", target], cwd=work, check=True)
+    print(f"PASS: {target} built in an external Lake project using {REPO}@{revision}", flush=True)
 
 
 if __name__ == "__main__":
@@ -78,5 +84,6 @@ if __name__ == "__main__":
     parser.add_argument("work_dir", type=Path, help="New directory or resume an identical consumer")
     parser.add_argument("--revision", default=PUBLISHED_REV, help="Full Git SHA; defaults to v0.1.0")
     parser.add_argument("--bootstrap", action="store_true", help="Download pinned third-party Mathlib caches")
+    parser.add_argument("--smoke", action="store_true", help="Build only the light rank and pairing imports")
     args = parser.parse_args()
-    check(args.work_dir.resolve(), args.revision, args.bootstrap)
+    check(args.work_dir.resolve(), args.revision, args.bootstrap, args.smoke)
