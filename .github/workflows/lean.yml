@@ -56,9 +56,9 @@ jobs:
     if: github.event_name == 'workflow_dispatch' && inputs.scope != 'docs'
     name: Compare Theorem 1.1 and replay external kernels
     runs-on: ubuntu-22.04
-    timeout-minutes: 75
+    timeout-minutes: 120
     env:
-      LEAN_NUM_THREADS: "4"
+      LEAN_NUM_THREADS: "2"
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
@@ -67,10 +67,29 @@ jobs:
         with:
           build: "false"
           use-mathlib-cache: "true"
-      - run: |
+      - name: Install and test the kernel sandbox
+        run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq bubblewrap
-      - run: lake comparator --config comparator.json --paranoid
+          bwrap --unshare-all --ro-bind / / /usr/bin/true
+      # Only dispatch on trusted source. The build/export stages are explicit;
+      # Comparator below sandboxes the kernels and consumes export data only.
+      - name: Build Challenge and Solution from pinned source
+        run: /usr/bin/time -v lake build --fail-fast +Challenge +Solution
+      - name: Export the reference statement
+        run: /usr/bin/time -v python3 scripts/comparator_export.py challenge "$RUNNER_TEMP/challenge.ndjson"
+      - name: Export the checked solution
+        run: /usr/bin/time -v python3 scripts/comparator_export.py solution "$RUNNER_TEMP/solution.ndjson"
+      - name: Compare the exports and replay all kernels in the sandbox
+        run: |
+          /usr/bin/time -v lake comparator --config comparator.json --paranoid \
+            --challenge-from-export "$RUNNER_TEMP/challenge.ndjson" \
+            --solution-from-export "$RUNNER_TEMP/solution.ndjson"
+      - name: Check that the conclusion definitions also have exact bodies
+        run: |
+          lake env lean --load-dynlib "$(lean --print-prefix)/lib/lean/libLake_shared.so" \
+            --run scripts/compare-proof-exports.lean \
+            "$RUNNER_TEMP/challenge.ndjson" "$RUNNER_TEMP/solution.ndjson"
 
   api-docs:
     if: github.event_name == 'workflow_dispatch' && inputs.scope != 'comparator'

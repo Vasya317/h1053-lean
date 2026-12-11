@@ -26,7 +26,14 @@
    in full. The exact Solution export passed Lean's default and paranoid
    checks and all four bundled independent checkers: lean4lean, NanoDa,
    con-ron, and con-leche. This local replay is distinct from the sandboxed
-   GitHub Comparator run.
+   GitHub Comparator run. The first hosted attempt
+   ([job 149872324204](https://github.com/Vasya317/h1053-lean/actions/runs/48752738763/job/149872324204))
+   lost contact with its runner before returning a verdict. The dispatch-only
+   workflow now builds and exports the trusted source in separate logged
+   steps, then gives the exports to Comparator for statement comparison and
+   sandboxed kernel replay. The single-command route above also sandboxes
+   the source build and export and is the appropriate route for untrusted
+   solution source.
 4. **Mathematical correspondence.** The comparator checks Lean statements and
    definitions. It does not interpret the text of the paper. Compare the
    paper's page 2 with [the clause-by-clause map](THEOREM-1.1.md) and
