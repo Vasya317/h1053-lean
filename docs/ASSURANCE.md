@@ -14,7 +14,8 @@
    the independently implemented checkers shipped with that Lean toolchain.
 4. **Mathematical correspondence.** The comparator checks Lean statements and
    definitions. It does not interpret the text of the paper. Compare the
-   paper's page 2 with the two conclusion predicates and PDF-to-Lean index.
+   paper's page 2 with [the clause-by-clause map](THEOREM-1.1.md) and
+   the PDF-to-Lean index.
    In particular, keep the field assumptions, the bound `2 * B < n`,
    joint coefficient openness, and positive truncation in view.
 
