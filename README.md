@@ -19,7 +19,7 @@ Fröberg conjecture.
 | Import Theorem 1.2, inspect rank witnesses, or replay the full formalization | [Restore the exact Zenodo release](docs/REPRODUCE.md) |
 | Inspect scope, authorship, and review | [Formalization metadata](formalization.yaml) and [published provenance](docs/published-provenance.md) |
 | Understand what the checks establish | [Assurance and Comparator](docs/ASSURANCE.md) |
-| Generate HTML API docs | [Pinned doc-gen4 project](docbuild/) |
+| Read the API reference offline | [Download the HTML snapshot](docs/downloads/) or [rebuild it with doc-gen4](docbuild/) |
 
 ## Read and check locally
 

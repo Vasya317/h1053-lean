@@ -20,6 +20,11 @@
    records the independent con-ron and con-leche replays of the exact
    theorem's proof export. This does not substitute for the Comparator's
    Challenge/Solution comparison or a clean source build.
+   The separate [statement-match receipt](verification/theorem-1-1-statement-match-v1.json)
+   records a local check of the clean-build Challenge and Solution exports
+   using Lake's comparison functions. The two conclusion definitions matched
+   in full, and both independent kernels accepted that exact Solution export.
+   This is distinct from the sandboxed GitHub Comparator run.
 4. **Mathematical correspondence.** The comparator checks Lean statements and
    definitions. It does not interpret the text of the paper. Compare the
    paper's page 2 with [the clause-by-clause map](THEOREM-1.1.md) and

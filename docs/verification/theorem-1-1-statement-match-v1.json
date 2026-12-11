@@ -1,0 +1,30 @@
+{
+  "schema": "h1053-statement-match-v1",
+  "release_commit": "8404958d3b1aac56c92da4385758d9f1d236e009",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "source_sha256": {
+    "comparator.json": "7808d2472429d02a9644d4b17a399088ae5346d62abcbfaa07e0801b1ec4e072",
+    "Challenge.lean": "c5e476e6da44b40b4ef03499f55d9d90494390f4735a3184013de5a0b6813c29",
+    "Solution.lean": "39a917bbc5c2d5296f6a1ba1661887766fb28d1228a638fa96692f2ae443b11e"
+  },
+  "fresh_compact_build": "compact-clean-rebuild-v1.json",
+  "declaration": "H1053Companion.theorem_1_1",
+  "exports": {
+    "challenge": {"size_bytes": 35799438, "sha256": "f3f2fbec45d8acd4ca71b806eda20c8a306e352c4fe09801f6962374c7507c07"},
+    "solution": {"size_bytes": 280641905, "sha256": "ce50fdbe776e5f15d5038e28d75df4ccfc0d77eec3f744878d8970a9c34d0322"}
+  },
+  "comparison": {
+    "script": "../../scripts/compare-proof-exports.lean",
+    "stock_lean_comparison_functions": ["Lake.Check.compareAt", "Lake.Check.checkAxioms"],
+    "exact_definition_bodies": [
+      "PublicationFormalization.H1053.F06MixedHilbertSumFormula",
+      "PublicationFormalization.H1053.F06JointRegularHilbertFormula"
+    ],
+    "exit_code": 0
+  },
+  "independent_solution_export_replay": [
+    {"name": "con-ron", "exit_code": 0, "accepted_declarations": 36128},
+    {"name": "con-leche", "exit_code": 0, "accepted_declarations": 36128}
+  ],
+  "scope": "Local check of compiled export data. This is not a verdict from the sandboxed GitHub Comparator job and does not cover Theorem 1.2."
+}
