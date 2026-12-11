@@ -33,6 +33,14 @@ jobs:
         with:
           build: "false"
           use-mathlib-cache: "true"
+      - name: Expose the Windows Lake executable to Python
+        if: runner.os == 'Windows'
+        run: |
+          $leanBin = Join-Path $env:USERPROFILE '.elan/bin'
+          if (-not (Test-Path -LiteralPath (Join-Path $leanBin 'lake.exe'))) {
+            throw "Lake was not installed at $leanBin"
+          }
+          Add-Content -LiteralPath $env:GITHUB_PATH -Value $leanBin -Encoding utf8
       - run: python -m unittest discover -s scripts -p "test_*.py" -v
       - run: python scripts/verify.py --smoke
       - run: lake -d examples/consumer build SmokeH1053
