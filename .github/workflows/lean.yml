@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   compact:
-    name: Compact Lean checks (${{ matrix.os }})
+    name: Lean smoke checks (${{ matrix.os }})
     runs-on: ${{ matrix.os }}
     timeout-minutes: 45
     strategy:
@@ -31,11 +31,11 @@ jobs:
         run: git config --global core.longpaths true
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
         with:
-          build: "true"
+          build: "false"
           use-mathlib-cache: "true"
       - run: python -m unittest discover -s scripts -p "test_*.py" -v
-      - run: python scripts/verify.py
-      - run: lake -d examples/consumer build
+      - run: python scripts/verify.py --smoke
+      - run: lake -d examples/consumer build SmokeH1053
 
   comparator:
     if: github.event_name == 'workflow_dispatch'

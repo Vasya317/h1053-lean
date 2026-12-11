@@ -14,11 +14,16 @@
    the independently implemented checkers shipped with that Lean toolchain.
 4. **Mathematical correspondence.** The comparator checks Lean statements and
    definitions. It does not interpret the text of the paper. Compare the
-   paper's page 2 with the two conclusion predicates and PDF-to-Lean index.
+   paper's page 2 with [the clause-by-clause map](THEOREM-1.1.md) and
+   the PDF-to-Lean index.
    In particular, keep the field assumptions, the bound `2 * B < n`,
    joint coefficient openness, and positive truncation in view.
 
-The normal GitHub workflow concerns the compact library only. We do not claim
+The normal GitHub workflow checks the exact source inventory and three
+declarations from the general rank and pairing modules. It does not rebuild
+Theorem 1.1 on every push. Run `python scripts/verify.py` for the whole
+compact library, including the theorem and its finite dependencies.
+We do not claim
 Palomar registration: this challenge currently imports H1053 definitions,
 outside Palomar's permitted Challenge imports. A future submission needs
 an independent statement file using only permitted imports and a verified

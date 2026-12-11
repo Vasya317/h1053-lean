@@ -9,3 +9,6 @@ path = "../.."
 
 [[lean_lib]]
 name = "ImportH1053"
+
+[[lean_lib]]
+name = "SmokeH1053"
