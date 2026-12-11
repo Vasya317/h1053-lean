@@ -1,0 +1,40 @@
+{
+  "schema": "h1053-compact-rebuild-v1",
+  "paper_doi": "10.5281/zenodo.25042269",
+  "release_commit": "8404958d3b1aac56c92da4385758d9f1d236e009",
+  "platform": "Windows",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "lake_manifest_sha256": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b",
+  "compact_source_inventory_sha256": "38d21e00bc260a21779444147523e2cb5500d4db6c0a274927d1ac8ca7997802",
+  "build": {
+    "command": "python scripts/verify.py",
+    "exit_code": 0,
+    "h1053_source_modules": 184,
+    "h1053_prebuilt_objects_used": false,
+    "pinned_third_party_dependency_cache_used": true,
+    "reported_lake_jobs": 6606
+  },
+  "accepted_declarations": [
+    "PublicationFormalization.H1053.h1053QuadraticFull",
+    "PublicationFormalization.H1053.h1053MonomialPerfectPairing",
+    "PublicationFormalization.H1053.h1053HilbertSeries_from_gradedRanks",
+    "PublicationFormalization.H1053.h1053LateGradedLayerMap_range"
+  ],
+  "observed_axioms_for_each_declaration": ["Classical.choice", "Quot.sound", "propext"],
+  "consumer": {
+    "command": "lake -d examples/consumer build ImportH1053",
+    "exit_code": 0,
+    "imports_exact_theorem_1_1": true
+  },
+  "fresh_theorem_1_1_export": {
+    "size_bytes": 280691715,
+    "sha256": "be259782242ef31fe4bee19bfa6d7045c367ede46fef54a89d2915ed06a36a2a",
+    "matches_independently_replayed_export": true,
+    "independent_replay_receipt": "theorem-1-1-retained-v1.json"
+  },
+  "not_established_by_this_receipt": [
+    "full archive-only theorem rebuild",
+    "Comparator Challenge/Solution verdict",
+    "external human peer review"
+  ]
+}

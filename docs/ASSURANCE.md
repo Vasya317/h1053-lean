@@ -4,7 +4,11 @@
    package copies source modules without rewriting the proofs.
 2. **Lean kernel.** The compact check builds the library and reports the
    transitive axioms of its four named paper roots. The full route is a
-   separate build for all 41 archived roots.
+   separate build for all 41 archived roots. The
+   [clean compact-build receipt](verification/compact-clean-rebuild-v1.json)
+   records the build of 184 H1053 modules, the external Lake consumer example,
+   and four axiom checks. The fresh export of Theorem 1.1 is byte-identical to
+   the export accepted by both independent kernels.
 3. **Statement comparison.** On Linux with `bubblewrap`, run
    `lake comparator --config comparator.json` against Theorem 1.1.
    The Challenge gives its formal type in terms of the published definitions;
