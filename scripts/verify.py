@@ -11,6 +11,10 @@ ROOT = Path(__file__).resolve().parents[1]
 NAME = re.compile(r"[A-Za-z_][A-Za-z0-9_']*(?:\.[A-Za-z_][A-Za-z0-9_']*)+")
 AXIOMS = {"Classical.choice", "Quot.sound", "propext"}
 TRACE = re.compile(r"^'([^']+)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)$", re.M)
+SMOKE_MODULES = {
+    "PublicationFormalization.H1053.GradedRankToHilbert",
+    "PublicationFormalization.H1053.MonomialPerfectPairingManuscript",
+}
 
 
 def unique_roots(index):
@@ -38,7 +42,7 @@ def sha(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
-def verify(project, full=False, bootstrap=False, by_roots=False):
+def verify(project, full=False, bootstrap=False, by_roots=False, smoke=False):
     roots = unique_roots(ROOT / "docs" / "numbered-results.json")
     inventory = json.loads((ROOT / "docs" / "compact-sources.json").read_bytes())["files"]
     if not full:
@@ -49,20 +53,23 @@ def verify(project, full=False, bootstrap=False, by_roots=False):
             if sha(project / file) != expected:
                 raise ValueError(f"Published compact source mismatch: {file}")
         roots = {name: entry for name, entry in roots.items() if entry["file"] in inventory}
+        if smoke:
+            roots = {name: entry for name, entry in roots.items()
+                     if entry["file"][:-5].replace("/", ".") in SMOKE_MODULES}
     for entry in roots.values():
         if sha(project / entry["file"]).lower() != entry["sha256"].lower():
             raise ValueError(f"Published declaration file mismatch: {entry['file']}")
     modules = sorted({entry["file"][:-5].replace("/", ".") for entry in roots.values()})
     if bootstrap:
         subprocess.run(["lake", "exe", "cache", "get"], cwd=project, check=True)
-    if full and by_roots:
+    if smoke or (full and by_roots):
         targets = ["+" + module + ":olean" for module in modules]
     else:
         targets = ["PublicationFormalization"]
     subprocess.run(["lake", "build", *targets], cwd=project, check=True)
     # Keep generated verification code out of the sources and outside default Lake targets.
     check_path = project / ".lake" / "h1053-proof-roots.lean"
-    imports = modules if full else ["PublicationFormalization"]
+    imports = modules if (full or smoke) else ["PublicationFormalization"]
     check_path.write_text(
         "module\n" + "".join(f"import {m}\n" for m in imports) + "\n"
         + "".join(f"#print axioms {n}\n" for n in roots), encoding="utf-8", newline="\n",
@@ -81,8 +88,9 @@ def verify(project, full=False, bootstrap=False, by_roots=False):
     invalid = {n: sorted(a - AXIOMS) for n, a in checked.items() if a - AXIOMS}
     if invalid:
         raise ValueError(f"Disallowed axioms: {invalid}")
+    scope = "full" if full else "smoke" if smoke else "compact"
     print(f"PASS: {len(checked)} of 41 exact published declarations "
-          f"({'full' if full else 'compact'} scope); only permitted axioms")
+          f"({scope} scope); only permitted axioms")
 
 
 if __name__ == "__main__":
@@ -91,8 +99,12 @@ if __name__ == "__main__":
     parser.add_argument("--bootstrap", action="store_true", help="Download pinned dependency caches")
     parser.add_argument("--by-roots", action="store_true",
                         help="Build just the 41 published declarations and dependencies")
+    parser.add_argument("--smoke", action="store_true",
+                        help="Check the general rank and pairing modules without heavy certificates")
     args = parser.parse_args()
     if args.by_roots and args.full_project is None:
         parser.error("--by-roots requires --full-project")
+    if args.smoke and args.full_project is not None:
+        parser.error("--smoke only applies to the compact project")
     verify((args.full_project or ROOT).resolve(), args.full_project is not None, args.bootstrap,
-           args.by_roots)
+           args.by_roots, args.smoke)

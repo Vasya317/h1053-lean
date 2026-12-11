@@ -19,7 +19,11 @@
    In particular, keep the field assumptions, the bound `2 * B < n`,
    joint coefficient openness, and positive truncation in view.
 
-The normal GitHub workflow concerns the compact library only. We do not claim
+The normal GitHub workflow checks the exact source inventory and three
+declarations from the general rank and pairing modules. It does not rebuild
+Theorem 1.1 on every push. Run `python scripts/verify.py` for the whole
+compact library, including the theorem and its finite dependencies.
+We do not claim
 Palomar registration: this challenge currently imports H1053 definitions,
 outside Palomar's permitted Challenge imports. A future submission needs
 an independent statement file using only permitted imports and a verified
