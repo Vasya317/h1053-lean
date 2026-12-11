@@ -1,0 +1,28 @@
+{
+  "schema": "h1053-independent-kernel-replay-v1",
+  "paper_doi": "10.5281/zenodo.25042269",
+  "release_commit": "8404958d3b1aac56c92da4385758d9f1d236e009",
+  "paper_result": "Theorem 1.1",
+  "module": "PublicationFormalization.H1053.QuadLinearHilbertSeries",
+  "declaration": "PublicationFormalization.H1053.h1053QuadraticFull",
+  "published_source_sha256": "bc8d554f5152a9891814aecc39c14ed02aa363647439b13c771882787d6c9bec",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "exporter_version": "3.1.0",
+  "export": {
+    "kind": "one-declaration-transitive-export",
+    "origin": "retained Lean proof objects; not a new clean Lake build",
+    "size_bytes": 280691715,
+    "sha256": "be259782242ef31fe4bee19bfa6d7045c367ede46fef54a89d2915ed06a36a2a"
+  },
+  "kernel_results": [
+    {"name": "con-ron", "exit_code": 0, "accepted_declarations": 36121},
+    {"name": "con-leche", "exit_code": 0, "accepted_declarations": 36121}
+  ],
+  "scope": {
+    "independent_proof_export_replay": "passed",
+    "challenge_solution_comparison": "not established by this receipt",
+    "clean_lake_rebuild": "not established by this receipt",
+    "covers_theorem_1_2": false,
+    "external_human_peer_review": false
+  }
+}

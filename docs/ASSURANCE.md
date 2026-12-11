@@ -12,6 +12,10 @@
    `sorry` in the Challenge is not imported by the public library or
    Solution. On supported Linux installations, adding `--paranoid` requests
    the independently implemented checkers shipped with that Lean toolchain.
+   The [retained-export receipt](verification/theorem-1-1-retained-v1.json)
+   records the independent con-ron and con-leche replays of the exact
+   theorem's proof export. This does not substitute for the Comparator's
+   Challenge/Solution comparison or a clean source build.
 4. **Mathematical correspondence.** The comparator checks Lean statements and
    definitions. It does not interpret the text of the paper. Compare the
    paper's page 2 with [the clause-by-clause map](THEOREM-1.1.md) and
