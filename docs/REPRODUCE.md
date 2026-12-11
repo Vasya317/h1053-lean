@@ -11,6 +11,11 @@ No part of the 1.21 GB archive is stored in Git.
 python scripts/restore.py .restore/h1053 --verify-only
 ```
 
+This command was tested against the public Zenodo record with no existing
+parts in the destination: all six downloads and the reassembled archive
+matched the pinned hashes. The reconstructed archive was 1,214,309,540 bytes.
+This tests the transport and byte identity, not the proof.
+
 Files already downloaded and verified are reused. The tool does not overwrite
 an existing mismatched file. To reuse parts downloaded separately, add
 `--from-parts /path/to/parts`. Two downloads run at a time by default;
