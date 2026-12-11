@@ -1,0 +1,80 @@
+name: Lean proof checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compact:
+    name: Compact Lean checks (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    env:
+      LEAN_NUM_THREADS: "4"
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: "3.12"
+      - if: runner.os == 'Windows'
+        run: git config --global core.longpaths true
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          build: "true"
+          use-mathlib-cache: "true"
+      - run: python -m unittest discover -s scripts -p "test_*.py" -v
+      - run: python scripts/verify.py
+      - run: lake -d examples/consumer build
+
+  comparator:
+    if: github.event_name == 'workflow_dispatch'
+    name: Compare Theorem 1.1 and replay external kernels
+    runs-on: ubuntu-22.04
+    timeout-minutes: 75
+    env:
+      LEAN_NUM_THREADS: "4"
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          build: "false"
+          use-mathlib-cache: "true"
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq bubblewrap
+      - run: lake comparator --config comparator.json --paranoid
+
+  api-docs:
+    if: github.event_name == 'workflow_dispatch'
+    name: Generate the API documentation
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      LEAN_NUM_THREADS: "4"
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          build: "false"
+          use-mathlib-cache: "true"
+      - run: lake -d docbuild build PublicationFormalization:docs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: h1053-api-docs
+          path: docbuild/.lake/build/doc
+          if-no-files-found: error
