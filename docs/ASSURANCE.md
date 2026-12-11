@@ -35,6 +35,10 @@
    SHA-256 of both [public clean-build exports](https://github.com/Vasya317/h1053-lean/releases/tag/proof-exports-theorem-1-1-v1)
    before giving them to Comparator for statement comparison and sandboxed
    kernel replay. That workflow does not claim a fresh GitHub source build.
+   The [successful hosted run](https://github.com/Vasya317/h1053-lean/actions/runs/48763875151/job/149910500755)
+   and its [machine-readable receipt](verification/theorem-1-1-hosted-comparator-v1.json)
+   record acceptance by all six kernels and the separate exact-definition
+   check. The sandboxed Comparator step completed in 5 minutes 12 seconds.
    Use `scripts/comparator_export.py` after building `+Challenge +Solution`
    to regenerate the inputs, or use the single-command route above to build
    and export untrusted solution source in the sandbox as well.

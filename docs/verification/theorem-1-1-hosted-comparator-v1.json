@@ -1,0 +1,22 @@
+{
+  "schema": "h1053-hosted-comparator-v1",
+  "theorem": "H1053Companion.theorem_1_1",
+  "release_source_commit": "8404958d3b1aac56c92da4385758d9f1d236e009",
+  "workflow_head_sha": "858435dcce4c4c33f0540f23a1be0f05305c5f88",
+  "workflow_run_id": 48763875151,
+  "workflow_job_id": 149910500755,
+  "workflow_job_url": "https://github.com/Vasya317/h1053-lean/actions/runs/48763875151/job/149910500755",
+  "job_conclusion": "success",
+  "runner_label": "ubuntu-22.04",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "command": "lake comparator --config comparator.json --paranoid --challenge-from-export <challenge.ndjson> --solution-from-export <solution.ndjson>",
+  "export_bundle_sha256": "b28d4a55c62a8dc8d410ff8e658cf85d39ca65ce5fac2e6b7de556f37707ba14",
+  "challenge_sha256": "f3f2fbec45d8acd4ca71b806eda20c8a306e352c4fe09801f6962374c7507c07",
+  "solution_sha256": "ce50fdbe776e5f15d5038e28d75df4ccfc0d77eec3f744878d8970a9c34d0322",
+  "clean_source_build_provenance": "theorem-1-1-statement-match-v1.json",
+  "accepted_by": ["Lean paranoid", "lean4lean", "nanoda", "con-leche", "con-ron", "Lean default"],
+  "sandboxed_comparator_exit_code": 0,
+  "sandboxed_comparator_elapsed_s": 312,
+  "extra_exact_definition_check": "success",
+  "scope": "Exact Theorem 1.1 export comparison and sandboxed kernel replay. No hosted cold source build or Theorem 1.2 replay is claimed."
+}
