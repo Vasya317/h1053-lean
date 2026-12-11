@@ -2,7 +2,9 @@
 
 [Download the HTML reference for v0.1.0](h1053-api-v0.1.0.zip?raw=1).
 It contains the rank-to-Hilbert and monomial pairing APIs and links their
-declarations to the immutable source release. For the entire paper, see
+declarations to the immutable source release. It does not document the whole
+package. For a browser-first view of the main result and its two conclusion
+formulas, start with [Theorem 1.1](../THEOREM-1.1.md). For the entire paper, see
 the [32-result catalogue](../RESULTS.md).
 ZIP SHA-256: `f30c50d6ffe2b9fc2b410bace0f7782c3d4a20e536f06dfe85e5b028c039cab7`.
 

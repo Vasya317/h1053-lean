@@ -42,8 +42,17 @@ def sha(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
-def verify(project, full=False, bootstrap=False, by_roots=False, smoke=False):
-    roots = unique_roots(ROOT / "docs" / "numbered-results.json")
+def result_roots(index, label):
+    roots = unique_roots(index)
+    matches = [row for row in json.loads(index.read_bytes())["results"] if row["label"] == label]
+    if len(matches) != 1:
+        raise ValueError(f"Unknown article result: {label!r}; use a label from docs/RESULTS.md")
+    return {entry["name"]: roots[entry["name"]] for entry in matches[0]["lean_declarations"]}
+
+
+def verify(project, full=False, bootstrap=False, by_roots=False, smoke=False, result=None):
+    index = ROOT / "docs" / "numbered-results.json"
+    roots = unique_roots(index) if result is None else result_roots(index, result)
     inventory = json.loads((ROOT / "docs" / "compact-sources.json").read_bytes())["files"]
     if not full:
         actual = {p.relative_to(project).as_posix() for p in (project / "PublicationFormalization").rglob("*.lean")}
@@ -62,7 +71,7 @@ def verify(project, full=False, bootstrap=False, by_roots=False, smoke=False):
     modules = sorted({entry["file"][:-5].replace("/", ".") for entry in roots.values()})
     if bootstrap:
         subprocess.run(["lake", "exe", "cache", "get"], cwd=project, check=True)
-    if smoke or (full and by_roots):
+    if smoke or (full and (by_roots or result is not None)):
         targets = ["+" + module + ":olean" for module in modules]
     else:
         targets = ["PublicationFormalization"]
@@ -88,7 +97,7 @@ def verify(project, full=False, bootstrap=False, by_roots=False, smoke=False):
     invalid = {n: sorted(a - AXIOMS) for n, a in checked.items() if a - AXIOMS}
     if invalid:
         raise ValueError(f"Disallowed axioms: {invalid}")
-    scope = "full" if full else "smoke" if smoke else "compact"
+    scope = result if result is not None else "full" if full else "smoke" if smoke else "compact"
     print(f"PASS: {len(checked)} of 41 exact published declarations "
           f"({scope} scope); only permitted axioms")
 
@@ -97,14 +106,18 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--full-project", type=Path, help="Extracted exact published Lean project")
     parser.add_argument("--bootstrap", action="store_true", help="Download pinned dependency caches")
-    parser.add_argument("--by-roots", action="store_true",
-                        help="Build just the 41 published declarations and dependencies")
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument("--by-roots", action="store_true",
+                           help="Build just the 41 published declarations and dependencies")
+    selection.add_argument("--result", help="Build and check only the roots of an exact article label")
     parser.add_argument("--smoke", action="store_true",
                         help="Check the general rank and pairing modules without heavy certificates")
     args = parser.parse_args()
     if args.by_roots and args.full_project is None:
         parser.error("--by-roots requires --full-project")
+    if args.result is not None and args.full_project is None:
+        parser.error("--result requires --full-project")
     if args.smoke and args.full_project is not None:
         parser.error("--smoke only applies to the compact project")
     verify((args.full_project or ROOT).resolve(), args.full_project is not None, args.bootstrap,
-           args.by_roots, args.smoke)
+           args.by_roots, args.smoke, args.result)

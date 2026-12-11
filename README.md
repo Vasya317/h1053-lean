@@ -3,7 +3,8 @@
 This repository makes the proofs in *Late Forms in Complete Intersections and
 Fixed Gorenstein Quotients* easier to find, import, and verify. The
 [published article and complete archive](https://doi.org/10.5281/zenodo.25042269)
-remain the authoritative record.
+remain the authoritative record. [Read the PDF directly](https://zenodo.org/records/25042269/files/manuscript.pdf)
+without downloading the archive.
 
 Theorem 1.1 gives the Hilbert-series formula for fixed finite lists of late
 forms on the squarefree quadratic base and for jointly general regular
@@ -15,11 +16,13 @@ Fröberg conjecture.
 | What you want to do | Where to start |
 | --- | --- |
 | Find a proof from the paper | [All 32 numbered results](docs/RESULTS.md), also [JSON](docs/numbered-results.json) |
-| Import Theorem 1.1 or the general rank and pairing modules | [Use the compact Lake package](#use-in-another-lean-project) |
-| Import Theorem 1.2, inspect rank witnesses, or replay the full formalization | [Restore the exact Zenodo release](docs/REPRODUCE.md) |
+| Apply Theorem 1.1 in a Lean project | [Worked example over `ℚ`](examples/consumer/ImportH1053.lean) and [Git dependency setup](#use-in-another-lean-project) |
+| Replay Theorem 1.1 with Comparator | [Verify the published proof exports on Linux](docs/ASSURANCE.md#replay-theorem-11-without-rebuilding) |
+| Look up or import only Theorem 1.2 | [Statement and certificate guide](docs/THEOREM-1.2.md), then [the targeted archive route](docs/REPRODUCE.md#c-import-only-theorem-12) |
+| Inspect certificates or check every archived proof root | [Restore the exact Zenodo release](docs/REPRODUCE.md) |
 | Inspect scope, authorship, and review | [Formalization metadata](formalization.yaml) and [published provenance](docs/published-provenance.md) |
 | Understand what the checks establish | [Assurance and Comparator](docs/ASSURANCE.md) |
-| Read the API reference offline | [Download the HTML snapshot](docs/downloads/) or [rebuild it with doc-gen4](docbuild/) |
+| Read the API in a browser | [Theorem 1.1 and its two formulas](docs/THEOREM-1.1.md); [offline rank and pairing reference](docs/downloads/) |
 
 ## Read and check locally
 
@@ -40,29 +43,46 @@ certificates, are in the full archive.
 
 ## Use in another Lean project
 
-Use the [same Lean toolchain](lean-toolchain). In your `lakefile.toml`:
+Use the [same Lean toolchain](lean-toolchain). A fresh consumer of the
+published tag can use the following dependency in its `lakefile.toml`:
 
 ```toml
 [[require]]
 name = "publication_formalization"
 git = "https://github.com/Vasya317/h1053-lean.git"
-rev = "v0.1.0"
+rev = "8404958d3b1aac56c92da4385758d9f1d236e009" # v0.1.0
 ```
 
-For reproducible downstream work, retain your generated `lake-manifest.json`,
-or set `rev` to the exact commit shown on the release.
+For an existing project, check that its Lean toolchain and Mathlib revision
+match this release (`fc4f59e577feb1a4956671bc04ac18aaaf8cd842` for Mathlib).
+Review changes to `lean-toolchain` and `lake-manifest.json` before committing.
+Run the targeted update `lake update publication_formalization` instead of
+updating all packages. Keep the resolved lockfile with your project.
 
 ```lean
 module
 
-import PublicationFormalization
+import PublicationFormalization.H1053.QuadLinearHilbertSeries
 
 #check PublicationFormalization.H1053.h1053QuadraticFull
-#check PublicationFormalization.H1053.h1053HilbertSeries_from_gradedRanks
-#check PublicationFormalization.H1053.h1053MonomialPerfectPairing
 ```
 
-Run `lake update` and `lake build`. The expanded project uses the same
+Run `lake build`. [The worked example](examples/consumer/ImportH1053.lean)
+applies both conclusions for two late forms over `ℚ`, rather than merely
+checking the name. To try it from this checkout in a fresh external project:
+
+```sh
+python scripts/check_git_consumer.py .restore/example-consumer --bootstrap
+```
+
+Before a new companion release, run the same command with `--revision`
+set to the proposed public Git SHA and save the complete build log. Use a
+fresh consumer directory and a machine with headroom: one proof module alone
+used more than 24 GB of resident memory during a clean local build. The **consumer** scope of
+[Lean proof checks](.github/workflows/lean.yml) also checks installation and
+the light rank and pairing imports from that exact Git SHA. Keep both
+results; the hosted smoke is not the worked example or a full proof build.
+The expanded project uses the same
 package and module names: use it **instead of** the compact package when you
 need Theorem 1.2 or the complete development.
 

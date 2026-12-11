@@ -4,6 +4,11 @@ Start with [page 2 of the published paper](https://zenodo.org/records/25042269/f
 and [the exact theorem declaration](../PublicationFormalization/H1053/QuadLinearHilbertSeries.lean#L102).
 Lean represents the Hilbert-series equality coefficient by coefficient.
 
+The [worked Lean example](../examples/consumer/ImportH1053.lean) uses `ℚ`,
+`n = 5`, `B = 2` and offsets `1, 2`. The conclusion `.1` is the fixed
+squarefree-base formula; `.2` is the jointly general regular-quadric formula.
+The formulas are linked in the table for reading directly in a browser.
+
 | In the paper | In the declaration or its definitions |
 | --- | --- |
 | A characteristic-zero field | `[Field K] [CharZero K] [Infinite K]`. Infinitude follows from characteristic zero for fields; it is an explicit Lean typeclass here. |

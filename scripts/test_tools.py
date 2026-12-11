@@ -1,6 +1,7 @@
 import hashlib
 import json
 import stat
+import tarfile
 import tempfile
 import unittest
 import zipfile
@@ -9,6 +10,8 @@ from unittest.mock import patch
 
 import restore
 import verify
+from check_git_consumer import PUBLISHED_REV, project_config
+from replay_comparator import unpack_exports
 
 
 class RestoreTests(unittest.TestCase):
@@ -68,6 +71,14 @@ class RestoreTests(unittest.TestCase):
 
 
 class IndexTests(unittest.TestCase):
+    def test_selects_exact_mixed_theorem_only(self):
+        index = verify.ROOT / "docs" / "numbered-results.json"
+        roots = verify.result_roots(index, "Theorem 1.2")
+        self.assertEqual(list(roots), ["PublicationFormalization.H1053.h1053MixedB9_manuscript"])
+        self.assertTrue(next(iter(roots.values()))["file"].endswith("/F06MixedB9ManuscriptCheckedV55.lean"))
+        with self.assertRaisesRegex(ValueError, "Unknown article result"):
+            verify.result_roots(index, "1.2")
+
     def test_exact_counts_and_compact_coverage(self):
         docs = verify.ROOT / "docs"
         roots = verify.unique_roots(docs / "numbered-results.json")
@@ -81,6 +92,45 @@ class IndexTests(unittest.TestCase):
         self.assertEqual(len(annotations), 32)
         self.assertEqual({end["location"]["declaration"] for a in annotations for end in a["object"]},
                          set(roots))
+
+
+class ConsumerTests(unittest.TestCase):
+    def test_downstream_requires_pinned_git_not_path(self):
+        config = project_config(PUBLISHED_REV)
+        self.assertIn(f'rev = "{PUBLISHED_REV}"'.encode(), config)
+        self.assertIn(b'github.com/Vasya317/h1053-lean.git', config)
+        self.assertNotIn(b'path = ', config)
+        smoke = project_config(PUBLISHED_REV, smoke=True)
+        self.assertIn(b'defaultTargets = ["SmokeH1053"]', smoke)
+        self.assertNotIn(b'ImportH1053', smoke)
+        with self.assertRaisesRegex(ValueError, "full, lowercase Git SHA"):
+            project_config("main")
+
+
+class ReplayTests(unittest.TestCase):
+    def test_exact_members_and_digests(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            bundle = root / "proof.tar.gz"
+            expected = {}
+            with tarfile.open(bundle, "w:gz") as archive:
+                for kind in ("challenge", "solution"):
+                    member = root / f"{kind}.ndjson"
+                    data = kind.encode()
+                    member.write_bytes(data)
+                    archive.add(member, arcname=member.name)
+                    expected[kind] = {"size_bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
+            verified = root / "verified"
+            verified.mkdir()
+            unpack_exports(bundle, verified, expected)
+            self.assertEqual((verified / "solution.ndjson").read_bytes(), b"solution")
+            with self.assertRaisesRegex(ValueError, "member set"):
+                unpack_exports(bundle, verified, {"solution": expected["solution"]})
+            expected["challenge"]["sha256"] = "0" * 64
+            other = root / "other"
+            other.mkdir()
+            with self.assertRaisesRegex(ValueError, "SHA-256 mismatch"):
+                unpack_exports(bundle, other, expected)
 
 
 if __name__ == "__main__":

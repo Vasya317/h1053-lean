@@ -3,7 +3,8 @@
 The source of record is the [Zenodo version DOI](https://doi.org/10.5281/zenodo.25042269).
 This repository pins the six part sizes and SHA-256 values, the complete
 archive hash, and the exact Lean archive hash in [release.json](../release.json).
-No part of the 1.21 GB archive is stored in Git.
+No part of the 1.21 GB archive is stored in Git. For the paper alone,
+[open the PDF directly](https://zenodo.org/records/25042269/files/manuscript.pdf).
 
 ## A. Download and verify bytes
 
@@ -15,6 +16,10 @@ This command was tested against the public Zenodo record with no existing
 parts in the destination: all six downloads and the reassembled archive
 matched the pinned hashes. The reconstructed archive was 1,214,309,540 bytes.
 This tests the transport and byte identity, not the proof.
+
+A fresh download keeps the six parts and the reconstructed ZIP together:
+2,428,619,080 bytes (about 2.43 GB) on disk **before extraction**. The
+extracted sources, Mathlib cache and build outputs need additional space.
 
 Files already downloaded and verified are reused. The tool does not overwrite
 an existing mismatched file. To reuse parts downloaded separately, add
@@ -33,26 +38,23 @@ Follow the [original walkthrough](archive-guide.md) for a worked rank
 certificate and graph lookups. A hash check or graph lookup does not invoke
 the Lean kernel.
 
-## C. Import Theorem 1.2 or replay the 41 numbered-result proof roots
+## C. Import only Theorem 1.2
+
+Extract the exact Lake project once, then build only the module of the
+requested result and its imports:
 
 ```sh
 python scripts/restore.py .restore/h1053 --lean
-python scripts/verify.py --full-project .restore/h1053/lean --bootstrap --by-roots
+python scripts/verify.py --full-project .restore/h1053/lean --bootstrap --result "Theorem 1.2"
 ```
 
-The first command extracts all Lean source files and Lake configuration; the
-large graph remains in the exact source ZIP. The second builds the modules for
-all 41 named declarations, with their transitive imports, and checks their
-axioms. `--bootstrap` downloads pinned dependency caches, not H1053 proof
-objects. Omit `--by-roots` to run the default library build. Omit
-`--bootstrap` when the dependency cache is already installed. An interrupted
-Lake build can be rerun and will reuse its completed outputs; never move
-cached objects between different release revisions.
-
-There are more than 174,000 Lean source files in the exact archive. Use a short
-path on Windows, leave disk space for the archive, extracted files and build
-outputs, and allow several hours or more depending on hardware. The compact
-check is not evidence that the full clean rebuild succeeded.
+The target is the exact mixed-base result, not a smaller substitute with
+rank assumptions. It still imports the finite witness dependencies and can
+take substantial time from a cold start. `--bootstrap` downloads pinned
+third-party cache objects, not H1053 proof objects. If the **build** stops,
+rerun the second command (without `--bootstrap` once the cache is ready).
+Lake reuses completed outputs, and the restore command deliberately will
+not overwrite the already extracted `lean` directory.
 
 To consume the full package from another local project, replace the Git
 dependency with a path to the restored Lean project:
@@ -73,5 +75,28 @@ import PublicationFormalization.H1053.F06MixedB9ManuscriptCheckedV55
 #check PublicationFormalization.H1053.h1053MixedB9_manuscript
 ```
 
-The import above names the theorem used in the paper. It does not expose a
-substitute theorem with the finite ranks left as extra assumptions.
+To check the supplied [mixed-base example](../examples/consumer/ImportMixedH1053.lean)
+after building the target, run from this repository's root:
+
+```sh
+cd .restore/h1053/lean
+lake env lean ../../../examples/consumer/ImportMixedH1053.lean
+```
+
+The example imports and uses the exact theorem. It was checked with retained
+Lean objects of the published proof; that check is not a new cold build.
+
+## D. Replay every archived proof root
+
+After the one-time extraction, run:
+
+```sh
+python scripts/verify.py --full-project .restore/h1053/lean --bootstrap --by-roots
+```
+
+This builds the modules for all 41 named declarations with their transitive
+imports and checks their axioms. Omit `--by-roots` to run the default library
+build. The archive has more than 174,000 Lean source files: use a short path
+on Windows and leave room for the archive, extracted files and caches. A
+fresh full cold build is not established by the compact check or by comparing
+the archived hashes.

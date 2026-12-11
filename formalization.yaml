@@ -29,6 +29,7 @@ status:
     - declaration: "PublicationFormalization.H1053.h1053QuadraticFull"
       file: "PublicationFormalization/H1053/QuadLinearHilbertSeries.lean"
       axioms: ["Classical.choice", "Quot.sound", "propext"]
+      comparator_config: "comparator.json"
 automation:
   methods:
     - method: "agent"
@@ -48,6 +49,7 @@ alignment:
       lean: "PublicationFormalization.H1053.h1053QuadraticFull"
       module: "PublicationFormalization.H1053.QuadLinearHilbertSeries"
       status: "proved"
+      note: "Comparator checks H1053Companion.theorem_1_1, the exact typed wrapper for this declaration in Solution.lean."
     - source: "Theorem 1.2"
       lean: "PublicationFormalization.H1053.h1053MixedB9_manuscript"
       module: "PublicationFormalization.H1053.F06MixedB9ManuscriptCheckedV55"
