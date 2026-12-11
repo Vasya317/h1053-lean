@@ -4,12 +4,19 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+    inputs:
+      scope:
+        description: "Independent check to run"
+        type: choice
+        options: [all, docs, comparator]
+        default: all
 
 permissions:
   contents: read
 
 jobs:
   compact:
+    if: github.event_name != 'workflow_dispatch' || inputs.scope == 'all'
     name: Lean smoke checks (${{ matrix.os }})
     runs-on: ${{ matrix.os }}
     timeout-minutes: 45
@@ -46,7 +53,7 @@ jobs:
       - run: lake -d examples/consumer build SmokeH1053
 
   comparator:
-    if: github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch' && inputs.scope != 'docs'
     name: Compare Theorem 1.1 and replay external kernels
     runs-on: ubuntu-22.04
     timeout-minutes: 75
@@ -66,12 +73,12 @@ jobs:
       - run: lake comparator --config comparator.json --paranoid
 
   api-docs:
-    if: github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch' && inputs.scope != 'comparator'
     name: Generate the API documentation
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
-      LEAN_NUM_THREADS: "4"
+      LEAN_NUM_THREADS: "2"
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
@@ -80,9 +87,10 @@ jobs:
         with:
           build: "false"
           use-mathlib-cache: "true"
-      - run: lake -d docbuild build PublicationFormalization:docs
+      - run: lake -d docbuild build H1053Docs:docs
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: h1053-api-docs
           path: docbuild/.lake/build/doc
           if-no-files-found: error
+          include-hidden-files: true

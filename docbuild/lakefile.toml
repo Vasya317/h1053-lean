@@ -11,3 +11,6 @@ rev = "b3ed25bf7905565f793c47f2a13737d742d96f14"
 [[require]]
 name = "publication_formalization"
 path = "../"
+
+[[lean_lib]]
+name = "H1053Docs"
