@@ -22,7 +22,11 @@
     ],
     "exit_code": 0
   },
-  "independent_solution_export_replay": [
+  "solution_export_kernel_replays": [
+    {"name": "Lean default", "exit_code": 0},
+    {"name": "Lean paranoid", "exit_code": 0},
+    {"name": "lean4lean", "exit_code": 0, "reported_checked_declarations": 36129},
+    {"name": "NanoDa", "exit_code": 0},
     {"name": "con-ron", "exit_code": 0, "accepted_declarations": 36128},
     {"name": "con-leche", "exit_code": 0, "accepted_declarations": 36128}
   ],
