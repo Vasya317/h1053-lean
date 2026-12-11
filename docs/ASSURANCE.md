@@ -26,7 +26,18 @@
    in full. The exact Solution export passed Lean's default and paranoid
    checks and all four bundled independent checkers: lean4lean, NanoDa,
    con-ron, and con-leche. This local replay is distinct from the sandboxed
-   GitHub Comparator run.
+   GitHub Comparator run. The first hosted attempt
+   ([job 149872324204](https://github.com/Vasya317/h1053-lean/actions/runs/48752738763/job/149872324204))
+   lost contact with its runner, and a second attempt
+   ([job 149906651227](https://github.com/Vasya317/h1053-lean/actions/runs/48762763885/job/149906651227))
+   received a runner shutdown signal during source compilation. Neither
+   returned a proof verdict. The dispatch-only workflow checks the size and
+   SHA-256 of both [public clean-build exports](https://github.com/Vasya317/h1053-lean/releases/tag/proof-exports-theorem-1-1-v1)
+   before giving them to Comparator for statement comparison and sandboxed
+   kernel replay. That workflow does not claim a fresh GitHub source build.
+   Use `scripts/comparator_export.py` after building `+Challenge +Solution`
+   to regenerate the inputs, or use the single-command route above to build
+   and export untrusted solution source in the sandbox as well.
 4. **Mathematical correspondence.** The comparator checks Lean statements and
    definitions. It does not interpret the text of the paper. Compare the
    paper's page 2 with [the clause-by-clause map](THEOREM-1.1.md) and
