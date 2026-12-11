@@ -87,10 +87,10 @@ jobs:
         with:
           build: "false"
           use-mathlib-cache: "true"
-      - run: lake -d docbuild build H1053Docs:docs
+      - run: python docbuild/build_focused.py
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: h1053-api-docs
-          path: docbuild/.lake/build/doc
+          path: docbuild/.lake/focused-docs/doc
           if-no-files-found: error
           include-hidden-files: true
