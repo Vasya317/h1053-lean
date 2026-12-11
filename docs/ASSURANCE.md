@@ -1,0 +1,29 @@
+# What the verification says
+
+1. **Artifact identity.** The original Zenodo bytes are pinned. The compact
+   package copies source modules without rewriting the proofs.
+2. **Lean kernel.** The compact check builds the library and reports the
+   transitive axioms of its four named paper roots. The full route is a
+   separate build for all 41 archived roots.
+3. **Statement comparison.** On Linux with `bubblewrap`, run
+   `lake comparator --config comparator.json` against Theorem 1.1.
+   The Challenge gives its formal type in terms of the published definitions;
+   the Solution invokes the exact original theorem. The intentional
+   `sorry` in the Challenge is not imported by the public library or
+   Solution. On supported Linux installations, adding `--paranoid` requests
+   the independently implemented checkers shipped with that Lean toolchain.
+4. **Mathematical correspondence.** The comparator checks Lean statements and
+   definitions. It does not interpret the text of the paper. Compare the
+   paper's page 2 with the two conclusion predicates and PDF-to-Lean index.
+   In particular, keep the field assumptions, the bound `2 * B < n`,
+   joint coefficient openness, and positive truncation in view.
+
+The normal GitHub workflow concerns the compact library only. We do not claim
+Palomar registration: this challenge currently imports H1053 definitions,
+outside Palomar's permitted Challenge imports. A future submission needs
+an independent statement file using only permitted imports and a verified
+bridge to the exact published theorem.
+
+Reservoir is a catalogue, not a proof verifier. This package works as a
+pinned Git dependency without it. The published CC BY 4.0 material has not
+been relicensed for Reservoir eligibility.

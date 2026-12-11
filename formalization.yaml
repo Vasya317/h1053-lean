@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/99c678e569c7c4c0772db297c5ddd5e4c9b6322e/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "H1053 Lean 4 companion"
+  description: "Hilbert series of fixed lists of late forms in the quadratic and bounded mixed quadratic/cubic regimes."
+  authors: ["Vasily Stodolsky"]
+  responsible_maintainers: ["Vasily Stodolsky"]
+  license: "CC-BY-4.0"
+repository:
+  substantive_formalization:
+    id: "https://doi.org/10.5281/zenodo.25042269"
+    revision: "H1053 0.1.0; see release.json for the pinned Lean source SHA-256"
+sources:
+  - title: "Late Forms in Complete Intersections and Fixed Gorenstein Quotients"
+    authors: ["Vasily Stodolsky"]
+    id: "https://doi.org/10.5281/zenodo.25042269"
+    type: "article"
+    location: "32 numbered results; see docs/RESULTS.md"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+classification:
+  arxiv: ["math.AC"]
+  msc2020: ["13D40", "13H10"]
+status:
+  scope: "The compact package contains Theorem 1.1 and selected supporting declarations. The Zenodo source contains both main theorems and all other indexed results."
+  axioms: ["Classical.choice", "Quot.sound", "propext"]
+  main_results:
+    - declaration: "PublicationFormalization.H1053.h1053QuadraticFull"
+      file: "PublicationFormalization/H1053/QuadLinearHilbertSeries.lean"
+      axioms: ["Classical.choice", "Quot.sound", "propext"]
+automation:
+  methods:
+    - method: "agent"
+      framework: "Codex"
+      models: ["GPT-6.1 Terra", "GPT-6.2 Sol", "GPT-6.2 Astra"]
+      tool_setup: "Lean 4 and pinned Mathlib; see docs/published-provenance.md for the documented roles."
+  notes: "AI systems assisted proof and formalization development and audit. The sole human author directed scope and made the final release decisions."
+fidelity:
+  divergences: "The compact package preserves published Lean source bytes, not a rewrite of the proof. Availability is narrower than the article. The declarations use the exact formal encodings linked in the result index; the links alone do not prove semantic equivalence to the prose."
+review:
+  status: "agent-reviewed"
+  notes: "The release reports model audits and Lean checks, not external human peer review. Independent registry acceptance is not claimed."
+alignment:
+  namespace: "PublicationFormalization.H1053"
+  statements:
+    - source: "Theorem 1.1"
+      lean: "PublicationFormalization.H1053.h1053QuadraticFull"
+      module: "PublicationFormalization.H1053.QuadLinearHilbertSeries"
+      status: "proved"
+    - source: "Theorem 1.2"
+      lean: "PublicationFormalization.H1053.h1053MixedB9_manuscript"
+      module: "PublicationFormalization.H1053.F06MixedB9ManuscriptCheckedV55"
+      status: "proved"
+      note: "Full Zenodo project only."

@@ -1,0 +1,18 @@
+{
+  "record": "25042269",
+  "doi": "10.5281/zenodo.25042269",
+  "archive": {
+    "name": "H1053-0.1.0.zip",
+    "size": 1214309540,
+    "sha256": "6c718d0737fd25bdb9f200e9c681771de069afe62d2fc981c13c1d87d4efbace"
+  },
+  "lean_sha256": "44a081ab521c28de7fcd1dbcf77f4f3113d5d6ec923f2c3de1de546d4f803b1d",
+  "parts": [
+    {"size": 209715200, "sha256": "e6bb2a5c4ff060857247f3afeda072f6880ecb652a2fc833f106b0ac1e0e6388"},
+    {"size": 209715200, "sha256": "24c92ed23f42c1733d0667019e8e81272a35c6112f528a30521387af3d1f3509"},
+    {"size": 209715200, "sha256": "d9b75fa7456a4f4521c7702054db07679ff7665572b31cc02cc8ec9a9413e005"},
+    {"size": 209715200, "sha256": "f59aba340af61e0c7e4d63fad44a882b426a47e42c0570d11ab5bdc13ad7c68d"},
+    {"size": 209715200, "sha256": "3cc0fa1f0a09b4f065e0863abf5a9a03ed8388048dcaf598edbc6ba0c66a5abc"},
+    {"size": 165733540, "sha256": "71c4d71b52d877df6437978a9329210720410bfb20283dec830ca6cdc0287fb3"}
+  ]
+}

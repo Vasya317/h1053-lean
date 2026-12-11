@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Cite the published article for the mathematics and the companion tag or commit for the code used."
+title: "H1053 Lean 4 companion"
+type: software
+version: 0.1.0
+repository-code: "https://github.com/Vasya317/h1053-lean"
+license: CC-BY-4.0
+authors:
+  - family-names: Stodolsky
+    given-names: Vasily
+    orcid: "https://orcid.org/0009-0003-5329-5308"
+preferred-citation:
+  type: generic
+  title: "Late Forms in Complete Intersections and Fixed Gorenstein Quotients"
+  authors:
+    - family-names: Stodolsky
+      given-names: Vasily
+      orcid: "https://orcid.org/0009-0003-5329-5308"
+  doi: "10.5281/zenodo.25042269"
+  url: "https://doi.org/10.5281/zenodo.25042269"

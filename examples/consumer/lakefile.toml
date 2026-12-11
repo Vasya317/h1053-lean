@@ -1,0 +1,11 @@
+name = "h1053_consumer"
+reservoir = false
+packagesDir = "../../.lake/packages"
+defaultTargets = ["ImportH1053"]
+
+[[require]]
+name = "publication_formalization"
+path = "../.."
+
+[[lean_lib]]
+name = "ImportH1053"

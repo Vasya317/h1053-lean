@@ -1,0 +1,7 @@
+module
+
+import PublicationFormalization
+
+#check PublicationFormalization.H1053.h1053QuadraticFull
+#check PublicationFormalization.H1053.h1053HilbertSeries_from_gradedRanks
+#check PublicationFormalization.H1053.h1053MonomialPerfectPairing

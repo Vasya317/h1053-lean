@@ -1,0 +1,165 @@
+module
+
+public import PublicationFormalization.H1053.F05B5ResidualLUBridge
+public import PublicationFormalization.H1053.F05B5ResidualPivotTable
+
+namespace PublicationFormalization.H1053.ResidualLU17
+
+-- Untrusted generated LU input for exact table row 17 (one-based).
+-- Matrix SHA-256 bdbc5acf992d30ba94f76c50398fafd80360bcce4f5c4e3f85907bbdd0af16da; minor SHA-256 6bada7bf60238a81bdffbadd1d250bbcaba232f5ccd42ce35f96a8a1042820f3.
+set_option maxRecDepth 32768
+set_option maxHeartbeats 10000000
+
+private def r : F05B5ResidualPivot := f05B5ResidualPivotTable[16]'(by decide +kernel)
+private def wordsWords : Array Nat := #[
+  0x1480020b421080009c00100109, 0x2450000394a81000148000010b, 0x811020002a0a828001508100004, 0x821108049922021004402000103,
+  0x12c000005059040005600000510, 0xe808000003070c000c620000120, 0x848840040d89180001800000542, 0x9004800029006100042a010018a,
+  0x822600006158012005400000158, 0x8400e8207b0500b00402210020a, 0x2830021cdd804010d180024500, 0x610094200a84840849308500800,
+  0x25201124450814088c802101501, 0x530082604a3c604015aa9402101, 0x172002064961306021383101050, 0x4d0040b88b20502607a2b008001,
+  0x700080214380200104888030400, 0x342000250981000109802120110, 0x6c0045200c810020c1022060500, 0x180040424155100034808485050,
+  0x31dd10007da8a80809f81002c33, 0x90020001480ca080c629200009, 0x21805800a520882004302008c67, 0x840a0a0b35401c2054a9b0000f,
+  0x11634a14506a111401d0210a2d9, 0xc80080a4da08909404422a0000c, 0x5800a400450c61014486c524430, 0xb4a0492158d23020896820d14d2,
+  0x8c0044201e0e443085678801062, 0xcc00804c004620002703c1012c0, 0x408084c00ecc00414d0e8024c00, 0x5a001168510940188102072051,
+  0x6500002c850c8004c9362321801, 0x1520800c4240d0003729e40f040, 0x7c00000842406400248ac150010, 0x480824a0332400421844cf06820,
+  0x84085935c1801a442c9031dfa84, 0x84000420e5a0020e06551e0900c, 0xc10028e8005402c00051e308208, 0xe0000408425019813a8dcdc4080,
+  0x3d00050c4010104a4c096366000, 0xb283022070cb8d4004d000041a1, 0x8819908052200c8205900c2010b, 0x1b9401430aa801c0d400001308,
+  0x49148200582e638001f01804007, 0x84374020603192700038000020e, 0x8550a810b825023201d09001006, 0xe00e806130994800196a8020430,
+  0x14ee002238902c212c802000168, 0xac68a9081c8558004f002020160, 0x1644e8226054519015e8a8052c0, 0x19001201866544095914c004c10,
+  0x22015225c0f83028a48830e4c00, 0x638155b48e8d40088a218401d40, 0x5a0302f600740066231b260a150, 0x5282c56742c41001cda42450000,
+  0x510086c04caec88348fa12228b0, 0xa5701333e818157c81a80028071, 0x21584498bc0e84828992a00826b, 0xd95500cc4840701222f83c09282,
+  0xfccc644a024030205aeb20e1018, 0x698392a1005420209bb430d4410, 0xb11c300c0654115546c9d6a30a8, 0x401734408201c6c84088c010d81,
+  0x4c90b069c032b7980d820805a4, 0x6b918885003488e4091a840a02, 0x247a218d20003e61212088a141, 0x42e68945160008b1f8c88850542,
+  0x4681861bce40600f5214c280111, 0x40db3693520061a493060048cc7, 0x235d0220b9130f41050811105bf, 0x635930a02006048244269900c26,
+  0x84d8081030009c1c80702160269, 0x59452220300ae0801462580219a, 0x8607482099022170210010843c7, 0x651e810a82bc2a206611c0824a,
+  0x78c6a0413b00048011620c34088, 0x86e448062d0b201124480121772, 0x4e86908248b4c0042228161302, 0xc626c0221350212014620d85108,
+  0x428386c186b5640258365632510, 0x3523033705709425a41801ddc41, 0xca1959803ac94284a058468541, 0x4f22024e8b107060123b7285150,
+  0x6822806f0d1470010f27a1a1010, 0x495eb2a0828a49894416da344aa, 0xa5b558358d288a718d2020cee65, 0x61b83c102ca88e1ac4211661227,
+  0x1d478af0125831d436039a852cb, 0x7c84ed0f1a14618195476825498, 0x4ca003db8d100063e63512f3450, 0x51081c8b92d4105306158746aa8,
+  0xd80196810e650f801d088e06c37, 0x85fd41143ca993102550301db98, 0x8381613420038e980f063c09d61, 0xc013a03eaa2521700118720a2d7,
+  0x1aaaa10a348471910d4584f467a, 0x7c00d4e082bc2047b311d458d41, 0x1c0336bd26046563897ae0daa36, 0x60eaa8a1c424b8e4219ea82904,
+  0x88cdb6c1009cca8200224524025, 0xa27b591220899d3c002011835cc, 0xa11199180101148800210b21020, 0x9b312a9a012e72d200221005284,
+  0xb2aea50b2083483142204d2036a, 0x3b20d78a0125840cd2205658801, 0x90c1fbd80186fa074227142d00d, 0x317e7e09209846a8e2031ed5d57]
+private def words : Vector (BitVec 108) 108 :=
+  Vector.ofFn fun i => BitVec.ofNat 108 (wordsWords[i.val]!)
+
+private def lowerWords : Array Nat := #[
+  0x1, 0x3, 0x4, 0xb,
+  0x10, 0x20, 0x42, 0x8a,
+  0x158, 0x20a, 0x500, 0x800,
+  0x1409, 0x2009, 0x5050, 0x8109,
+  0x14400, 0x24410, 0x64500, 0xa1050,
+  0x10293b, 0x200101, 0x40896f, 0xb00107,
+  0x140a2d1, 0x3b0000c, 0x4404030, 0xa5f15d2,
+  0x12801462, 0x3e0016c0, 0x63400c00, 0x81452159,
+  0x1c8725909, 0x39e12f540, 0x6cf174510, 0xd2de26920,
+  0x1e285dbb84, 0x2b91f0d00c, 0x533e308208, 0xd7d59e4180,
+  0x1febe746000, 0x2a4021240a9, 0x74400d20003, 0xbeb29105308,
+  0x1c390b82410f, 0x32ec2a00020e, 0x68d882005006, 0xb51b03120030,
+  0x1df0ca9004568, 0x360e920124560, 0x752a7809256c0, 0xdd08707424910,
+  0x10659ca21c0c00, 0x3b6a885b005840, 0x5bc20a5130a150, 0x80ec6ce9570000,
+  0x154fac8a3226db0, 0x3c33ec18a128079, 0x62be97c0000c763, 0x8d98d8e28c0d382,
+  0x1cafa1ea595e1518, 0x3affcfffe15d4110, 0x42fe805d177a70a8, 0xf9956f9566434d89,
+  0x1950e1747815845a4, 0x2477e8d55dbc40a02, 0x6d4e3bbd22098e549, 0xa44391e76a8970042,
+  0x177150b42aa4784519, 0x2c5095b74b424489cf, 0x4fdf62d7f40b0301b7, 0xceedaf477941d04d26,
+  0x1038059a23622164761, 0x3003200e2306ed0659a, 0x517a0c43f990a5a06cf, 0xedefed4f328d8d0c74a,
+  0x1613eda8d26908d34188, 0x2f7e740a7a2989021672, 0x674ff17a1661aa065302, 0x82afed5554a2209a1108,
+  0x14f95fba9a4672c312010, 0x30fc0bb8fce0d090d9849, 0x5fc482b4d541491468149, 0xaa9da6d55a4db957a1150,
+  0x11a8a07a77b561b34a1510, 0x3c88ea4bcb096986b304aa, 0x42e1bcb6eee8aea05eeb6d, 0xc3d6cd4456652ed166522f,
+  0x142767b37d5267ad8fa57c3, 0x383224377a31d995c901098, 0x64e47f6e6fb0ceeb93d3450, 0xb4f21a403c1012091766aa8,
+  0x1b0119423dadff7023e2693f, 0x2f335ccb0614165fab51df98, 0x4e4be623ca277bd3e190d869, 0x851ef9c104cea6fce770a2df,
+  0x18ba0b5c2afa91617310f077a, 0x2d041329fe6a6d5c794178949, 0x7cfa37537657fbb474f4fee36, 0xf447b41c83a21cc4a96f82904,
+  0x15446858d5c42767854640402d, 0x2890d2c0d07f44332f080871cc, 0x6606c6042654435ce75bb25120, 0xccdfe284e4ae47fbe0aa021384,
+  0x19081092e96909322964fd2476a, 0x2eeff17ad3445263ace6d278909, 0x48d0ab0e663567792e213409105, 0xd394ba779824f2fc9fa7afd5c5f]
+private def lower : Vector (BitVec 108) 108 :=
+  Vector.ofFn fun i => BitVec.ofNat 108 (lowerWords[i.val]!)
+
+private def upperWords : Array Nat := #[
+  0x1480020b421080009c00100109, 0x30d00208d6b890008880100002, 0x811020002a0a828001508100004, 0x80540804a068831005082000008,
+  0x12c000005059040005600000510, 0xe808000003070c000c620000120, 0x8785402480e2910009080100540, 0x135d882404036b1009aa2000180,
+  0x97374820118b17300c202100100, 0x759e00456060aa009820000200, 0x95b44801dc53133101382124400, 0x610094200a84840849308500800,
+  0x318851018d128c2981702125000, 0xd21c8a445e75eb501962b502000, 0xb3ed132314c82949ac201124000, 0x5b2b00bc8ee2cc06074ab008000,
+  0x5659db038b1b1a79a990b030000, 0xb95b0791433e79a1f81120000, 0xddd70d2544d21311c1c22040000, 0xbc740a608dbf37501860b580000,
+  0x6d2f4e40f2aeda7058c82100000, 0x9f7f6800b12ad5380982b200000, 0xe010ec9c0000ca8e46109400000, 0xee72eec0f21b1a3a5838a800000,
+  0xf84d0454b662007c5c689000000, 0x2d2b64745797840a55002000000, 0xf1355bbf029a8ac6a7b44000000, 0x95e991c837c75bad92588000000,
+  0x87e59790e44d511805f50000000, 0x35af88db05674bd1cb720000000, 0xb4ed5c863c899251810c0000000, 0xc701b59c77b7b5ebefd80000000,
+  0x64b27f23bdaebae4e7900000000, 0x9b43eeb86944284894200000000, 0x60a37d9e91fffac6d7c00000000, 0xb4d14d919eabc72c0800000000,
+  0xb5baf69a9c2c917543000000000, 0xec2de9bc21fd7f5562000000000, 0x5e80305df07a044fc4000000000, 0xbcd9204e294397d258000000000,
+  0xe4b9d78c7c15ed8650000000000, 0xbcd545cda753a4be0000000000, 0x38ff49883d79907b40000000000, 0xb37e0e2cab5d645780000000000,
+  0x7d628650d49e3a6b00000000000, 0x1f7fb7832a332e6a00000000000, 0x9fad50057b2f699400000000000, 0x5d6b29090f32f62800000000000,
+  0x65eca1b429aa7a1000000000000, 0xae07b3d504cc902000000000000, 0x3bbe318104725fc000000000000, 0x489df2044ada7f8000000000000,
+  0x3ba5582325a1590000000000000, 0x43c0c84bc147120000000000000, 0x985067fa02a940000000000000, 0xf016274ab084780000000000000,
+  0xfa0b145a9fec100000000000000, 0xbc9664fda14aa00000000000000, 0x3b2beac64c3cc00000000000000, 0xbf614d0b2a48800000000000000,
+  0x58594e9ae45d000000000000000, 0xb0209fe9993a000000000000000, 0xce1613a47774000000000000000, 0xf625372dc848000000000000000,
+  0x18a6ce7f9990000000000000000, 0xc6c2fe4ee020000000000000000, 0x75e6494a1c40000000000000000, 0xce71a56e7180000000000000000,
+  0xf7f0885c0500000000000000000, 0x24e7eabbce00000000000000000, 0x588bc8ea9c00000000000000000, 0xe93b1220800000000000000000,
+  0x285103f91000000000000000000, 0xe0563ea66000000000000000000, 0x9a7c04014000000000000000000, 0xf27a619a8000000000000000000,
+  0x58cda8910000000000000000000, 0x9a1aba820000000000000000000, 0x528181f40000000000000000000, 0xce846f180000000000000000000,
+  0xf18342100000000000000000000, 0x8775f5a00000000000000000000, 0x4be16dc00000000000000000000, 0x8ee310800000000000000000000,
+  0x590875000000000000000000000, 0xe819f2000000000000000000000, 0xe02bb4000000000000000000000, 0x6e6e08000000000000000000000,
+  0x892e70000000000000000000000, 0x227b20000000000000000000000, 0xbc0040000000000000000000000, 0x9d0380000000000000000000000,
+  0xec0100000000000000000000000, 0xfc200000000000000000000000, 0xf40400000000000000000000000, 0xe1b800000000000000000000000,
+  0x9dd000000000000000000000000, 0xe16000000000000000000000000, 0xe24000000000000000000000000, 0xa88000000000000000000000000,
+  0x810000000000000000000000000, 0x320000000000000000000000000, 0x440000000000000000000000000, 0x580000000000000000000000000,
+  0x500000000000000000000000000, 0x200000000000000000000000000, 0x400000000000000000000000000, 0x800000000000000000000000000]
+private def upper : Vector (BitVec 108) 108 :=
+  Vector.ofFn fun i => BitVec.ofNat 108 (upperWords[i.val]!)
+
+private def blocks : List (List (Fin 108)) := [[0, 1, 2, 3, 4, 5, 6, 7],
+  [8, 9, 10, 11, 12, 13, 14, 15],
+  [16, 17, 18, 19, 20, 21, 22, 23],
+  [24, 25, 26, 27, 28, 29, 30, 31],
+  [32, 33, 34, 35, 36, 37, 38, 39],
+  [40, 41, 42, 43, 44, 45, 46, 47],
+  [48, 49, 50, 51, 52, 53, 54, 55],
+  [56, 57, 58, 59, 60, 61, 62, 63],
+  [64, 65, 66, 67, 68, 69, 70, 71],
+  [72, 73, 74, 75, 76, 77, 78, 79],
+  [80, 81, 82, 83, 84, 85, 86, 87],
+  [88, 89, 90, 91, 92, 93, 94, 95],
+  [96, 97, 98, 99, 100, 101, 102, 103],
+  [104, 105, 106, 107]]
+
+private theorem projection0 : f06CheckProjectedRowsDirect r.caps r.counts 3 r.seed r.rows r.cols.toList words ([0, 1, 2, 3, 4, 5, 6, 7] : List (Fin 108)) = true := by decide +kernel
+private theorem projection1 : f06CheckProjectedRowsDirect r.caps r.counts 3 r.seed r.rows r.cols.toList words ([8, 9, 10, 11, 12, 13, 14, 15] : List (Fin 108)) = true := by decide +kernel
+private theorem projection2 : f06CheckProjectedRowsDirect r.caps r.counts 3 r.seed r.rows r.cols.toList words ([16, 17, 18, 19, 20, 21, 22, 23] : List (Fin 108)) = true := by decide +kernel
+private theorem projection3 : f06CheckProjectedRowsDirect r.caps r.counts 3 r.seed r.rows r.cols.toList words ([24, 25, 26, 27, 28, 29, 30, 31] : List (Fin 108)) = true := by decide +kernel
+private theorem projection4 : f06CheckProjectedRowsDirect r.caps r.counts 3 r.seed r.rows r.cols.toList words ([32, 33, 34, 35, 36, 37, 38, 39] : List (Fin 108)) = true := by decide +kernel
+private theorem projection5 : f06CheckProjectedRowsDirect r.caps r.counts 3 r.seed r.rows r.cols.toList words ([40, 41, 42, 43, 44, 45, 46, 47] : List (Fin 108)) = true := by decide +kernel
+private theorem projection6 : f06CheckProjectedRowsDirect r.caps r.counts 3 r.seed r.rows r.cols.toList words ([48, 49, 50, 51, 52, 53, 54, 55] : List (Fin 108)) = true := by decide +kernel
+private theorem projection7 : f06CheckProjectedRowsDirect r.caps r.counts 3 r.seed r.rows r.cols.toList words ([56, 57, 58, 59, 60, 61, 62, 63] : List (Fin 108)) = true := by decide +kernel
+private theorem projection8 : f06CheckProjectedRowsDirect r.caps r.counts 3 r.seed r.rows r.cols.toList words ([64, 65, 66, 67, 68, 69, 70, 71] : List (Fin 108)) = true := by decide +kernel
+private theorem projection9 : f06CheckProjectedRowsDirect r.caps r.counts 3 r.seed r.rows r.cols.toList words ([72, 73, 74, 75, 76, 77, 78, 79] : List (Fin 108)) = true := by decide +kernel
+private theorem projection10 : f06CheckProjectedRowsDirect r.caps r.counts 3 r.seed r.rows r.cols.toList words ([80, 81, 82, 83, 84, 85, 86, 87] : List (Fin 108)) = true := by decide +kernel
+private theorem projection11 : f06CheckProjectedRowsDirect r.caps r.counts 3 r.seed r.rows r.cols.toList words ([88, 89, 90, 91, 92, 93, 94, 95] : List (Fin 108)) = true := by decide +kernel
+private theorem projection12 : f06CheckProjectedRowsDirect r.caps r.counts 3 r.seed r.rows r.cols.toList words ([96, 97, 98, 99, 100, 101, 102, 103] : List (Fin 108)) = true := by decide +kernel
+private theorem projection13 : f06CheckProjectedRowsDirect r.caps r.counts 3 r.seed r.rows r.cols.toList words ([104, 105, 106, 107] : List (Fin 108)) = true := by decide +kernel
+private theorem projectionAll : blocks.all (f06CheckProjectedRowsDirect r.caps r.counts 3 r.seed r.rows r.cols.toList words) = true := by
+  simp only [blocks, List.all_cons, List.all_nil, Bool.and_eq_true, and_true]
+  exact ⟨projection0, projection1, projection2, projection3, projection4, projection5, projection6, projection7, projection8, projection9, projection10, projection11, projection12, projection13⟩
+
+private theorem factor0 : checkBinaryLUByIterator words lower upper ([0, 1, 2, 3, 4, 5, 6, 7] : List (Fin 108)) = true := by decide +kernel
+private theorem factor1 : checkBinaryLUByIterator words lower upper ([8, 9, 10, 11, 12, 13, 14, 15] : List (Fin 108)) = true := by decide +kernel
+private theorem factor2 : checkBinaryLUByIterator words lower upper ([16, 17, 18, 19, 20, 21, 22, 23] : List (Fin 108)) = true := by decide +kernel
+private theorem factor3 : checkBinaryLUByIterator words lower upper ([24, 25, 26, 27, 28, 29, 30, 31] : List (Fin 108)) = true := by decide +kernel
+private theorem factor4 : checkBinaryLUByIterator words lower upper ([32, 33, 34, 35, 36, 37, 38, 39] : List (Fin 108)) = true := by decide +kernel
+private theorem factor5 : checkBinaryLUByIterator words lower upper ([40, 41, 42, 43, 44, 45, 46, 47] : List (Fin 108)) = true := by decide +kernel
+private theorem factor6 : checkBinaryLUByIterator words lower upper ([48, 49, 50, 51, 52, 53, 54, 55] : List (Fin 108)) = true := by decide +kernel
+private theorem factor7 : checkBinaryLUByIterator words lower upper ([56, 57, 58, 59, 60, 61, 62, 63] : List (Fin 108)) = true := by decide +kernel
+private theorem factor8 : checkBinaryLUByIterator words lower upper ([64, 65, 66, 67, 68, 69, 70, 71] : List (Fin 108)) = true := by decide +kernel
+private theorem factor9 : checkBinaryLUByIterator words lower upper ([72, 73, 74, 75, 76, 77, 78, 79] : List (Fin 108)) = true := by decide +kernel
+private theorem factor10 : checkBinaryLUByIterator words lower upper ([80, 81, 82, 83, 84, 85, 86, 87] : List (Fin 108)) = true := by decide +kernel
+private theorem factor11 : checkBinaryLUByIterator words lower upper ([88, 89, 90, 91, 92, 93, 94, 95] : List (Fin 108)) = true := by decide +kernel
+private theorem factor12 : checkBinaryLUByIterator words lower upper ([96, 97, 98, 99, 100, 101, 102, 103] : List (Fin 108)) = true := by decide +kernel
+private theorem factor13 : checkBinaryLUByIterator words lower upper ([104, 105, 106, 107] : List (Fin 108)) = true := by decide +kernel
+private theorem factorAll : blocks.all (checkBinaryLUByIterator words lower upper) = true := by
+  simp only [blocks, List.all_cons, List.all_nil, Bool.and_eq_true, and_true]
+  exact ⟨factor0, factor1, factor2, factor3, factor4, factor5, factor6, factor7, factor8, factor9, factor10, factor11, factor12, factor13⟩
+
+/-- Exact checked characteristic-zero rank at the recorded row. -/
+public theorem rank {K : Type*} [Field K] [CharZero K] :
+    let item := f05B5ResidualPivotTable[16]'(by decide +kernel)
+    ((f06ArchiveIntegralMatrix item.caps item.counts 3 item.seed).map (Int.castRingHom K)).rank =
+      f06PowerCount item.caps 3 :=
+  r.rank_of_packed_lu (by decide +kernel) words lower upper blocks (by decide +kernel) projectionAll factorAll
+
+end PublicationFormalization.H1053.ResidualLU17
