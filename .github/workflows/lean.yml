@@ -8,8 +8,12 @@ on:
       scope:
         description: "Independent check to run"
         type: choice
-        options: [all, docs, comparator]
+        options: [all, docs, comparator, consumer]
         default: all
+      consumer_revision:
+        description: "Exact public Git SHA for the downstream release check (defaults to this checkout)"
+        type: string
+        required: false
 
 permissions:
   contents: read
@@ -49,11 +53,43 @@ jobs:
           }
           Add-Content -LiteralPath $env:GITHUB_PATH -Value $leanBin -Encoding utf8
       - run: python -m unittest discover -s scripts -p "test_*.py" -v
+      - run: python scripts/render_result_index.py
       - run: python scripts/verify.py --smoke
       - run: lake -d examples/consumer build SmokeH1053
 
+  git-consumer:
+    if: github.event_name == 'workflow_dispatch' && (inputs.scope == 'consumer' || inputs.scope == 'all')
+    name: Build the worked example against an exact public Git revision
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      LEAN_NUM_THREADS: "2"
+      CONSUMER_REVISION: ${{ inputs.consumer_revision || github.sha }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: "3.12"
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          auto-config: "false"
+          build: "false"
+          use-mathlib-cache: "false"
+      - name: Resolve the Git package and build the downstream example
+        run: |
+          set -o pipefail
+          python scripts/check_git_consumer.py "$RUNNER_TEMP/git-consumer" --bootstrap \
+            --revision "$CONSUMER_REVISION" 2>&1 | tee "$RUNNER_TEMP/h1053-git-consumer.log"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: ${{ !cancelled() }}
+        with:
+          name: h1053-git-consumer-log
+          path: ${{ runner.temp }}/h1053-git-consumer.log
+
   comparator:
-    if: github.event_name == 'workflow_dispatch' && inputs.scope != 'docs'
+    if: github.event_name == 'workflow_dispatch' && (inputs.scope == 'comparator' || inputs.scope == 'all')
     name: Compare Theorem 1.1 and replay external kernels
     runs-on: ubuntu-22.04
     timeout-minutes: 30
@@ -63,6 +99,9 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: "3.12"
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
         with:
           auto-config: "false"
@@ -73,38 +112,15 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq bubblewrap
           bwrap --unshare-all --ro-bind / / /usr/bin/true
-      - name: Verify the exact clean-build proof exports
+      - name: Download the clean-build proof exports
         run: |
-          receipt="$GITHUB_WORKSPACE/docs/verification/theorem-1-1-statement-match-v1.json"
-          test "$(cat lean-toolchain)" = "$(jq -er .toolchain "$receipt")"
-          for source in comparator.json Challenge.lean Solution.lean; do
-            sha=$(jq -er --arg source "$source" '.source_sha256[$source]' "$receipt")
-            printf '%s  %s\n' "$sha" "$source" | sha256sum --check
-          done
-          cd "$RUNNER_TEMP"
-          curl --fail --location --retry 3 --max-time 180 -o exports.tar.gz \
+          curl --fail --location --retry 3 --max-time 180 -o "$RUNNER_TEMP/exports.tar.gz" \
             https://github.com/Vasya317/h1053-lean/releases/download/proof-exports-theorem-1-1-v1/h1053-theorem-1-1-exports.tar.gz
-          printf '%s  %s\n' b28d4a55c62a8dc8d410ff8e658cf85d39ca65ce5fac2e6b7de556f37707ba14 exports.tar.gz | sha256sum --check
-          tar -xzf exports.tar.gz -- challenge.ndjson solution.ndjson
-          for kind in challenge solution; do
-            sha=$(jq -er --arg kind "$kind" '.exports[$kind].sha256' "$receipt")
-            size=$(jq -er --arg kind "$kind" '.exports[$kind].size_bytes' "$receipt")
-            test "$(stat -c %s "$kind.ndjson")" = "$size"
-            printf '%s  %s\n' "$sha" "$kind.ndjson" | sha256sum --check
-          done
-      - name: Compare the exports and replay all kernels in the sandbox
-        run: |
-          /usr/bin/time -v lake comparator --config comparator.json --paranoid \
-            --challenge-from-export "$RUNNER_TEMP/challenge.ndjson" \
-            --solution-from-export "$RUNNER_TEMP/solution.ndjson"
-      - name: Check that the conclusion definitions also have exact bodies
-        run: |
-          lean --load-dynlib "$(lean --print-prefix)/lib/lean/libLake_shared.so" \
-            --run scripts/compare-proof-exports.lean \
-            "$RUNNER_TEMP/challenge.ndjson" "$RUNNER_TEMP/solution.ndjson"
+      - name: Verify the exact exports and replay all kernels in the sandbox
+        run: /usr/bin/time -v python scripts/replay_comparator.py "$RUNNER_TEMP/exports.tar.gz"
 
   api-docs:
-    if: github.event_name == 'workflow_dispatch' && inputs.scope != 'comparator'
+    if: github.event_name == 'workflow_dispatch' && (inputs.scope == 'docs' || inputs.scope == 'all')
     name: Generate the API documentation
     runs-on: ubuntu-latest
     timeout-minutes: 60

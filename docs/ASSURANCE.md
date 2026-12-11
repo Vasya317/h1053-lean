@@ -62,3 +62,21 @@ bridge to the exact published theorem.
 Reservoir is a catalogue, not a proof verifier. This package works as a
 pinned Git dependency without it. The published CC BY 4.0 material has not
 been relicensed for Reservoir eligibility.
+
+## Replay Theorem 1.1 without rebuilding
+
+Download the [51 MB proof export bundle](https://github.com/Vasya317/h1053-lean/releases/download/proof-exports-theorem-1-1-v1/h1053-theorem-1-1-exports.tar.gz)
+and run from this checkout, on Linux with the pinned Lean toolchain, Python
+3.11 or later and `bubblewrap`:
+
+```sh
+python scripts/replay_comparator.py h1053-theorem-1-1-exports.tar.gz
+```
+
+This checks the exact bundle and individual hashes before invoking Comparator
+and the additional conclusion-definition check. On Windows or macOS add
+`--verify-only` for byte verification only. The recorded Linux Comparator
+step took 5 minutes 12 seconds, not counting the initial download or toolchain
+setup. This compares the published Lean statements for **Theorem 1.1**;
+it does not rebuild Lean source or interpret the PDF. For the paper-to-Lean
+mapping use [the mathematical walkthrough](THEOREM-1.1.md).
