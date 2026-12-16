@@ -1,5 +1,6 @@
 import hashlib
 import json
+import re
 import stat
 import tarfile
 import tempfile
@@ -12,6 +13,7 @@ import restore
 import verify
 from check_git_consumer import PUBLISHED_REV, project_config
 from replay_comparator import unpack_exports
+from render_result_index import render
 
 
 class RestoreTests(unittest.TestCase):
@@ -71,6 +73,26 @@ class RestoreTests(unittest.TestCase):
 
 
 class IndexTests(unittest.TestCase):
+    def test_editorial_guide_preserves_both_directions(self):
+        docs = verify.ROOT / "docs"
+        rows = json.loads((docs / "numbered-results.json").read_bytes())["results"]
+        notes = (docs / "RESULT-NOTES.md").read_text(encoding="utf-8")
+        self.assertEqual(re.findall(r"^### (.+)$", notes, re.M), [row["label"] for row in rows])
+        rendered = render()
+        self.assertEqual((docs / "RESULTS.md").read_text(encoding="utf-8"), rendered)
+        reverse_rows = rendered.split("## Lean to paper\n", 1)[1]
+        for row in rows:
+            label = row["label"]
+            reverse_link = f"[{label}](RESULT-NOTES.md#{label.lower().replace(' ', '-').replace('.', '')})"
+            for entry in row["lean_declarations"]:
+                name = entry["name"]
+                reverse_row, = (
+                    line for line in reverse_rows.splitlines() if line.startswith(f"| `{name}` |")
+                )
+                self.assertIn(reverse_link, reverse_row)
+                self.assertIn("v0.1.1 p.", reverse_row)
+                self.assertIn("v0.1.0 p.", reverse_row)
+
     def test_selects_exact_mixed_theorem_only(self):
         index = verify.ROOT / "docs" / "numbered-results.json"
         roots = verify.result_roots(index, "Theorem 1.2")

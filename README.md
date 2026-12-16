@@ -1,28 +1,50 @@
-# H1053: Lean 4 companion
+# H1053 · Late Forms in Complete Intersections and Fixed Gorenstein Quotients
 
-This repository makes the proofs in *Late Forms in Complete Intersections and
-Fixed Gorenstein Quotients* easier to find, import, and verify. The
-[published article and complete archive](https://doi.org/10.5281/zenodo.25042269)
-remain the authoritative record. [Read the PDF directly](https://zenodo.org/records/25042269/files/manuscript.pdf)
-without downloading the archive.
+What happens to the Hilbert series when we add several general forms near the
+socle degree? The paper gives formulas under explicit hypotheses on the base,
+the degrees of the new forms and, in some cases, the first relations of the base.
 
-Theorem 1.1 gives the Hilbert-series formula for fixed finite lists of late
-forms on the squarefree quadratic base and for jointly general regular
-quadrics, over an infinite field of characteristic zero and with `2 * B < n`.
-Theorem 1.2 treats the fixed mixed quadratic/cubic monomial base for
-`B ≤ 9` and `2 * B < N`. Neither is a proof of the unrestricted
-Fröberg conjecture.
+[Read the current paper (v0.1.1)](https://zenodo.org/records/25277287/files/H1053-v0.1.1.pdf)
+· [Original paper and Lean proof archive (v0.1.0)](https://doi.org/10.5281/zenodo.25042269)
+· [Map of all 32 results](docs/RESULTS.md)
 
-| What you want to do | Where to start |
+## Two cubics, one surviving cubic class
+
+In $A=\mathbb{Q}[x,y,z]/(x^2,y^2,z^3)$, quotienting by $xz^2$ and $yz^2$
+leaves the class of $xyz$ in degree 3. In degree 4, the only basis monomial
+$xyz^2$ is a multiple of either generator, so it vanishes.
+
+| Choice of cubic generators | Hilbert dimensions in degrees 0 to 4 |
 | --- | --- |
-| Find a proof from the paper | [All 32 numbered results](docs/RESULTS.md), also [JSON](docs/numbered-results.json) |
-| Apply Theorem 1.1 in a Lean project | [Worked example over `ℚ`](examples/consumer/ImportH1053.lean) and [Git dependency setup](#use-in-another-lean-project) |
-| Replay Theorem 1.1 with Comparator | [Verify the published proof exports on Linux](docs/ASSURANCE.md#replay-theorem-11-without-rebuilding) |
-| Look up or import only Theorem 1.2 | [Statement and certificate guide](docs/THEOREM-1.2.md), then [the targeted archive route](docs/REPRODUCE.md#c-import-only-theorem-12) |
-| Inspect certificates or check every archived proof root | [Restore the exact Zenodo release](docs/REPRODUCE.md) |
-| Inspect scope, authorship, and review | [Formalization metadata](formalization.yaml) and [published provenance](docs/published-provenance.md) |
-| Understand what the checks establish | [Assurance and Comparator](docs/ASSURANCE.md) |
-| Read the API in a browser | [Theorem 1.1 and its two formulas](docs/THEOREM-1.1.md); [offline rank and pairing reference](docs/downloads/) |
+| None | $1,3,4,3,1$ |
+| $xz^2$ and $yz^2$ | $1,3,4,1,0$ |
+| $xz^2$ twice (degenerate pair) | $1,3,4,2,0$ |
+
+[Work through Example 1.3](docs/TWO-CUBICS.md) ·
+[Follow Theorem 1.2 from the formula to a rank certificate](docs/THEOREM-1.2.md)
+
+| Explore the mathematics | Use the Lean proofs | Verify the results |
+| --- | --- | --- |
+| [Notes on all 32 results](docs/RESULT-NOTES.md) and [exact paper locators](docs/RESULTS.md) | [Apply Theorem 1.1 over the rationals](examples/consumer/ImportH1053.lean), [set up a Git dependency](#use-in-another-lean-project) or [restore a result](docs/REPRODUCE.md) | [Replay the Theorem 1.2 matrix witness](docs/THEOREM-1.2.md#replay-the-arithmetic) or [run Comparator for Theorem 1.1](docs/ASSURANCE.md#replay-theorem-11-without-rebuilding) |
+
+## Results by mathematical setting
+
+| Result | Scope | Start here |
+| --- | --- | --- |
+| Theorem 1.1 | Squarefree quadratic base and jointly general defining quadrics, with $n>2B$ | [Paper to Lean](docs/THEOREM-1.1.md) |
+| Theorem 1.2 | Fixed quadratic and cubic monomial bases, with $B\le9$ and $N>2B$ | [Proof and certificate](docs/THEOREM-1.2.md) |
+| Theorem 6.3 | Arbitrary defining degrees $d_i\ge2$, with $B\le4$ and $N>2B$ | [Degree range and specialization](docs/RESULT-NOTES.md#theorem-63) |
+| Corollary 6.7 | Arbitrary defining degrees with $B\ge3$ and $n>(B^2+3B-1)/2$ | [Variable-bound criterion](docs/RESULT-NOTES.md#corollary-67) |
+| Theorem 9.2 and Corollary 9.3 | A geometrically prime relation window on a fixed base, and the jointly general case before the first relation | [Prime window](docs/RESULT-NOTES.md#theorem-92) · [Free window](docs/RESULT-NOTES.md#corollary-93) |
+| Theorems 9.4 to 9.10 | Fixed quotients with product avoidance, early relation profiles, regular sequences or stable point evaluations | [Fixed-base criteria](docs/RESULT-NOTES.md#fixed-gorenstein-quotients) |
+| Theorem 9.11 and Corollary 9.12 | Rank for two late degrees in one layer, conditional on the rank of the first group | [Mixed rank](docs/RESULT-NOTES.md#theorem-911) · [Two-base comparison](docs/RESULT-NOTES.md#corollary-912) |
+
+The intermediate results give tools for controlling [shadows and obstruction
+strata](docs/RESULT-NOTES.md#shadows-and-rank-strata) and for bounding
+[products through the fixed cokernel](docs/RESULT-NOTES.md#fixed-cokernel).
+See [formalization metadata](formalization.yaml),
+[published provenance](docs/published-provenance.md) and the
+[offline rank and pairing reference](docs/downloads/) for supporting material.
 
 ## Read and check locally
 
@@ -87,6 +109,12 @@ package and module names: use it **instead of** the compact package when you
 need Theorem 1.2 or the complete development.
 
 ## Cite and report issues
+
+All public material in this repository must be in English, including
+documentation, examples, source comments, interface text and verification
+reports. The regular test suite rejects Cyrillic in tracked filenames and
+text, including text inside ZIP files. Review rendered or image-only
+material for language before publishing it.
 
 See [CITATION.cff](CITATION.cff). Cite the paper by its version DOI and,
 for reproducibility, give the companion tag or exact commit you used. If
