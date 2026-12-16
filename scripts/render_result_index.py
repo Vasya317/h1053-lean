@@ -4,7 +4,7 @@ import argparse
 import hashlib
 import json
 
-from verify import ROOT, unique_roots
+from verify import ROOT, sha, unique_roots
 
 
 EDITORIAL_INDEX_SHA256 = "01d50b4d026c5df41d23236b2f0529094a8b0081e9e04e9ecc12275de498ef34"
@@ -32,6 +32,18 @@ def render():
     if not all(title and not any(c in title for c in "|\n\r") for title in titles.values()):
         raise ValueError("Result titles must be nonempty single-line table cells")
     compact = json.loads((docs / "compact-sources.json").read_bytes())["files"]
+    source_snapshots = docs / "lean-sources"
+    archive_paths = {
+        entry["file"]: entry["sha256"].lower()
+        for entry in roots.values()
+        if entry["file"] not in compact
+    }
+    if {path.relative_to(source_snapshots).as_posix()
+        for path in source_snapshots.rglob("*.lean")} != set(archive_paths):
+        raise ValueError("The archived source snapshot set differs from the published index")
+    for path, digest in archive_paths.items():
+        if sha(source_snapshots / path) != digest:
+            raise ValueError(f"Archived source snapshot differs from the published index: {path}")
     record = json.loads((ROOT / "release.json").read_bytes())["record"]
     github = "https://github.com/Vasya317/h1053-lean/blob/v0.1.0/"
     archive_paper = f"https://zenodo.org/records/{record}/files/manuscript.pdf#page="
@@ -40,12 +52,40 @@ def render():
         "Theorem 1.1": "[Paper to Lean](THEOREM-1.1.md)",
         "Theorem 1.2": "[Proof and matrix replay](THEOREM-1.2.md)",
         "Example 1.3": "[Worked computation](TWO-CUBICS.md)",
+        "Theorem 6.3": "[Width-four proof](ARBITRARY-DEGREES.md#why-the-width-four-result-works)",
+        "Corollary 6.7": "[Variable-bound proof](ARBITRARY-DEGREES.md#why-the-variable-bound-works)",
+        "Lemma 9.1": "[Low-product argument](EARLY-WINDOW.md#what-survives-in-low-degrees)",
+        "Theorem 9.2": "[Prime window and replay](EARLY-WINDOW.md#theorem-92-a-geometrically-prime-comparison-ideal)",
+        "Theorem 9.4": "[Product avoidance and replay](EARLY-WINDOW.md#theorem-94-a-first-relation-space-avoiding-products)",
+        "Theorem 9.5": "[One equation and rank replay](EARLY-RELATIONS.md#theorem-95-one-equation-in-the-early-window)",
+        "Theorem 9.6": "[Dimension criteria and replay](EARLY-RELATIONS.md#theorem-96-a-bound-on-the-dimension-of-early-relations)",
+        "Theorem 9.7": "[Two-step profile and replay](PROFILES-AND-POINTS.md#theorem-97-two-steps-of-dimensions)",
+        "Theorem 9.8": "[Three-step profile and replay](PROFILES-AND-POINTS.md#theorem-98-a-third-step)",
+        "Theorem 9.9": "[Regular window and replay](PROFILES-AND-POINTS.md#theorem-99-a-regular-sequence-in-the-window)",
+        "Theorem 9.10": "[Fixed point set and replay](PROFILES-AND-POINTS.md#theorem-910-evaluation-at-a-fixed-point-set)",
+        "Theorem 9.11": "[Mixed-rank proof and example](TWO-LATE-DEGREES.md)",
+        "Corollary 9.12": "[Two-base comparison](TWO-LATE-DEGREES.md#corollary-912-compare-two-bases)",
     }
     applications = {
         "Theorem 1.1": "[Compact Lean application](../examples/consumer/ImportH1053.lean)",
         "Theorem 1.2": "[Archive Lean import](../examples/consumer/ImportMixedH1053.lean)",
         "Example 1.3": "[Direct calculation](TWO-CUBICS.md#compute-the-quotient)",
+        "Theorem 6.3": "[Specialization replay](ARBITRARY-DEGREES.md#replay-the-worked-cases)",
+        "Corollary 6.7": "[Arithmetic replay](ARBITRARY-DEGREES.md#replay-the-worked-cases)",
+        "Theorem 9.2": "[Specialization replay](EARLY-WINDOW.md#replay-a-common-specialization)",
+        "Theorem 9.4": "[Specialization replay](EARLY-WINDOW.md#replay-a-common-specialization)",
+        "Theorem 9.5": "[Specialization replay](EARLY-RELATIONS.md#replay-a-nonreduced-example)",
+        "Theorem 9.6": "[Hypotheses replay](EARLY-RELATIONS.md#replay-the-two-inequalities)",
+        "Theorem 9.7": "[Profile replay](../examples/worked_ranks.py)",
+        "Theorem 9.8": "[Profile replay](../examples/worked_ranks.py)",
+        "Theorem 9.9": "[Profile replay](../examples/worked_ranks.py)",
+        "Theorem 9.10": "[Profile and bounds replay](../examples/worked_ranks.py)",
+        "Theorem 9.11": "[Conditional arithmetic](TWO-LATE-DEGREES.md#conditional-numerical-example)",
+        "Corollary 9.12": "[Conditional arithmetic](TWO-LATE-DEGREES.md#conditional-numerical-example)",
     }
+    theorem_labels = {row["label"] for row in rows if row["label"].startswith("Theorem ")}
+    if not theorem_labels <= walkthroughs.keys() or not theorem_labels <= applications.keys():
+        raise ValueError("Every numbered theorem needs a guide and a replay or Lean application")
     uses = {name: [] for name in roots}
     out = [
         "# Paper-to-Lean map", "",
@@ -55,7 +95,8 @@ def render():
         "and the role of each result in the proof. "
         "[Find a paper result by Lean name](#lean-to-paper).", "",
         "- **Compact** declarations are available in the pinned Git package. "
-        "**Archive** declarations require [restoring the exact Zenodo proof project](REPRODUCE.md).",
+        "**Archive** links open [exact source snapshots](lean-sources/README.md). "
+        "Import them from the [restored Zenodo proof project](REPRODUCE.md).",
         "- The **application** column gives the supplied examples. An archive import "
         "exercises the import route. A matrix replay verifies a specific witness.",
         "- The **Comparator** column records public Comparator evidence for the "
@@ -85,7 +126,7 @@ def render():
             if path in compact:
                 entries.append(f"**Compact:** [{declaration}]({github}{path}#L{line})")
             else:
-                entries.append(f"**Archive:** {declaration} ([restore](REPRODUCE.md), `{path}:{line}`)")
+                entries.append(f"**Archive:** [{declaration}](lean-sources/{path}#L{line})")
         comparator = (
             "[Hosted replay](ASSURANCE.md#replay-theorem-11-without-rebuilding)"
             if label == "Theorem 1.1" else "No public run"
