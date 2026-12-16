@@ -1,0 +1,3 @@
+Windows hard caps active: CPU 50%, committed job memory 8192 MiB
+comparator/archived/MixedB9Challenge.lean:11:15: warning: declaration uses `sorry`
+Peak sampled working-set sum: 739.0 MiB; Windows job memory peak counter: 2850.0 MiB

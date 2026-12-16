@@ -1,0 +1,24 @@
+{
+  "schema": "h1053-manuscript-location-check-v1",
+  "date": "2026-12-16",
+  "navigation_sha256": "01d50b4d026c5df41d23236b2f0529094a8b0081e9e04e9ecc12275de498ef34",
+  "pdf_tool": "Poppler pdfinfo 26.11.0",
+  "pdf_command": "pdfinfo -dests manuscript.pdf",
+  "editions": [
+    {
+      "edition": "v0.1.0",
+      "doi": "10.5281/zenodo.25042269",
+      "pdf_sha256": "1dd358fd360fdbb4c1075d9500e72d8f7f7c51e832f9dfba7b3579d7d85adc80",
+      "tex_sha256": "9fc5f224ecaf175b7c22db9e04c3339d9e5d778b6bcbce7318a4db025764961d",
+      "locations_verified": 32
+    },
+    {
+      "edition": "v0.1.1",
+      "doi": "10.5281/zenodo.25277287",
+      "pdf_sha256": "89323b9f0b4b66ac05a355a0c275e43926fbf28da6bca221130af43314d03c0f",
+      "tex_sha256": "3a1e3373fa64b6e8eadc8e742c39c7197d877cac9d2d0b72df8528b590b6379b",
+      "locations_verified": 32
+    }
+  ],
+  "scope": "Compare the page of each named destination and the TeX environment boundaries for all 32 numbered results in each pinned edition."
+}

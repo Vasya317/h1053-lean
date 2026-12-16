@@ -1,0 +1,17 @@
+name = "h1053_archive_comparator"
+reservoir = false
+defaultTargets = []
+
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "publication_formalization"
+path = "../lean"
+
+[[lean_lib]]
+name = "H1053ArchiveComparator"
+roots = [
+  "TwoLateChallenge", "TwoLateSolution",
+  "MixedB9Challenge", "MixedB9Solution",
+]

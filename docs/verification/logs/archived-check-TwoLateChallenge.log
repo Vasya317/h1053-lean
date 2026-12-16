@@ -1,0 +1,4 @@
+Windows hard caps active: CPU 50%, committed job memory 8192 MiB
+comparator/archived/TwoLateChallenge.lean:67:15: warning: declaration uses `sorry`
+comparator/archived/TwoLateChallenge.lean:78:15: warning: declaration uses `sorry`
+Peak sampled working-set sum: 827.9 MiB; Windows job memory peak counter: 2958.6 MiB

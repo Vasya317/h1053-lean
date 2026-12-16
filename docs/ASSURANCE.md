@@ -162,3 +162,13 @@ lake comparator --config comparator/theorem-9-2.json
 The recorded checks establish a local source build and type match.
 Proof exports, the sandboxed Comparator verdict, and independent
 kernel results are pending for this target.
+
+## Targets from the restored archive
+
+The [archive Comparator driver](../comparator/archived/README.md) provides
+separate configurations for Theorems 1.2 and 9.11 and Corollary 9.12. The
+[machine-readable receipt](verification/archived-comparator-local-v1.json)
+records local negative controls for all three statements, and source checks
+of both conditional-rank Solutions with retained objects. The mixed-base
+Solution still needs a source check in an archive with its full finite proof
+dependencies. These routes run separately from the ordinary smoke workflow.

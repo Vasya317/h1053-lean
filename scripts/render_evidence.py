@@ -10,6 +10,7 @@ ARITHMETIC = {
     "Theorem 1.1": ("specialization", "Five-variable squarefree multiplication ranks"),
     "Theorem 1.2": ("certificate", "Appendix A.1 witness b9u6_001, one matrix over F_2"),
     "Example 1.3": ("calculation", "Two explicit cubics and the repeated-cubic case"),
+    "Proposition 6.2": ("calculation", "All 358 bounded-profile dimension margins"),
     "Theorem 6.3": ("specialization", "Maximal-rank specialization over F_101"),
     "Corollary 6.7": ("hypotheses", "Strict variable bound and positive truncation"),
     "Theorem 9.2": ("specialization", "One cubic on a base with a geometrically prime comparison ideal"),
@@ -152,6 +153,16 @@ def catalogue():
         declarations[local["published_declaration"]]["statement_comparison"] = check(
             "lean_type_check", local_path, "Exact type matched and the modified bound was rejected"
         )
+    archived_path = "verification/archived-comparator-local-v1.json"
+    archived = json.loads((docs / archived_path).read_bytes())
+    archived_checks = archived["local_type_controls"]
+    for run in (archived_checks, *archived["challenge_checks"].values(),
+                archived["solution_checks"]["two_late"]):
+        require_successful_evidence(run, docs / "verification", archived["inputs_sha256"])
+    if archived["lean_archive_sha256"] != archive["lean_archive"]["sha256"]:
+        raise ValueError("The archived comparison route refers to the wrong proof archive")
+    for name, scope in archived_checks["negative_controls"].items():
+        declarations[name]["statement_comparison"] = check("lean_type_check", archived_path, scope)
 
     results = []
     for row in rows:
@@ -223,7 +234,9 @@ def render(data):
         "| " + " | ".join(["---"] * (len(CHECKS) + 1)) + " |",
     ]
     for row in data["results"]:
-        cells = [f"[{row['label']}]({row['checks']['mathematical_correspondence']['evidence']})"]
+        locator = row["checks"]["mathematical_correspondence"]["evidence"]
+        anchor = locator.split("#", 1)[1]
+        cells = [f'<a name="evidence-{anchor}"></a>[{row["label"]}]({locator})']
         for key, _ in CHECKS:
             checks = (
                 [row["checks"][key]] if key in row["checks"]

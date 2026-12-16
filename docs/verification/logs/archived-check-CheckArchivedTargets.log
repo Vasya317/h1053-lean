@@ -1,0 +1,5 @@
+Windows hard caps active: CPU 50%, committed job memory 8192 MiB
+PASS: Theorem 1.2 has width nine. The width-ten statement is rejected.
+PASS: Theorem 9.11 rejects a joint rank increased by one.
+PASS: Corollary 9.12 rejects replacing full Hilbert agreement with equality at degree zero.
+Peak sampled working-set sum: 827.1 MiB; Windows job memory peak counter: 3258.0 MiB

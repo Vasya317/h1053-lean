@@ -195,6 +195,25 @@ def three_step_profile():
     return 45 + 17 * 8, [comb(20 + d, d) - hilbert[d] for d in range(9)]
 
 
+def linear_block_margins():
+    """Recompute the bounded-profile margins in Proposition 6.2."""
+    groups = []
+    for n in range(4, 10):
+        margins = []
+        for cubics in range(n + 1):
+            base = base_coefficients([1] * (n - cubics) + [2] * cubics)
+            for u in range(2, n - 1):
+                if n + cubics < 2 * u + 3:
+                    continue
+                dimension = base[u]
+                for d in range(1, u + 1):
+                    saturated = dimension * comb(n - d, u - d) // comb(n, u)
+                    stratum = d * (n - d) + saturated - 1
+                    margins.append(dimension * (n - d) - n * stratum)
+        groups.append((n, len(margins), min(margins)))
+    return groups
+
+
 def regular_window_profile():
     """Check the regular-window inequalities for the example with two quartics."""
     n, m, depth, delta = 10, 2, 2, 4
@@ -237,6 +256,7 @@ if __name__ == "__main__":
     ranks, quotient = quadratic_base()
     print(f"Theorem 1.1 witness ranks: {ranks}")
     print(f"Theorem 1.1 quotient dimensions: {quotient}")
+    print(f"Proposition 6.2 (variables, cases, least margin): {linear_block_margins()}")
     ranks, quotient = width_four()
     print(f"Theorem 6.3 witness ranks over F_101: {ranks}")
     print(f"Theorem 6.3 quotient dimensions over Q: {quotient}")

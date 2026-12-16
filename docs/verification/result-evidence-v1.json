@@ -142,7 +142,9 @@
           "evidence": "RESULT-NOTES.md#proposition-62"
         },
         "arithmetic_certificate": {
-          "state": "unlisted"
+          "state": "calculation",
+          "evidence": "../examples/worked_ranks.py",
+          "scope": "All 358 bounded-profile dimension margins"
         }
       }
     },
@@ -1249,7 +1251,9 @@
         "state": "unlisted"
       },
       "statement_comparison": {
-        "state": "unlisted"
+        "state": "lean_type_check",
+        "evidence": "verification/archived-comparator-local-v1.json",
+        "scope": "Reject width ten in the statement-only predicate."
       },
       "comparator": {
         "state": "unlisted"
@@ -1686,7 +1690,9 @@
         "scope": "Applied from a reader file using the restored proof project"
       },
       "statement_comparison": {
-        "state": "unlisted"
+        "state": "lean_type_check",
+        "evidence": "verification/archived-comparator-local-v1.json",
+        "scope": "Reject a joint rank increased by one."
       },
       "comparator": {
         "state": "unlisted"
@@ -1745,7 +1751,9 @@
         "state": "unlisted"
       },
       "statement_comparison": {
-        "state": "unlisted"
+        "state": "lean_type_check",
+        "evidence": "verification/archived-comparator-local-v1.json",
+        "scope": "Reject replacing full Hilbert agreement with equality at degree zero."
       },
       "comparator": {
         "state": "unlisted"

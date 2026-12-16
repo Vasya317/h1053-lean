@@ -75,6 +75,25 @@ class RestoreTests(unittest.TestCase):
 
 
 class IndexTests(unittest.TestCase):
+    def test_result_notes_link_to_the_exact_map_and_evidence_rows(self):
+        docs = verify.ROOT / "docs"
+        notes = (docs / "RESULT-NOTES.md").read_text(encoding="utf-8")
+        rows = json.loads((docs / "numbered-results.json").read_bytes())["results"]
+        result_map = render()
+        matrix = render_evidence(evidence_catalogue())
+        for row in rows:
+            label = row["label"]
+            slug = label.lower().replace(" ", "-").replace(".", "")
+            with self.subTest(result=label):
+                section = re.search(
+                    rf"(?m)^### {re.escape(label)}\n([\s\S]*?)(?=^#{{2,3}} |\Z)", notes
+                )
+                self.assertIsNotNone(section)
+                self.assertIn(f"(RESULTS.md#result-{slug})", section[1])
+                self.assertIn(f"(VERIFICATION.md#evidence-{slug})", section[1])
+                self.assertEqual(result_map.count(f'<a name="result-{slug}"></a>'), 1)
+                self.assertEqual(matrix.count(f'<a name="evidence-{slug}"></a>'), 1)
+
     def test_evidence_keeps_archive_import_and_comparator_separate(self):
         docs = verify.ROOT / "docs"
         data = evidence_catalogue()
@@ -171,6 +190,10 @@ class WorkedRanksTests(unittest.TestCase):
     def test_published_worked_cases(self):
         examples = runpy.run_path(str(verify.ROOT / "examples" / "worked_ranks.py"))
         self.assertEqual(examples["quadratic_base"](), ([0, 0, 0, 1, 5, 1], [1, 5, 10, 9, 0, 0]))
+        self.assertEqual(
+            examples["linear_block_margins"](),
+            [(4, 4, 2), (5, 14, 6), (6, 32, 16), (7, 60, 35), (8, 98, 72), (9, 150, 126)],
+        )
         self.assertEqual(
             examples["width_four"](),
             ([0, 0, 0, 0, 0, 1, 4, 6, 3, 1], [1, 3, 6, 10, 12, 11, 6, 0, 0, 0]),
