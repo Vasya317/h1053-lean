@@ -116,11 +116,12 @@ def catalogue():
     declarations["PublicationFormalization.H1053.h1053MixedB9_manuscript"]["lean_import"] = check(
         "retained_objects", "REPRODUCE.md#c-import-only-theorem-12"
     )
-    readers_path = "verification/reader-applications-v1.json"
+    readers_path = "verification/reader-applications-v2.json"
     readers = json.loads((docs / readers_path).read_bytes())
     compact_run = readers["compact"]
     archive_run = readers["archive_import"]
-    for run in (compact_run, archive_run, readers["expanded_package_verification"]):
+    for run in (compact_run, archive_run, readers["expanded_package_verification"],
+                *readers["new_source_compilations"]):
         require_successful_evidence(run, docs / "verification")
     for name in compact_run["built_declarations"]:
         declarations[name].update(
@@ -135,16 +136,22 @@ def catalogue():
     declarations[archive_run["applied_declaration"]]["downstream_application"] = check(
         "archive_application", readers_path, "Applied from a reader file using the restored proof project"
     )
-    local_path = "verification/corollary-6-7-local-check-v1.json"
-    local = json.loads((docs / local_path).read_bytes())
-    for run in (local["source_build"], local["local_type_check"]):
-        require_successful_evidence(run, docs / "verification", local["inputs_sha256"])
-    type_check = local["local_type_check"]
-    if not type_check["strict_type_match"] or not type_check["negative_control_rejected_as_type_mismatch"]:
-        raise ValueError("The Corollary 6.7 type comparison is incomplete")
-    declarations[local["published_declaration"]]["statement_comparison"] = check(
-        "lean_type_check", local_path, "Strict type matched and the weakened bound was rejected"
+    local_receipts = (
+        "corollary-6-7-local-check-v1.json",
+        "theorem-6-3-local-check-v1.json",
+        "theorem-9-2-local-check-v1.json",
     )
+    for receipt in local_receipts:
+        local_path = "verification/" + receipt
+        local = json.loads((docs / local_path).read_bytes())
+        type_check = local["local_type_check"]
+        for run in (local["source_build"], type_check):
+            require_successful_evidence(run, docs / "verification", local["inputs_sha256"])
+        if not type_check["strict_type_match"] or not type_check["negative_control_rejected_as_type_mismatch"]:
+            raise ValueError(f"The type comparison is incomplete: {receipt}")
+        declarations[local["published_declaration"]]["statement_comparison"] = check(
+            "lean_type_check", local_path, "Exact type matched and the modified bound was rejected"
+        )
 
     results = []
     for row in rows:

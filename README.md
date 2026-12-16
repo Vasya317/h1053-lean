@@ -62,20 +62,21 @@ python scripts/verify.py --bootstrap
 ```
 
 Lake reads the Lean 4.36.0 pin and the exact Mathlib dependency graph.
-The verification checks the bytes of all 186 Lean source files copied from
-Zenodo, builds the compact package, and checks transitive axioms of its six
+The verification checks the bytes of all 209 Lean source files copied from
+Zenodo, builds the compact package, and checks transitive axioms of its eight
 named proof roots. The original catalogue covers **32 numbered results and
 41 distinct Lean declarations**. The full archive supplies the other
-35 named declarations, including Theorem 1.2 and its rank certificates.
+33 named declarations, including Theorem 1.2 and its rank certificates.
 
-Run the applications of Example 1.3 and Corollary 6.7 from the separate Lake
-project after restoring the pinned Mathlib cache:
+Run the applications of Example 1.3, Theorem 6.3, Corollary 6.7, and
+Theorem 9.2 from the separate Lake project after restoring the pinned
+Mathlib cache:
 
 ```sh
-lake -d examples/consumer build ImportTwoCubics ImportVariableBound
+lake -d examples/consumer build ImportTwoCubics ImportWidthFour ImportVariableBound ImportPrimeWindow
 ```
 
-The [Lean reader applications receipt](docs/verification/reader-applications-v1.json)
+The [Lean reader applications receipt](docs/verification/reader-applications-v2.json)
 records the targeted build and example checks with retained dependency objects.
 
 ## Use in another Lean project

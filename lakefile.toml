@@ -16,4 +16,9 @@ name = "PublicationFormalization"
 
 [[lean_lib]]
 name = "H1053Audit"
-roots = ["Challenge", "Solution", "VariableBoundChallenge", "VariableBoundSolution"]
+roots = [
+  "Challenge", "Solution",
+  "VariableBoundChallenge", "VariableBoundSolution",
+  "WidthFourChallenge", "WidthFourSolution",
+  "PrimeWindowChallenge", "PrimeWindowSolution",
+]

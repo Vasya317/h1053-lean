@@ -98,6 +98,15 @@ Run `python -B examples/worked_ranks.py` from the repository root.
 The script counts distinct surviving normal monomial images under
 multiplication by $xyz$. This verifies the displayed specialization.
 
+The [Theorem 9.2 Lean application](../examples/consumer/ImportPrimeWindow.lean)
+uses a three-variable quotient with socle degree five and offset two.
+It takes geometric primality, the early agreement, the socle conditions,
+and dimensions $h_1=h_4=3$ as inputs. The fourth coefficient of
+$H_A(t)(1-t^3)$ is then $h_4-h_1=0$. The theorem supplies a cubic for
+which degree four of the quotient vanishes. The application uses
+the general prime-window result and its explicit hypotheses. Run
+`lake -d examples/consumer build ImportPrimeWindow` with the pinned dependencies.
+
 ## Find the premises in Lean
 
 | Published step | Declaration |

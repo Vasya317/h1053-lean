@@ -139,12 +139,14 @@ class IndexTests(unittest.TestCase):
         docs = verify.ROOT / "docs"
         roots = verify.unique_roots(docs / "numbered-results.json")
         files = json.loads((docs / "compact-sources.json").read_bytes())["files"]
-        self.assertEqual(len(files), 186)
+        self.assertEqual(len(files), 209)
         compact = [n for n, d in roots.items() if d["file"] in files]
-        self.assertEqual(len(compact), 6)
+        self.assertEqual(len(compact), 8)
         self.assertTrue(any(name.endswith(".h1053QuadraticFull") for name in compact))
         self.assertTrue(any(name.endswith(".h1053SmallMixedExampleR3") for name in compact))
         self.assertTrue(any(name.endswith(".h1053MonomialVariableB_T1") for name in compact))
+        self.assertTrue(any(name.endswith(".h1053SmallGeneralFactors_manuscript") for name in compact))
+        self.assertTrue(any(name.endswith(".h1053GeometricallyPrimeWindow_manuscript") for name in compact))
         self.assertFalse(any(name.endswith(".h1053MixedB9_manuscript") for name in compact))
         annotations = [json.loads(line) for line in (docs / "literature-links.jsonl").read_text().splitlines()]
         self.assertEqual(len(annotations), 32)

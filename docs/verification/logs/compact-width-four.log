@@ -1,0 +1,43 @@
+Windows hard caps active: CPU 50%, committed job memory 8192 MiB
+✔ [4222/4246] Built PublicationFormalization.H1053.F06AnnihilatorPermute (5.8s)
+ℹ [4238/4274] Replayed PublicationFormalization.H1053.F06ProjectiveKernelCharts
+info: PublicationFormalization/H1053/F06ProjectiveKernelCharts.lean:91:0: 'PublicationFormalization.H1053.f06ProjectiveKernelFormula_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [4242/4274] Built PublicationFormalization.H1053.F06CapDegreeCutoff (5.9s)
+✔ [4253/4288] Built PublicationFormalization.H1053.F06SupportedAnnihilatorCharts (6.2s)
+✔ [4265/4294] Built PublicationFormalization.H1053.F06ArbitraryCapB4 (6.3s)
+✔ [4266/4350] Built PublicationFormalization.H1053.F06ProjectiveSocleAvoidance (5.8s)
+ℹ [4340/4454] Replayed PublicationFormalization.H1053.F05StandardMonomials
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:666:0: 'PublicationFormalization.H1053.f05CapIdeal_mulCoordinate_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:667:0: 'PublicationFormalization.H1053.f05LeadingAnnihilator_coordinateShift_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:668:0: 'PublicationFormalization.H1053.f05ShortenedRank_eq_positiveCoordinate_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:669:0: 'PublicationFormalization.H1053.f05CoordinateMonomialOrder_least' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:670:0: 'PublicationFormalization.H1053.f05CoordinateRank_add_lostStandard_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:671:0: 'PublicationFormalization.H1053.f05CoordinateRank_lossSlices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:672:0: 'PublicationFormalization.H1053.f05CoordinateAmbient_add_topSlice_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [4519/4541] Built PublicationFormalization.H1053.F06ArbitraryCapB4Small (5.8s)
+✔ [4521/4541] Built PublicationFormalization.H1053.F06MixedPlaneAnnihilatorChart (6.1s)
+✔ [4529/4541] Built PublicationFormalization.H1053.F06ArbitraryCapB4Assembly (5.8s)
+✔ [4531/4541] Built PublicationFormalization.H1053.F06SmallB4Rank (7.3s)
+✔ [4533/4541] Built PublicationFormalization.H1053.F06SmallB3Rank (6.8s)
+✔ [4535/4541] Built PublicationFormalization.H1053.F06B4LowDimension (6.3s)
+ℹ [4537/4541] Built PublicationFormalization.H1053.SmallGeneralFactorsManuscript (6.1s)
+info: PublicationFormalization/H1053/SmallGeneralFactorsManuscript.lean:37:0: 'PublicationFormalization.H1053.h1053SmallGeneralFactors_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [4539/4541] Built ImportWidthFour (5.0s)
+Build completed successfully (4541 jobs).
+Peak sampled working-set sum: 1339.6 MiB; Windows job memory peak counter: 3142.7 MiB

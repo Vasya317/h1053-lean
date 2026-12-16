@@ -46,10 +46,19 @@ the different degree-3 dimension when the cubics coincide.
 For a standard graded Artinian base with one-dimensional top component and
 $N>2B$, maximal rank of the combined multiplication map at each layer
 gives the truncated Hilbert series. The graded ideal is exactly the image
-of each layer map. Subtract rank from the target dimension and use generation
-in degree one after the first vanishing. Over an infinite field, an
-individual witness in each layer gives a common nonempty open by multiplying
-the corresponding nonzero minors.
+of each layer map. Set $D_s=\sum_j h_{s-e_j}$. Rank equals
+$\min(h_s,D_s)$, so the quotient dimension is $\max(h_s-D_s,0)$.
+The formal series has coefficient $h_s-D_s$. An empty list leaves $A$
+itself. For a nonempty list the coefficient in top degree is nonpositive
+because $h_N=1$ and every $h_{b_j}\ge1$. At the first nonpositive coefficient
+the quotient component vanishes. Its generation in degree one forces every
+later component to vanish even if a later formal coefficient is positive.
+In [the two-cubics example](TWO-CUBICS.md) this happens in degree four.
+
+Over an infinite field, choose a nonzero maximal minor for each layer with
+positive predicted rank. Regard them all as polynomials in the same
+coefficients of the late forms. The product is nonzero and has a nonzero
+evaluation, yielding one coefficient open for every layer.
 
 ### Lemma 3.2
 
@@ -58,7 +67,11 @@ $A_{N-s}$, evaluated by extracting the top monomial coefficient, is perfect.
 Each standard monomial has a unique complementary exponent vector. In those
 dual bases the pairing matrix is a permutation matrix. This exchanges the
 target dimension $h_{N-s}$ for $h_s$ and turns a surjectivity test into
-injectivity of the transpose.
+injectivity of the transpose. For example, with $x^2=y^2=z^3=0$, the
+basis $(xyz,xz^2,yz^2)$ in degree three pairs with $(z,y,x)$ in degree
+one, in that order. Associativity gives
+$\tau((fq)w)=\tau(q(fw))$, so the transpose of multiplication by $f$
+is multiplication by the same element on the complementary layers.
 
 ### Proposition 4.1
 
@@ -67,8 +80,21 @@ each nonempty projective rank-$r$ locus for multiplication by $w\in A_u$
 on the active source $A_{b_j-u}$ has dimension at most $Hr/M_j-1$ over the
 algebraic closure. Then the generic rank is $\min(H,D)$. A fixed $w$ imposes
 exactly the individual ranks as independent linear conditions on the form
-coefficients by the socle pairing. Stratifying the resulting incidence and
-counting its fibers turns the rank-locus estimates into the generic rank claim.
+coefficients by the socle pairing. A linear functional on
+$wA_{b_j-u}$ extends to $A_{b_j}$, so the restriction really has
+codimension $r_j$. On a common rank stratum put
+$c=\min_j Hr_j/M_j$. Its dimension is at most $c-1$ and the coefficient
+fibers have codimension $\sum_j r_j\ge cD/H$. If $D\ge H$, the union
+over the finitely many rank vectors has dimension below that of the
+coefficient space. Outside its closure no projective dual line kills
+the image, giving surjectivity.
+
+If $D<H$, add $H-D$ direct columns with source $A_0$. Multiplication by
+a nonzero $w$ has rank one on $A_0$, so these added blocks satisfy the
+same hypothesis. The resulting square matrix is invertible somewhere.
+At that specialization its original $D$ columns are independent, which
+gives the injectivity minor for the original list. These minors supply
+the hypotheses of [Lemma 3.1](#lemma-31).
 
 ### Lemma 5.1
 
@@ -78,7 +104,22 @@ uniform norm by at most $a(n-s)/(s(n-a))$. The up and down operators on
 subset indicators have commutator $(n-2i)\operatorname{Id}$ in degree $i$.
 Decomposing into strings from vectors killed by the down operator gives
 the averaging bound and injectivity of powers of $\sum x_i$ from $u$ to
-$t$ for $u\le t\le n-u$ in characteristic zero.
+$t$ for $u\le t\le n-u$ in characteristic zero. In a chain generated
+by $v\in\ker D$ in degree $j$, the commutator gives
+$DU^r v=r(n-2j-r+1)U^{r-1}v$. The chain starts at $j$, ends at
+$n-j$, and has no zero map between consecutive degrees in that range.
+This proves injectivity from $u$ to $t$ over the reals. The up operator
+has integer entries, so a nonzero maximal minor stays nonzero in
+characteristic zero.
+
+On that chain, averaging from degree $i$ to $i+1$ divides the up matrix
+by $i+1$. Converting the counting norm to the probability norm gives
+the squared multiplier
+$\frac{(i+1-j)(n-i-j)}{(i+1)(n-i)}$. Mean zero removes the constant
+chain $j=0$. Among the remaining chains the largest factor occurs at
+$j=1$. The product of its factors from $a$ to $s$ telescopes to the
+stated bound. This controls centered indicators in the
+[quadratic argument](THEOREM-1.1.md).
 
 ### Lemma 6.1
 
@@ -86,8 +127,16 @@ In characteristic zero the same injectivity holds for arbitrary integral
 defining degrees $d_i\ge2$: multiplication by
 $(\sum x_i)^{t-u}:A_u\to A_t$ is injective for $u\le t\le N-u$.
 The one-variable monomial bases form strings and their tensor product gives
-the raising operator $\sum x_i$. Perfect pairing also gives the dual
-surjectivity used to replace a block in Appendix A.1.
+the raising operator $\sum x_i$. In the factor of capacity $c_i=d_i-1$,
+give the basis an inner product in which squared norms satisfy
+$\|x_i^{j+1}\|^2=(j+1)(c_i-j)\|x_i^j\|^2$. The adjoint lowers $x_i^j$
+with coefficient $j(c_i-j+1)$. Their commutator in degree $j$ is
+$c_i-2j$. Distinct factors commute, so in the tensor product the
+commutator is $N-2j$ in total degree $j$. The argument of
+[Lemma 5.1](#lemma-51) then gives strings from $j$ to $N-j$. The integer
+matrix of multiplication gives the same injectivity in any characteristic
+zero field. Perfect pairing also gives the dual surjectivity used to
+[replace a block in Appendix A.1](THEOREM-1.2.md#how-one-witness-covers-two-lists).
 
 ### Proposition 6.2
 
@@ -118,7 +167,22 @@ Write $A=D[x]/(x^{c+1})$, $G=A/I$ for a homogeneous ideal $I$, and assume
 $\dim A_a>0$. The kernel of $x:G_a\to G_{a+1}$ has dimension at least
 $(\dim D_{a-c}/\dim A_a)\dim G_a$. Passing to leading monomials with $x$
 last relates colon by $x$ to the initial ideal. Counting the portions of
-surviving coordinate strings gives the bound.
+surviving coordinate strings gives the bound. Indeed, if $xm$ is an
+initial monomial, a homogeneous polynomial with that leading monomial
+has every term divisible by $x$. A smaller exponent of the last variable
+would put a term ahead of $xm$. Dividing proves
+$\operatorname{in}(J:x)=\operatorname{in}(J):x$ for the homogeneous lift
+$J$ of $I$ and preserves the kernel dimension.
+
+Put $H_i=\dim D_{a-i}$ and let $\alpha_i$ be the surviving fraction
+with exponent $i$. Normalized matching on the remaining factors makes
+$H_i(\alpha_i-\alpha_{i+1})_+$ a lower bound for the kernel contribution
+in slice $i<c$. Every surviving monomial of exponent $c$ is killed.
+For a threshold set of the fractions, each maximal interval $[l,r]$
+contributes $H_r$. Log-concavity bounds
+$H_c\sum_{i=l}^{r} H_i$ by $H_r\sum_{i=0}^{c}H_i$. Integrating the
+threshold sets gives the inequality for all fractions. The bound is
+automatic when the last slice has size zero.
 
 ### Lemma 6.5
 
@@ -127,7 +191,12 @@ of multiplication by a homogeneous element after normalization by source
 dimension, when both sources have positive dimension. Multiplication by $x$
 identifies $C$ with $xA$ up to degree shift. Apply Lemma 6.4 to the quotient by
 the annihilator of the element to compare the lost rank with the lost source
-dimension.
+dimension. More explicitly, set $H=\dim A_a$, $H_c=\dim D_{a-c}$ and
+$r=\dim(A/\operatorname{Ann}(w))_a$. From the degree shift the new
+source has dimension $H-H_c$, and the new rank is $r-t$ for $t$ the
+kernel dimension of $x$ on that quotient layer. Lemma 6.4 gives
+$Ht\ge H_cr$, hence $H(r-t)\le(H-H_c)r$. Division uses exactly the two
+source-positivity hypotheses.
 
 ### Proposition 6.6
 
@@ -137,6 +206,26 @@ rank in target layer $A_{N-u}$ for any fixed list with active source degrees
 at most $a$. Multiplying a leading monomial by standard monomials outside
 its support yields many independent products. The inequalities in both
 source directions give the rank margins used in the incidence argument.
+
+To count the products, join a degree-$(j-1)$ monomial to each variable
+outside its support. The resulting degree-$j$ monomial survives, since
+all capacities are positive. Each image has at most $j$ preimages.
+Thus $jh_j\ge(n-j+1)h_{j-1}$. Division by a specified variable bounds the
+fraction of degree-$j$ monomials containing it by $j/(n-j+1)$.
+The union bound now gives normalized rank at least
+$\alpha=1-ua/(n-a+1)$ for multiplication by $w\in A_u$ from every
+active source. In the reverse direction multiplication by a nonzero
+source element has rank at least $L=H(1-au/(n-u+1))$, where $H=h_u$.
+
+A projective kernel line for a source of degree $j$ has at most $h_j-1$
+parameters. For each such line, the reverse rank bound gives a fiber of
+dimension at most $H-L-1$. The hypothesis gives $h_j\le h_a$ and
+$h_a/H\le(a+1)/(n-a)$. In consequence the exceptional locus has
+dimension at most $h_a-1+H-L-1$. When $D\ge H$, the displayed
+inequality implies $\alpha D>H-L+h_a$. Off the exceptional locus all
+$D$ conditions are independent. The resulting incidence gives a
+surjectivity minor, and square completion handles $D<H$. This is
+the bound made uniform in [Corollary 6.7](#corollary-67).
 
 ### Corollary 6.7
 
@@ -159,6 +248,20 @@ $v\le Lt/(1-t+Lt)$ with $L=au/((p-a)(p-u))<1$. Choose exponent types
 with their layer weights, then sample disjoint supports. The complement
 transport bounds the shadow fraction of the leading monomials of $U$.
 
+The two support sizes are at most $a$ and $u$. Conditional on their
+types, averaging over compatible supports satisfies the squared
+contraction bound of [Lemma 5.1](#lemma-51) with $p$ variables.
+If the smaller averaging direction is the reverse one, take its adjoint.
+Both directions have squared norm at most $L$. Independence of the types
+kills the covariance of their type means. This extends the estimate
+to the whole coupling. The complement of the sampled degree-$u$
+monomial contains the sampled degree-$a$ monomial, so membership in
+the initial space of $U$ implies membership of the complement in the
+initial space of $S$. The covariance of these indicators is $v(1-t)$.
+The contraction bounds its square by $Lv(1-v)t(1-t)$, which yields
+$v(1-t+Lt)\le Lt$ for $v>0$ and $t<1$. If $a=0$, a nonzero $U$ would
+span the whole target by multiplication, so $t<1$ forces $U=0$.
+
 ### Proposition 7.2
 
 For $u+a\le N$ in a characteristic-zero monomial complete intersection,
@@ -171,6 +274,20 @@ If $\eta_d+\eta_p/(1-M/H)\le1$, every nonempty exact-rank $r$ projective
 stratum for $w:A_a\to A_{u+a}$ has dimension at most $Hr/M-1$. The proof
 combines partial codimension estimates from the transport in the two
 directions to cover all possible ranks.
+
+The direct estimate applies to a stratum of source vectors $q$ of rank
+$s$ when $(H-s)/H\ge\eta_p$. The reverse estimate applies directly to
+the target stratum when $(M-r)/M\ge\eta_d$. For a remaining target
+stratum put $\theta=(M-r)/M$. The incidence $qw=0$ over it has
+projective kernel fibers of dimension $M\theta-1$. The direct estimate
+shows that the loci with $s<H\theta$ have smaller dimension than that
+fiber. Their complement still has the full fiber dimension. On that
+complement a direct-range source stratum bounds the pair dimension by
+$(Ms/H-1)+(H-s-1)\le H-(H-M)\theta-2$. Outside the direct range the
+ambient dimension bound gives $M+H\eta_p-2$, which is no larger by
+the numerical hypothesis. Subtract the kernel fiber dimension to
+obtain $Hr/M-1$. The full-rank stratum uses the ambient dimension
+bound. The proof requires the stated coupling for the chosen layers.
 
 ## Fixed cokernel
 
@@ -195,6 +312,24 @@ $T_f(V_W)$, a space of dimension $v-t$. For a
 monomial complete intersection the shadow estimates also give
 $v\le\sum_i\lfloor h_{a_i}r/H\rfloor$.
 
+The linearization can be read in bases adapted to $T_f$. With an identity
+block of size $r$, the coefficient of $\lambda$ in each bordered minor
+of $T_f+\lambda T_g$ is a kernel-to-cokernel entry of $T_g$. Since the
+rank stays at most $r$, this coefficient vanishes. Pairing with $W$ and
+varying just block $i$ gives $q_iw=0$ for every $q\in K$ and $w\in W$.
+For directions preserving the image, the original rank is attained on
+an open subset of the parameter line. The same calculation on $V_W$
+uses rank $v-t$ there. It forces the image of the variation to have
+dimension at most $\dim \operatorname{Hom}(K,T_f(V_W))=t(v-t)$, also
+when $v=t$ and all restricted maps vanish.
+
+For the monomial bound, leading monomials of $W$ occupy a fraction
+$(H-r)/H$ of degree $u$. Normalized matching gives at least that
+fraction of degree $N-a_i$ in their upper shadow. Products from $W$
+with these distinct leading terms are independent. Their orthogonal
+complement is the degree-$a_i$ annihilator of $W$. Perfect pairing
+therefore gives the displayed upper bound one source block at a time.
+
 ### Proposition 8.2
 
 For a fixed $q\in K$ and homogeneous $h_j\in\operatorname{Ann}(W)$, the
@@ -204,6 +339,18 @@ the definition of the variation rank. Using a basis of the whole
 annihilator and all of $K\otimes A_u$ realizes equality by perfect pairing.
 If $K=kq$, this gives $\tau=H-\dim\operatorname{Ann}(I(q))_u$ for
 $I(q)=\sum_i q_i\operatorname{Ann}(W)$.
+
+The equality case uses the double annihilator identity. An element
+orthogonal to a homogeneous ideal for the socle pairing kills that ideal.
+Indeed, if a product with an ideal element were nonzero, a further
+homogeneous factor would pair it nontrivially with the socle, while
+keeping the other factor in the ideal. Taking the orthogonal complement
+twice gives $\operatorname{Ann}(\operatorname{Ann}((W)))=(W)$.
+Consequently the full basis of the annihilator detects every surviving
+class in the quotient by the product spaces. When there is one kernel
+vector, the kernel of this detection map is exactly the annihilator of
+the products $q_i h_j$. This yields the rank formula and the bound used
+in [Corollary 8.3](#corollary-83).
 
 ### Corollary 8.3
 
@@ -217,6 +364,16 @@ $P_d=\min(p,\lfloor R_d/2\rfloor)$, where $p$ counts cubic factors.
 The minimum is the coefficient of $z^u$ in
 $(1+z+z^2)^{P_d}(1+z)^{R_d-2P_d}$. A monomial leaving as many
 capacity-two coordinates as possible attains it.
+
+The annihilator used for a product $q_iq'_j$ may come from an independent
+kernel vector $q'$. This gives vanishing of the product of the two
+subspaces. To see the coefficient minimum, fix the residual total
+$R_d$. Replacing two capacity-one factors by one capacity-two factor
+changes $(1+z)^2$ to $1+z+z^2$. The lost coefficient is accounted for
+by their difference $z$, with all other factors nonnegative. Repeating
+the replacement up to the feasible maximum $P_d$ can only decrease
+the coefficient. The selected residual capacities are realized by
+subtracting them from the original monomial bounds.
 
 ### Corollary 8.4
 

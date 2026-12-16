@@ -1,0 +1,20 @@
+{
+  "challenge_module": "WidthFourChallenge",
+  "solution_module": "WidthFourSolution",
+  "theorem_names": [
+    "H1053Companion.theorem_6_3"
+  ],
+  "definition_names": [
+    "PublicationFormalization.H1053.F06MixedHilbertSumFormula",
+    "PublicationFormalization.H1053.f06JointDegrees",
+    "PublicationFormalization.H1053.f06WideCap",
+    "PublicationFormalization.H1053.f06BaselinePolynomial",
+    "PublicationFormalization.H1053.f06FamilyFromCoefficients",
+    "PublicationFormalization.H1053.F06IdealLayerQuotient"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

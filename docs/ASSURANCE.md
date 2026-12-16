@@ -112,3 +112,53 @@ lake comparator --config comparator/corollary-6-7.json
 The recorded result for this target is the local type check and source
 build. Proof exports, a sandboxed Comparator verdict, and independent
 kernel results are pending for Corollary 6.7.
+
+## Theorem 6.3 statement and comparison target
+
+The [width-four challenge](../WidthFourChallenge.lean) preserves both the
+fixed-base formula and the jointly general conclusion with regularity.
+The [solution](../WidthFourSolution.lean) applies the exact archived theorem.
+The [local type-check receipt](verification/theorem-6-3-local-check-v1.json)
+records the successful builds and the rejection of a test statement with
+the bound widened from `B ≤ 4` to `B ≤ 5`.
+
+```sh
+lake build +WidthFourChallenge:olean +WidthFourSolution:olean
+lake env lean scripts/check-width-four-type.lean
+```
+
+The [named Comparator configuration](../comparator/theorem-6-3.json) supplies
+the separate Linux sandbox route:
+
+```sh
+lake comparator --config comparator/theorem-6-3.json
+```
+
+This target has a recorded local type check and source build. Export hashes,
+the sandboxed Comparator verdict, and independent kernel results are pending.
+
+## Theorem 9.2 statement and comparison target
+
+The [challenge](../PrimeWindowChallenge.lean) keeps the actual base Hilbert
+polynomial and all hypotheses, including geometric primality, degree-window
+agreement, socle conditions, and the optional factors above the socle.
+The [solution](../PrimeWindowSolution.lean) applies the archived theorem.
+The [receipt](verification/theorem-9-2-local-check-v1.json) records the source
+builds, the type match and the rejection of a test statement with
+`2B ≤ N` in place of `2B < N`.
+
+```sh
+lake build +PrimeWindowChallenge:olean +PrimeWindowSolution:olean
+lake env lean scripts/check-prime-window-type.lean
+```
+
+The [named Comparator configuration](../comparator/theorem-9-2.json) supplies
+the separate Linux sandbox route:
+
+```sh
+lake comparator --config comparator/theorem-9-2.json
+```
+
+The recorded checks establish a local source build and type match.
+Proof exports, the sandboxed Comparator verdict, and independent
+kernel results are pending for this target.
