@@ -110,6 +110,12 @@ need Theorem 1.2 or the complete development.
 
 ## Cite and report issues
 
+All public material in this repository must be in English, including
+documentation, examples, source comments, interface text and verification
+reports. The regular test suite rejects Cyrillic in tracked filenames and
+text, including text inside ZIP files. Review rendered or image-only
+material for language before publishing it.
+
 See [CITATION.cff](CITATION.cff). Cite the paper by its version DOI and,
 for reproducibility, give the companion tag or exact commit you used. If
 you find an inconsistency, please [open an issue](https://github.com/Vasya317/h1053-lean/issues)
