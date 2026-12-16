@@ -54,6 +54,8 @@ jobs:
           Add-Content -LiteralPath $env:GITHUB_PATH -Value $leanBin -Encoding utf8
       - run: python -m unittest discover -s scripts -p "test_*.py" -v
       - run: python scripts/render_result_index.py
+      - run: python scripts/render_evidence.py
+      - run: node --test tools/explorer/explorer.test.mjs
       - run: python scripts/verify.py --smoke
       - run: lake -d examples/consumer build SmokeH1053
 

@@ -1,0 +1,76 @@
+:root {
+  color-scheme: light;
+  --ink: #192632;
+  --muted: #516474;
+  --line: #d7e1e6;
+  --paper: #fcfdfe;
+  --accent: #136050;
+  --accent-light: #e6f4ee;
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: #f0f5f7; color: var(--ink); }
+a { color: #155d81; text-underline-offset: .18em; }
+a:hover { color: #114658; }
+.masthead, main, footer { max-width: 1180px; margin: auto; padding: 1.15rem clamp(1rem, 3vw, 2rem); }
+.masthead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; }
+.brand { color: var(--ink); font-weight: 750; letter-spacing: .12em; text-decoration: none; }
+nav, .presets { display: flex; gap: .75rem; flex-wrap: wrap; }
+.intro { padding: .7rem 0 1.4rem; max-width: 770px; }
+h1 { margin: 0; font: 650 clamp(2.15rem, 6vw, 3.8rem)/1.04 Georgia, serif; }
+h2 { font-size: 1.35rem; margin: 0 0 .75rem; }
+p { margin: .45rem 0 .7rem; }
+.intro p, .helper { color: var(--muted); }
+.workspace { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 1rem; align-items: start; }
+.controls, .results, .series { padding: clamp(1rem, 3vw, 1.65rem); background: var(--paper); border: 1px solid var(--line); border-radius: .8rem; }
+.series { margin-top: 1rem; }
+form { display: grid; gap: .75rem; margin-top: .9rem; }
+label { display: grid; gap: .25rem; font-size: .91rem; font-weight: 600; }
+input, select, button { font: inherit; border: 1px solid #aebfc8; color: var(--ink); border-radius: .4rem; padding: .47rem .6rem; }
+input, select { width: 100%; background: white; }
+.field-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+#fixed-fields label { margin-bottom: .45rem; }
+.checkbox { display: flex; gap: .55rem; margin: .5rem 0; font-weight: 450; }
+.checkbox input { width: 1rem; flex: 0 0 auto; align-self: start; margin-top: .26rem; accent-color: var(--accent); }
+button { cursor: pointer; background: var(--paper); }
+.preset { font-size: .86rem; background: #edf4f7; }
+.preset:hover { background: #daeaf0; }
+.primary { width: 100%; background: var(--accent); color: white; border-color: var(--accent); font-weight: 700; }
+.primary:hover { background: #0e4d3e; }
+:focus-visible { outline: 3px solid #177b9a; outline-offset: 2px; }
+.helper { font-size: .87rem; }
+.error { color: #a3261e; min-height: 1em; margin: 0; }
+.result { border-top: 1px solid var(--line); }
+summary { cursor: pointer; padding: .5rem 0; }
+.result summary { padding: .65rem 0; }
+.status { display: inline-block; font-size: .8rem; border-radius: .35rem; padding: .1rem .45rem; margin-left: .55rem; }
+.applicable { background: var(--accent-light); color: #135a46; }
+.outside { background: #f0f2f4; color: #435868; }
+.needs-evidence { background: #fcf3dd; color: #71521d; }
+.result ul { padding-left: 1.25rem; }
+.result li { margin: .2rem 0; }
+.chart-key { display: flex; gap: 1rem; flex-wrap: wrap; margin: .5rem 0; }
+.chart-key span::before { content: ""; display: inline-block; width: .75rem; height: .75rem; border-radius: .12rem; margin-right: .4rem; }
+.base-key::before { background: #788f9d; }
+.product-key::before { background: #a66829; }
+.quotient-key::before { background: #14876c; }
+canvas { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: .4rem; }
+.scrollable { overflow: auto; max-height: 24rem; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+td, th { text-align: right; padding: .35rem .65rem; border-bottom: 1px solid var(--line); }
+thead th { background: #ebf1f3; position: sticky; top: 0; }
+.truncation-start { background: #fcf3dd; }
+.pagination { display: flex; justify-content: flex-end; gap: .5rem; margin-top: .75rem; }
+.pagination button:disabled { opacity: .5; cursor: default; }
+.certificate-workspace { grid-template-columns: minmax(0, .62fr) minmax(0, 1.38fr); }
+.certificate-workspace td button { white-space: nowrap; padding: .2rem .4rem; }
+#record dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: .3rem .8rem; }
+#record dd { margin: 0; overflow-wrap: anywhere; }
+pre { background: #ebf1f3; padding: .7rem; border-radius: .4rem; overflow-x: auto; }
+footer { color: var(--muted); font-size: .9rem; }
+
+@media (max-width: 780px) {
+  .workspace, .certificate-workspace { grid-template-columns: 1fr; }
+}

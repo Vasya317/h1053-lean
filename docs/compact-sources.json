@@ -167,6 +167,7 @@
     "PublicationFormalization/H1053/MonomialCoordinateAvoidance.lean": "fccbef04c5cdc65f877d18fb6aab61df7234ccc6a01790a42258ceea23fe3ce6",
     "PublicationFormalization/H1053/MonomialLargeDimensionMargin.lean": "420977bf47b006382e8ecbeb91f1b4e4e47d752a6b0bf35e4fd21feb03613b5a",
     "PublicationFormalization/H1053/MonomialPerfectPairingManuscript.lean": "9b6bc8f253d6af610fb5e596a41917055195e2972663dd5bccf3ca735efff201",
+    "PublicationFormalization/H1053/MonomialVariableB.lean": "296da5e0d5fbfcdce3fe50390c8166ff00d972efb13029e65f1d0a715473fc74",
     "PublicationFormalization/H1053/ProjectionCounting.lean": "6cadebf26cce8b4075b8eb354afa1ebe8401e2795cdbc0e8a50019d836ec0eaa",
     "PublicationFormalization/H1053/QuadBooleanAverage.lean": "4ca6bfd24a6754acb011a2ea0d53e6c82e5708c42bea1d1d6c8fd2222b1c0136",
     "PublicationFormalization/H1053/QuadBooleanConstants.lean": "5d9e16f37a5da3beb610e09c158aa148c801e7f7e1c6d84c024bf22886f38b47",
@@ -184,6 +185,7 @@
     "PublicationFormalization/H1053/QuadLinearOverlap.lean": "1ab7ece1fa9063545ec42a9363cdca4290caa94e45a255a1f5d1f93b3aa8122c",
     "PublicationFormalization/H1053/QuadLinearPropagation.lean": "fb5916f6c531e8c837455b5eb8737851277814b26cd095bcdcecd4b57a17311c",
     "PublicationFormalization/H1053/QuadLinearRankPoint.lean": "8b491369661a932ca6accef6a4a083d3b42e2694260f71d91aeeab1ec3244250",
-    "PublicationFormalization/H1053/QuadLinearSecondMoment.lean": "9a2faef820be10b1ddda926f6fde337b062d333ff0477a3d7be465f7b71b6d11"
+    "PublicationFormalization/H1053/QuadLinearSecondMoment.lean": "9a2faef820be10b1ddda926f6fde337b062d333ff0477a3d7be465f7b71b6d11",
+    "PublicationFormalization/H1053/SmallMixedExampleManuscriptR3.lean": "bf6d908e95baa253fc8662240ed38b1823b40b623bb6fd455b594656b1f3b651"
   }
 }

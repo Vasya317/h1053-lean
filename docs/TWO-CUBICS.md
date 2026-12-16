@@ -46,3 +46,14 @@ $1+3t+4t^2+t^3$.
 [The Lean locator and manuscript versions](RESULTS.md) identify the archived
 formalization of Example 1.3. The computation above also checks the explicit
 degenerate pair directly.
+
+The [Lean consumer](../examples/consumer/ImportTwoCubics.lean) applies that
+formalization over the rationals. It obtains a pair on the nonempty
+coefficient open and derives quotient dimensions one and zero in degrees
+three and four. The explicit monomial specializations above illustrate
+these dimensions by direct calculation. Run the separate Lake target from
+the repository root after setting up the pinned dependencies:
+
+```sh
+lake -d examples/consumer build ImportTwoCubics
+```

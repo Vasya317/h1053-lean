@@ -20,8 +20,9 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("kind", choices=("challenge", "solution"))
     parser.add_argument("output", type=Path)
+    parser.add_argument("--config", type=Path, default=Path("comparator.json"))
     args = parser.parse_args()
-    config = json.loads(Path("comparator.json").read_text(encoding="utf-8"))
+    config = json.loads(args.config.read_text(encoding="utf-8"))
     axioms = config["permitted_axioms"]
     quotient = ("Quot", "Quot.mk", "Quot.lift", "Quot.ind") if "Quot.sound" in axioms else ()
     targets = (*quotient, *config["theorem_names"], *axioms, *PRIMITIVES, *config["definition_names"])

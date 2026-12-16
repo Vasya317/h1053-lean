@@ -44,6 +44,10 @@ strata](docs/RESULT-NOTES.md#shadows-and-rank-strata) and for bounding
 [products through the fixed cokernel](docs/RESULT-NOTES.md#fixed-cokernel).
 Follow the [proof path and Lean dependency diagram](PROOF-PATH.md)
 to see where these tools enter the arguments.
+Use the [interactive tools](tools/explorer/README.md) to check theorem
+hypotheses, calculate Hilbert coefficients and trace archived certificates.
+The [verification matrix](docs/VERIFICATION.md) records the available
+evidence for each numbered result.
 See [formalization metadata](formalization.yaml),
 [published provenance](docs/published-provenance.md) and the
 [offline rank and pairing reference](docs/downloads/) for supporting material.
@@ -58,17 +62,27 @@ python scripts/verify.py --bootstrap
 ```
 
 Lake reads the Lean 4.36.0 pin and the exact Mathlib dependency graph.
-The verification checks the bytes of all 184 Lean source files copied from
-Zenodo, builds the compact package, and checks transitive axioms of its four
+The verification checks the bytes of all 186 Lean source files copied from
+Zenodo, builds the compact package, and checks transitive axioms of its six
 named proof roots. The original catalogue covers **32 numbered results and
-41 distinct Lean declarations**; these are not the same units. The other
-37 named declarations, including the exact Theorem 1.2 with its rank
-certificates, are in the full archive.
+41 distinct Lean declarations**. The full archive supplies the other
+35 named declarations, including Theorem 1.2 and its rank certificates.
+
+Run the applications of Example 1.3 and Corollary 6.7 from the separate Lake
+project after restoring the pinned Mathlib cache:
+
+```sh
+lake -d examples/consumer build ImportTwoCubics ImportVariableBound
+```
+
+The [Lean reader applications receipt](docs/verification/reader-applications-v1.json)
+records the targeted build and example checks with retained dependency objects.
 
 ## Use in another Lean project
 
-Use the [same Lean toolchain](lean-toolchain). A fresh consumer of the
-published tag can use the following dependency in its `lakefile.toml`:
+Use the [same Lean toolchain](lean-toolchain). For Theorem 1.1, a consumer
+of the original published tag can use the following dependency in its
+`lakefile.toml`:
 
 ```toml
 [[require]]

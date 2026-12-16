@@ -1,0 +1,10 @@
+{
+  "challenge_module": "VariableBoundChallenge",
+  "solution_module": "VariableBoundSolution",
+  "theorem_names": ["H1053Companion.corollary_6_7"],
+  "definition_names": [
+    "PublicationFormalization.H1053.F06MixedHilbertSumFormula",
+    "PublicationFormalization.H1053.F06JointRegularHilbertFormula"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

@@ -23,7 +23,7 @@ classification:
   arxiv: ["math.AC"]
   msc2020: ["13D40", "13H10"]
 status:
-  scope: "The compact package contains Theorem 1.1 and selected supporting declarations. The Zenodo source contains both main theorems and all other indexed results."
+  scope: "The compact package contains Theorem 1.1, Example 1.3, Corollary 6.7 and selected supporting declarations. The Zenodo source contains every indexed result."
   axioms: ["Classical.choice", "Quot.sound", "propext"]
   main_results:
     - declaration: "PublicationFormalization.H1053.h1053QuadraticFull"

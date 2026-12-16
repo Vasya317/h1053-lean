@@ -125,3 +125,23 @@ its own coefficient space and open locus.
 
 Use the [paper-to-Lean map](RESULTS.md) for all coordinates and the
 [archive restore route](REPRODUCE.md) for the corresponding dependencies.
+
+## Apply the conditional result in Lean
+
+The [Lean application](../examples/consumer/ImportTwoLateDegrees.lean)
+supplies a profile with socle degree 19 and passes the degree-10 group's
+rank premise explicitly. The conclusion records both ranks and the
+quotient dimension in degree 14 on the same open.
+
+From the repository root, restore the pinned archive and build the two
+named Theorem 9.11 declarations and their dependencies:
+
+```sh
+python -B scripts/restore.py .restore/h1053 --lean
+python -B scripts/verify.py --full-project .restore/h1053/lean --bootstrap --result "Theorem 9.11"
+cd .restore/h1053/lean
+lake env lean ../../../examples/consumer/ImportTwoLateDegrees.lean
+```
+
+The [local application receipt](verification/reader-applications-v1.json)
+records the check of the application with retained Lean objects.

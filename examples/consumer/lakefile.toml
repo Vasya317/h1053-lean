@@ -12,3 +12,9 @@ name = "ImportH1053"
 
 [[lean_lib]]
 name = "SmokeH1053"
+
+[[lean_lib]]
+name = "ImportTwoCubics"
+
+[[lean_lib]]
+name = "ImportVariableBound"

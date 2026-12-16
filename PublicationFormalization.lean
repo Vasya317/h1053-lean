@@ -3,3 +3,5 @@ module
 public import PublicationFormalization.H1053.QuadLinearHilbertSeries
 public import PublicationFormalization.H1053.GradedRankToHilbert
 public import PublicationFormalization.H1053.MonomialPerfectPairingManuscript
+public import PublicationFormalization.H1053.MonomialVariableB
+public import PublicationFormalization.H1053.SmallMixedExampleManuscriptR3
