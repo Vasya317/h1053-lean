@@ -1,0 +1,2 @@
+# The published JSONL witness has CRLF line endings bound by its SHA-256.
+frozen_inputs/714_B9_U6_MOD2_WITNESSES.jsonl -text whitespace=cr-at-eol
