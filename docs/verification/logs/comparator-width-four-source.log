@@ -1,0 +1,35 @@
+Windows hard caps active: CPU 50%, committed job memory 8192 MiB
+ℹ [4235/4309] Replayed PublicationFormalization.H1053.F06ProjectiveKernelCharts
+info: PublicationFormalization/H1053/F06ProjectiveKernelCharts.lean:91:0: 'PublicationFormalization.H1053.f06ProjectiveKernelFormula_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4335/4409] Replayed PublicationFormalization.H1053.F05StandardMonomials
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:666:0: 'PublicationFormalization.H1053.f05CapIdeal_mulCoordinate_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:667:0: 'PublicationFormalization.H1053.f05LeadingAnnihilator_coordinateShift_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:668:0: 'PublicationFormalization.H1053.f05ShortenedRank_eq_positiveCoordinate_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:669:0: 'PublicationFormalization.H1053.f05CoordinateMonomialOrder_least' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:670:0: 'PublicationFormalization.H1053.f05CoordinateRank_add_lostStandard_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:671:0: 'PublicationFormalization.H1053.f05CoordinateRank_lossSlices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:672:0: 'PublicationFormalization.H1053.f05CoordinateAmbient_add_topSlice_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4536/4539] Replayed PublicationFormalization.H1053.SmallGeneralFactorsManuscript
+info: PublicationFormalization/H1053/SmallGeneralFactorsManuscript.lean:37:0: 'PublicationFormalization.H1053.h1053SmallGeneralFactors_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [4537/4539] Built WidthFourChallenge (6.4s)
+warning: WidthFourChallenge.lean:14:15: declaration uses `sorry`
+ℹ [4539/4539] Built WidthFourSolution (5.7s)
+info: WidthFourSolution.lean:28:0: 'H1053Companion.theorem_6_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4539 jobs).
+Peak sampled working-set sum: 1253.0 MiB; Windows job memory peak counter: 3041.1 MiB

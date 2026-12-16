@@ -969,16 +969,23 @@
         "evidence": "verification/published-archive-scope-v1.json"
       },
       "source_build": {
-        "state": "unlisted"
+        "state": "targeted_build",
+        "evidence": "verification/reader-applications-v2.json",
+        "scope": "Compiled the exact source with retained dependencies"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "checked",
+        "evidence": "verification/reader-applications-v2.json"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "local_consumer",
+        "evidence": "verification/reader-applications-v2.json",
+        "scope": "Separate Lake project using a local source dependency"
       },
       "statement_comparison": {
-        "state": "unlisted"
+        "state": "lean_type_check",
+        "evidence": "verification/theorem-9-2-local-check-v1.json",
+        "scope": "Exact type matched and the modified bound was rejected"
       },
       "comparator": {
         "state": "unlisted"
@@ -1322,22 +1329,22 @@
       },
       "source_build": {
         "state": "targeted_build",
-        "evidence": "verification/reader-applications-v1.json",
+        "evidence": "verification/reader-applications-v2.json",
         "scope": "Compiled the exact source with retained dependencies"
       },
       "lean_import": {
         "state": "checked",
-        "evidence": "verification/reader-applications-v1.json"
+        "evidence": "verification/reader-applications-v2.json"
       },
       "downstream_application": {
         "state": "local_consumer",
-        "evidence": "verification/reader-applications-v1.json",
+        "evidence": "verification/reader-applications-v2.json",
         "scope": "Separate Lake project using a local source dependency"
       },
       "statement_comparison": {
         "state": "lean_type_check",
         "evidence": "verification/corollary-6-7-local-check-v1.json",
-        "scope": "Strict type matched and the weakened bound was rejected"
+        "scope": "Exact type matched and the modified bound was rejected"
       },
       "comparator": {
         "state": "unlisted"
@@ -1539,16 +1546,23 @@
         "evidence": "verification/published-archive-scope-v1.json"
       },
       "source_build": {
-        "state": "unlisted"
+        "state": "targeted_build",
+        "evidence": "verification/reader-applications-v2.json",
+        "scope": "Compiled the exact source with retained dependencies"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "checked",
+        "evidence": "verification/reader-applications-v2.json"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "local_consumer",
+        "evidence": "verification/reader-applications-v2.json",
+        "scope": "Separate Lake project using a local source dependency"
       },
       "statement_comparison": {
-        "state": "unlisted"
+        "state": "lean_type_check",
+        "evidence": "verification/theorem-6-3-local-check-v1.json",
+        "scope": "Exact type matched and the modified bound was rejected"
       },
       "comparator": {
         "state": "unlisted"
@@ -1569,16 +1583,16 @@
       },
       "source_build": {
         "state": "targeted_build",
-        "evidence": "verification/reader-applications-v1.json",
+        "evidence": "verification/reader-applications-v2.json",
         "scope": "Compiled the exact source with retained dependencies"
       },
       "lean_import": {
         "state": "checked",
-        "evidence": "verification/reader-applications-v1.json"
+        "evidence": "verification/reader-applications-v2.json"
       },
       "downstream_application": {
         "state": "local_consumer",
-        "evidence": "verification/reader-applications-v1.json",
+        "evidence": "verification/reader-applications-v2.json",
         "scope": "Separate Lake project using a local source dependency"
       },
       "statement_comparison": {
@@ -1664,11 +1678,11 @@
       },
       "lean_import": {
         "state": "retained_objects",
-        "evidence": "verification/reader-applications-v1.json"
+        "evidence": "verification/reader-applications-v2.json"
       },
       "downstream_application": {
         "state": "archive_application",
-        "evidence": "verification/reader-applications-v1.json",
+        "evidence": "verification/reader-applications-v2.json",
         "scope": "Applied from a reader file using the restored proof project"
       },
       "statement_comparison": {
@@ -1696,7 +1710,7 @@
       },
       "lean_import": {
         "state": "retained_objects",
-        "evidence": "verification/reader-applications-v1.json"
+        "evidence": "verification/reader-applications-v2.json"
       },
       "downstream_application": {
         "state": "unlisted"

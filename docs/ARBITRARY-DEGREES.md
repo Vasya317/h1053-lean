@@ -128,6 +128,12 @@ the second conclusion with both families in one coefficient space.
 
 ## Find the hypotheses in Lean
 
+The [Theorem 6.3 Lean application](../examples/consumer/ImportWidthFour.lean)
+passes the caps $(3,3,3)$, offsets $(4,3)$, and the bound $8<9$ over the
+rationals. It obtains the formula for the fixed base and the regularity
+and equivalent product formula on the jointly general coefficient open.
+Run it with `lake -d examples/consumer build ImportWidthFour`.
+
 The [Corollary 6.7 Lean application](../examples/consumer/ImportVariableBound.lean)
 supplies the twenty-variable inequality over the rationals and obtains
 both the fixed-base and jointly general conclusions. It also checks the

@@ -1,0 +1,50 @@
+{
+  "schema": "h1053-width-four-type-check-v1",
+  "date": "2026-12-16",
+  "platform": "Windows",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "resource_limits": {
+    "cpu_hard_cap_percent": 50,
+    "memory_hard_cap_mib": 8192
+  },
+  "published_declaration": "PublicationFormalization.H1053.h1053SmallGeneralFactors_manuscript",
+  "inputs_sha256": {
+    "lake-manifest.json": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "WidthFourChallenge.lean": "f18ed0c8127f831b437af89bffd126556dd65ff12ec03dc0692ed3ed894a018a",
+    "WidthFourSolution.lean": "c19c6c4594b033579758a119c9fc3e60d3af192360c42cac18c49fa1fb10497b",
+    "comparator/theorem-6-3.json": "521fdadce663956da2cd9bd403fb4589bbbe3472205aced5a24a00a33e08791b",
+    "scripts/check-width-four-type.lean": "899f0dc9fc8ea2ac2afc339c23b3b28b0d281228792aa440d833140cf1b63dec",
+    "PublicationFormalization/H1053/SmallGeneralFactorsManuscript.lean": "e2a9f4c33ac44a96870ac32ad12cf59c1edceb89760f4dbad5d9387dca57524c"
+  },
+  "source_build": {
+    "command": "lake --no-cache --fail-fast --no-ansi build +WidthFourChallenge:olean +WidthFourSolution:olean",
+    "exit_code": 0,
+    "job_peak_commit_mib": 3041.1,
+    "log": "logs/comparator-width-four-source.log",
+    "sha256": "b59f54c8b2fa247b520e01d437a307997b62a0be365386857ff695fc2b19b583",
+    "original_crlf_log_sha256": "39a21db4700d233d7a6e3f07643aeabd7fc4326abe0da6c8965ae2c31bce7927",
+    "reported_lake_jobs": 4539,
+    "observed_solution_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependency_objects_reused": true
+  },
+  "local_type_check": {
+    "command": "lake env lean scripts/check-width-four-type.lean",
+    "exit_code": 0,
+    "job_peak_commit_mib": 3252.7,
+    "log": "logs/comparator-width-four-type.log",
+    "sha256": "c226636197345fe7f2198a5a69b5baaabf825f09b89ce38588df28f722246da2",
+    "original_crlf_log_sha256": "2edd026648901900308875aaeb3bdef5e6e04f9da3564165dda9841bdbb03405",
+    "strict_type_match": true,
+    "negative_control_rejected_as_type_mismatch": true,
+    "negative_control": "Change the allowed width from B \u2264 4 to B \u2264 5."
+  },
+  "proof_export_status": "not_generated",
+  "sandboxed_comparator_status": "not_run",
+  "independent_kernel_status": "not_run"
+}

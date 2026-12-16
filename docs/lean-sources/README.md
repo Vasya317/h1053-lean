@@ -2,7 +2,7 @@
 
 The [paper-to-Lean map](../RESULTS.md) links to the exact statement files
 for its 41 named declarations. This directory supplies 33 source snapshots,
-including two whose modules are also available in the expanded compact package.
+including four whose modules are also available in the expanded compact package.
 Each file retains its original path
 within this directory, original bytes and declaration line numbers. The
 [published index](../numbered-results.json) supplies the SHA-256 of every

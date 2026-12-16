@@ -18,3 +18,9 @@ name = "ImportTwoCubics"
 
 [[lean_lib]]
 name = "ImportVariableBound"
+
+[[lean_lib]]
+name = "ImportWidthFour"
+
+[[lean_lib]]
+name = "ImportPrimeWindow"

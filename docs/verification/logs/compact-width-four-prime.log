@@ -1,0 +1,176 @@
+Windows hard caps active: CPU 50%, committed job memory 8192 MiB
+ℹ [4240/4310] Replayed PublicationFormalization.H1053.F06ProjectiveKernelCharts
+info: PublicationFormalization/H1053/F06ProjectiveKernelCharts.lean:91:0: 'PublicationFormalization.H1053.f06ProjectiveKernelFormula_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4336/4356] Replayed PublicationFormalization.H1053.F05StandardMonomials
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:666:0: 'PublicationFormalization.H1053.f05CapIdeal_mulCoordinate_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:667:0: 'PublicationFormalization.H1053.f05LeadingAnnihilator_coordinateShift_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:668:0: 'PublicationFormalization.H1053.f05ShortenedRank_eq_positiveCoordinate_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:669:0: 'PublicationFormalization.H1053.f05CoordinateMonomialOrder_least' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:670:0: 'PublicationFormalization.H1053.f05CoordinateRank_add_lostStandard_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:671:0: 'PublicationFormalization.H1053.f05CoordinateRank_lossSlices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:672:0: 'PublicationFormalization.H1053.f05CoordinateAmbient_add_topSlice_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4534/4557] Built PublicationFormalization.H1053.ProjectiveIncidence (6.3s)
+info: PublicationFormalization/H1053/ProjectiveIncidence.lean:168:0: 'PublicationFormalization.H1053.h1053GenericProjectiveAvoidance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/ProjectiveIncidence.lean:169:0: 'PublicationFormalization.H1053.h1053GenericIncidenceMaximalRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/ProjectiveIncidence.lean:170:0: 'PublicationFormalization.H1053.h1053GenericRank_of_noZeroPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4538/4557] Built PublicationFormalization.H1053.FreeWindowRank (6.3s)
+info: PublicationFormalization/H1053/FreeWindowRank.lean:124:0: 'PublicationFormalization.H1053.h1053FreeWindowLayerRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/FreeWindowRank.lean:125:0: 'PublicationFormalization.H1053.h1053TraceTensor_parameterAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4542/4559] Replayed PublicationFormalization.H1053.SmallGeneralFactorsManuscript
+info: PublicationFormalization/H1053/SmallGeneralFactorsManuscript.lean:37:0: 'PublicationFormalization.H1053.h1053SmallGeneralFactors_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4544/4559] Built PublicationFormalization.H1053.FreeWindowQuotient (6.1s)
+info: PublicationFormalization/H1053/FreeWindowQuotient.lean:151:0: 'PublicationFormalization.H1053.h1053ImageLayer_mul_ne_zero_of_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/FreeWindowQuotient.lean:152:0: 'PublicationFormalization.H1053.h1053ImageLayer_mul_ne_zero_of_first_relation_avoidance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/FreeWindowQuotient.lean:153:0: 'PublicationFormalization.H1053.h1053FreeWindowRank_in_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4552/4561] Built PublicationFormalization.H1053.FreeWindowSocle (6.3s)
+info: PublicationFormalization/H1053/FreeWindowSocle.lean:205:0: 'PublicationFormalization.H1053.h1053Socle_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/FreeWindowSocle.lean:206:0: 'PublicationFormalization.H1053.h1053GradedTracePair_bijective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/FreeWindowSocle.lean:207:0: 'PublicationFormalization.H1053.h1053FreeWindowRank_of_top_socle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/FreeWindowSocle.lean:208:0: 'PublicationFormalization.H1053.h1053Rank_of_top_socle_of_low_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/FreeWindowSocle.lean:209:0: 'PublicationFormalization.H1053.h1053TraceTensor_rank_eq_productSpan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4555/4573] Built PublicationFormalization.H1053.FreeWindowAdjunction (7.6s)
+info: PublicationFormalization/H1053/FreeWindowAdjunction.lean:151:0: 'PublicationFormalization.H1053.h1053IdealLayerEquiv_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/FreeWindowAdjunction.lean:152:0: 'PublicationFormalization.H1053.h1053AdjunctionMap_range_eq_productSpan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/FreeWindowAdjunction.lean:153:0: 'PublicationFormalization.H1053.h1053HilbertCoeff_add_traceRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4560/4608] Built PublicationFormalization.H1053.FreeWindowCommon (8.1s)
+info: PublicationFormalization/H1053/FreeWindowCommon.lean:416:0: 'PublicationFormalization.H1053.h1053FreeWindow_commonHilbertCoefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/FreeWindowCommon.lean:417:0: 'PublicationFormalization.H1053.h1053FreeWindow_truncatedHilbertSeries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/FreeWindowCommon.lean:418:0: 'PublicationFormalization.H1053.h1053FirstRelation_truncatedHilbertSeries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/FreeWindowCommon.lean:419:0: 'PublicationFormalization.H1053.h1053PrincipalCondition_dense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/FreeWindowCommon.lean:447:0: 'PublicationFormalization.H1053.h1053FirstRelationAvoidance_descends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/FreeWindowCommon.lean:493:0: 'PublicationFormalization.H1053.h1053FourVariableProduct_dimensionMargin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4596/4608] Built PublicationFormalization.H1053.FourVariableAvoidance (12s)
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:180:0: 'PublicationFormalization.H1053.h1053FourRowsAvoidProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:181:0: 'PublicationFormalization.H1053.h1053FourRowsAvoidFiniteProducts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:324:0: 'PublicationFormalization.H1053.h1053FourForm_of_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:325:0: 'PublicationFormalization.H1053.h1053FourFormIdealAvoidsProducts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:449:0: 'PublicationFormalization.H1053.h1053RegularFourFormAvoidanceOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:564:0: 'PublicationFormalization.H1053.h1053IdealNoEarlyRelations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:565:0: 'PublicationFormalization.H1053.h1053QuotientFiniteOfLayersBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:566:0: 'PublicationFormalization.H1053.h1053QuotientTopOfProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:613:0: 'PublicationFormalization.H1053.h1053SocleTopOfLayers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:633:0: 'PublicationFormalization.H1053.h1053NoEarlyAnnihilator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:724:0: 'PublicationFormalization.H1053.h1053JointKernelOfBlockRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:725:0: 'PublicationFormalization.H1053.h1053JointKernelPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:839:0: 'PublicationFormalization.H1053.h1053BlockDiagonalRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:840:0: 'PublicationFormalization.H1053.h1053VariableMultiplicationMatrix_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:917:0: 'PublicationFormalization.H1053.h1053SocleLayerMatrixKernel_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:952:0: 'PublicationFormalization.H1053.h1053PowerIdeal_noLowerAnnihilator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:1053:0: 'PublicationFormalization.H1053.h1053SocleLayerOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:1121:0: 'PublicationFormalization.H1053.h1053GenericCompleteIntersectionSocle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:1209:0: 'PublicationFormalization.H1053.h1053FourFormMixedHilbertOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:1283:0: 'PublicationFormalization.H1053.h1053LateOpenAmbientLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/FourVariableAvoidance.lean:1326:0: 'PublicationFormalization.H1053.h1053FourFormMixedAmbientOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4598/4608] Built PublicationFormalization.H1053.PrimeEarlyWindowBoundaries (6.7s)
+info: PublicationFormalization/H1053/PrimeEarlyWindowBoundaries.lean:147:0: 'PublicationFormalization.H1053.h1053QuotientLayers_eventually_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/PrimeEarlyWindowBoundaries.lean:148:0: 'PublicationFormalization.H1053.h1053QuotientLayers_zero_above_socle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/PrimeEarlyWindowBoundaries.lean:149:0: 'PublicationFormalization.H1053.h1053AdjoinAboveSocle_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/PrimeEarlyWindowBoundaries.lean:150:0: 'PublicationFormalization.H1053.h1053BaseHilbert_emptyTruncation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4600/4608] Built PublicationFormalization.H1053.PrimeEarlyWindow (6.7s)
+info: PublicationFormalization/H1053/PrimeEarlyWindow.lean:108:0: 'PublicationFormalization.H1053.h1053PolynomialIdeal_contract_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/PrimeEarlyWindow.lean:109:0: 'PublicationFormalization.H1053.h1053PrimeWindow_descends' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/PrimeEarlyWindow.lean:110:0: 'PublicationFormalization.H1053.h1053GeometricallyPrimeWindow_truncatedHilbertSeries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4602/4608] Built PublicationFormalization.H1053.PrimeEarlyWindowComplete (7.2s)
+info: PublicationFormalization/H1053/PrimeEarlyWindowComplete.lean:242:0: 'PublicationFormalization.H1053.h1053DiscardAboveSocle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/PrimeEarlyWindowComplete.lean:243:0: 'PublicationFormalization.H1053.h1053GeometricallyPrimeWindow_allLists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/PrimeEarlyWindowComplete.lean:244:0: 'PublicationFormalization.H1053.h1053LateFactor_preserves_truncation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/PrimeEarlyWindowComplete.lean:245:0: 'PublicationFormalization.H1053.h1053LateFactors_preserve_truncation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/PrimeEarlyWindowComplete.lean:246:0: 'PublicationFormalization.H1053.h1053GeometricallyPrimeWindow_withHighFactors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4604/4608] Built PublicationFormalization.H1053.PrimeEarlyWindowManuscript (7.0s)
+info: PublicationFormalization/H1053/PrimeEarlyWindowManuscript.lean:86:0: 'PublicationFormalization.H1053.h1053WindowBaseSeries_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/PrimeEarlyWindowManuscript.lean:87:0: 'PublicationFormalization.H1053.h1053GeometricallyPrimeWindow_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [4606/4608] Built ImportPrimeWindow (6.3s)
+Build completed successfully (4608 jobs).
+Peak sampled working-set sum: 1392.9 MiB; Windows job memory peak counter: 3187.8 MiB
