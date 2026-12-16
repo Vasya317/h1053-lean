@@ -122,6 +122,10 @@ type dependencies outside this set, and transitive paths.
 [Machine-readable projection](docs/verification/proof-path-edges-v1.json) ·
 [Reproduce the archive lookup](docs/archive-guide.md).
 
+Open the [clickable graph](http://127.0.0.1:8000/proof-path.html) after
+[starting the local static server](tools/explorer/README.md). Select a
+declaration in the graph to open its exact Lean source line on GitHub.
+
 ```mermaid
 flowchart LR
   Open["3.1 · series on common open"] --> Series["3.1 · series from ranks"]

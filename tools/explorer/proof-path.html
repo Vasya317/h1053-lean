@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>H1053 · Lean dependencies</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .graph { overflow: auto; }
+    .graph svg { display: block; width: 100%; min-width: 860px; height: auto; }
+    .graph a { color: #155d81; }
+    .graph a rect { fill: #edf4f7; stroke: #94aab6; }
+    .graph a text { font-size: 13px; fill: currentColor; text-anchor: middle; }
+    .graph a:hover rect, .graph a:focus-visible rect { fill: #e6f4ee; stroke: #136050; stroke-width: 2px; }
+    .graph a:hover text, .graph a:focus-visible text { text-decoration: underline; }
+    .graph path[data-from] { fill: none; stroke: #516474; stroke-width: 1.5px; marker-end: url(#arrow); }
+    .graph .group { fill: #516474; font-size: 14px; font-weight: 650; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="https://github.com/Vasya317/h1053-lean">H1053</a>
+    <nav aria-label="Proof resources">
+      <a href="index.html">Theorem Explorer</a>
+      <a href="https://github.com/Vasya317/h1053-lean/blob/main/PROOF-PATH.md">Proof Path</a>
+      <a href="https://github.com/Vasya317/h1053-lean/blob/main/docs/RESULTS.md">Paper-to-Lean map</a>
+    </nav>
+  </header>
+  <main>
+    <section class="intro">
+      <h1 id="graph-title">Lean dependencies</h1>
+      <p id="graph-description">Each arrow points from a named declaration to a direct dependency in its proof body. Select a declaration to open its exact Lean source line.</p>
+    </section>
+    <div class="results graph">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 856 514" role="group" aria-labelledby="graph-title graph-description">
+        <defs>
+          <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0 0 L8 4 L0 8 Z" fill="#516474"/>
+          </marker>
+        </defs>
+
+        <text class="group" x="16" y="20">From ranks to Hilbert series</text>
+        <path data-from="Open" data-to="Series" d="M204 61 H227"/>
+        <path data-from="Open" data-to="RankOpen" d="M204 70 C222 70 210 113 227 113"/>
+        <path data-from="Series" data-to="Layer" d="M416 61 H439"/>
+        <a id="Open" transform="translate(16 42)"
+           href="https://github.com/Vasya317/h1053-lean/blob/main/docs/lean-sources/PublicationFormalization/H1053/GradedRankOpen.lean#L151">
+          <rect width="188" height="38" rx="5"/><text x="94" y="24">3.1 · series on common open</text>
+        </a>
+        <a id="Series" transform="translate(228 42)"
+           href="https://github.com/Vasya317/h1053-lean/blob/main/PublicationFormalization/H1053/GradedRankToHilbert.lean#L136">
+          <rect width="188" height="38" rx="5"/><text x="94" y="24">3.1 · series from ranks</text>
+        </a>
+        <a id="RankOpen" transform="translate(228 94)"
+           href="https://github.com/Vasya317/h1053-lean/blob/main/docs/lean-sources/PublicationFormalization/H1053/GradedRankOpen.lean#L110">
+          <rect width="188" height="38" rx="5"/><text x="94" y="24">3.1 · common rank open</text>
+        </a>
+        <a id="Layer" transform="translate(440 42)"
+           href="https://github.com/Vasya317/h1053-lean/blob/main/PublicationFormalization/H1053/GradedRankToHilbert.lean#L36">
+          <rect width="188" height="38" rx="5"/><text x="94" y="24">3.1 · image of layer map</text>
+        </a>
+
+        <text class="group" x="16" y="161">Low products in fixed bases</text>
+        <path data-from="Avoid" data-to="Survive" d="M204 202 H227"/>
+        <a id="Avoid" transform="translate(16 183)"
+           href="https://github.com/Vasya317/h1053-lean/blob/main/docs/lean-sources/PublicationFormalization/H1053/FixedAvoidProductsManuscript.lean#L20">
+          <rect width="188" height="38" rx="5"/><text x="94" y="24">9.4 · avoid products</text>
+        </a>
+        <a id="Survive" transform="translate(228 183)"
+           href="https://github.com/Vasya317/h1053-lean/blob/main/docs/lean-sources/PublicationFormalization/H1053/LowProductsManuscriptScopeR2.lean#L18">
+          <rect width="188" height="38" rx="5"/><text x="94" y="24">9.1 · low products survive</text>
+        </a>
+
+        <text class="group" x="16" y="256">The fixed cokernel</text>
+        <path data-from="Mixed" data-to="Zero" d="M204 297 H227"/>
+        <path data-from="Mixed" data-to="Min" d="M204 306 C222 306 210 349 227 349"/>
+        <path data-from="Zero" data-to="Monomial" d="M416 297 H439"/>
+        <path data-from="Floor" data-to="Monomial" d="M416 401 C436 401 419 307 439 307"/>
+        <path data-from="Monomial" data-to="Budget" d="M628 297 H651"/>
+        <a id="Mixed" transform="translate(16 278)"
+           href="https://github.com/Vasya317/h1053-lean/blob/main/docs/lean-sources/PublicationFormalization/H1053/FixedCokernelMixedMinimum.lean#L71">
+          <rect width="188" height="38" rx="5"/><text x="94" y="24">8.3 · mixed kernel products</text>
+        </a>
+        <a id="Zero" transform="translate(228 278)"
+           href="https://github.com/Vasya317/h1053-lean/blob/main/docs/lean-sources/PublicationFormalization/H1053/FixedCokernelKernelProducts.lean#L17">
+          <rect width="188" height="38" rx="5"/><text x="94" y="24">8.3 · kernel products vanish</text>
+        </a>
+        <a id="Min" transform="translate(228 330)"
+           href="https://github.com/Vasya317/h1053-lean/blob/main/docs/lean-sources/PublicationFormalization/H1053/FixedCokernelMixedMinimum.lean#L43">
+          <rect width="188" height="38" rx="5"/><text x="94" y="24">8.3 · minimum rank</text>
+        </a>
+        <a id="Floor" transform="translate(228 382)"
+           href="https://github.com/Vasya317/h1053-lean/blob/main/docs/lean-sources/PublicationFormalization/H1053/FixedCokernelVectorIdeal.lean#L27">
+          <rect width="188" height="38" rx="5"/><text x="94" y="24">8.4 · ideal dimension bound</text>
+        </a>
+        <a id="Monomial" transform="translate(440 278)"
+           href="https://github.com/Vasya317/h1053-lean/blob/main/docs/lean-sources/PublicationFormalization/H1053/FixedCokernelMonomialTheorem.lean#L86">
+          <rect width="188" height="38" rx="5"/><text x="94" y="24">8.1 · monomial bound</text>
+        </a>
+        <a id="Budget" transform="translate(652 278)"
+           href="https://github.com/Vasya317/h1053-lean/blob/main/docs/lean-sources/PublicationFormalization/H1053/FixedCokernelGradedBudget.lean#L97">
+          <rect width="188" height="38" rx="5"/><text x="94" y="24">8.1 · graded product bound</text>
+        </a>
+
+        <text class="group" x="16" y="446">Two late degrees</text>
+        <path data-from="Shared" data-to="Coeff" d="M204 487 H227"/>
+        <path data-from="Paired" data-to="Coeff" d="M440 487 H417"/>
+        <a id="Shared" transform="translate(16 468)"
+           href="https://github.com/Vasya317/h1053-lean/blob/main/docs/lean-sources/PublicationFormalization/H1053/ConditionalTwoSharedOpenR5.lean#L120">
+          <rect width="188" height="38" rx="5"/><text x="94" y="24">9.11 · both ranks on one open</text>
+        </a>
+        <a id="Coeff" transform="translate(228 468)"
+           href="https://github.com/Vasya317/h1053-lean/blob/main/docs/lean-sources/PublicationFormalization/H1053/ConditionalTwoPairedManuscript.lean#L51">
+          <rect width="188" height="38" rx="5"/><text x="94" y="24">9.11 · mixed rank and coefficient</text>
+        </a>
+        <a id="Paired" transform="translate(440 468)"
+           href="https://github.com/Vasya317/h1053-lean/blob/main/docs/lean-sources/PublicationFormalization/H1053/ConditionalTwoPairedManuscript.lean#L70">
+          <rect width="188" height="38" rx="5"/><text x="94" y="24">9.12 · paired bases</text>
+        </a>
+      </svg>
+    </div>
+  </main>
+</body>
+</html>

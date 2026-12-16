@@ -11,6 +11,9 @@ or [Certificate Explorer](http://127.0.0.1:8000/certificates.html).
 The tools use JavaScript in the browser. The server serves files and does
 not run Lean or require package installation.
 
+The [clickable proof graph](http://127.0.0.1:8000/proof-path.html) uses the
+same server and links each node to its Lean source on GitHub.
+
 - **Theorem Explorer** checks the inputs against all 12 theorem statements.
   Supply structural hypotheses only when they are established for the chosen
   base. Each result shows the exact conditions and links to its proof guide.

@@ -9,6 +9,7 @@ import unittest
 import zipfile
 from pathlib import Path
 from unittest.mock import patch
+from xml.etree import ElementTree
 
 import restore
 import verify
@@ -125,6 +126,24 @@ class IndexTests(unittest.TestCase):
             sorted(tokens),
             sorted((a.rsplit(".", 1)[-1], b.rsplit(".", 1)[-1]) for a, b in graph["edges"]["body"]),
         )
+
+        page = (verify.ROOT / "tools/explorer/proof-path.html").read_text(encoding="utf-8")
+        svg = ElementTree.fromstring(re.search(r"<svg .*?</svg>", page, re.S)[0])
+        namespace = {"s": "http://www.w3.org/2000/svg"}
+        actual_nodes = {node.attrib["id"]: node for node in svg.findall("s:a", namespace)}
+        self.assertEqual(set(actual_nodes), {node for pair in edge_ids for node in pair})
+        self.assertEqual(
+            sorted((path.attrib["data-from"], path.attrib["data-to"])
+                   for path in svg.findall("s:path[@data-from]", namespace)),
+            sorted(edge_ids),
+        )
+        source_links = dict(re.findall(r"^\| (.+?) \| \[`[^\x60]+?`\]\(([^)]+)\)", diagram, re.M))
+        for node_id, node in actual_nodes.items():
+            self.assertEqual(node.findtext("s:text", namespaces=namespace), node_labels[node_id])
+            self.assertEqual(
+                node.attrib["href"],
+                "https://github.com/Vasya317/h1053-lean/blob/main/" + source_links[node_labels[node_id]],
+            )
 
     def test_editorial_guide_preserves_both_directions(self):
         docs = verify.ROOT / "docs"
