@@ -1,0 +1,29 @@
+Windows hard caps active: CPU 50%, committed job memory 8192 MiB
+PublicationFormalization.H1053.h1053QuadraticFull.{k, t} {K : Type k} {I : Type t} [Field K] [CharZero K] [Infinite K]
+  [Fintype I] (n B : ℕ) (hN : 2 * B < n) (b : I → ℕ) (hb : ∀ (i : I), b i ≤ B) :
+  F06MixedHilbertSumFormula K (List.replicate n 1) b ∧ F06JointRegularHilbertFormula K (List.replicate n 1) b
+PublicationFormalization.H1053.h1053HilbertSeries_from_gradedRanks.{u_1, u_2, u_3} {K : Type u_1} {R : Type u_2}
+  {ι : Type u_3} [Field K] [CommRing R] [Algebra K R] [Fintype ι] [FiniteDimensional K R] (A : ℕ → Submodule K R)
+  [GradedRing A] (hA : F02GradedMultiplication A) (gen : ∀ (s : ℕ), A (s + 1) ≤ A 1 * A s) (N : ℕ)
+  (above : ∀ (s : ℕ), N < s → A s = ⊥) (e : ι → ℕ) (g : (i : ι) → ↥(A (e i))) (H : Polynomial ℤ)
+  (hH : ∀ (s : ℕ), H.coeff s = ↑(Module.finrank K ↥(A s)))
+  (maxRank :
+    ∀ s ≤ N,
+      Module.finrank K ↥(h1053LateGradedLayerMap A hA e g s).range =
+        min (Module.finrank K ↥(A s)) (∑ i, Module.finrank K ↥(A (s - e ↑i)))) :
+  have I := Ideal.span (Set.range fun i => ↑(g i));
+  let P := H * (1 - ∑ i, Polynomial.X ^ e i);
+  ∀ (t : ℕ),
+    Module.finrank K (↥(A t) ⧸ h1053HomogeneousIdealPart A I t) =
+      if ∀ (s : Fin (t + 1)), 0 < P.coeff ↑s then (P.coeff t).toNat else 0
+PublicationFormalization.H1053.h1053MonomialPerfectPairing.{u_1} {n : ℕ} {K : Type u_1} [Field K] (cap : F06Exponent n)
+  (a b : ℕ) (hab : a + b = f06Weight cap) :
+  ∃ E,
+    ∀ (v : F06LayerIndex cap a → K) (w : F06LayerIndex cap b → K),
+      (E v) w = ((f06LayerRepresentative cap a) v * (f06LayerRepresentative cap b) w).coeff cap
+PASS: ImportH1053 in the independent Git consumer from 142002c282cc26f460b5db5f8897c3dedb7d8bca
+PASS: ImportTwoCubics in the independent Git consumer from 142002c282cc26f460b5db5f8897c3dedb7d8bca
+PASS: ImportWidthFour in the independent Git consumer from 142002c282cc26f460b5db5f8897c3dedb7d8bca
+PASS: ImportVariableBound in the independent Git consumer from 142002c282cc26f460b5db5f8897c3dedb7d8bca
+PASS: ImportPrimeWindow in the independent Git consumer from 142002c282cc26f460b5db5f8897c3dedb7d8bca
+Peak sampled working-set sum: 1450.4 MiB; Windows job memory peak counter: 4544.8 MiB

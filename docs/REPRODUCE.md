@@ -100,3 +100,28 @@ build. The archive has more than 174,000 Lean source files: use a short path
 on Windows and leave room for the archive, extracted files and caches. A
 fresh full cold build is not established by the compact check or by comparing
 the archived hashes.
+
+## E. Apply the compact results from a public Git checkout
+
+The exact public [Git revision](https://github.com/Vasya317/h1053-lean/commit/142002c282cc26f460b5db5f8897c3dedb7d8bca)
+contains the compact applications of Theorems 1.1, 6.3, and 9.2,
+Example 1.3, and Corollary 6.7. To check them in an independent Lake
+project with existing proof objects, run:
+
+```sh
+python -B scripts/check_cached_git_consumer.py .restore/h1053-git-applications \
+  --revision 142002c282cc26f460b5db5f8897c3dedb7d8bca
+```
+
+By default the command uses the current checkout as the retained build
+workspace. Set `--retained-workspace` to a matching checkout with a built
+compact library and pinned third-party packages when needed. The script
+gets the library through its public Git URL, verifies its revision and
+source inventory, validates the third-party commits, and copies the
+retained H1053 objects. Lake then checks the five applications using
+these objects in the independent project.
+
+The [Git consumer receipt](verification/git-reader-applications-v1.json)
+records the tested revision, machine-readable pins, and log. It covers
+application with retained objects. A fresh proof build is the separate
+route given in the [main README](../README.md#use-in-another-lean-project).

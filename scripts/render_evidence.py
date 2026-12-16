@@ -45,6 +45,7 @@ STATE = {
     "checked": "Checked",
     "retained_objects": "Retained objects",
     "local_consumer": "Local consumer",
+    "git_consumer": "Git consumer",
     "archive_application": "Archive application",
     "lean_type_check": "Local type check",
     "specialization": "Specialization",
@@ -137,6 +138,13 @@ def catalogue():
     declarations[archive_run["applied_declaration"]]["downstream_application"] = check(
         "archive_application", readers_path, "Applied from a reader file using the restored proof project"
     )
+    git_reader_path = "verification/git-reader-applications-v1.json"
+    git_reader = json.loads((docs / git_reader_path).read_bytes())
+    require_successful_evidence(git_reader["run"], docs / "verification", git_reader["inputs_sha256"])
+    for name in git_reader["applications"]:
+        declarations[name]["downstream_application"] = check(
+            "git_consumer", git_reader_path, "Independent Git consumer at the exact public revision with retained objects"
+        )
     local_receipts = (
         "corollary-6-7-local-check-v1.json",
         "theorem-6-3-local-check-v1.json",
@@ -223,6 +231,7 @@ def render(data):
         "  third-party cache. **Targeted** records the build of selected exact modules with",
         "  retained dependencies. **Retained objects** records an import with existing objects.",
         "- **Local consumer** links to the completed application from the separate Lake project.",
+        "  **Git consumer** records an application from a public Git revision using retained objects.",
         "  **Archive application** links to a reader example using the restored proof project.",
         "- **Local type check** records a Lean type match and a rejected negative control.",
         "- **Hosted exports** links to the recorded comparison or kernel checks of an export.",
