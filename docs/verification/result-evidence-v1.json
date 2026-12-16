@@ -980,9 +980,9 @@
         "evidence": "verification/reader-applications-v2.json"
       },
       "downstream_application": {
-        "state": "local_consumer",
-        "evidence": "verification/reader-applications-v2.json",
-        "scope": "Separate Lake project using a local source dependency"
+        "state": "git_consumer",
+        "evidence": "verification/git-reader-applications-v1.json",
+        "scope": "Independent Git consumer at the exact public revision with retained objects"
       },
       "statement_comparison": {
         "state": "lean_type_check",
@@ -1341,9 +1341,9 @@
         "evidence": "verification/reader-applications-v2.json"
       },
       "downstream_application": {
-        "state": "local_consumer",
-        "evidence": "verification/reader-applications-v2.json",
-        "scope": "Separate Lake project using a local source dependency"
+        "state": "git_consumer",
+        "evidence": "verification/git-reader-applications-v1.json",
+        "scope": "Independent Git consumer at the exact public revision with retained objects"
       },
       "statement_comparison": {
         "state": "lean_type_check",
@@ -1463,9 +1463,9 @@
         "evidence": "verification/compact-clean-rebuild-v1.json"
       },
       "downstream_application": {
-        "state": "local_consumer",
-        "evidence": "verification/compact-clean-rebuild-v1.json",
-        "scope": "Separate Lake project using a local source dependency"
+        "state": "git_consumer",
+        "evidence": "verification/git-reader-applications-v1.json",
+        "scope": "Independent Git consumer at the exact public revision with retained objects"
       },
       "statement_comparison": {
         "state": "checked",
@@ -1559,9 +1559,9 @@
         "evidence": "verification/reader-applications-v2.json"
       },
       "downstream_application": {
-        "state": "local_consumer",
-        "evidence": "verification/reader-applications-v2.json",
-        "scope": "Separate Lake project using a local source dependency"
+        "state": "git_consumer",
+        "evidence": "verification/git-reader-applications-v1.json",
+        "scope": "Independent Git consumer at the exact public revision with retained objects"
       },
       "statement_comparison": {
         "state": "lean_type_check",
@@ -1595,9 +1595,9 @@
         "evidence": "verification/reader-applications-v2.json"
       },
       "downstream_application": {
-        "state": "local_consumer",
-        "evidence": "verification/reader-applications-v2.json",
-        "scope": "Separate Lake project using a local source dependency"
+        "state": "git_consumer",
+        "evidence": "verification/git-reader-applications-v1.json",
+        "scope": "Independent Git consumer at the exact public revision with retained objects"
       },
       "statement_comparison": {
         "state": "unlisted"

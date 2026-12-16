@@ -14,9 +14,17 @@ REPO = "https://github.com/Vasya317/h1053-lean.git"
 PACKAGE = "publication_formalization"
 
 
-def project_config(revision, smoke=False):
+def git_dependency(revision):
     if not re.fullmatch(r"[0-9a-f]{40}", revision):
         raise ValueError("Use a full, lowercase Git SHA, not a branch or tag")
+    return f'''[[require]]
+name = "{PACKAGE}"
+git = "{REPO}"
+rev = "{revision}"
+'''
+
+
+def project_config(revision, smoke=False):
     target = "SmokeH1053" if smoke else "ImportH1053"
     return f'''name = "h1053_external_consumer"
 reservoir = false
@@ -25,11 +33,7 @@ defaultTargets = ["{target}"]
 [leanOptions]
 warningAsError = true
 
-[[require]]
-name = "{PACKAGE}"
-git = "{REPO}"
-rev = "{revision}"
-
+{git_dependency(revision)}
 [[lean_lib]]
 name = "{target}"
 '''.encode()

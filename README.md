@@ -125,6 +125,10 @@ The expanded project uses the same
 package and module names: use it **instead of** the compact package when you
 need Theorem 1.2 or the complete development.
 
+The [cached Git consumer route](docs/REPRODUCE.md#e-apply-the-compact-results-from-a-public-git-checkout)
+checks five worked applications in a separate project at a fixed public
+revision. Its receipt pins the Git checkout and the retained build objects.
+
 ## Cite and report issues
 
 All public material in this repository must be in English, including
