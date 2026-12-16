@@ -54,8 +54,8 @@ def render():
         if sha(source_snapshots / path) != published_paths[path]:
             raise ValueError(f"Archived source snapshot differs from the published index: {path}")
     record = json.loads((ROOT / "release.json").read_bytes())["record"]
-    archive_paper = f"https://zenodo.org/records/{record}/files/manuscript.pdf#page="
-    editorial_paper = "https://zenodo.org/records/25277287/files/H1053-v0.1.1.pdf#page="
+    archive_paper = f"https://zenodo.org/records/{record}/preview/manuscript.pdf?include_deleted=0#page="
+    editorial_paper = "https://zenodo.org/records/25277287/preview/H1053-v0.1.1.pdf?include_deleted=0#page="
     walkthroughs = {
         "Theorem 1.1": "[Paper to Lean](THEOREM-1.1.md)",
         "Theorem 1.2": "[Proof and matrix replay](THEOREM-1.2.md)",

@@ -1,7 +1,7 @@
 # Reading Theorem 1.1 in Lean
 
-Start with [page 2 of the current paper](https://zenodo.org/records/25277287/files/H1053-v0.1.1.pdf#page=2)
-or [page 2 of the proof edition](https://zenodo.org/records/25042269/files/manuscript.pdf#page=2)
+Start with [page 2 of the current paper](https://zenodo.org/records/25277287/preview/H1053-v0.1.1.pdf?include_deleted=0#page=2)
+or [page 2 of the proof edition](https://zenodo.org/records/25042269/preview/manuscript.pdf?include_deleted=0#page=2)
 and [the exact theorem declaration](../PublicationFormalization/H1053/QuadLinearHilbertSeries.lean#L102).
 Lean represents the Hilbert-series equality coefficient by coefficient.
 

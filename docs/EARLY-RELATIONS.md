@@ -1,9 +1,9 @@
 # Late forms with early relations
 
-[Theorem 9.5, v0.1.1 p. 54](https://zenodo.org/records/25277287/files/H1053-v0.1.1.pdf#page=54)
-· [v0.1.0 p. 52](https://zenodo.org/records/25042269/files/manuscript.pdf#page=52)
-· [Theorem 9.6, v0.1.1 p. 56](https://zenodo.org/records/25277287/files/H1053-v0.1.1.pdf#page=56)
-· [v0.1.0 p. 55](https://zenodo.org/records/25042269/files/manuscript.pdf#page=55)
+[Theorem 9.5, v0.1.1 p. 54](https://zenodo.org/records/25277287/preview/H1053-v0.1.1.pdf?include_deleted=0#page=54)
+· [v0.1.0 p. 52](https://zenodo.org/records/25042269/preview/manuscript.pdf?include_deleted=0#page=52)
+· [Theorem 9.6, v0.1.1 p. 56](https://zenodo.org/records/25277287/preview/H1053-v0.1.1.pdf?include_deleted=0#page=56)
+· [v0.1.0 p. 55](https://zenodo.org/records/25042269/preview/manuscript.pdf?include_deleted=0#page=55)
 
 Both results concern a fixed standard graded Artinian Gorenstein quotient
 $A=R/I$ with socle degree $N>2B$. Write $h_j=\dim A_j$. For the given

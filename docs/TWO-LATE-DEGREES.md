@@ -1,9 +1,9 @@
 # Two late degrees on a fixed Gorenstein base
 
-[Theorem 9.11, v0.1.1 p. 68](https://zenodo.org/records/25277287/files/H1053-v0.1.1.pdf#page=68)
-· [v0.1.0 p. 66](https://zenodo.org/records/25042269/files/manuscript.pdf#page=66)
-· [Corollary 9.12, v0.1.1 p. 72](https://zenodo.org/records/25277287/files/H1053-v0.1.1.pdf#page=72)
-· [v0.1.0 p. 71](https://zenodo.org/records/25042269/files/manuscript.pdf#page=71)
+[Theorem 9.11, v0.1.1 p. 68](https://zenodo.org/records/25277287/preview/H1053-v0.1.1.pdf?include_deleted=0#page=68)
+· [v0.1.0 p. 66](https://zenodo.org/records/25042269/preview/manuscript.pdf?include_deleted=0#page=66)
+· [Corollary 9.12, v0.1.1 p. 72](https://zenodo.org/records/25277287/preview/H1053-v0.1.1.pdf?include_deleted=0#page=72)
+· [v0.1.0 p. 71](https://zenodo.org/records/25042269/preview/manuscript.pdf?include_deleted=0#page=71)
 
 ## What is assumed and what is determined
 

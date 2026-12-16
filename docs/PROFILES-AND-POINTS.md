@@ -16,8 +16,8 @@ hypotheses or argument that it verifies.
 
 ## Theorem 9.7: two steps of dimensions
 
-[v0.1.1 p. 57](https://zenodo.org/records/25277287/files/H1053-v0.1.1.pdf#page=57)
-· [v0.1.0 p. 56](https://zenodo.org/records/25042269/files/manuscript.pdf#page=56)
+[v0.1.1 p. 57](https://zenodo.org/records/25277287/preview/H1053-v0.1.1.pdf?include_deleted=0#page=57)
+· [v0.1.0 p. 56](https://zenodo.org/records/25042269/preview/manuscript.pdf?include_deleted=0#page=56)
 
 Over an infinite field of any characteristic, assume $n\ge16$,
 $\delta\ge4$, $B=\delta+2$, and $N>2B$. The ideal vanishes before
@@ -64,8 +64,8 @@ the dimension premise of Theorem 9.7.
 
 ## Theorem 9.8: a third step
 
-[v0.1.1 p. 60](https://zenodo.org/records/25277287/files/H1053-v0.1.1.pdf#page=60)
-· [v0.1.0 p. 58](https://zenodo.org/records/25042269/files/manuscript.pdf#page=58)
+[v0.1.1 p. 60](https://zenodo.org/records/25277287/preview/H1053-v0.1.1.pdf?include_deleted=0#page=60)
+· [v0.1.0 p. 58](https://zenodo.org/records/25042269/preview/manuscript.pdf?include_deleted=0#page=58)
 
 Over an infinite field of any characteristic, assume $n\ge21$,
 $\delta\ge5$, $B=\delta+3$, and $N>2B$. The ideal vanishes below
@@ -99,8 +99,8 @@ share the factor $x$ and hence lie in a height-one prime.
 
 ## Theorem 9.9: a regular sequence in the window
 
-[v0.1.1 p. 64](https://zenodo.org/records/25277287/files/H1053-v0.1.1.pdf#page=64)
-· [v0.1.0 p. 62](https://zenodo.org/records/25042269/files/manuscript.pdf#page=62)
+[v0.1.1 p. 64](https://zenodo.org/records/25277287/preview/H1053-v0.1.1.pdf?include_deleted=0#page=64)
+· [v0.1.0 p. 62](https://zenodo.org/records/25042269/preview/manuscript.pdf?include_deleted=0#page=62)
 
 Let $k$ be infinite of arbitrary characteristic. Suppose $m\ge2$,
 $r\ge1$, $\delta\ge r+2$, $B=\delta+r$,
@@ -130,8 +130,8 @@ in degrees 4 through 6.
 
 ## Theorem 9.10: evaluation at a fixed point set
 
-[v0.1.1 p. 65](https://zenodo.org/records/25277287/files/H1053-v0.1.1.pdf#page=65)
-· [v0.1.0 p. 64](https://zenodo.org/records/25042269/files/manuscript.pdf#page=64)
+[v0.1.1 p. 65](https://zenodo.org/records/25277287/preview/H1053-v0.1.1.pdf?include_deleted=0#page=65)
+· [v0.1.0 p. 64](https://zenodo.org/records/25042269/preview/manuscript.pdf?include_deleted=0#page=64)
 
 Take a finite set $P$ of distinct rational points in $\mathbf P^{15}$
 over an infinite field of any characteristic, and use nonzero weights
