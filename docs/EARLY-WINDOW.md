@@ -1,9 +1,9 @@
 # Late forms before a vanishing product
 
-[Theorem 9.2, v0.1.1 p. 52](https://zenodo.org/records/25277287/files/H1053-v0.1.1.pdf#page=52)
-· [v0.1.0 p. 50](https://zenodo.org/records/25042269/files/manuscript.pdf#page=50)
-· [Theorem 9.4, v0.1.1 p. 53](https://zenodo.org/records/25277287/files/H1053-v0.1.1.pdf#page=53)
-· [v0.1.0 p. 51](https://zenodo.org/records/25042269/files/manuscript.pdf#page=51)
+[Theorem 9.2, v0.1.1 p. 52](https://zenodo.org/records/25277287/preview/H1053-v0.1.1.pdf?include_deleted=0#page=52)
+· [v0.1.0 p. 50](https://zenodo.org/records/25042269/preview/manuscript.pdf?include_deleted=0#page=50)
+· [Theorem 9.4, v0.1.1 p. 53](https://zenodo.org/records/25277287/preview/H1053-v0.1.1.pdf?include_deleted=0#page=53)
+· [v0.1.0 p. 51](https://zenodo.org/records/25042269/preview/manuscript.pdf?include_deleted=0#page=51)
 
 In this part of the paper, $A=R/I$ is a fixed standard graded Artinian
 Gorenstein algebra over an infinite field $k$, and $N$ is its socle degree.

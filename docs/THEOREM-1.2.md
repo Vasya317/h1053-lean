@@ -1,8 +1,8 @@
 # Theorem 1.2: From late forms to a rank certificate
 
-[Current manuscript, p. 3](https://zenodo.org/records/25277287/files/H1053-v0.1.1.pdf#page=3)
-· [Proof edition, p. 2](https://zenodo.org/records/25042269/files/manuscript.pdf#page=2)
-· [Appendix A.1, p. 73](https://zenodo.org/records/25277287/files/H1053-v0.1.1.pdf#page=73)
+[Current manuscript, p. 3](https://zenodo.org/records/25277287/preview/H1053-v0.1.1.pdf?include_deleted=0#page=3)
+· [Proof edition, p. 2](https://zenodo.org/records/25042269/preview/manuscript.pdf?include_deleted=0#page=2)
+· [Appendix A.1, p. 73](https://zenodo.org/records/25277287/preview/H1053-v0.1.1.pdf?include_deleted=0#page=73)
 
 ## What the theorem says
 
