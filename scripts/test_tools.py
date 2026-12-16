@@ -1,6 +1,7 @@
 import hashlib
 import json
 import re
+import runpy
 import stat
 import tarfile
 import tempfile
@@ -73,6 +74,25 @@ class RestoreTests(unittest.TestCase):
 
 
 class IndexTests(unittest.TestCase):
+    def test_proof_path_edges_agree_with_the_archive_projection(self):
+        docs = verify.ROOT / "docs"
+        graph = json.loads((docs / "verification" / "proof-path-edges-v1.json").read_bytes())
+        roots = verify.unique_roots(docs / "numbered-results.json")
+        self.assertEqual(graph["named_declarations"], sorted(roots))
+        self.assertEqual(graph["direction"], "dependent_to_dependency")
+        release = json.loads((verify.ROOT / "release.json").read_bytes())
+        self.assertEqual(graph["archive_sha256"].lower(), release["lean_sha256"])
+        self.assertEqual(graph["edges"]["type"], [])
+        diagram = (verify.ROOT / "PROOF-PATH.md").read_text(encoding="utf-8")
+        edge_ids = re.findall(r"^  (\w+)(?:\[.*?\])? --> (\w+)", diagram, re.M)
+        node_labels = dict(re.findall(r'(\w+)\["([^"]+)"\]', diagram))
+        links = dict(re.findall(r"^\| (.+?) \| \[`([^\x60]+?)`\]", diagram, re.M))
+        tokens = [(links[node_labels[source]], links[node_labels[target]]) for source, target in edge_ids]
+        self.assertEqual(
+            sorted(tokens),
+            sorted((a.rsplit(".", 1)[-1], b.rsplit(".", 1)[-1]) for a, b in graph["edges"]["body"]),
+        )
+
     def test_editorial_guide_preserves_both_directions(self):
         docs = verify.ROOT / "docs"
         rows = json.loads((docs / "numbered-results.json").read_bytes())["results"]
@@ -127,6 +147,31 @@ class ConsumerTests(unittest.TestCase):
         self.assertNotIn(b'ImportH1053', smoke)
         with self.assertRaisesRegex(ValueError, "full, lowercase Git SHA"):
             project_config("main")
+
+
+class WorkedRanksTests(unittest.TestCase):
+    def test_published_worked_cases(self):
+        examples = runpy.run_path(str(verify.ROOT / "examples" / "worked_ranks.py"))
+        self.assertEqual(examples["quadratic_base"](), ([0, 0, 0, 1, 5, 1], [1, 5, 10, 9, 0, 0]))
+        self.assertEqual(
+            examples["width_four"](),
+            ([0, 0, 0, 0, 0, 1, 4, 6, 3, 1], [1, 3, 6, 10, 12, 11, 6, 0, 0, 0]),
+        )
+        self.assertEqual(examples["variable_bound"](), ([False, True], [42103, 8814, 1310, -1540], 58))
+        self.assertEqual(examples["prime_window"](), ([0, 0, 0, 1, 3, 1], [1, 3, 5, 4, 0, 0]))
+        self.assertEqual(
+            examples["one_relation"](),
+            ([0, 0, 0, 0, 0, 0, 1, 4, 6, 3, 1], [1, 3, 6, 9, 12, 13, 11, 5, 0, 0, 0]),
+        )
+        self.assertEqual(examples["early_relation_dimensions"](), ([(3, 16, 19), (4, 5, 50), (5, 1, 96)], (20, 15)))
+        self.assertEqual(examples["two_step_profile"](), (87, [3, 48, 408]))
+        self.assertEqual(examples["three_step_profile"](), (181, [0, 0, 0, 0, 0, 3, 63, 693, 5313]))
+        self.assertEqual(examples["regular_window_profile"](), (True, 54, [2, 20, 110]))
+        self.assertEqual(examples["stable_points"](), (81, [16, 136, 816, 3873, 15456, 53856]))
+        self.assertEqual(
+            examples["conditional_ranks"](),
+            (42504, [(4, 49588, 3539), (5, 51359, 1768), (6, 53127, 0)]),
+        )
 
 
 class ReplayTests(unittest.TestCase):

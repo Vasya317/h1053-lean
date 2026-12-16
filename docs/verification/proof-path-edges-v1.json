@@ -1,0 +1,101 @@
+{
+  "archive_sha256": "44A081AB521C28DE7FCD1DBCF77F4F3113D5D6EC923F2C3DE1DE546D4F803B1D",
+  "graph_sha256": "BF43259CFA42227FE1DDBDEFEB35021A6B44891AA2BA53EB67C2727D61AB4B8A",
+  "node_count": 2737913,
+  "root_count": 360,
+  "schema": "H1053_NAMED_DECLARATION_EDGES_V1",
+  "scope": "ARCHIVE_GRAPH_LOOKUP_ONLY",
+  "direction": "dependent_to_dependency",
+  "named_declarations": [
+    "PublicationFormalization.H1053.f05IdealCoordinateTorsion_manuscript",
+    "PublicationFormalization.H1053.h1053AllCubicShadow_manuscript",
+    "PublicationFormalization.H1053.h1053CappedHybrid_chart_dimension",
+    "PublicationFormalization.H1053.h1053CoordinateShorteningManuscriptR2",
+    "PublicationFormalization.H1053.h1053CoordinateTailManuscript",
+    "PublicationFormalization.H1053.h1053EarlyRelation_manuscript",
+    "PublicationFormalization.H1053.h1053FixedAvoidProducts_manuscript",
+    "PublicationFormalization.H1053.h1053FixedCokernel_gradedProductBudget",
+    "PublicationFormalization.H1053.h1053FixedCokernel_gradedRelationSpace_eq",
+    "PublicationFormalization.H1053.h1053FixedCokernel_jointProposition",
+    "PublicationFormalization.H1053.h1053FixedCokernel_kernelProducts_zero",
+    "PublicationFormalization.H1053.h1053FixedCokernel_mixedKernelProducts_zero",
+    "PublicationFormalization.H1053.h1053FixedCokernel_mixedMinimum",
+    "PublicationFormalization.H1053.h1053FixedCokernel_monomialTheorem",
+    "PublicationFormalization.H1053.h1053FixedCokernel_vectorIdeal_floor",
+    "PublicationFormalization.H1053.h1053GeometricallyPrimeWindow_manuscript",
+    "PublicationFormalization.H1053.h1053HilbertSeries_from_gradedRanks",
+    "PublicationFormalization.H1053.h1053HilbertSeries_on_commonRankOpen",
+    "PublicationFormalization.H1053.h1053JointFreeWindowManuscriptR3",
+    "PublicationFormalization.H1053.h1053LateGradedLayerMap_range",
+    "PublicationFormalization.H1053.h1053LateGraded_commonOpen",
+    "PublicationFormalization.H1053.h1053LinearBlocksManuscript",
+    "PublicationFormalization.H1053.h1053LowProductsFullFiniteListR2",
+    "PublicationFormalization.H1053.h1053LowProductsSurvive_descendsR3",
+    "PublicationFormalization.H1053.h1053MixedB9_manuscript",
+    "PublicationFormalization.H1053.h1053MonomialLefschetzManuscript",
+    "PublicationFormalization.H1053.h1053MonomialPerfectPairing",
+    "PublicationFormalization.H1053.h1053MonomialVariableB_T1",
+    "PublicationFormalization.H1053.h1053OneRelation_manuscript",
+    "PublicationFormalization.H1053.h1053ProfileAlpha_manuscript",
+    "PublicationFormalization.H1053.h1053ProfileThree_manuscript",
+    "PublicationFormalization.H1053.h1053QuadraticFull",
+    "PublicationFormalization.H1053.h1053RankReduction_manuscript",
+    "PublicationFormalization.H1053.h1053RegularWindow_manuscript",
+    "PublicationFormalization.H1053.h1053SmallGeneralFactors_manuscript",
+    "PublicationFormalization.H1053.h1053SmallMixedExampleR3",
+    "PublicationFormalization.H1053.h1053StablePointsManuscriptR2",
+    "PublicationFormalization.H1053.h1053SubsetAverageAndLefschetzR2",
+    "PublicationFormalization.H1053.h1053TwoLateManuscript_both_ranks_coefficient_open",
+    "PublicationFormalization.H1053.h1053TwoLateManuscript_rank_coefficient_open",
+    "PublicationFormalization.H1053.h1053TwoLatePairedManuscript"
+  ],
+  "edges": {
+    "body": [
+      [
+        "PublicationFormalization.H1053.h1053FixedAvoidProducts_manuscript",
+        "PublicationFormalization.H1053.h1053LowProductsFullFiniteListR2"
+      ],
+      [
+        "PublicationFormalization.H1053.h1053FixedCokernel_kernelProducts_zero",
+        "PublicationFormalization.H1053.h1053FixedCokernel_monomialTheorem"
+      ],
+      [
+        "PublicationFormalization.H1053.h1053FixedCokernel_mixedKernelProducts_zero",
+        "PublicationFormalization.H1053.h1053FixedCokernel_kernelProducts_zero"
+      ],
+      [
+        "PublicationFormalization.H1053.h1053FixedCokernel_mixedKernelProducts_zero",
+        "PublicationFormalization.H1053.h1053FixedCokernel_mixedMinimum"
+      ],
+      [
+        "PublicationFormalization.H1053.h1053FixedCokernel_monomialTheorem",
+        "PublicationFormalization.H1053.h1053FixedCokernel_gradedProductBudget"
+      ],
+      [
+        "PublicationFormalization.H1053.h1053FixedCokernel_vectorIdeal_floor",
+        "PublicationFormalization.H1053.h1053FixedCokernel_monomialTheorem"
+      ],
+      [
+        "PublicationFormalization.H1053.h1053HilbertSeries_from_gradedRanks",
+        "PublicationFormalization.H1053.h1053LateGradedLayerMap_range"
+      ],
+      [
+        "PublicationFormalization.H1053.h1053HilbertSeries_on_commonRankOpen",
+        "PublicationFormalization.H1053.h1053HilbertSeries_from_gradedRanks"
+      ],
+      [
+        "PublicationFormalization.H1053.h1053HilbertSeries_on_commonRankOpen",
+        "PublicationFormalization.H1053.h1053LateGraded_commonOpen"
+      ],
+      [
+        "PublicationFormalization.H1053.h1053TwoLateManuscript_both_ranks_coefficient_open",
+        "PublicationFormalization.H1053.h1053TwoLateManuscript_rank_coefficient_open"
+      ],
+      [
+        "PublicationFormalization.H1053.h1053TwoLatePairedManuscript",
+        "PublicationFormalization.H1053.h1053TwoLateManuscript_rank_coefficient_open"
+      ]
+    ],
+    "type": []
+  }
+}

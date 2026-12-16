@@ -33,15 +33,17 @@ $xyz^2$ is a multiple of either generator, so it vanishes.
 | --- | --- | --- |
 | Theorem 1.1 | Squarefree quadratic base and jointly general defining quadrics, with $n>2B$ | [Paper to Lean](docs/THEOREM-1.1.md) |
 | Theorem 1.2 | Fixed quadratic and cubic monomial bases, with $B\le9$ and $N>2B$ | [Proof and certificate](docs/THEOREM-1.2.md) |
-| Theorem 6.3 | Arbitrary defining degrees $d_i\ge2$, with $B\le4$ and $N>2B$ | [Degree range and specialization](docs/RESULT-NOTES.md#theorem-63) |
-| Corollary 6.7 | Arbitrary defining degrees with $B\ge3$ and $n>(B^2+3B-1)/2$ | [Variable-bound criterion](docs/RESULT-NOTES.md#corollary-67) |
+| Theorem 6.3 | Arbitrary defining degrees $d_i\ge2$, with $B\le4$ and $N>2B$ | [Degree range and specialization](docs/ARBITRARY-DEGREES.md#why-the-width-four-result-works) |
+| Corollary 6.7 | Arbitrary defining degrees with $B\ge3$ and $n>(B^2+3B-1)/2$ | [Variable-bound criterion](docs/ARBITRARY-DEGREES.md#why-the-variable-bound-works) |
 | Theorem 9.2 and Corollary 9.3 | A geometrically prime relation window on a fixed base, and the jointly general case before the first relation | [Prime window](docs/RESULT-NOTES.md#theorem-92) · [Free window](docs/RESULT-NOTES.md#corollary-93) |
 | Theorems 9.4 to 9.10 | Fixed quotients with product avoidance, early relation profiles, regular sequences or stable point evaluations | [Fixed-base criteria](docs/RESULT-NOTES.md#fixed-gorenstein-quotients) |
-| Theorem 9.11 and Corollary 9.12 | Rank for two late degrees in one layer, conditional on the rank of the first group | [Mixed rank](docs/RESULT-NOTES.md#theorem-911) · [Two-base comparison](docs/RESULT-NOTES.md#corollary-912) |
+| Theorem 9.11 and Corollary 9.12 | Rank for two late degrees in one layer, conditional on the rank of the first group | [Mixed rank](docs/TWO-LATE-DEGREES.md) · [Two-base comparison](docs/TWO-LATE-DEGREES.md#corollary-912-compare-two-bases) |
 
 The intermediate results give tools for controlling [shadows and obstruction
 strata](docs/RESULT-NOTES.md#shadows-and-rank-strata) and for bounding
 [products through the fixed cokernel](docs/RESULT-NOTES.md#fixed-cokernel).
+Follow the [proof path and Lean dependency diagram](PROOF-PATH.md)
+to see where these tools enter the arguments.
 See [formalization metadata](formalization.yaml),
 [published provenance](docs/published-provenance.md) and the
 [offline rank and pairing reference](docs/downloads/) for supporting material.
