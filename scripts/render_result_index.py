@@ -26,6 +26,15 @@ def render():
     if [{k: v for k, v in row.items() if k != "editorial_location"}
         for row in editorial_rows] != rows:
         raise ValueError("The editorial index must preserve the published rows in order")
+    receipt_path = "verification/manuscript-location-check-v1.json"
+    receipt = json.loads((docs / receipt_path).read_bytes())
+    if receipt["navigation_sha256"] != EDITORIAL_INDEX_SHA256 or len(receipt["editions"]) != 2:
+        raise ValueError("The manuscript location check has the wrong scope")
+    for edition, key in zip(receipt["editions"], ("published", "editorial"), strict=True):
+        if (edition["pdf_sha256"] != navigation[f"{key}_pdf_sha256"].lower()
+            or edition["tex_sha256"] != navigation[f"{key}_tex_sha256"].lower()
+            or edition["locations_verified"] != len(rows)):
+            raise ValueError(f"The location check differs from the {key} manuscript")
     titles = json.loads((docs / "result-titles.json").read_bytes())
     if set(titles) != {row["label"] for row in rows}:
         raise ValueError("Every numbered result must have one display title")
@@ -103,6 +112,8 @@ def render():
         "[Read what each check establishes](ASSURANCE.md).",
         "- Machine-readable locators: [v0.1.1 navigation](numbered-results-navigation.json) "
         "and [original v0.1.0 index](numbered-results.json).",
+        f"- The [location receipt]({receipt_path}) records the PDF destinations and "
+        "TeX statement boundaries checked against both exact manuscript editions.",
         "",
         "| Result and subject | v0.1.1 PDF | v0.1.0 PDF | Lean declaration and access | Walkthrough | Application | Comparator |",
         "| --- | --- | --- | --- | --- | --- | --- |",
@@ -131,7 +142,7 @@ def render():
             if label == "Theorem 1.1" else "No public run"
         )
         out.append(
-            f"| {name}: {titles[label]} | [p. {editorial_page}]({editorial_paper}{editorial_page}) "
+            f"| <a name=\"result-{anchor}\"></a>{name}: {titles[label]} | [p. {editorial_page}]({editorial_paper}{editorial_page}) "
             f"| [p. {page}]({archive_paper}{page}) | {'<br>'.join(entries)} "
             f"| {walkthroughs.get(label, 'See result note')} | {applications.get(label, 'None supplied')} "
             f"| {comparator} |"

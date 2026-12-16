@@ -1,0 +1,85 @@
+{
+  "schema": "h1053-archived-comparator-local-v1",
+  "date": "2026-12-16",
+  "platform": "Windows",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "lean_archive_sha256": "44a081ab521c28de7fcd1dbcf77f4f3113d5d6ec923f2c3de1de546d4f803b1d",
+  "resource_limits": {
+    "cpu_hard_cap_percent": 50,
+    "memory_hard_cap_mib": 8192
+  },
+  "inputs_sha256": {
+    "comparator/archived/CheckArchivedTargets.lean": "975cf769c9c5fce50f9527cf04c931b4632a1b96adf242918ee355e1cfdd5a49",
+    "comparator/archived/lakefile.toml": "a62efa0aba24cb5d16ca5c297b4b3937fc2b51fb504de04ec52743aee66a9e60",
+    "comparator/archived/mixed-b9.json": "9dc5003de4cfd6c79a23c491bebe2bf2b204adeb1aa42c036b976baf2a52c7b9",
+    "comparator/archived/MixedB9Challenge.lean": "8d8b45e4578640ce0161070f4a94e8038e8addbd98d0fbdc896a7948fa4acc2c",
+    "comparator/archived/MixedB9Solution.lean": "135eaab8e69e8e27e82d1bc9a90967c63d552113e097883cdcfc9dabcecfcd87",
+    "comparator/archived/two-late.json": "f6df1824f907c83a4b8230ce17285620e045a066d105bfabcf1c462fd395971a",
+    "comparator/archived/TwoLateChallenge.lean": "9b0c7c7f6cb8c27f368436dfc04d1a621fed9d6b2a5e7a4a5b9c95554d35d3e2",
+    "comparator/archived/TwoLateSolution.lean": "98816c6aab4edb9a70ff3368cc40082b3c4bfac41a0713687ad37164ee80b92b",
+    "docs/lean-sources/PublicationFormalization/H1053/ConditionalTwoPairedManuscript.lean": "c0132b94bc91629a2f444ea358369d574901b105705ef7afe5c563e808295bd4",
+    "docs/lean-sources/PublicationFormalization/H1053/ConditionalTwoSharedOpenR5.lean": "3ae08f26b2d32cc2bbd1bb00f275257d69dc9f243a31a900034f4554cfef4893",
+    "docs/lean-sources/PublicationFormalization/H1053/F06MixedB9ManuscriptCheckedV55.lean": "65d1efb70b857acf1eb3df614959f1cae010e96cdf8fbea08a4a58b652f1a05b",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+  },
+  "local_type_controls": {
+    "negative_controls": {
+      "PublicationFormalization.H1053.h1053MixedB9_manuscript": "Reject width ten in the statement-only predicate.",
+      "PublicationFormalization.H1053.h1053TwoLateManuscript_both_ranks_coefficient_open": "Reject a joint rank increased by one.",
+      "PublicationFormalization.H1053.h1053TwoLatePairedManuscript": "Reject replacing full Hilbert agreement with equality at degree zero."
+    },
+    "command": "lean -j1 -DwarningAsError=true comparator/archived/CheckArchivedTargets.lean",
+    "exit_code": 0,
+    "job_peak_commit_mib": 3258.0,
+    "log": "logs/archived-check-CheckArchivedTargets.log",
+    "sha256": "5781a12aaceaee5c850452e5753d0cab6c503df35502ec56df86f9baac12046c",
+    "original_crlf_log_sha256": "5b6e9e276ef31e2699ae53237dcfe7547c8b147a35357e4980213f81fe76c9ea",
+    "reproduce_from_driver": "lake env lean CheckArchivedTargets.lean"
+  },
+  "challenge_checks": {
+    "two_late": {
+      "command": "lean -j1 -DwarningAsError=true comparator/archived/TwoLateChallenge.lean",
+      "exit_code": 0,
+      "job_peak_commit_mib": 2958.6,
+      "log": "logs/archived-check-TwoLateChallenge.log",
+      "sha256": "0d8c67ef1f473e24b996c8d7878d418c2f20f637d1d9bc16bcded890772592a4",
+      "original_crlf_log_sha256": "2dc131d009d701b0e2fa59fccb407db3474cb3aba4b716ddadc821f3a06038c0",
+      "reproduce_from_driver": "lake env lean TwoLateChallenge.lean"
+    },
+    "mixed_b9": {
+      "command": "lean -j1 -DwarningAsError=true comparator/archived/MixedB9Challenge.lean",
+      "exit_code": 0,
+      "job_peak_commit_mib": 2850.0,
+      "log": "logs/archived-check-MixedB9Challenge.log",
+      "sha256": "e26698c771e44e9eea89b682304a436074e71b76bcf8e7dc86408d4a18a20675",
+      "original_crlf_log_sha256": "51e22c72b11f3f93e07446c9f64c4afbec6ff61c4776e60c38d7892d485f1867",
+      "reproduce_from_driver": "lake env lean MixedB9Challenge.lean"
+    }
+  },
+  "solution_checks": {
+    "two_late": {
+      "command": "lean -j1 -DwarningAsError=true comparator/archived/TwoLateSolution.lean",
+      "exit_code": 0,
+      "job_peak_commit_mib": 2952.9,
+      "log": "logs/archived-check-TwoLateSolution.log",
+      "sha256": "08373948f1fdf34624d4e1a2c5e1b841fcd8971f0d3c30e57bb55f067d20c341",
+      "original_crlf_log_sha256": "125ea0fa2c9eca906bdeae9d950371095094024866aee3f46a69bb9648c833de",
+      "observed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "retained_archive_objects": true,
+      "reproduce_from_driver": "lake env lean TwoLateSolution.lean"
+    },
+    "mixed_b9": {
+      "state": "not_run",
+      "scope": "The restored cache used for these checks did not contain the exact theorem module. The Solution is supplied with an explicit archived build route."
+    }
+  },
+  "proof_export_status": "not_generated",
+  "sandboxed_comparator_status": "not_run",
+  "independent_kernel_status": "not_run",
+  "local_environment": "LEAN_PATH used the restored proof project and its pinned dependency objects."
+}

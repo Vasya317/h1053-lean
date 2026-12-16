@@ -1,0 +1,19 @@
+{
+  "challenge_module": "TwoLateChallenge",
+  "solution_module": "TwoLateSolution",
+  "theorem_names": [
+    "PublicationFormalization.H1053.h1053CompanionTheorem911",
+    "PublicationFormalization.H1053.h1053CompanionCorollary912"
+  ],
+  "definition_names": [
+    "PublicationFormalization.H1053.H1053HasSecondAdjunctionOpen",
+    "PublicationFormalization.H1053.H1053HasTwoLateRankCoefficientOpen",
+    "PublicationFormalization.H1053.H1053HasTwoLateSharedOpen",
+    "PublicationFormalization.H1053.h1053LateGroupWidth"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

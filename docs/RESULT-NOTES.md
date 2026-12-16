@@ -21,6 +21,8 @@ specialization supplies the required rank minors for the jointly general
 case. The [Lean guide](THEOREM-1.1.md) explains the two conclusion predicates
 and the product-versus-sum identity after truncation.
 
+[Both manuscript editions and Lean](RESULTS.md#result-theorem-11) · [Verification evidence](VERIFICATION.md#evidence-theorem-11)
+
 ### Theorem 1.2
 
 For a fixed monomial base with defining degrees in $\{2,3\}$ in
@@ -31,6 +33,8 @@ estimates, shortening and explicit finite witnesses. The
 [walkthrough](THEOREM-1.2.md) follows the common coefficient open and shows
 how one replayed matrix leads to two surjective specializations.
 
+[Both manuscript editions and Lean](RESULTS.md#result-theorem-12) · [Verification evidence](VERIFICATION.md#evidence-theorem-12)
+
 ### Example 1.3
 
 Two general cubics in $k[x,y,z]/(x^2,y^2,z^3)$ span a two-dimensional
@@ -38,6 +42,8 @@ subspace in degree 3. The pairing with degree 1 gives a linear multiple
 spanning degree 4. Thus the quotient has Hilbert series $1+3t+4t^2+t^3$.
 The [explicit computation](TWO-CUBICS.md) exhibits the two ranks and
 the different degree-3 dimension when the cubics coincide.
+
+[Both manuscript editions and Lean](RESULTS.md#result-example-13) · [Verification evidence](VERIFICATION.md#evidence-example-13)
 
 ## Rank reduction and Lefschetz maps
 
@@ -60,6 +66,8 @@ positive predicted rank. Regard them all as polynomials in the same
 coefficients of the late forms. The product is nonzero and has a nonzero
 evaluation, yielding one coefficient open for every layer.
 
+[Both manuscript editions and Lean](RESULTS.md#result-lemma-31) · [Verification evidence](VERIFICATION.md#evidence-lemma-31)
+
 ### Lemma 3.2
 
 In a monomial complete intersection the product pairing between $A_s$ and
@@ -72,6 +80,8 @@ basis $(xyz,xz^2,yz^2)$ in degree three pairs with $(z,y,x)$ in degree
 one, in that order. Associativity gives
 $\tau((fq)w)=\tau(q(fw))$, so the transpose of multiplication by $f$
 is multiplication by the same element on the complementary layers.
+
+[Both manuscript editions and Lean](RESULTS.md#result-lemma-32) · [Verification evidence](VERIFICATION.md#evidence-lemma-32)
 
 ### Proposition 4.1
 
@@ -95,6 +105,8 @@ same hypothesis. The resulting square matrix is invertible somewhere.
 At that specialization its original $D$ columns are independent, which
 gives the injectivity minor for the original list. These minors supply
 the hypotheses of [Lemma 3.1](#lemma-31).
+
+[Both manuscript editions and Lean](RESULTS.md#result-proposition-41) · [Verification evidence](VERIFICATION.md#evidence-proposition-41)
 
 ### Lemma 5.1
 
@@ -121,6 +133,8 @@ $j=1$. The product of its factors from $a$ to $s$ telescopes to the
 stated bound. This controls centered indicators in the
 [quadratic argument](THEOREM-1.1.md).
 
+[Both manuscript editions and Lean](RESULTS.md#result-lemma-51) · [Verification evidence](VERIFICATION.md#evidence-lemma-51)
+
 ### Lemma 6.1
 
 In characteristic zero the same injectivity holds for arbitrary integral
@@ -138,6 +152,8 @@ matrix of multiplication gives the same injectivity in any characteristic
 zero field. Perfect pairing also gives the dual surjectivity used to
 [replace a block in Appendix A.1](THEOREM-1.2.md#how-one-witness-covers-two-lists).
 
+[Both manuscript editions and Lean](RESULTS.md#result-lemma-61) · [Verification evidence](VERIFICATION.md#evidence-lemma-61)
+
 ### Proposition 6.2
 
 For quadratic and cubic monomial factors with $u\ge2$ and $N\ge2u+3$,
@@ -146,6 +162,27 @@ Row reduction on a proposed degree-one annihilator produces distinct leading
 variables. Each forces a fixed maximal exponent in the leading term of any
 element annihilated by that subspace. Counting those monomials controls
 annihilator strata and supplies the estimate for the rank argument.
+
+For an annihilator of dimension $d$, the possible leading monomials
+have maximal exponent in $d$ chosen coordinates. If $T_d$ is the
+maximum number of such monomials, the annihilator-plane incidence
+bounds the rank stratum by $d(n-d)+T_d-1$. Coefficient comparison in
+the remaining factors gives
+$T_d\le H\binom{n-d}{u-d}/\binom{n}{u}$, where $H=h_u$.
+For $n\ge10$ the socle inequality supplies a uniform strict
+dimension margin. For $4\le n\le9$ the paper evaluates the
+integer margin on each admissible profile. The smallest margins are
+$2,6,16,35,72,126$ in order of increasing $n$.
+The [arithmetic replay](../examples/worked_ranks.py) reproduces all 358 cases.
+
+When $mn+p\ge H$, the linear and direct blocks impose
+$m(n-d)+p\ge H(n-d)/n$ conditions, which exceeds the incidence
+dimension for $d>0$. At $d=0$ the condition count is already at
+least $H$. This supplies surjectivity. When $mn+p<H$, use the square
+completion of [Proposition 4.1](#proposition-41) to obtain the
+injectivity minor.
+
+[Both manuscript editions and Lean](RESULTS.md#result-proposition-62) · [Verification evidence](VERIFICATION.md#evidence-proposition-62)
 
 ## Arbitrary defining degrees and coordinate shortening
 
@@ -160,6 +197,8 @@ Lefschetz block supplies surjectivity. The small-offset range leaves only
 linear and direct blocks in the remaining layers. In the ambient polynomial
 ring the pure-power specialization witnesses the rank conditions for the
 joint conclusion.
+
+[Both manuscript editions and Lean](RESULTS.md#result-theorem-63) · [Verification evidence](VERIFICATION.md#evidence-theorem-63)
 
 ### Lemma 6.4
 
@@ -184,6 +223,8 @@ $H_c\sum_{i=l}^{r} H_i$ by $H_r\sum_{i=0}^{c}H_i$. Integrating the
 threshold sets gives the inequality for all fractions. The bound is
 automatic when the last slice has size zero.
 
+[Both manuscript editions and Lean](RESULTS.md#result-lemma-64) · [Verification evidence](VERIFICATION.md#evidence-lemma-64)
+
 ### Lemma 6.5
 
 For $C=A/(x^c)$, shortening one coordinate can only decrease the rank
@@ -197,6 +238,8 @@ source has dimension $H-H_c$, and the new rank is $r-t$ for $t$ the
 kernel dimension of $x$ on that quotient layer. Lemma 6.4 gives
 $Ht\ge H_cr$, hence $H(r-t)\le(H-H_c)r$. Division uses exactly the two
 source-positivity hypotheses.
+
+[Both manuscript editions and Lean](RESULTS.md#result-lemma-65) · [Verification evidence](VERIFICATION.md#evidence-lemma-65)
 
 ### Proposition 6.6
 
@@ -227,6 +270,8 @@ $D$ conditions are independent. The resulting incidence gives a
 surjectivity minor, and square completion handles $D<H$. This is
 the bound made uniform in [Corollary 6.7](#corollary-67).
 
+[Both manuscript editions and Lean](RESULTS.md#result-proposition-66) · [Verification evidence](VERIFICATION.md#evidence-proposition-66)
+
 ### Corollary 6.7
 
 For $B\ge3$ and $n>(B^2+3B-1)/2$ in characteristic zero, arbitrary
@@ -235,6 +280,8 @@ monomial base and in the jointly general polynomial-ring setting. The
 variable bound implies $N>2B$ and makes the coordinate-tail inequality
 uniform in every remaining layer. The proof uses the direct and Lefschetz
 layers first and then deforms the pure-power specialization.
+
+[Both manuscript editions and Lean](RESULTS.md#result-corollary-67) · [Verification evidence](VERIFICATION.md#evidence-corollary-67)
 
 ## Shadows and rank strata
 
@@ -262,6 +309,8 @@ The contraction bounds its square by $Lv(1-v)t(1-t)$, which yields
 $v(1-t+Lt)\le Lt$ for $v>0$ and $t<1$. If $a=0$, a nonzero $U$ would
 span the whole target by multiplication, so $t<1$ forces $U=0$.
 
+[Both manuscript editions and Lean](RESULTS.md#result-proposition-71) · [Verification evidence](VERIFICATION.md#evidence-proposition-71)
+
 ### Proposition 7.2
 
 For $u+a\le N$ in a characteristic-zero monomial complete intersection,
@@ -288,6 +337,8 @@ ambient dimension bound gives $M+H\eta_p-2$, which is no larger by
 the numerical hypothesis. Subtract the kernel fiber dimension to
 obtain $Hr/M-1$. The full-rank stratum uses the ambient dimension
 bound. The proof requires the stated coupling for the chosen layers.
+
+[Both manuscript editions and Lean](RESULTS.md#result-proposition-72) · [Verification evidence](VERIFICATION.md#evidence-proposition-72)
 
 ## Fixed cokernel
 
@@ -330,6 +381,8 @@ with these distinct leading terms are independent. Their orthogonal
 complement is the degree-$a_i$ annihilator of $W$. Perfect pairing
 therefore gives the displayed upper bound one source block at a time.
 
+[Both manuscript editions and Lean](RESULTS.md#result-lemma-81) · [Verification evidence](VERIFICATION.md#evidence-lemma-81)
+
 ### Proposition 8.2
 
 For a fixed $q\in K$ and homogeneous $h_j\in\operatorname{Ann}(W)$, the
@@ -351,6 +404,8 @@ class in the quotient by the product spaces. When there is one kernel
 vector, the kernel of this detection map is exactly the annihilator of
 the products $q_i h_j$. This yields the rank formula and the bound used
 in [Corollary 8.3](#corollary-83).
+
+[Both manuscript editions and Lean](RESULTS.md#result-proposition-82) · [Verification evidence](VERIFICATION.md#evidence-proposition-82)
 
 ### Corollary 8.3
 
@@ -375,6 +430,8 @@ the replacement up to the feasible maximum $P_d$ can only decrease
 the coefficient. The selected residual capacities are realized by
 subtracting them from the original monomial bounds.
 
+[Both manuscript editions and Lean](RESULTS.md#result-corollary-83) · [Verification evidence](VERIFICATION.md#evidence-corollary-83)
+
 ### Corollary 8.4
 
 For a fixed kernel vector $q$ on a monomial base and $0\le d\le N-u$,
@@ -384,6 +441,8 @@ Their joint multiplication has rank at most $\tau$. Perfect pairing
 turns this rank into the dimension of a product space, and the monomial
 shadow bound gives the stated dimension estimate. In particular the
 component vanishes if the unfloored bound is below one.
+
+[Both manuscript editions and Lean](RESULTS.md#result-corollary-84) · [Verification evidence](VERIFICATION.md#evidence-corollary-84)
 
 ## Fixed Gorenstein quotients
 
@@ -404,6 +463,8 @@ multiplications injective within that window. Counting the independent
 equations in the coefficients, using source or dual target lines, yields
 maximal rank in each layer.
 
+[Both manuscript editions and Lean](RESULTS.md#result-lemma-91) · [Verification evidence](VERIFICATION.md#evidence-lemma-91)
+
 ### Theorem 9.2
 
 Over an infinite field with $N>2B$, suppose an ideal $J\subseteq I$ agrees
@@ -411,6 +472,8 @@ with $I$ through degree $B$ and $R/J$ becomes a domain over an algebraic
 closure. Then every fixed offset list up to $B$ has the fixed-base formula.
 Nonzero low-degree classes lift to nonzero classes in that domain. Their
 product remains in the agreement window, so Lemma 9.1 applies.
+
+[Both manuscript editions and Lean](RESULTS.md#result-theorem-92) · [Verification evidence](VERIFICATION.md#evidence-theorem-92)
 
 ### Corollary 9.3
 
@@ -422,6 +485,8 @@ factors. At the pure-power specialization there are no relations in the
 early window. Theorem 9.2 gives simultaneous rank witnesses whose ambient
 minors persist on a joint coefficient open.
 
+[Both manuscript editions and Lean](RESULTS.md#result-corollary-93) · [Verification evidence](VERIFICATION.md#evidence-corollary-93)
+
 ### Theorem 9.4
 
 For a fixed homogeneous regular sequence of length $n\ge3$ and minimum
@@ -431,6 +496,8 @@ two positive-degree forms, the fixed-base formula holds for offsets up to
 $\delta$. There are no earlier relations. In degree $\delta$ the
 product-avoidance condition keeps products of nonzero classes alive, giving
 the hypothesis of Lemma 9.1.
+
+[Both manuscript editions and Lean](RESULTS.md#result-theorem-94) · [Verification evidence](VERIFICATION.md#evidence-theorem-94)
 
 ### Theorem 9.5
 
@@ -442,6 +509,8 @@ has the fixed-base formula. Divisors of $f$ bound the possible kernels in
 the early multiplication maps. The resulting incidence counts yield
 maximal rank up to the central surjective layer. The argument allows
 reducible or non-squarefree $f$.
+
+[Both manuscript editions and Lean](RESULTS.md#result-theorem-95) · [Verification evidence](VERIFICATION.md#evidence-theorem-95)
 
 ### Theorem 9.6
 
@@ -455,6 +524,8 @@ This bounds the rank loss on passing from polynomial multiplication to
 the quotient. Incidence gives injectivity before the central layer and
 the central dimension bound gives surjectivity there.
 
+[Both manuscript editions and Lean](RESULTS.md#result-theorem-96) · [Verification evidence](VERIFICATION.md#evidence-theorem-96)
+
 ### Theorem 9.7
 
 Over an infinite field of any characteristic, let $n\ge16$, $\delta\ge4$,
@@ -463,6 +534,8 @@ $\dim I_{\delta+j}=3\dim R_j$ for $0\le j\le2$. Every fixed offset list
 up to $B$ has the fixed-base formula. Estimates on linear and quadratic
 multiples of subspaces with independent leading monomials constrain the
 bad strata without a regularity or generation hypothesis on the window.
+
+[Both manuscript editions and Lean](RESULTS.md#result-theorem-97) · [Verification evidence](VERIFICATION.md#evidence-theorem-97)
 
 ### Theorem 9.8
 
@@ -476,6 +549,8 @@ The proof uses the extra dimension data to bound the rank-loss strata
 and obtain the first surjective layer. The early window need only have
 the prescribed dimensions.
 
+[Both manuscript editions and Lean](RESULTS.md#result-theorem-98) · [Verification evidence](VERIFICATION.md#evidence-theorem-98)
+
 ### Theorem 9.9
 
 Over an infinite field of any characteristic, suppose the ideal agrees
@@ -485,6 +560,8 @@ $n\ge(2m-1)r+2m$, and $N>2B$. Every fixed offset list up to $B$ has the
 fixed-base formula. Koszul exactness gives the early ideal dimensions
 and controls the ambiguities in representing products by the generators.
 This bounds the kernels needed for the rank argument.
+
+[Both manuscript editions and Lean](RESULTS.md#result-theorem-99) · [Verification evidence](VERIFICATION.md#evidence-theorem-99)
 
 ### Theorem 9.10
 
@@ -498,6 +575,8 @@ offset list up to 7 has the fixed-base formula. A linear form nonzero at
 all points propagates evaluation surjectivity. The multiplication blocks
 become diagonal scalings of evaluation matrices, and matroid union and
 intersection give the independent rows used in the rank bound.
+
+[Both manuscript editions and Lean](RESULTS.md#result-theorem-910) · [Verification evidence](VERIFICATION.md#evidence-theorem-910)
 
 ### Theorem 9.11
 
@@ -514,6 +593,8 @@ exceptional strata inside the dual kernel using the early ideal dimensions
 and polynomial growth bounds. The stated conclusion concerns the chosen
 layer.
 
+[Both manuscript editions and Lean](RESULTS.md#result-theorem-911) · [Verification evidence](VERIFICATION.md#evidence-theorem-911)
+
 ### Corollary 9.12
 
 For two bases satisfying the base hypotheses of Theorem 9.11, with the
@@ -522,3 +603,5 @@ same layer, apply Theorem 9.11 separately. The two combined rank formulas
 have the same three Hilbert dimensions as inputs. Subtracting these equal
 ranks from the common target dimension gives equal quotient dimensions
 in that layer.
+
+[Both manuscript editions and Lean](RESULTS.md#result-corollary-912) · [Verification evidence](VERIFICATION.md#evidence-corollary-912)

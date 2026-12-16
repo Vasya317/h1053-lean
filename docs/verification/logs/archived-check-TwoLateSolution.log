@@ -1,0 +1,4 @@
+Windows hard caps active: CPU 50%, committed job memory 8192 MiB
+'PublicationFormalization.H1053.h1053CompanionTheorem911' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PublicationFormalization.H1053.h1053CompanionCorollary912' depends on axioms: [propext, Classical.choice, Quot.sound]
+Peak sampled working-set sum: 813.6 MiB; Windows job memory peak counter: 2952.9 MiB
