@@ -14,6 +14,7 @@ import restore
 import verify
 from check_git_consumer import PUBLISHED_REV, project_config
 from replay_comparator import unpack_exports
+from render_evidence import catalogue as evidence_catalogue, render as render_evidence
 from render_result_index import render
 
 
@@ -74,6 +75,19 @@ class RestoreTests(unittest.TestCase):
 
 
 class IndexTests(unittest.TestCase):
+    def test_evidence_keeps_archive_import_and_comparator_separate(self):
+        docs = verify.ROOT / "docs"
+        data = evidence_catalogue()
+        self.assertEqual(len(data["results"]), 32)
+        self.assertEqual(len(data["declarations"]), 41)
+        mixed = data["declarations"]["PublicationFormalization.H1053.h1053MixedB9_manuscript"]
+        self.assertEqual(mixed["archived_lean_evidence"]["state"], "archived")
+        self.assertEqual(mixed["lean_import"]["state"], "retained_objects")
+        self.assertEqual(mixed["comparator"]["state"], "unlisted")
+        self.assertEqual((docs / "VERIFICATION.md").read_text(encoding="utf-8"), render_evidence(data))
+        machine = docs / "verification" / "result-evidence-v1.json"
+        self.assertEqual(json.loads(machine.read_bytes()), data)
+
     def test_proof_path_edges_agree_with_the_archive_projection(self):
         docs = verify.ROOT / "docs"
         graph = json.loads((docs / "verification" / "proof-path-edges-v1.json").read_bytes())
@@ -125,10 +139,12 @@ class IndexTests(unittest.TestCase):
         docs = verify.ROOT / "docs"
         roots = verify.unique_roots(docs / "numbered-results.json")
         files = json.loads((docs / "compact-sources.json").read_bytes())["files"]
-        self.assertEqual(len(files), 184)
+        self.assertEqual(len(files), 186)
         compact = [n for n, d in roots.items() if d["file"] in files]
-        self.assertEqual(len(compact), 4)
+        self.assertEqual(len(compact), 6)
         self.assertTrue(any(name.endswith(".h1053QuadraticFull") for name in compact))
+        self.assertTrue(any(name.endswith(".h1053SmallMixedExampleR3") for name in compact))
+        self.assertTrue(any(name.endswith(".h1053MonomialVariableB_T1") for name in compact))
         self.assertFalse(any(name.endswith(".h1053MixedB9_manuscript") for name in compact))
         annotations = [json.loads(line) for line in (docs / "literature-links.jsonl").read_text().splitlines()]
         self.assertEqual(len(annotations), 32)

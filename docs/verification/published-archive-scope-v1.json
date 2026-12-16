@@ -1,0 +1,17 @@
+{
+  "schema": "h1053-published-archive-scope-v1",
+  "paper_doi": "10.5281/zenodo.25042269",
+  "numbered_index_sha256": "5f5098c79ff0ea48c67a8d671903bcfc42da200bf7edb9a7df4a16e7f1141974",
+  "lean_archive": {
+    "filename": "H1053-Lean-source.zip",
+    "sha256": "44a081ab521c28de7fcd1dbcf77f4f3113d5d6ec923f2c3de1de546d4f803b1d",
+    "manifest": "MANIFEST.json",
+    "manifest_sha256": "3576bafd5c69ae4f6cbaad623be15973364c52276d213de861cb48aefc30f8bd",
+    "checked_proof_roots": 360,
+    "mapped_declarations_in_checked_roots": 41
+  },
+  "numbered_results": 32,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "scope": "Published evidence. The archive README reports the original Lean kernel check of all 32 numbered results. Membership in the checked proof roots was reconciled with the exact archived manifest and published numbered-result index."
+}

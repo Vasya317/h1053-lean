@@ -1,0 +1,3 @@
+Windows hard caps active: CPU 50%, committed job memory 8192 MiB
+PASS: exact archived type matches the strict statement. The weakened bound is rejected.
+Peak sampled working-set sum: 816.7 MiB; Windows job memory peak counter: 3298.3 MiB

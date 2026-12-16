@@ -43,7 +43,7 @@ def violations(name, data):
     for number, line in enumerate(text.splitlines(), start=1):
         if suffix in {".html", ".md", ".svg", ".xml"}:
             line = html.unescape(line)
-        if suffix in {".js", ".json", ".jsonl"}:
+        if suffix in {".js", ".mjs", ".cjs", ".json", ".jsonl"}:
             line = UNICODE_ESCAPE.sub(lambda match: chr(int(match[1], 16)), line)
         if CYRILLIC.search(line):
             yield f"{name}:{number}"
@@ -70,5 +70,6 @@ class PublicLanguageTests(unittest.TestCase):
             archive.writestr("index.html", "&#x0416;")
         self.assertEqual(list(violations("text.md", cyrillic)), ["text.md:1"])
         self.assertEqual(list(violations("index.json", br'"\u0416"')), ["index.json:1"])
+        self.assertEqual(list(violations("index.mjs", br'"\u0416"')), ["index.mjs:1"])
         self.assertEqual(list(violations("docs.zip", payload.getvalue())), ["docs.zip:index.html:1"])
         self.assertEqual(list(violations("math.md", "ℚ, ℤ, ≤, Fröberg".encode("utf-8"))), [])

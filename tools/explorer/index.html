@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>H1053 · Theorem Explorer and Hilbert Series</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="https://github.com/Vasya317/h1053-lean">H1053</a>
+    <nav aria-label="Explorer sections">
+      <a href="#theorems">Theorem Explorer</a>
+      <a href="#hilbert-series">Hilbert Series</a>
+      <a href="certificates.html">Certificate Explorer</a>
+      <a href="https://github.com/Vasya317/h1053-lean/blob/main/docs/RESULTS.md">Paper-to-Lean map</a>
+    </nav>
+  </header>
+  <main>
+    <section class="intro">
+      <h1>Late forms and Hilbert series</h1>
+      <p>Choose a base and a list of offsets. See which results apply and compute the series from their formula.</p>
+    </section>
+    <div class="workspace">
+      <section class="controls" aria-labelledby="input-title">
+        <h2 id="input-title">Base and offsets</h2>
+        <div class="presets" aria-label="Worked examples">
+          <button type="button" class="preset" data-case="cubics">Two cubics</button>
+          <button type="button" class="preset" data-case="bound">Variable bound</button>
+          <button type="button" class="preset" data-case="paired">Two late degrees</button>
+        </div>
+        <form id="parameters">
+          <label>Base
+            <select id="base">
+              <option value="monomial">Fixed monomial complete intersection</option>
+              <option value="joint">Jointly general defining forms</option>
+              <option value="fixed">Fixed Artinian Gorenstein quotient</option>
+            </select>
+          </label>
+          <div id="defining-fields">
+            <label>Defining degrees
+              <input id="degrees" value="2, 2, 3" inputmode="text">
+            </label>
+          </div>
+          <div id="fixed-fields" hidden>
+            <div class="field-pair">
+              <label>Number of variables <input id="variables" inputmode="numeric"></label>
+              <label>Socle degree N <input id="socle" inputmode="numeric"></label>
+            </div>
+            <label>Known Hilbert dimensions from degree zero
+              <input id="dimensions" placeholder="1, 21, 231, 1771, ...">
+            </label>
+          </div>
+          <div class="field-pair">
+            <label>Offsets bᵢ <input id="offsets" value="1, 1" inputmode="text"></label>
+            <label>Window bound B <input id="bound" placeholder="Largest offset" inputmode="numeric"></label>
+          </div>
+          <div class="field-pair">
+            <label>Field characteristic
+              <select id="character">
+                <option value="0">Zero</option>
+                <option value="positive">Positive</option>
+                <option value="">Unknown</option>
+              </select>
+            </label>
+            <label>Infinite field
+              <select id="infinite">
+                <option value="">Unknown</option>
+                <option value="true" selected>Yes</option>
+                <option value="false">No</option>
+              </select>
+            </label>
+          </div>
+          <details id="more-premises">
+            <summary>Additional hypotheses</summary>
+            <p class="helper">Select a premise only if it is known for the chosen base and layer.</p>
+            <div class="field-pair">
+              <label>First relation degree δ <input id="delta" inputmode="numeric"></label>
+              <label>Relation window depth r <input id="depth" inputmode="numeric"></label>
+              <label>Early generators m <input id="generators" inputmode="numeric"></label>
+              <label>Target-layer offset u <input id="layer" inputmode="numeric"></label>
+            </div>
+            <label class="checkbox"><input type="checkbox" id="prime"> Geometrically prime comparison ideal through B</label>
+            <label class="checkbox"><input type="checkbox" id="regularDefining"> Fixed defining forms of minimum degree δ form a regular sequence</label>
+            <label class="checkbox"><input type="checkbox" id="avoidance"> Degree-δ relations contain no nonzero product of positive degrees over the algebraic closure</label>
+            <label class="checkbox"><input type="checkbox" id="oneEquation"> One nonzero equation generates the early ideal through δ + r</label>
+            <label class="checkbox"><input type="checkbox" id="earlyRegular"> A regular sequence generates the early ideal through δ + r</label>
+            <label class="checkbox"><input type="checkbox" id="points"> Weighted distinct rational points with surjective evaluation in degree N − 7</label>
+            <label class="checkbox"><input type="checkbox" id="firstRank"> The offset-9 group is already maximal rank in the chosen layer</label>
+          </details>
+          <button class="primary" type="submit">Evaluate</button>
+          <p class="error" id="input-error" role="alert"></p>
+        </form>
+      </section>
+      <section class="results" aria-labelledby="theorems">
+        <h2 id="theorems">Theorem Explorer</h2>
+        <p id="result-summary" aria-live="polite"></p>
+        <div id="theorem-results"></div>
+      </section>
+    </div>
+    <section class="series" aria-labelledby="hilbert-series">
+      <h2 id="hilbert-series">Hilbert Series Playground</h2>
+      <p id="series-summary" aria-live="polite"></p>
+      <p id="layer-summary" hidden></p>
+      <div id="series-output" hidden>
+        <div class="chart-key"><span class="base-key">Base</span><span class="product-key">Formal product</span><span class="quotient-key">Positive truncation</span></div>
+        <canvas id="series-chart" width="1000" height="270" role="img" aria-label="Base, formal product and positively truncated coefficients by degree on a signed logarithmic scale"></canvas>
+        <p class="helper">Bar heights use a signed logarithmic scale. The table gives exact integer values.</p>
+        <details>
+          <summary>Show exact coefficients</summary>
+          <div class="scrollable">
+            <table>
+              <thead><tr><th>Degree</th><th>Base</th><th>Formal product</th><th>Positive truncation</th></tr></thead>
+              <tbody id="coefficients"></tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer><a href="https://doi.org/10.5281/zenodo.25277287">H1053 manuscript</a></footer>
+</body>
+</html>

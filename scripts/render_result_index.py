@@ -33,19 +33,18 @@ def render():
         raise ValueError("Result titles must be nonempty single-line table cells")
     compact = json.loads((docs / "compact-sources.json").read_bytes())["files"]
     source_snapshots = docs / "lean-sources"
-    archive_paths = {
+    published_paths = {
         entry["file"]: entry["sha256"].lower()
         for entry in roots.values()
-        if entry["file"] not in compact
     }
-    if {path.relative_to(source_snapshots).as_posix()
-        for path in source_snapshots.rglob("*.lean")} != set(archive_paths):
+    snapshots = {path.relative_to(source_snapshots).as_posix()
+                 for path in source_snapshots.rglob("*.lean")}
+    if not set(published_paths) - compact.keys() <= snapshots <= published_paths.keys():
         raise ValueError("The archived source snapshot set differs from the published index")
-    for path, digest in archive_paths.items():
-        if sha(source_snapshots / path) != digest:
+    for path in snapshots:
+        if sha(source_snapshots / path) != published_paths[path]:
             raise ValueError(f"Archived source snapshot differs from the published index: {path}")
     record = json.loads((ROOT / "release.json").read_bytes())["record"]
-    github = "https://github.com/Vasya317/h1053-lean/blob/v0.1.0/"
     archive_paper = f"https://zenodo.org/records/{record}/files/manuscript.pdf#page="
     editorial_paper = "https://zenodo.org/records/25277287/files/H1053-v0.1.1.pdf#page="
     walkthroughs = {
@@ -69,9 +68,9 @@ def render():
     applications = {
         "Theorem 1.1": "[Compact Lean application](../examples/consumer/ImportH1053.lean)",
         "Theorem 1.2": "[Archive Lean import](../examples/consumer/ImportMixedH1053.lean)",
-        "Example 1.3": "[Direct calculation](TWO-CUBICS.md#compute-the-quotient)",
+        "Example 1.3": "[Compact Lean application](../examples/consumer/ImportTwoCubics.lean) · [Direct calculation](TWO-CUBICS.md#compute-the-quotient)",
         "Theorem 6.3": "[Specialization replay](ARBITRARY-DEGREES.md#replay-the-worked-cases)",
-        "Corollary 6.7": "[Arithmetic replay](ARBITRARY-DEGREES.md#replay-the-worked-cases)",
+        "Corollary 6.7": "[Compact Lean application](../examples/consumer/ImportVariableBound.lean) · [Arithmetic replay](ARBITRARY-DEGREES.md#replay-the-worked-cases)",
         "Theorem 9.2": "[Specialization replay](EARLY-WINDOW.md#replay-a-common-specialization)",
         "Theorem 9.4": "[Specialization replay](EARLY-WINDOW.md#replay-a-common-specialization)",
         "Theorem 9.5": "[Specialization replay](EARLY-RELATIONS.md#replay-a-nonreduced-example)",
@@ -80,7 +79,7 @@ def render():
         "Theorem 9.8": "[Profile replay](../examples/worked_ranks.py)",
         "Theorem 9.9": "[Profile replay](../examples/worked_ranks.py)",
         "Theorem 9.10": "[Profile and bounds replay](../examples/worked_ranks.py)",
-        "Theorem 9.11": "[Conditional arithmetic](TWO-LATE-DEGREES.md#conditional-numerical-example)",
+        "Theorem 9.11": "[Archive Lean application](../examples/consumer/ImportTwoLateDegrees.lean) · [Conditional arithmetic](TWO-LATE-DEGREES.md#conditional-numerical-example)",
         "Corollary 9.12": "[Conditional arithmetic](TWO-LATE-DEGREES.md#conditional-numerical-example)",
     }
     theorem_labels = {row["label"] for row in rows if row["label"].startswith("Theorem ")}
@@ -124,7 +123,7 @@ def render():
                 f"[v0.1.0 p. {page}]({archive_paper}{page}))"
             )
             if path in compact:
-                entries.append(f"**Compact:** [{declaration}]({github}{path}#L{line})")
+                entries.append(f"**Compact:** [{declaration}](../{path}#L{line})")
             else:
                 entries.append(f"**Archive:** [{declaration}](lean-sources/{path}#L{line})")
         comparator = (

@@ -1,5 +1,8 @@
 # What the verification says
 
+Use the [verification matrix](VERIFICATION.md) to find the evidence for
+each numbered result and each of its Lean declarations.
+
 1. **Artifact identity.** The original Zenodo bytes are pinned. The compact
    package copies source modules without rewriting the proofs.
 2. **Lean kernel.** The compact check builds the library and reports the
@@ -80,3 +83,32 @@ step took 5 minutes 12 seconds, not counting the initial download or toolchain
 setup. This compares the published Lean statements for **Theorem 1.1**;
 it does not rebuild Lean source or interpret the PDF. For the paper-to-Lean
 mapping use [the mathematical walkthrough](THEOREM-1.1.md).
+
+## Corollary 6.7 statement and comparison target
+
+The [challenge](../VariableBoundChallenge.lean) uses the two published
+conclusion definitions without importing the module that proves the
+corollary. The [solution](../VariableBoundSolution.lean) applies that exact
+archived declaration. Both modules built with Lean 4.36.0 using retained
+dependencies. A separate local check matched the strict hypothesis to the
+published Lean type and rejected the type obtained by replacing `<` with
+`≤`. Both logs and the exact source digests are recorded in the
+[local type-check receipt](verification/corollary-6-7-local-check-v1.json).
+
+To repeat the local type check after building the pinned dependencies:
+
+```sh
+lake build +VariableBoundChallenge:olean +VariableBoundSolution:olean
+lake env lean scripts/check-variable-bound-type.lean
+```
+
+For a separate Comparator run in the Linux proof sandbox, use the
+[Corollary 6.7 configuration](../comparator/corollary-6-7.json):
+
+```sh
+lake comparator --config comparator/corollary-6-7.json
+```
+
+The recorded result for this target is the local type check and source
+build. Proof exports, a sandboxed Comparator verdict, and independent
+kernel results are pending for Corollary 6.7.

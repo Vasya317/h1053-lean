@@ -1,0 +1,145 @@
+Windows hard caps active: CPU 50%, committed job memory 8192 MiB
+ℹ [4249/4315] Replayed PublicationFormalization.H1053.F06ProjectiveKernelCharts
+info: PublicationFormalization/H1053/F06ProjectiveKernelCharts.lean:91:0: 'PublicationFormalization.H1053.f06ProjectiveKernelFormula_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4323/4391] Replayed PublicationFormalization.H1053.F05StandardMonomials
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:666:0: 'PublicationFormalization.H1053.f05CapIdeal_mulCoordinate_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:667:0: 'PublicationFormalization.H1053.f05LeadingAnnihilator_coordinateShift_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:668:0: 'PublicationFormalization.H1053.f05ShortenedRank_eq_positiveCoordinate_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:669:0: 'PublicationFormalization.H1053.f05CoordinateMonomialOrder_least' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:670:0: 'PublicationFormalization.H1053.f05CoordinateRank_add_lostStandard_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:671:0: 'PublicationFormalization.H1053.f05CoordinateRank_lossSlices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/F05StandardMonomials.lean:672:0: 'PublicationFormalization.H1053.f05CoordinateAmbient_add_topSlice_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4518/4545] Replayed PublicationFormalization.H1053.F05B6EndpointCase46
+info: PublicationFormalization/H1053/F05B6EndpointCase46.lean:1953:0: '_private.PublicationFormalization.H1053.F05B6EndpointCase46.0.h1053B6Endpoint46Det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05B6EndpointCase46.lean:2043:0: "Projected coefficient rows checked: 200/550"
+info: PublicationFormalization/H1053/F05B6EndpointCase46.lean:2119:0: "Projected coefficient rows checked: 400/550"
+info: PublicationFormalization/H1053/F05B6EndpointCase46.lean:2193:0: '_private.PublicationFormalization.H1053.F05B6EndpointCase46.0.h1053B6Endpoint46ArchiveRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05B6EndpointCase46.lean:2201:0: 'h1053B6Endpoint46Bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4520/4545] Replayed PublicationFormalization.H1053.F05B6EndpointCase47
+info: PublicationFormalization/H1053/F05B6EndpointCase47.lean:1953:0: '_private.PublicationFormalization.H1053.F05B6EndpointCase47.0.h1053B6Endpoint47Det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05B6EndpointCase47.lean:2043:0: "Projected coefficient rows checked: 200/550"
+info: PublicationFormalization/H1053/F05B6EndpointCase47.lean:2119:0: "Projected coefficient rows checked: 400/550"
+info: PublicationFormalization/H1053/F05B6EndpointCase47.lean:2193:0: '_private.PublicationFormalization.H1053.F05B6EndpointCase47.0.h1053B6Endpoint47ArchiveRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05B6EndpointCase47.lean:2201:0: 'h1053B6Endpoint47Bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4522/4545] Replayed PublicationFormalization.H1053.F05B6EndpointCase48
+info: PublicationFormalization/H1053/F05B6EndpointCase48.lean:1953:0: '_private.PublicationFormalization.H1053.F05B6EndpointCase48.0.h1053B6Endpoint48Det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05B6EndpointCase48.lean:2043:0: "Projected coefficient rows checked: 200/550"
+info: PublicationFormalization/H1053/F05B6EndpointCase48.lean:2119:0: "Projected coefficient rows checked: 400/550"
+info: PublicationFormalization/H1053/F05B6EndpointCase48.lean:2193:0: '_private.PublicationFormalization.H1053.F05B6EndpointCase48.0.h1053B6Endpoint48ArchiveRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05B6EndpointCase48.lean:2201:0: 'h1053B6Endpoint48Bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4524/4545] Replayed PublicationFormalization.H1053.F05B6EndpointCase49
+info: PublicationFormalization/H1053/F05B6EndpointCase49.lean:1953:0: '_private.PublicationFormalization.H1053.F05B6EndpointCase49.0.h1053B6Endpoint49Det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05B6EndpointCase49.lean:2043:0: "Projected coefficient rows checked: 200/550"
+info: PublicationFormalization/H1053/F05B6EndpointCase49.lean:2119:0: "Projected coefficient rows checked: 400/550"
+info: PublicationFormalization/H1053/F05B6EndpointCase49.lean:2193:0: '_private.PublicationFormalization.H1053.F05B6EndpointCase49.0.h1053B6Endpoint49ArchiveRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05B6EndpointCase49.lean:2201:0: 'h1053B6Endpoint49Bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4526/4545] Replayed PublicationFormalization.H1053.F05B6EndpointCase50
+info: PublicationFormalization/H1053/F05B6EndpointCase50.lean:1953:0: '_private.PublicationFormalization.H1053.F05B6EndpointCase50.0.h1053B6Endpoint50Det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05B6EndpointCase50.lean:2043:0: "Projected coefficient rows checked: 200/550"
+info: PublicationFormalization/H1053/F05B6EndpointCase50.lean:2119:0: "Projected coefficient rows checked: 400/550"
+info: PublicationFormalization/H1053/F05B6EndpointCase50.lean:2193:0: '_private.PublicationFormalization.H1053.F05B6EndpointCase50.0.h1053B6Endpoint50ArchiveRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05B6EndpointCase50.lean:2201:0: 'h1053B6Endpoint50Bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4528/4545] Replayed PublicationFormalization.H1053.F05B6EndpointCase51
+info: PublicationFormalization/H1053/F05B6EndpointCase51.lean:2149:0: '_private.PublicationFormalization.H1053.F05B6EndpointCase51.0.h1053B6Endpoint51Det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05B6EndpointCase51.lean:2239:0: "Projected coefficient rows checked: 200/606"
+info: PublicationFormalization/H1053/F05B6EndpointCase51.lean:2315:0: "Projected coefficient rows checked: 400/606"
+info: PublicationFormalization/H1053/F05B6EndpointCase51.lean:2391:0: "Projected coefficient rows checked: 600/606"
+info: PublicationFormalization/H1053/F05B6EndpointCase51.lean:2411:0: '_private.PublicationFormalization.H1053.F05B6EndpointCase51.0.h1053B6Endpoint51ArchiveRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05B6EndpointCase51.lean:2419:0: 'h1053B6Endpoint51Bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4530/4545] Replayed PublicationFormalization.H1053.F05B6EndpointCase52
+info: PublicationFormalization/H1053/F05B6EndpointCase52.lean:2149:0: '_private.PublicationFormalization.H1053.F05B6EndpointCase52.0.h1053B6Endpoint52Det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05B6EndpointCase52.lean:2239:0: "Projected coefficient rows checked: 200/606"
+info: PublicationFormalization/H1053/F05B6EndpointCase52.lean:2315:0: "Projected coefficient rows checked: 400/606"
+info: PublicationFormalization/H1053/F05B6EndpointCase52.lean:2391:0: "Projected coefficient rows checked: 600/606"
+info: PublicationFormalization/H1053/F05B6EndpointCase52.lean:2411:0: '_private.PublicationFormalization.H1053.F05B6EndpointCase52.0.h1053B6Endpoint52ArchiveRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05B6EndpointCase52.lean:2419:0: 'h1053B6Endpoint52Bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4532/4545] Replayed PublicationFormalization.H1053.F05B6EndpointCase53
+info: PublicationFormalization/H1053/F05B6EndpointCase53.lean:2149:0: '_private.PublicationFormalization.H1053.F05B6EndpointCase53.0.h1053B6Endpoint53Det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05B6EndpointCase53.lean:2239:0: "Projected coefficient rows checked: 200/606"
+info: PublicationFormalization/H1053/F05B6EndpointCase53.lean:2315:0: "Projected coefficient rows checked: 400/606"
+info: PublicationFormalization/H1053/F05B6EndpointCase53.lean:2391:0: "Projected coefficient rows checked: 600/606"
+info: PublicationFormalization/H1053/F05B6EndpointCase53.lean:2411:0: '_private.PublicationFormalization.H1053.F05B6EndpointCase53.0.h1053B6Endpoint53ArchiveRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05B6EndpointCase53.lean:2419:0: 'h1053B6Endpoint53Bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4534/4545] Replayed PublicationFormalization.H1053.F05B6EndpointCase54
+info: PublicationFormalization/H1053/F05B6EndpointCase54.lean:2348:0: '_private.PublicationFormalization.H1053.F05B6EndpointCase54.0.h1053B6Endpoint54Det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05B6EndpointCase54.lean:2438:0: "Projected coefficient rows checked: 200/663"
+info: PublicationFormalization/H1053/F05B6EndpointCase54.lean:2514:0: "Projected coefficient rows checked: 400/663"
+info: PublicationFormalization/H1053/F05B6EndpointCase54.lean:2590:0: "Projected coefficient rows checked: 600/663"
+info: PublicationFormalization/H1053/F05B6EndpointCase54.lean:2631:0: '_private.PublicationFormalization.H1053.F05B6EndpointCase54.0.h1053B6Endpoint54ArchiveRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05B6EndpointCase54.lean:2639:0: 'h1053B6Endpoint54Bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4536/4545] Replayed PublicationFormalization.H1053.F05B6EndpointCase55
+info: PublicationFormalization/H1053/F05B6EndpointCase55.lean:2348:0: '_private.PublicationFormalization.H1053.F05B6EndpointCase55.0.h1053B6Endpoint55Det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05B6EndpointCase55.lean:2438:0: "Projected coefficient rows checked: 200/663"
+info: PublicationFormalization/H1053/F05B6EndpointCase55.lean:2514:0: "Projected coefficient rows checked: 400/663"
+info: PublicationFormalization/H1053/F05B6EndpointCase55.lean:2590:0: "Projected coefficient rows checked: 600/663"
+info: PublicationFormalization/H1053/F05B6EndpointCase55.lean:2631:0: '_private.PublicationFormalization.H1053.F05B6EndpointCase55.0.h1053B6Endpoint55ArchiveRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PublicationFormalization/H1053/F05B6EndpointCase55.lean:2639:0: 'h1053B6Endpoint55Bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4538/4545] Replayed PublicationFormalization.H1053.F05B6EndpointDimension12
+info: PublicationFormalization/H1053/F05B6EndpointDimension12.lean:37:0: 'PublicationFormalization.H1053.f06MixedHilbertSeries_boundedBySix_at12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [4542/4545] Replayed PublicationFormalization.H1053.MonomialVariableB
+info: PublicationFormalization/H1053/MonomialVariableB.lean:46:0: 'PublicationFormalization.H1053.h1053MonomialVariableB_T1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PublicationFormalization/H1053/MonomialVariableB.lean:47:0: 'PublicationFormalization.H1053.h1053MonomialVariableB_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [4543/4545] Built VariableBoundChallenge (6.1s)
+warning: VariableBoundChallenge.lean:12:15: declaration uses `sorry`
+ℹ [4545/4545] Built VariableBoundSolution (5.9s)
+info: VariableBoundSolution.lean:16:0: 'H1053Companion.corollary_6_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4545 jobs).
+Peak sampled working-set sum: 1258.2 MiB; Windows job memory peak counter: 3062.8 MiB

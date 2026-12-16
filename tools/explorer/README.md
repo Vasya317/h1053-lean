@@ -1,0 +1,46 @@
+# H1053 interactive tools
+
+From the repository root, start a local static server with Python:
+
+```sh
+python -B -m http.server 8000 --bind 127.0.0.1 --directory tools/explorer
+```
+
+Open [Theorem Explorer and Hilbert Series Playground](http://127.0.0.1:8000/)
+or [Certificate Explorer](http://127.0.0.1:8000/certificates.html).
+The tools use JavaScript in the browser. The server serves files and does
+not run Lean or require package installation.
+
+- **Theorem Explorer** checks the inputs against all 12 theorem statements.
+  Supply structural hypotheses only when they are established for the chosen
+  base. Each result shows the exact conditions and links to its proof guide.
+- **Hilbert Series Playground** uses exact integer arithmetic for the base
+  coefficients, the formal product and its positive truncation. For the
+  theorem windows with `N > 2B`, cross terms have degree greater than `N`.
+  The positive truncation therefore agrees with that of the corresponding
+  first-order expression in the paper. Quotient conclusions are labelled with
+  the applicable theorems. The two-late-degree preset illustrates the
+  conditional single-layer rank and dimension from Theorem 9.11.
+- **Certificate Explorer** reads 274 physical witnesses and 402 endpoint
+  obligations across 387 distinct endpoint lists. Choose an obligation to
+  see its degree assignment and witness. The Appendix A.1 shortcut opens the
+  rank-5531 example and displays the command that replays its exact transcript.
+
+The two certificate data files are byte-identical members of
+[H1053 v0.1.1 on Zenodo](https://zenodo.org/records/25277287/files/H1053-v0.1.1.zip)
+(SHA-256 `443955b112c33cc67da1b0b54993c52564458a1f53c2a96e528b3b8fcf9209db`).
+They point into
+[`B9_CERTIFICATES.zip`](https://zenodo.org/records/25042269/files/B9_CERTIFICATES.zip)
+from the original record
+(SHA-256 `8564387c362fc8cfd70228c9fed6a14b09956f697fb481521b5cde43e15b4f69`).
+Follow the extracted certificate archive's README for its reference replay
+environment.
+
+Verify the calculator and the published index digests with Node.js 20 or later:
+
+```sh
+node --test tools/explorer/explorer.test.mjs
+```
+
+See the [verification matrix](../../docs/VERIFICATION.md) for the corresponding
+proof, build and replay evidence.

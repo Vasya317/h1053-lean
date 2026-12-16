@@ -1,0 +1,87 @@
+{
+  "schema": "h1053-reader-applications-v1",
+  "date": "2026-12-16",
+  "platform": "Windows",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "resource_limits": {
+    "cpu_hard_cap_percent": 50,
+    "memory_hard_cap_mib": 8192
+  },
+  "compact": {
+    "command": "lake --no-cache --fail-fast --no-ansi -d examples/consumer build ImportTwoCubics ImportVariableBound",
+    "exit_code": 0,
+    "reported_lake_jobs": 4552,
+    "existing_dependency_objects": true,
+    "job_peak_commit_mib": 3064.7,
+    "inputs_sha256": {
+      "lake-manifest.json": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b",
+      "examples/consumer/lake-manifest.json": "b4cea28abd83fb5559698bc798d5b88fa1453a553e1f0c8911748f7d7e4ba79f",
+      "examples/consumer/lakefile.toml": "692226000edb9b3783d72f12097eb4a78a9389cef00fd1ed543249e3517de0d9",
+      "docs/compact-sources.json": "b5407bfb4014504960a4f5b947982782b2555dc43874247203d3429265a7f6ff",
+      "examples/consumer/ImportTwoCubics.lean": "1ceca5d56ffec53587b5edf261fb33e866fa0e7bbf1d9824de0d5aeb04c2a2f3",
+      "examples/consumer/ImportVariableBound.lean": "3b9c4d6b65937fe3b770772315cc0f9e663e7b25c1ec2e61d3eab5ffd6f64bb3",
+      "PublicationFormalization/H1053/SmallMixedExampleManuscriptR3.lean": "bf6d908e95baa253fc8662240ed38b1823b40b623bb6fd455b594656b1f3b651",
+      "PublicationFormalization/H1053/MonomialVariableB.lean": "296da5e0d5fbfcdce3fe50390c8166ff00d972efb13029e65f1d0a715473fc74"
+    },
+    "built_declarations": {
+      "PublicationFormalization.H1053.h1053SmallMixedExampleR3": "examples/consumer/ImportTwoCubics.lean",
+      "PublicationFormalization.H1053.h1053MonomialVariableB_T1": "examples/consumer/ImportVariableBound.lean"
+    },
+    "observed_axioms_for_each_declaration": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "log": "logs/compact-consumer.log",
+    "sha256": "9822072468b9f3b8cb8fec533949cc1957c042bc33be343e950f607efda43cc1",
+    "original_crlf_log_sha256": "dc2dac2a404d9257eb3e140a28a94a954a19a2fa84fa8504f03f40b96eeb995d"
+  },
+  "archive_import": {
+    "command": "lean -DwarningAsError=true -j1 examples/consumer/ImportTwoLateDegrees.lean",
+    "exit_code": 0,
+    "job_peak_commit_mib": 2939.1,
+    "existing_dependency_objects": true,
+    "lean_archive_sha256": "44a081ab521c28de7fcd1dbcf77f4f3113d5d6ec923f2c3de1de546d4f803b1d",
+    "application": "examples/consumer/ImportTwoLateDegrees.lean",
+    "inputs_sha256": {
+      "examples/consumer/ImportTwoLateDegrees.lean": "b16fe5342144f5e07725af40773bf969ba94024ce679aae19097ddd83c81bea8",
+      "docs/lean-sources/PublicationFormalization/H1053/ConditionalTwoSharedOpenR5.lean": "3ae08f26b2d32cc2bbd1bb00f275257d69dc9f243a31a900034f4554cfef4893",
+      "docs/lean-sources/PublicationFormalization/H1053/ConditionalTwoPairedManuscript.lean": "c0132b94bc91629a2f444ea358369d574901b105705ef7afe5c563e808295bd4"
+    },
+    "imported_declarations": [
+      "PublicationFormalization.H1053.h1053TwoLateManuscript_both_ranks_coefficient_open",
+      "PublicationFormalization.H1053.h1053TwoLateManuscript_rank_coefficient_open"
+    ],
+    "applied_declaration": "PublicationFormalization.H1053.h1053TwoLateManuscript_both_ranks_coefficient_open",
+    "log": "logs/import-two-late-degrees.log",
+    "sha256": "b2661208823fa0179a3cdb22af85dd28142a32feae85b34e6cb3c2f77978d2ff",
+    "original_crlf_log_sha256": "68a3ccb8fb785f923b0632caf3a3e52e2343e177dc53bd4e207289b178419172"
+  },
+  "scope": "Targeted local checks with pinned retained inputs. The compact examples use a separate Lake project with a local path dependency. The archive example uses the loaded restored project and supplies its first-group rank hypothesis. These records do not cover a clean Git consumer install, new proof exports or an independent kernel replay.",
+  "expanded_package_verification": {
+    "command": "python -B scripts/verify.py",
+    "exit_code": 0,
+    "reported_lake_jobs": 6610,
+    "existing_dependency_objects": true,
+    "job_peak_commit_mib": 4524.2,
+    "h1053_source_modules": 186,
+    "checked_declarations": 6,
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "inputs_sha256": {
+      "PublicationFormalization.lean": "c2a5ae9ba618f169fe7c6c94f369c44fa1355082c2e14985f34da6ab671fe184",
+      "docs/compact-sources.json": "b5407bfb4014504960a4f5b947982782b2555dc43874247203d3429265a7f6ff",
+      "lakefile.toml": "b94bc74a41d9741647467d4e257781d8051da1c16de13d59ce89ffc74ad5e07d",
+      "lake-manifest.json": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b",
+      "scripts/verify.py": "dc06379f5423adfc6b38e2d85409f448d07797c74064d0d10d5c39ac0c2372d2"
+    },
+    "log": "logs/verify-expanded-compact.log",
+    "sha256": "31b455e332cf0e6bd058b5a59656cabfdadd092aebefa185215beb6d6e936e45",
+    "original_crlf_log_sha256": "bf2a9f965a782c6a224cc98a7c74e72feb1c39011cfcf516aeac1e1c50ad9dc4"
+  }
+}

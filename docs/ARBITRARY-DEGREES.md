@@ -128,6 +128,16 @@ the second conclusion with both families in one coefficient space.
 
 ## Find the hypotheses in Lean
 
+The [Corollary 6.7 Lean application](../examples/consumer/ImportVariableBound.lean)
+supplies the twenty-variable inequality over the rationals and obtains
+both the fixed-base and jointly general conclusions. It also checks the
+arithmetic failure at nineteen variables. Run it from the repository root
+with the pinned dependencies in place:
+
+```sh
+lake -d examples/consumer build ImportVariableBound
+```
+
 | Meaning | Theorem 6.3 | Corollary 6.7 |
 | --- | --- | --- |
 | Exact declaration | [`h1053SmallGeneralFactors_manuscript`](lean-sources/PublicationFormalization/H1053/SmallGeneralFactorsManuscript.lean#L13) | [`h1053MonomialVariableB_T1`](lean-sources/PublicationFormalization/H1053/MonomialVariableB.lean#L21) |

@@ -1,0 +1,1744 @@
+{
+  "schema": "h1053-evidence-matrix-v1",
+  "results": [
+    {
+      "label": "Theorem 1.1",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053QuadraticFull"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#theorem-11"
+        },
+        "arithmetic_certificate": {
+          "state": "specialization",
+          "evidence": "../examples/worked_ranks.py",
+          "scope": "Five-variable squarefree multiplication ranks"
+        }
+      }
+    },
+    {
+      "label": "Theorem 1.2",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053MixedB9_manuscript"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#theorem-12"
+        },
+        "arithmetic_certificate": {
+          "state": "certificate",
+          "evidence": "THEOREM-1.2.md#replay-the-arithmetic",
+          "scope": "Appendix A.1 witness b9u6_001, one matrix over F_2"
+        }
+      }
+    },
+    {
+      "label": "Example 1.3",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053MonomialPerfectPairing",
+        "PublicationFormalization.H1053.h1053SmallMixedExampleR3"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#example-13"
+        },
+        "arithmetic_certificate": {
+          "state": "calculation",
+          "evidence": "TWO-CUBICS.md#compute-the-quotient",
+          "scope": "Two explicit cubics and the repeated-cubic case"
+        }
+      }
+    },
+    {
+      "label": "Lemma 3.1",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053HilbertSeries_from_gradedRanks",
+        "PublicationFormalization.H1053.h1053HilbertSeries_on_commonRankOpen",
+        "PublicationFormalization.H1053.h1053LateGradedLayerMap_range",
+        "PublicationFormalization.H1053.h1053LateGraded_commonOpen"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#lemma-31"
+        },
+        "arithmetic_certificate": {
+          "state": "unlisted"
+        }
+      }
+    },
+    {
+      "label": "Lemma 3.2",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053MonomialPerfectPairing"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#lemma-32"
+        },
+        "arithmetic_certificate": {
+          "state": "unlisted"
+        }
+      }
+    },
+    {
+      "label": "Proposition 4.1",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053RankReduction_manuscript"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#proposition-41"
+        },
+        "arithmetic_certificate": {
+          "state": "unlisted"
+        }
+      }
+    },
+    {
+      "label": "Lemma 5.1",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053SubsetAverageAndLefschetzR2"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#lemma-51"
+        },
+        "arithmetic_certificate": {
+          "state": "unlisted"
+        }
+      }
+    },
+    {
+      "label": "Lemma 6.1",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053MonomialLefschetzManuscript"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#lemma-61"
+        },
+        "arithmetic_certificate": {
+          "state": "unlisted"
+        }
+      }
+    },
+    {
+      "label": "Proposition 6.2",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053LinearBlocksManuscript"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#proposition-62"
+        },
+        "arithmetic_certificate": {
+          "state": "unlisted"
+        }
+      }
+    },
+    {
+      "label": "Theorem 6.3",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053SmallGeneralFactors_manuscript"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#theorem-63"
+        },
+        "arithmetic_certificate": {
+          "state": "specialization",
+          "evidence": "../examples/worked_ranks.py",
+          "scope": "Maximal-rank specialization over F_101"
+        }
+      }
+    },
+    {
+      "label": "Lemma 6.4",
+      "declarations": [
+        "PublicationFormalization.H1053.f05IdealCoordinateTorsion_manuscript"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#lemma-64"
+        },
+        "arithmetic_certificate": {
+          "state": "unlisted"
+        }
+      }
+    },
+    {
+      "label": "Lemma 6.5",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053CoordinateShorteningManuscriptR2"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#lemma-65"
+        },
+        "arithmetic_certificate": {
+          "state": "unlisted"
+        }
+      }
+    },
+    {
+      "label": "Proposition 6.6",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053CoordinateTailManuscript"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#proposition-66"
+        },
+        "arithmetic_certificate": {
+          "state": "unlisted"
+        }
+      }
+    },
+    {
+      "label": "Corollary 6.7",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053MonomialVariableB_T1"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#corollary-67"
+        },
+        "arithmetic_certificate": {
+          "state": "hypotheses",
+          "evidence": "../examples/worked_ranks.py",
+          "scope": "Strict variable bound and positive truncation"
+        }
+      }
+    },
+    {
+      "label": "Proposition 7.1",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053AllCubicShadow_manuscript"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#proposition-71"
+        },
+        "arithmetic_certificate": {
+          "state": "unlisted"
+        }
+      }
+    },
+    {
+      "label": "Proposition 7.2",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053CappedHybrid_chart_dimension"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#proposition-72"
+        },
+        "arithmetic_certificate": {
+          "state": "unlisted"
+        }
+      }
+    },
+    {
+      "label": "Lemma 8.1",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053FixedCokernel_gradedProductBudget",
+        "PublicationFormalization.H1053.h1053FixedCokernel_gradedRelationSpace_eq",
+        "PublicationFormalization.H1053.h1053FixedCokernel_monomialTheorem"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#lemma-81"
+        },
+        "arithmetic_certificate": {
+          "state": "unlisted"
+        }
+      }
+    },
+    {
+      "label": "Proposition 8.2",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053FixedCokernel_jointProposition"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#proposition-82"
+        },
+        "arithmetic_certificate": {
+          "state": "unlisted"
+        }
+      }
+    },
+    {
+      "label": "Corollary 8.3",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053FixedCokernel_kernelProducts_zero",
+        "PublicationFormalization.H1053.h1053FixedCokernel_mixedKernelProducts_zero",
+        "PublicationFormalization.H1053.h1053FixedCokernel_mixedMinimum"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#corollary-83"
+        },
+        "arithmetic_certificate": {
+          "state": "unlisted"
+        }
+      }
+    },
+    {
+      "label": "Corollary 8.4",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053FixedCokernel_vectorIdeal_floor"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#corollary-84"
+        },
+        "arithmetic_certificate": {
+          "state": "unlisted"
+        }
+      }
+    },
+    {
+      "label": "Lemma 9.1",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053LowProductsFullFiniteListR2",
+        "PublicationFormalization.H1053.h1053LowProductsSurvive_descendsR3"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#lemma-91"
+        },
+        "arithmetic_certificate": {
+          "state": "unlisted"
+        }
+      }
+    },
+    {
+      "label": "Theorem 9.2",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053GeometricallyPrimeWindow_manuscript"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#theorem-92"
+        },
+        "arithmetic_certificate": {
+          "state": "specialization",
+          "evidence": "../examples/worked_ranks.py",
+          "scope": "One cubic on a base with a geometrically prime comparison ideal"
+        }
+      }
+    },
+    {
+      "label": "Corollary 9.3",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053JointFreeWindowManuscriptR3"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#corollary-93"
+        },
+        "arithmetic_certificate": {
+          "state": "unlisted"
+        }
+      }
+    },
+    {
+      "label": "Theorem 9.4",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053FixedAvoidProducts_manuscript"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#theorem-94"
+        },
+        "arithmetic_certificate": {
+          "state": "specialization",
+          "evidence": "../examples/worked_ranks.py",
+          "scope": "The same cubic on a base with product avoidance"
+        }
+      }
+    },
+    {
+      "label": "Theorem 9.5",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053OneRelation_manuscript"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#theorem-95"
+        },
+        "arithmetic_certificate": {
+          "state": "specialization",
+          "evidence": "../examples/worked_ranks.py",
+          "scope": "Maximal-rank specialization with a nonreduced early equation"
+        }
+      }
+    },
+    {
+      "label": "Theorem 9.6",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053EarlyRelation_manuscript"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#theorem-96"
+        },
+        "arithmetic_certificate": {
+          "state": "hypotheses",
+          "evidence": "../examples/worked_ranks.py",
+          "scope": "Source and central inequalities for offsets 5 and 3"
+        }
+      }
+    },
+    {
+      "label": "Theorem 9.7",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053ProfileAlpha_manuscript"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#theorem-97"
+        },
+        "arithmetic_certificate": {
+          "state": "hypotheses",
+          "evidence": "../examples/worked_ranks.py",
+          "scope": "Equality of the Hilbert functions and the two-step relation profile"
+        }
+      }
+    },
+    {
+      "label": "Theorem 9.8",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053ProfileThree_manuscript"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#theorem-98"
+        },
+        "arithmetic_certificate": {
+          "state": "hypotheses",
+          "evidence": "../examples/worked_ranks.py",
+          "scope": "Divided-power contraction support and the three-step dimensions"
+        }
+      }
+    },
+    {
+      "label": "Theorem 9.9",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053RegularWindow_manuscript"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#theorem-99"
+        },
+        "arithmetic_certificate": {
+          "state": "hypotheses",
+          "evidence": "../examples/worked_ranks.py",
+          "scope": "Variable bound and relation dimensions for two quartics"
+        }
+      }
+    },
+    {
+      "label": "Theorem 9.10",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053StablePointsManuscriptR2"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#theorem-910"
+        },
+        "arithmetic_certificate": {
+          "state": "hypotheses",
+          "evidence": "../examples/worked_ranks.py",
+          "scope": "Grid Hilbert profile and the finite Macaulay inequalities"
+        }
+      }
+    },
+    {
+      "label": "Theorem 9.11",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053TwoLateManuscript_both_ranks_coefficient_open",
+        "PublicationFormalization.H1053.h1053TwoLateManuscript_rank_coefficient_open"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#theorem-911"
+        },
+        "arithmetic_certificate": {
+          "state": "conditional",
+          "evidence": "../examples/worked_ranks.py",
+          "scope": "Mixed ranks assuming maximal rank for the degree-(N-9) group"
+        }
+      }
+    },
+    {
+      "label": "Corollary 9.12",
+      "declarations": [
+        "PublicationFormalization.H1053.h1053TwoLatePairedManuscript"
+      ],
+      "checks": {
+        "mathematical_correspondence": {
+          "state": "documented",
+          "evidence": "RESULT-NOTES.md#corollary-912"
+        },
+        "arithmetic_certificate": {
+          "state": "conditional",
+          "evidence": "../examples/worked_ranks.py",
+          "scope": "The common numerical calculation under the paired-base hypotheses"
+        }
+      }
+    }
+  ],
+  "declarations": {
+    "PublicationFormalization.H1053.f05IdealCoordinateTorsion_manuscript": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "EB46FE02F018A043A82BABB480F35CAA6DC0830863A01E6D268B62189DC8B28F"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053AllCubicShadow_manuscript": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "EF098C78DD97299E70B477271EFC5F262019195D05E7A331A6F811E360504EBC"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053CappedHybrid_chart_dimension": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "AC412E9BFF1B9D2874C141F9F42094DD15D80EE72D0C5809500A7893AABFB4BB"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053CoordinateShorteningManuscriptR2": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "3099EC980F04CE3D0F15B36F906C410F0EB8B138FB6931DF350555800035F4C0"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053CoordinateTailManuscript": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "17A18DDF1566230978410A37D173C39D617CC2E23E8F1132747F41F63E9901DA"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053EarlyRelation_manuscript": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "FBFC609A5F0FC9B3C8166F667A757467708E9B70F2946D249C3B97BB51AD78A8"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053FixedAvoidProducts_manuscript": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "83537B9AE22FC6E569C174096A6AAB3FAD1D15DD66C95D315DEE7CEB2B5731F7"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053FixedCokernel_gradedProductBudget": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "7CD813E6F77E3D87FFF87EBF170DABA8015CDD25BFB7CE14D198F40C9D017E55"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053FixedCokernel_gradedRelationSpace_eq": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "7CD813E6F77E3D87FFF87EBF170DABA8015CDD25BFB7CE14D198F40C9D017E55"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053FixedCokernel_jointProposition": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "D61FF8AEFE67EC9BE50B456CDDE34C8A18803CC69049270021E53E767A4D7FD3"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053FixedCokernel_kernelProducts_zero": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "5D2EEF41D191AA578BE9F018F830232D12FA5773FD00E34293AABA7561864606"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053FixedCokernel_mixedKernelProducts_zero": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "60099C979344E1AC033C1FC589170EA429C509380EFF07D59546366C3F7EDCEA"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053FixedCokernel_mixedMinimum": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "60099C979344E1AC033C1FC589170EA429C509380EFF07D59546366C3F7EDCEA"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053FixedCokernel_monomialTheorem": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "05B1FC9A210DEB893E2A4830F558B1BCF58BC13147EEC31F55EB8F7EBF66A564"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053FixedCokernel_vectorIdeal_floor": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "A2E935E9691B3D6C3928B69DDBF2A7DC26CF1D67BBBD61635273C80DA9D0476A"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053GeometricallyPrimeWindow_manuscript": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "42494338F71877B4AA13653B174F15974EE0236F2C8FA171F9D1E6EE48A6A31A"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053HilbertSeries_from_gradedRanks": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "D9A72435C9F50D2CDDB160892995C01310284C11810F8343AC447901CEF9725B"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "compact_rebuild",
+        "evidence": "verification/compact-clean-rebuild-v1.json"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053HilbertSeries_on_commonRankOpen": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "320FF9C2E4CEC99B1EA7B2763191C3A02E25FA064360685273ED9626D3A5CB79"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053JointFreeWindowManuscriptR3": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "E4C3B7EC580AF1B4C93E9B4CD5F1EE443895BECE3AE668AD1E98631F87203D6C"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053LateGradedLayerMap_range": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "D9A72435C9F50D2CDDB160892995C01310284C11810F8343AC447901CEF9725B"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "compact_rebuild",
+        "evidence": "verification/compact-clean-rebuild-v1.json"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053LateGraded_commonOpen": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "320FF9C2E4CEC99B1EA7B2763191C3A02E25FA064360685273ED9626D3A5CB79"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053LinearBlocksManuscript": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "4178BA23CB566DF3AAD84A2719AD6A1F341DBE416CE3579F2AAB388DC982FBE2"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053LowProductsFullFiniteListR2": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "978FD946CD886814EEC2D45A0D50E6B3B235281E9F8B3B23A3E7212344DDFB0D"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053LowProductsSurvive_descendsR3": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "7F0657C56319EB3B181AA847D202390E1169CAD6A042244CAD0B231D376A9C71"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053MixedB9_manuscript": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "65D1EFB70B857ACF1EB3DF614959F1CAE010E96CDF8FBEA08A4A58B652F1A05B"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "retained_objects",
+        "evidence": "REPRODUCE.md#c-import-only-theorem-12"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053MonomialLefschetzManuscript": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "C4B0A295828E56C1CFAF09C3914ACCE01E48912A34FCA450FBE559905B60BE69"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053MonomialPerfectPairing": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "9B6BC8F253D6AF610FB5E596A41917055195E2972663DD5BCCF3CA735EFFF201"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "compact_rebuild",
+        "evidence": "verification/compact-clean-rebuild-v1.json"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053MonomialVariableB_T1": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "296DA5E0D5FBFCDCE3FE50390C8166FF00D972EFB13029E65F1D0A715473FC74"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "targeted_build",
+        "evidence": "verification/reader-applications-v1.json",
+        "scope": "Compiled the exact source with retained dependencies"
+      },
+      "lean_import": {
+        "state": "checked",
+        "evidence": "verification/reader-applications-v1.json"
+      },
+      "downstream_application": {
+        "state": "local_consumer",
+        "evidence": "verification/reader-applications-v1.json",
+        "scope": "Separate Lake project using a local source dependency"
+      },
+      "statement_comparison": {
+        "state": "lean_type_check",
+        "evidence": "verification/corollary-6-7-local-check-v1.json",
+        "scope": "Strict type matched and the weakened bound was rejected"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053OneRelation_manuscript": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "79B7888A76323F1ABC1550B65BEE6082EC3D2D2085EC194719C2C8CDD5A0E64B"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053ProfileAlpha_manuscript": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "1F1E6EF1D5A89BEADF0EC0EF6F87A9E6706B38B733A0E8B9DE7E63DB900151CE"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053ProfileThree_manuscript": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "8EF43B9D0BFAC8527F1521BF336697C01278E33A2A84A6FAB1618A6180B7D0A7"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053QuadraticFull": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "BC8D554F5152A9891814AECC39C14ED02AA363647439B13C771882787D6C9BEC"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "compact_rebuild",
+        "evidence": "verification/compact-clean-rebuild-v1.json"
+      },
+      "lean_import": {
+        "state": "checked",
+        "evidence": "verification/compact-clean-rebuild-v1.json"
+      },
+      "downstream_application": {
+        "state": "local_consumer",
+        "evidence": "verification/compact-clean-rebuild-v1.json",
+        "scope": "Separate Lake project using a local source dependency"
+      },
+      "statement_comparison": {
+        "state": "checked",
+        "evidence": "verification/theorem-1-1-statement-match-v1.json"
+      },
+      "comparator": {
+        "state": "hosted_exports",
+        "evidence": "verification/theorem-1-1-hosted-comparator-v1.json"
+      },
+      "kernel_replay": {
+        "state": "hosted_exports",
+        "evidence": "verification/theorem-1-1-hosted-comparator-v1.json",
+        "scope": "Six recorded kernel checkers"
+      }
+    },
+    "PublicationFormalization.H1053.h1053RankReduction_manuscript": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "ADC24055E813615DEFD22EA103779AE58AC685437CEC442879EE57060A784E10"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053RegularWindow_manuscript": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "7EA4D71A42E1892DDB7EB00B10AD70E47581CDC06742B40D841F0EEF9C604439"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053SmallGeneralFactors_manuscript": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "E2A9F4C33AC44A96870AC32AD12CF59C1EDCEB89760F4DBAD5D9387DCA57524C"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053SmallMixedExampleR3": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "BF6D908E95BAA253FC8662240ED38B1823B40B623BB6FD455B594656B1F3B651"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "targeted_build",
+        "evidence": "verification/reader-applications-v1.json",
+        "scope": "Compiled the exact source with retained dependencies"
+      },
+      "lean_import": {
+        "state": "checked",
+        "evidence": "verification/reader-applications-v1.json"
+      },
+      "downstream_application": {
+        "state": "local_consumer",
+        "evidence": "verification/reader-applications-v1.json",
+        "scope": "Separate Lake project using a local source dependency"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053StablePointsManuscriptR2": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "583C452D38843A658307E5322ABFE5AC35D2E5D6C2CA99032114E61E536CD50B"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053SubsetAverageAndLefschetzR2": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "71FDCCD1AD3E683321185B30364B76205400A350F48A4ED1B788DB9F19025EE6"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053TwoLateManuscript_both_ranks_coefficient_open": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "3AE08F26B2D32CC2BBD1BB00F275257D69DC9F243A31A900034F4554CFEF4893"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "retained_objects",
+        "evidence": "verification/reader-applications-v1.json"
+      },
+      "downstream_application": {
+        "state": "archive_application",
+        "evidence": "verification/reader-applications-v1.json",
+        "scope": "Applied from a reader file using the restored proof project"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053TwoLateManuscript_rank_coefficient_open": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "C0132B94BC91629A2F444EA358369D574901B105705EF7AFE5C563E808295BD4"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "retained_objects",
+        "evidence": "verification/reader-applications-v1.json"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    },
+    "PublicationFormalization.H1053.h1053TwoLatePairedManuscript": {
+      "artifact_integrity": {
+        "state": "verified_bytes",
+        "evidence": "numbered-results.json",
+        "scope": "C0132B94BC91629A2F444EA358369D574901B105705EF7AFE5C563E808295BD4"
+      },
+      "archived_lean_evidence": {
+        "state": "archived",
+        "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "source_build": {
+        "state": "unlisted"
+      },
+      "lean_import": {
+        "state": "unlisted"
+      },
+      "downstream_application": {
+        "state": "unlisted"
+      },
+      "statement_comparison": {
+        "state": "unlisted"
+      },
+      "comparator": {
+        "state": "unlisted"
+      },
+      "kernel_replay": {
+        "state": "unlisted"
+      }
+    }
+  }
+}

@@ -1,8 +1,9 @@
 # Lean source snapshots from H1053 v0.1.0
 
 The [paper-to-Lean map](../RESULTS.md) links to the exact statement files
-for its 41 named declarations. This directory supplies the 33 files that
-are outside the compact Git package. Each file retains its original path
+for its 41 named declarations. This directory supplies 33 source snapshots,
+including two whose modules are also available in the expanded compact package.
+Each file retains its original path
 within this directory, original bytes and declaration line numbers. The
 [published index](../numbered-results.json) supplies the SHA-256 of every
 file here, and the catalogue generator verifies those digests.

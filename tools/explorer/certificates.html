@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>H1053 · Certificate Explorer</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="certificates.mjs"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="https://github.com/Vasya317/h1053-lean">H1053</a>
+    <nav aria-label="Explorer sections">
+      <a href="index.html#theorems">Theorem Explorer</a>
+      <a href="index.html#hilbert-series">Hilbert Series</a>
+      <a href="certificates.html" aria-current="page">Certificate Explorer</a>
+    </nav>
+  </header>
+  <main>
+    <section class="intro">
+      <h1>Certificate Explorer</h1>
+      <p>Find an endpoint obligation, follow its degree transfers, and replay the recorded rank witness.</p>
+      <p>
+        <a href="https://zenodo.org/records/25277287/files/H1053-v0.1.1.zip">Published indexes</a>
+        · <a href="https://zenodo.org/records/25042269/files/B9_CERTIFICATES.zip">Certificate archive</a>
+        · <a href="https://github.com/Vasya317/h1053-lean/blob/main/docs/THEOREM-1.2.md">Theorem 1.2</a>
+      </p>
+    </section>
+    <div class="workspace certificate-workspace">
+      <section class="controls" aria-labelledby="filter-title">
+        <h2 id="filter-title">Filter the archive</h2>
+        <form id="filters">
+          <label>Index
+            <select id="index" name="index">
+              <option value="endpoint">Endpoint obligations</option>
+              <option value="witness">Rank witnesses</option>
+            </select>
+          </label>
+          <div class="field-pair" id="coordinates"></div>
+          <label>Rank direction <select id="direction" name="direction">
+            <option value="">All directions</option>
+            <option value="cover">Cover</option>
+            <option value="injection">Injection</option>
+          </select></label>
+          <label>Witness ID <input name="name" placeholder="b9u6_001" autocomplete="off"></label>
+          <label>Recorded rank <input name="rank" inputmode="numeric" pattern="[0-9]+"></label>
+          <div class="field-pair">
+            <label>Matrix rows <input name="height" inputmode="numeric" pattern="[0-9]+"></label>
+            <label>Matrix columns <input name="width" inputmode="numeric" pattern="[0-9]+"></label>
+          </div>
+          <label>Degree multiplicities <input name="multiplicities" placeholder="0, 0, 2, 15" pattern="[0-9, ]+"></label>
+          <button class="primary" type="submit">Filter</button>
+          <button type="button" id="appendix">Appendix A.1 witness</button>
+          <button type="button" id="clear-filters">Clear filters</button>
+        </form>
+      </section>
+      <section class="results" aria-labelledby="index-title">
+        <h2 id="index-title">Archived records</h2>
+        <p id="index-count" aria-live="polite">Loading the published indexes.</p>
+        <div id="archive-table" hidden>
+          <div class="scrollable">
+            <table>
+              <thead><tr id="archive-columns"></tr></thead>
+              <tbody id="archive-rows"></tbody>
+            </table>
+          </div>
+          <div class="pagination">
+            <button type="button" id="previous">Previous</button>
+            <button type="button" id="next">Next</button>
+          </div>
+        </div>
+      </section>
+    </div>
+    <section id="record" class="series" aria-labelledby="record-title" hidden>
+      <h2 id="record-title" tabindex="-1"></h2>
+      <div id="record-body"></div>
+      <a href="https://github.com/Vasya317/h1053-lean/blob/main/docs/THEOREM-1.2.md#how-one-witness-covers-two-lists">How the degree assignment is used in the proof</a>
+    </section>
+  </main>
+  <footer>
+    <p>These are the published indexes of recorded matrices and transfers. Browsing them does not rerun Lean or recompute a rank.</p>
+  </footer>
+</body>
+</html>

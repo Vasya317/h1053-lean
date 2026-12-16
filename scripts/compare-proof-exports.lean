@@ -20,9 +20,11 @@ def primitives : Array Name :=
      "outParam"] : Array String).map String.toName
 
 public def main (args : List String) : IO Unit := do
-  let [challengePath, solutionPath] := args
-    | throw <| IO.userError "expected two paths to quarantined export data"
-  let raw ← IO.FS.readFile "comparator.json"
+  let (challengePath, solutionPath, configPath) ← match args with
+    | [challengePath, solutionPath] => pure (challengePath, solutionPath, "comparator.json")
+    | [challengePath, solutionPath, configPath] => pure (challengePath, solutionPath, configPath)
+    | _ => throw <| IO.userError "expected two export paths and an optional Comparator configuration"
+  let raw ← IO.FS.readFile configPath
   let cfg ← IO.ofExcept <| Json.parse raw >>= fromJson? (α := Lake.Check.Config)
   let names := cfg.theorem_names.map String.toName
   let defs := cfg.definition_names.getD #[] |>.map String.toName
