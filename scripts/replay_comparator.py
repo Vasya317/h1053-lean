@@ -68,7 +68,63 @@ def replay(bundle, verify_only):
                         challenge, solution], cwd=ROOT, check=True)
 
 
+def linux_comparator_pilot():
+    import os
+
+    subprocess.run(["df", "-h", "/", "/mnt"], check=True)
+    subprocess.run(["free", "-h"], check=True)
+    subprocess.run(["nproc"], check=True)
+    subprocess.run(["swapon", "--show"], check=True)
+    subprocess.run(["timeout", "20s", "du", "-sh", "/usr/share/dotnet",
+                    "/usr/local/lib/android", "/opt/ghc", "/opt/hostedtoolcache"], check=False)
+    parts = (
+        ("h1053-linux-pilot-v1.part01.bin", 20971520,
+         "cc2422c6f2c83c0b5cf88d5f0ee6acdb27e61555e39aece53003acc65cfd6d00"),
+        ("h1053-linux-pilot-v1.part02.bin", 19848856,
+         "3f608da722caab98738d7eefbfd0f523daf60af80ce864b79fbe05691856a692"),
+    )
+    present = [(ROOT / filename).is_file() for filename, _, _ in parts]
+    if not any(present):
+        print("H1053 runner preflight only. No Comparator verdict was produced.", flush=True)
+        return
+    if not all(present):
+        raise ValueError("The exact pilot transfer is incomplete")
+    with tempfile.TemporaryDirectory(prefix="h1053-linux-pilot-", dir=os.environ["RUNNER_TEMP"]) as folder:
+        scratch = Path(folder)
+        archive = scratch / "pilot.tar.gz"
+        with archive.open("xb") as target:
+            for filename, size, digest in parts:
+                source = ROOT / filename
+                if source.stat().st_size != size or sha(source) != digest:
+                    raise ValueError(f"The pilot transfer bytes differ: {filename}")
+                with source.open("rb") as part:
+                    shutil.copyfileobj(part, target)
+        if sha(archive) != "5c9da8a6d2b125248ccef61b5e37d7a01806e652fd09641ea9ca81b10ef7b8da":
+            raise ValueError("The reconstructed pilot differs")
+        with tarfile.open(archive, "r:gz") as payload:
+            payload.extractall(path=scratch, filter="data")
+        archive.unlink()
+        checkout = scratch / "checkout"
+        output = scratch / "linux-results"
+        subprocess.run(["sha256sum", "--check", "--quiet", "SHA256SUMS"], cwd=scratch, check=True)
+        command = [sys.executable, "-B", "scripts/replay_comparator_batch.py", str(scratch / "bundles/BUNDLES.json"),
+                   str(output), "--roster-sha256",
+                   "8e114a34797a58c0cc1d8e5094ae87b7468dcaea72f3d86b221721022aa54093", "--reuse-native-kernels"]
+        run = subprocess.run(command, cwd=checkout)
+        for file in sorted(output.rglob("*")) if output.exists() else []:
+            if file.is_file():
+                print(f"H1053_RECEIPT_BEGIN {file.relative_to(output).as_posix()}", flush=True)
+                print(file.read_text(encoding="utf-8").rstrip("\n"), flush=True)
+                print("H1053_RECEIPT_END", flush=True)
+        run.check_returncode()
+
+
 if __name__ == "__main__":
+    import os
+
+    if os.environ.get("GITHUB_REF") == "refs/heads/ci/h1053-linux-comparator":
+        linux_comparator_pilot()
+        raise SystemExit(0)
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("bundle", type=Path, help="Downloaded h1053-theorem-1-1-exports.tar.gz")
     parser.add_argument("--verify-only", action="store_true", help="Check the export bytes, not the proof")
