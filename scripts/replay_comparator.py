@@ -68,6 +68,29 @@ def replay(bundle, verify_only):
                         challenge, solution], cwd=ROOT, check=True)
 
 
+def diagnostic_draft_assets():
+    releases = subprocess.check_output(
+        ["gh", "api", "repos/Vasya317/h1053-lean/releases?per_page=100"], text=True
+    )
+    drafts = [release for release in json.loads(releases)
+              if release["draft"] and release["name"] == "H1053 diagnostic transfer probe"]
+    if len(drafts) != 1:
+        raise ValueError(f"Expected one diagnostic draft visible to the read-only workflow token, got {len(drafts)}")
+    return {asset["name"]: asset for asset in drafts[0]["assets"]}
+
+
+def download_diagnostic_asset(assets, name, path, digest):
+    asset = assets.get(name)
+    if not asset or asset["state"] != "uploaded":
+        raise ValueError(f"The exact uploaded diagnostic draft asset is missing: {name}")
+    endpoint = f"repos/Vasya317/h1053-lean/releases/assets/{int(asset['id'])}"
+    with path.open("xb") as target:
+        subprocess.run(["gh", "api", "-H", "Accept: application/octet-stream", endpoint],
+                       stdout=target, check=True)
+    if path.stat().st_size != asset["size"] or sha(path) != digest:
+        raise ValueError(f"The diagnostic draft asset did not match its exact bytes: {name}")
+
+
 def linux_comparator_pilot():
     import os
 
@@ -117,28 +140,40 @@ def linux_comparator_pilot():
             ("h1053-linux-small-v1.part31.bin", 20971520, "02015dd771b305e4ba3131ca117f6f4f9b4e1d273698ca8928a84ed0fffe53b6"),
             ("h1053-linux-small-v1.part32.bin", 3940779, "efce0f3ed43172f261e67f1d1aea4fef7b193a21c852e706418c4c86fec2ae22"),
     )
-    is_batch = any((ROOT / filename).is_file() for filename, _, _ in batch_parts)
+    is_draft_transfer = bool(os.environ.get("GH_TOKEN"))
+    is_batch = is_draft_transfer or any((ROOT / filename).is_file() for filename, _, _ in batch_parts)
     parts = batch_parts if is_batch else pilot_parts
     archive_digest = ("176956ff38a4d95a86385a10a5496b59da82262e0d98e15ae4628b8ac375ee64" if is_batch
                       else "5c9da8a6d2b125248ccef61b5e37d7a01806e652fd09641ea9ca81b10ef7b8da")
     roster_digest = ("24b7a37ebd26b5dcf75560b36d108015d47aa695e7c47054dbdde80aaa8d6586" if is_batch
                      else "8e114a34797a58c0cc1d8e5094ae87b7468dcaea72f3d86b221721022aa54093")
     present = [(ROOT / filename).is_file() for filename, _, _ in parts]
-    if not any(present):
+    if not is_draft_transfer and not any(present):
         print("H1053 runner preflight only. No Comparator verdict was produced.", flush=True)
         return
-    if not all(present):
+    if not is_draft_transfer and not all(present):
         raise ValueError("The exact selected transfer is incomplete")
     with tempfile.TemporaryDirectory(prefix="h1053-linux-pilot-", dir=os.environ["RUNNER_TEMP"]) as folder:
         scratch = Path(folder)
         archive = scratch / "pilot.tar.gz"
-        with archive.open("xb") as target:
-            for filename, size, digest in parts:
-                source = ROOT / filename
-                if source.stat().st_size != size or sha(source) != digest:
-                    raise ValueError(f"The pilot transfer bytes differ: {filename}")
-                with source.open("rb") as part:
-                    shutil.copyfileobj(part, target)
+        if is_draft_transfer:
+            assets = diagnostic_draft_assets()
+            probe = scratch / "h1053-linux-small-v1-transfer.json"
+            download_diagnostic_asset(assets, probe.name, probe, "82107b039f2ee281dc114fbc49fcf5c0edab6141b1a63ada34fd42fceefae846")
+            print("PASS: read-only workflow token retrieved and verified the diagnostic draft marker.", flush=True)
+            asset_name = "h1053-linux-comparator-remaining-small-v1.tar.gz"
+            if asset_name not in assets:
+                print("Diagnostic draft transport check only. No Comparator verdict was produced.", flush=True)
+                return
+            download_diagnostic_asset(assets, asset_name, archive, archive_digest)
+        else:
+            with archive.open("xb") as target:
+                for filename, size, digest in parts:
+                    source = ROOT / filename
+                    if source.stat().st_size != size or sha(source) != digest:
+                        raise ValueError(f"The pilot transfer bytes differ: {filename}")
+                    with source.open("rb") as part:
+                        shutil.copyfileobj(part, target)
         if sha(archive) != archive_digest:
             raise ValueError("The reconstructed transfer differs")
         with tarfile.open(archive, "r:gz") as payload:
