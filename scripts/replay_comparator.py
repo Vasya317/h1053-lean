@@ -148,9 +148,13 @@ def linux_comparator_pilot():
         checkout = scratch / "checkout"
         output = scratch / "linux-results"
         subprocess.run(["sha256sum", "--check", "--quiet", "SHA256SUMS"], cwd=scratch, check=True)
-        command = [sys.executable, "-B", "scripts/replay_comparator_batch.py", str(scratch / "bundles/BUNDLES.json"),
-                   str(output), "--roster-sha256",
-                   roster_digest, "--reuse-native-kernels"]
+        roster = str(scratch / "bundles/BUNDLES.json")
+        if is_batch:
+            command = [sys.executable, "-B", str(ROOT / "scripts/linux_compact_parallel.py"), str(checkout),
+                       roster, str(output), roster_digest]
+        else:
+            command = [sys.executable, "-B", "scripts/replay_comparator_batch.py", roster, str(output),
+                       "--roster-sha256", roster_digest, "--reuse-native-kernels"]
         run = subprocess.run(command, cwd=checkout)
         for file in sorted(output.rglob("*")) if output.exists() else []:
             if file.is_file():
