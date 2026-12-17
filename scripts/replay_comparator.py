@@ -68,29 +68,6 @@ def replay(bundle, verify_only):
                         challenge, solution], cwd=ROOT, check=True)
 
 
-def diagnostic_draft_assets():
-    releases = subprocess.check_output(
-        ["gh", "api", "repos/Vasya317/h1053-lean/releases?per_page=100"], text=True
-    )
-    drafts = [release for release in json.loads(releases)
-              if release["draft"] and release["name"] == "H1053 diagnostic transfer probe"]
-    if len(drafts) != 1:
-        raise ValueError(f"Expected one diagnostic draft visible to the read-only workflow token, got {len(drafts)}")
-    return {asset["name"]: asset for asset in drafts[0]["assets"]}
-
-
-def download_diagnostic_asset(assets, name, path, digest):
-    asset = assets.get(name)
-    if not asset or asset["state"] != "uploaded":
-        raise ValueError(f"The exact uploaded diagnostic draft asset is missing: {name}")
-    endpoint = f"repos/Vasya317/h1053-lean/releases/assets/{int(asset['id'])}"
-    with path.open("xb") as target:
-        subprocess.run(["gh", "api", "-H", "Accept: application/octet-stream", endpoint],
-                       stdout=target, check=True)
-    if path.stat().st_size != asset["size"] or sha(path) != digest:
-        raise ValueError(f"The diagnostic draft asset did not match its exact bytes: {name}")
-
-
 def linux_comparator_pilot():
     import os
 
@@ -107,73 +84,62 @@ def linux_comparator_pilot():
          "3f608da722caab98738d7eefbfd0f523daf60af80ce864b79fbe05691856a692"),
     )
     batch_parts = (
-            ("h1053-linux-small-v1.part01.bin", 20971520, "064d7ff324a9ecb1ef43510504fda297b7b82211dd30c0a4cb123390195adb5c"),
-            ("h1053-linux-small-v1.part02.bin", 20971520, "7c1b421de14fc9496768898a13f36692c56c5cc71c2028c3ec578ebad69dc3a3"),
-            ("h1053-linux-small-v1.part03.bin", 20971520, "7286b1fa8ef0868734254bdd11759ea9c34d629c94ac2f36828f784600ba6c5a"),
-            ("h1053-linux-small-v1.part04.bin", 20971520, "eac81bb5afb2349f8b109657279f9c5c4ca79eea180833e976e4771a715139fd"),
-            ("h1053-linux-small-v1.part05.bin", 20971520, "59e33107c0346bb25db4f3fad8453bcbb0267f67419f224d8292406c4976cd4d"),
-            ("h1053-linux-small-v1.part06.bin", 20971520, "950c038f49d2c1935f5a893225278edc2056aef0adbfd6e02d5b41db3eb1e8ab"),
-            ("h1053-linux-small-v1.part07.bin", 20971520, "4bc9f0fb379bbbc0831251e119a34693b4817a19a553a1caeeb0d65297a1db30"),
-            ("h1053-linux-small-v1.part08.bin", 20971520, "bb9986b8bc09da83f0eb597af40a9901d5afc815e87ad54c7f1bcab4c88c3064"),
-            ("h1053-linux-small-v1.part09.bin", 20971520, "539fc2aea40d656f7a8b51440010d26a71fa7f5b2a6f6d39bd7cdcafb7878057"),
-            ("h1053-linux-small-v1.part10.bin", 20971520, "5149df12b4bba339d8e4cf3d57d276d481bb16836548b9be4577e7580bae9968"),
-            ("h1053-linux-small-v1.part11.bin", 20971520, "f7833867e0304e723119038c4d627715515b427e545f513e25ca0a2ab3f6696e"),
-            ("h1053-linux-small-v1.part12.bin", 20971520, "0e7f38f4276514172dd846691c0634fe679d6747d67c6f799d5dc09fd306ba14"),
-            ("h1053-linux-small-v1.part13.bin", 20971520, "16b2583861541febce5e2f85ad29be078cbd81c1984d90b1e260bcfff5c18d15"),
-            ("h1053-linux-small-v1.part14.bin", 20971520, "531edd8c7e1f09a2f9df185554d2f28aaa5572e4ac2ee2d28e9de54922534706"),
-            ("h1053-linux-small-v1.part15.bin", 20971520, "9d5f233a61e252d50945e64f3443f4b13eee29768dc766beda7faf84c510fc9d"),
-            ("h1053-linux-small-v1.part16.bin", 20971520, "dbb37980bcabe2d545d94195eb4a353f3ad4d0bd23321a1c78ba5a973143c036"),
-            ("h1053-linux-small-v1.part17.bin", 20971520, "bc966883b0d2bd60e977869656d2dd871f411dd54934868b2e279e4cb509f8a8"),
-            ("h1053-linux-small-v1.part18.bin", 20971520, "999b92fd4c27a0a3b01e90a7d389fe4a03876cb8c26baf8b7fcaf86c737b65e0"),
-            ("h1053-linux-small-v1.part19.bin", 20971520, "be873c3ef423a643dc7f0fe65a409c0dfeb4aac3cc4ef1422d08521599843b9c"),
-            ("h1053-linux-small-v1.part20.bin", 20971520, "eb15981f04b7046d54f72be4dd7f2743d0168b5955553cb173945dc0a00f268e"),
-            ("h1053-linux-small-v1.part21.bin", 20971520, "6a2470df5ed0b479c47548c354758eda8ea7776e8b221e88ea28f9a5fed010c7"),
-            ("h1053-linux-small-v1.part22.bin", 20971520, "d7551f39a10e27c59373635aed6f740a223689cdd11416e5ba79e6fb81ea1332"),
-            ("h1053-linux-small-v1.part23.bin", 20971520, "d7ae4a7dd525306bc4e22fcf424bb715227ded9f0ff5fdc6462bf1d44a752f65"),
-            ("h1053-linux-small-v1.part24.bin", 20971520, "8d77182cc54c13b69d4eb4925019c947e135638e358643f3953604c5b87dddc5"),
-            ("h1053-linux-small-v1.part25.bin", 20971520, "863bc2666d668787d188cd30ee8efa41df45a901abedde7d86a915966c966c2e"),
-            ("h1053-linux-small-v1.part26.bin", 20971520, "286e0a6c8be86c23aef325703f00f89e6d647088f43029d6d578f93462b60ece"),
-            ("h1053-linux-small-v1.part27.bin", 20971520, "5a286903148a496c8a5b54dfdd525aba8478287bbf359c0a8ce9f7c1ccec1cdb"),
-            ("h1053-linux-small-v1.part28.bin", 20971520, "42b0fd90f3c08dab97ffb140b0cbf602bd2db8d9af4c6b3dd7f16774ce3776c9"),
-            ("h1053-linux-small-v1.part29.bin", 20971520, "d135de4e3aff153120dc94df184f5ef17809afd8d90a9b1f782d42938d275ee4"),
-            ("h1053-linux-small-v1.part30.bin", 20971520, "eb084eb1b305768dae6779c47241c4751f3a307b3ed6039f2deb08b5b0390458"),
-            ("h1053-linux-small-v1.part31.bin", 20971520, "02015dd771b305e4ba3131ca117f6f4f9b4e1d273698ca8928a84ed0fffe53b6"),
-            ("h1053-linux-small-v1.part32.bin", 3940779, "efce0f3ed43172f261e67f1d1aea4fef7b193a21c852e706418c4c86fec2ae22"),
+        ("h1053-linux-small-v2.part01.bin", 19922944, "6e429f0bcf15bc6e1e4e420992c8e41e85eb6485a4f3f56d780fcf78bfa10aad"),
+        ("h1053-linux-small-v2.part02.bin", 19922944, "161c084a0a2e4cbf9e38847a3309d4cd22146ec2d3807b68e4d6e85092faca0d"),
+        ("h1053-linux-small-v2.part03.bin", 19922944, "9687237dfbbc24594f1e14a87057d5ba69529b82183d137c665d693c86acf52c"),
+        ("h1053-linux-small-v2.part04.bin", 19922944, "7a7ee37f729e3c2136dcdc5be0b68d9a83954eae5f220446d0019b4238ce7a8c"),
+        ("h1053-linux-small-v2.part05.bin", 19922944, "e523feefd46f213fb79fd25570de6b00ac6171ef5a3cd8cf27cd476d9dbc4f3c"),
+        ("h1053-linux-small-v2.part06.bin", 19922944, "6dea3c78d29d8967e286b8c5853dc9fe33d41daf2f173b7632f5c1369df27088"),
+        ("h1053-linux-small-v2.part07.bin", 19922944, "bbcfc2d63833204b608773517d106c293cb65dbad3247347c676c1aff257396a"),
+        ("h1053-linux-small-v2.part08.bin", 19922944, "c49817583dce7d9efb0fe9e44cccb3c97a6fc6cc4676ba7ca1a64833f4e1d030"),
+        ("h1053-linux-small-v2.part09.bin", 19922944, "055f6bd05d13cdc762e2d75a6c4dcb4d9c2b758ab2e15f453b98151558914ff0"),
+        ("h1053-linux-small-v2.part10.bin", 19922944, "05fee0c034dbf40015ad2d8c45679b9aa1f0df6f56ced762f617a8d1a6cebdcb"),
+        ("h1053-linux-small-v2.part11.bin", 19922944, "ada27a2020dfcf51743c2e9607ec284fd15c8c8b72662a50e96dc18f5be40c8d"),
+        ("h1053-linux-small-v2.part12.bin", 19922944, "cc34e2208bd89396c15f0b8ea5a49a637366d758db5e7555b1d5620bb9f6a20b"),
+        ("h1053-linux-small-v2.part13.bin", 19922944, "e0ea97e8b0f7400e9c57827810febb95a8f451e6a227ded1059da139af9afee2"),
+        ("h1053-linux-small-v2.part14.bin", 19922944, "65c9d04e06cae6b49a98936afb2f7e69132789695ebb614dfd1b03db0fb8bcb9"),
+        ("h1053-linux-small-v2.part15.bin", 19922944, "43091e96b59e2e67f6aa28ebcf8418a91b3f3bdc72361ff4a928c19ea32108fe"),
+        ("h1053-linux-small-v2.part16.bin", 19922944, "f2d1ba9d216e33225a90b167f332cb303997f3c6ec1369078018171a411a66db"),
+        ("h1053-linux-small-v2.part17.bin", 19922944, "0b9fdfd7d3f89deb3736b2e3ba27e4ac4ed3686275868309683c5a900a87167c"),
+        ("h1053-linux-small-v2.part18.bin", 19922944, "de3e175a17e1bdb12a4ae8f5a37c03b0cecb79aaa0a08f622528e83dc0aee07a"),
+        ("h1053-linux-small-v2.part19.bin", 19922944, "51826cc86929baa9d835d84e3c4f324cf588f2ab31e347812e4f7b2a485a6a38"),
+        ("h1053-linux-small-v2.part20.bin", 19922944, "28847ec3499be4e02fccc0562bb59e1d7f6382076d4506f095c7aa326ac6ac98"),
+        ("h1053-linux-small-v2.part21.bin", 19922944, "2135b077b13af25293e5706c1f609ce70684ea55d89624fea62186190c4ab65a"),
+        ("h1053-linux-small-v2.part22.bin", 19922944, "7d1d7ac41a43909ffadf5decd58984973ac0f6f3ee946c773928b1929abe739d"),
+        ("h1053-linux-small-v2.part23.bin", 19922944, "893a07c666862af0ac449d3518941797970c076b53f5e4eebbe5d1efb6e45b16"),
+        ("h1053-linux-small-v2.part24.bin", 19922944, "4bb6101f68969002578b590984f33e652d4bd3601619ee02a193e5fd850bde62"),
+        ("h1053-linux-small-v2.part25.bin", 19922944, "52affdc8f359ebeb764de8b645c976d182874a495c2c194fb97498e2bcfb88f8"),
+        ("h1053-linux-small-v2.part26.bin", 19922944, "4d310b5ece0997f9fb1e154ff4a475ab5420dc34882a9eabcca86dad567249ff"),
+        ("h1053-linux-small-v2.part27.bin", 19922944, "ec798dc6b0cc3c1ca188abe71103552f394ea01a5a42541357f501efa6d491a1"),
+        ("h1053-linux-small-v2.part28.bin", 19922944, "1fb239d816b415b8d343545c444826bfe21f05b616a5b2456b0bf1686018fd7b"),
+        ("h1053-linux-small-v2.part29.bin", 19922944, "4a4c9e60368c543aa0277533b1459c14c0e54b0f53b68e26ed28c60b9ce97948"),
+        ("h1053-linux-small-v2.part30.bin", 19922944, "bb6a3cb309ca17ec8f5872839e5d069bb3868f0f8f16730f8b13e7d587151d33"),
+        ("h1053-linux-small-v2.part31.bin", 19922944, "605938d0650a5bd13a49c2ff1a5ae1cdc9b6bf46cb451b084c6155707a6e7584"),
+        ("h1053-linux-small-v2.part32.bin", 19922944, "f53e6a7601275dcba3322a0d92a4dd780e281e23683fe253462591d393d381fc"),
+        ("h1053-linux-small-v2.part33.bin", 16523691, "2abea0aeabc535fd4e8acf1856da96a28b68c077429fe67148cd5372886aa20a"),
     )
-    is_draft_transfer = bool(os.environ.get("GH_TOKEN"))
-    is_batch = is_draft_transfer or any((ROOT / filename).is_file() for filename, _, _ in batch_parts)
+    is_batch = any((ROOT / filename).is_file() for filename, _, _ in batch_parts)
     parts = batch_parts if is_batch else pilot_parts
     archive_digest = ("176956ff38a4d95a86385a10a5496b59da82262e0d98e15ae4628b8ac375ee64" if is_batch
                       else "5c9da8a6d2b125248ccef61b5e37d7a01806e652fd09641ea9ca81b10ef7b8da")
     roster_digest = ("24b7a37ebd26b5dcf75560b36d108015d47aa695e7c47054dbdde80aaa8d6586" if is_batch
                      else "8e114a34797a58c0cc1d8e5094ae87b7468dcaea72f3d86b221721022aa54093")
     present = [(ROOT / filename).is_file() for filename, _, _ in parts]
-    if not is_draft_transfer and not any(present):
+    if not any(present):
         print("H1053 runner preflight only. No Comparator verdict was produced.", flush=True)
         return
-    if not is_draft_transfer and not all(present):
+    if not all(present):
         raise ValueError("The exact selected transfer is incomplete")
     with tempfile.TemporaryDirectory(prefix="h1053-linux-pilot-", dir=os.environ["RUNNER_TEMP"]) as folder:
         scratch = Path(folder)
         archive = scratch / "pilot.tar.gz"
-        if is_draft_transfer:
-            assets = diagnostic_draft_assets()
-            probe = scratch / "h1053-linux-small-v1-transfer.json"
-            download_diagnostic_asset(assets, probe.name, probe, "82107b039f2ee281dc114fbc49fcf5c0edab6141b1a63ada34fd42fceefae846")
-            print("PASS: read-only workflow token retrieved and verified the diagnostic draft marker.", flush=True)
-            asset_name = "h1053-linux-comparator-remaining-small-v1.tar.gz"
-            if asset_name not in assets:
-                print("Diagnostic draft transport check only. No Comparator verdict was produced.", flush=True)
-                return
-            download_diagnostic_asset(assets, asset_name, archive, archive_digest)
-        else:
-            with archive.open("xb") as target:
-                for filename, size, digest in parts:
-                    source = ROOT / filename
-                    if source.stat().st_size != size or sha(source) != digest:
-                        raise ValueError(f"The pilot transfer bytes differ: {filename}")
-                    with source.open("rb") as part:
-                        shutil.copyfileobj(part, target)
+        with archive.open("xb") as target:
+            for filename, size, digest in parts:
+                source = ROOT / filename
+                if source.stat().st_size != size or sha(source) != digest:
+                    raise ValueError(f"The pilot transfer bytes differ: {filename}")
+                with source.open("rb") as part:
+                    shutil.copyfileobj(part, target)
         if sha(archive) != archive_digest:
             raise ValueError("The reconstructed transfer differs")
         with tarfile.open(archive, "r:gz") as payload:
