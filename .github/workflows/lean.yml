@@ -92,9 +92,9 @@ jobs:
 
   comparator:
     if: github.event_name == 'workflow_dispatch' && (inputs.scope == 'comparator' || inputs.scope == 'all')
-    name: Compare Theorem 1.1 and replay external kernels
+    name: Replay H1053 proofs in the diagnostic Linux sandbox
     runs-on: ubuntu-22.04
-    timeout-minutes: 30
+    timeout-minutes: 60
     env:
       LEAN_NUM_THREADS: "2"
     steps:
@@ -115,10 +115,13 @@ jobs:
           sudo apt-get install -y -qq bubblewrap
           bwrap --unshare-all --ro-bind / / /usr/bin/true
       - name: Download the clean-build proof exports
+        if: github.ref != 'refs/heads/ci/h1053-linux-comparator'
         run: |
           curl --fail --location --retry 3 --max-time 180 -o "$RUNNER_TEMP/exports.tar.gz" \
             https://github.com/Vasya317/h1053-lean/releases/download/proof-exports-theorem-1-1-v1/h1053-theorem-1-1-exports.tar.gz
       - name: Verify the exact exports and replay all kernels in the sandbox
+        env:
+          GH_TOKEN: ${{ github.ref == 'refs/heads/ci/h1053-linux-comparator' && github.token || '' }}
         run: /usr/bin/time -v python scripts/replay_comparator.py "$RUNNER_TEMP/exports.tar.gz"
 
   api-docs:
