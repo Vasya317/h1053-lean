@@ -1,0 +1,11 @@
+module
+import PublicationFormalization
+
+#print axioms PublicationFormalization.H1053.h1053QuadraticFull
+#print axioms PublicationFormalization.H1053.h1053MonomialPerfectPairing
+#print axioms PublicationFormalization.H1053.h1053SmallMixedExampleR3
+#print axioms PublicationFormalization.H1053.h1053HilbertSeries_from_gradedRanks
+#print axioms PublicationFormalization.H1053.h1053LateGradedLayerMap_range
+#print axioms PublicationFormalization.H1053.h1053SmallGeneralFactors_manuscript
+#print axioms PublicationFormalization.H1053.h1053MonomialVariableB_T1
+#print axioms PublicationFormalization.H1053.h1053GeometricallyPrimeWindow_manuscript

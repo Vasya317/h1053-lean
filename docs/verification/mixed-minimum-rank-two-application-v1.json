@@ -1,0 +1,52 @@
+{
+  "schema": "h1053-bound-reader-application-v1",
+  "results": [
+    "Corollary 8.3"
+  ],
+  "scope": "The minimum rank of multiplication by a nonzero linear form from degree one to degree two is two on the mixed quotient with one cubic and two square generators.",
+  "source": "examples/consumer/ImportMixedMinimum.lean",
+  "applied_declaration": "PublicationFormalization.H1053.h1053FixedCokernel_mixedMinimum",
+  "consequence": "mixedLinearMinimumRankTwo",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "examples/consumer/ImportMixedMinimum.lean"
+  ],
+  "proof_object_provenance": {
+    "stage": "h1053-16-proof-graph-cokernel-combined-v43-s28-r2-pinned-v1",
+    "plan_sha256": "97E9DDF43736B7900FD801464824F0C3025C7ED204F16545AB0AF1CA7EC528C3",
+    "receipts": [
+      [
+        "FixedCokernelMixedMinimum",
+        "8B8FA0FECED7FA9DCA22C30ADF8F920BC4F31AA9DEC243749B110C9A79A81372",
+        "39C17EE7C233F0054A8CBDB891CAA12F3EDDFCFF0857553C0D7937C526FC83FC"
+      ]
+    ],
+    "terminal_manifest_sha256": "4E063A388537050B0EFD4C35BA0894E706A9EFF68784A959524A4AB27B50A248",
+    "closure_members": 552
+  },
+  "resource_limits": {
+    "cpu_percent": 50,
+    "memory_mib": 4096
+  },
+  "peak_job_commit_mib": 3475.5,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/mixed-minimum-rank-two-application-v1.log",
+    "sha256": "c2fefe4cbb6b3e2f45a06809a163c228da353354571ec4ccb244c99111af1e7c",
+    "original_log_sha256": "406cd85c8659867512237fbca8aa6712e17b21f7d5e8b0ede43bfc3dc40f404f",
+    "inputs_sha256": {
+      "docs/verification/retained-root-imports-v2.json": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+      "examples/consumer/ImportMixedMinimum.lean": "5f3d90e338042cb8673a3fab385d27058bfee699eb3a093c1f9acc7fe616eca8"
+    }
+  }
+}

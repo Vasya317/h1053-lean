@@ -1,0 +1,85 @@
+{
+  "schema": "h1053-theorem-9-11-specialization-v1",
+  "scope": "Two exact rational multiplication minors and the corresponding Theorem 9.11 dimension formula in degree 150. The Lean application has its own receipt.",
+  "python": "3.12.16",
+  "command": [
+    "python",
+    "-B",
+    "examples/witnesses/check_two_late_specialization.py",
+    "--expected",
+    "docs/verification/theorem-9-11-specialization-v1.json"
+  ],
+  "result": {
+    "base_degrees": [
+      5,
+      5,
+      5,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+    ],
+    "socle_degree": 156,
+    "early_ideal_dimensions": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      63,
+      693,
+      5313
+    ],
+    "target_degree": 150,
+    "target_dimension": 230167,
+    "first_form_degree": 147,
+    "first_source_degree": 3,
+    "first_source_dimension": 1771,
+    "second_form_degree": 148,
+    "second_source_degree": 2,
+    "second_source_dimension": 231,
+    "forms_sha256": "99d6e5a1a8c24913171a2edfa1608d413a867c098213fd403b9f86083540beb3",
+    "coefficient_table_sha256": "1372de5a33422c3c4bb5e6d3761f01208dee1e63dd60a9ca900692ed7c2d1d8d",
+    "matrix_sha256": "c6dac0b4a4ec0617c46707175af758541b1aa7a3def96d809647bd7d0511b754",
+    "first_minor": {
+      "size": 7084,
+      "determinant_in_pivot_order": 1,
+      "pivot_sha256": "93d153060d4879d2011e73d9c5d6950186ffc4860b5c0e631bf8d636f1932c50"
+    },
+    "combined_minor": {
+      "size": 8239,
+      "determinant_in_pivot_order": 1,
+      "pivot_sha256": "b6fccc9fc7edb277e8d9fec235b4269ea39fc2208678cdeb1d8ab786875ea3a9"
+    },
+    "added_rank_modulo_first_image": 1155,
+    "quotient_dimension": 221928
+  },
+  "run": {
+    "exit_code": 0,
+    "sha256": "446e17178b80bc94d3bcc68e6b76d8733b5beebfb7d4250efe37a61a56cb9896",
+    "log": "logs/theorem-9-11-specialization-v1.log",
+    "inputs_sha256": {
+      "examples/witnesses/check_two_late_specialization.py": "eb040648f5800e0f2551568d0327a02e49f9a91167629fd5a82c6c3c0b45c38f",
+      "examples/witnesses/check_profile_formula.py": "5e32acf1593daf0524afa34575764962c31ba3fff96f202c63116be52353116d",
+      "examples/witnesses/verify.py": "621f5fc0a2d5082a36b644ac5eade2a3fd790018a33364a88ae73d55a57b8312",
+      "examples/witnesses/cases.json": "22e948f776c7abc1cc198ceda427f1794c07ae797f9893144dfe37efb3212b0f",
+      "examples/witnesses/expected.json": "4723df7b423eba4cf39bf1be3a01d09df041a7a647d81663647a6e12687cbcd8",
+      "docs/verification/theorem-9-11-degree150-application-v1.json": "c61d0ca9bb47e2f2070210735eaa3cb84b5d17e09de100d17e6fd185522a83fb"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'_private.examples.consumer.ImportStablePointsWitness.0.H1053Consumer.stablePointsDegree82' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: Theorem 9.10 yields the degree-82 dimension 53839; source SHA-256 0ab2ae38957c27d9c02ec867f8de70e044e026734f859ef8d30027c30129a335
+Peak sampled working-set sum: 879.8 MiB; Windows job memory peak counter: 2981.4 MiB

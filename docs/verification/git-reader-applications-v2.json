@@ -1,0 +1,54 @@
+{
+  "schema": "h1053-git-reader-applications-v2",
+  "git_revision": "9ec9210bff3edc4da7edd00bbdabd7ab416da542",
+  "git_url": "https://github.com/Vasya317/h1053-lean.git",
+  "platform": "Windows",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "transitive_revisions": {
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "plausible": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+    "LeanSearchClient": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+    "importGraph": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+    "proofwidgets": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+    "aesop": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+    "Qq": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+    "batteries": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+    "Cli": "50810f72af7618bee62fe9800dc26e806c188703"
+  },
+  "consumer_manifest_sha256": "69bbe773b7997ebab683f5761145ab07c06f1a46299eb197e12464e01817e427",
+  "public_compact_source_inventory_sha256": "07e857765fe650db1ad131055a2a958a607f31f8918ddde2d34dc1445d628ebc",
+  "retained_package_objects": {
+    "files": 2616,
+    "bytes": 217415435,
+    "inventory_sha256": "7ac7a12b54807fb64a7efc906016519680276554afbb49a5281648bf29078ddd",
+    "inventory_encoding": "Sorted relative paths with [size, SHA-256], indented JSON with terminal LF"
+  },
+  "inputs_sha256": {
+    "scripts/check_cached_git_consumer.py": "fdc8d3def2901b89ccee129afce79e03618b816e1c54fb8ad9196ad13ba54d5b",
+    "scripts/check_git_consumer.py": "790e705808802ab2c7e261d66934fe49d47bdca4f818e210cdd95e5ca919e8d5",
+    "examples/consumer/ImportH1053.lean": "4521dcf0d72033a3d173efd5ab6b337cd939e26eb6563d435e8499b18f15de16",
+    "examples/consumer/ImportTwoCubics.lean": "1ceca5d56ffec53587b5edf261fb33e866fa0e7bbf1d9824de0d5aeb04c2a2f3",
+    "examples/consumer/ImportWidthFour.lean": "e366daaba94ce91c95274d911bb0a9922cb725f4d9cf9184b7714e78a7613cd1",
+    "examples/consumer/ImportVariableBound.lean": "3b9c4d6b65937fe3b770772315cc0f9e663e7b25c1ec2e61d3eab5ffd6f64bb3",
+    "examples/consumer/ImportPrimeWindow.lean": "9f3164931f856b1f3397c868c0b0ac63c5cb9d096589667887b4c32cfefe8ffb"
+  },
+  "applications": {
+    "PublicationFormalization.H1053.h1053QuadraticFull": "examples/consumer/ImportH1053.lean",
+    "PublicationFormalization.H1053.h1053SmallMixedExampleR3": "examples/consumer/ImportTwoCubics.lean",
+    "PublicationFormalization.H1053.h1053SmallGeneralFactors_manuscript": "examples/consumer/ImportWidthFour.lean",
+    "PublicationFormalization.H1053.h1053MonomialVariableB_T1": "examples/consumer/ImportVariableBound.lean",
+    "PublicationFormalization.H1053.h1053GeometricallyPrimeWindow_manuscript": "examples/consumer/ImportPrimeWindow.lean"
+  },
+  "run": {
+    "exit_code": 0,
+    "sha256": "262f2f8abf6e6efa627efd83897b2a7714a55ba26766d20b687108860a1dba52",
+    "original_log_sha256": "86a3fa534337f81e5badecd1ef465174ef58d28d980290359d05444088ff6a89",
+    "log": "logs/git-reader-applications-v2.log",
+    "cpu_hard_cap_percent": 50,
+    "memory_hard_cap_mib": 8192,
+    "job_peak_commit_mib": 4546.0,
+    "command": "python -B scripts/check_cached_git_consumer.py .restore/hc --revision 9ec9210bff3edc4da7edd00bbdabd7ab416da542"
+  },
+  "scope": "A separate Lake project consumed the exact Git base from local Git objects and retained Lean dependencies."
+}

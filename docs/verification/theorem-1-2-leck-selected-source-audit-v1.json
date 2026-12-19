@@ -1,0 +1,17 @@
+{
+  "verified_unmodified_source_members": 8724,
+  "modified_files": {
+    "kernel/src/check.rs": {
+      "original": "a36a1e357028722dbd8a7fb8f392f8a2ced60d8c5478309c7e8f99290ed97ab1",
+      "patched": "775a1845b406d2f8988c1d0d9bd30e03af97f17113600861cb732aa102fe20b1",
+      "original_raw": "56d791f50a037ceda6680c39948c2f6868d9a2629d5b31186d5af208315a457c"
+    },
+    "kernel/src/main.rs": {
+      "original": "8055b54c570b6d5eb65da6edfdb4b5b5be38397b541f74e08d70b4c2a36f8e89",
+      "patched": "ddca6290ec4af885ee1b7d3b42d95c4ca9a2dbbdf9fb67e194c9e6d6400af9be",
+      "original_raw": "0b00dfabbd7442ed619c38b8c4e7c46916bee29b954bf2a3e77974713d183af5"
+    }
+  },
+  "source_archive_sha256": "66aa28163901588c4ad1f9896706bdf5ef69cb6993c8524d706a30406e3a67f9",
+  "selection_patch_sha256": "b5f7fbb06a018b6df72c8fc0c648c7f7790a32559e0032a738f035c9eb417eee"
+}

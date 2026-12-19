@@ -1,0 +1,61 @@
+Windows hard caps active: CPU 50%, committed job memory 2048 MiB
+H1053 job I/O: {"executable": "python.exe", "elapsed_seconds": 0.531, "cpu_seconds": 0.469, "job_read_operations": 3233, "job_read_bytes": 26872104, "working_set_bytes": 35397632, "exit_code": null}
+H1053 job I/O: {"executable": "python.exe", "elapsed_seconds": 15.765, "cpu_seconds": 13.969, "job_read_operations": 164712, "job_read_bytes": 1349708072, "working_set_bytes": 44879872, "exit_code": null}
+H1053 job I/O: {"executable": "python.exe", "elapsed_seconds": 30.984, "cpu_seconds": 27.625, "job_read_operations": 342972, "job_read_bytes": 2810013992, "working_set_bytes": 60489728, "exit_code": null}
+H1053 job I/O: {"executable": "python.exe", "elapsed_seconds": 46.234, "cpu_seconds": 41.672, "job_read_operations": 510847, "job_read_bytes": 4185245992, "working_set_bytes": 75587584, "exit_code": null}
+H1053 job I/O: {"executable": "python.exe", "elapsed_seconds": 61.422, "cpu_seconds": 56.281, "job_read_operations": 675796, "job_read_bytes": 5536508200, "working_set_bytes": 93581312, "exit_code": null}
+H1053 job I/O: {"executable": "python.exe", "elapsed_seconds": 76.656, "cpu_seconds": 69.203, "job_read_operations": 823137, "job_read_bytes": 6743525672, "working_set_bytes": 109314048, "exit_code": null}
+H1053 job I/O: {"executable": "python.exe", "elapsed_seconds": 91.89, "cpu_seconds": 83.0, "job_read_operations": 981944, "job_read_bytes": 8044472616, "working_set_bytes": 124469248, "exit_code": null}
+H1053 job I/O: {"executable": "python.exe", "elapsed_seconds": 107.078, "cpu_seconds": 97.578, "job_read_operations": 1127069, "job_read_bytes": 9233336616, "working_set_bytes": 138579968, "exit_code": null}
+H1053 job I/O: {"executable": "python.exe", "elapsed_seconds": 122.297, "cpu_seconds": 110.312, "job_read_operations": 1260400, "job_read_bytes": 10325584168, "working_set_bytes": 151523328, "exit_code": null}
+H1053 job I/O: {"executable": "python.exe", "elapsed_seconds": 137.625, "cpu_seconds": 122.188, "job_read_operations": 1382431, "job_read_bytes": 11325262120, "working_set_bytes": 163127296, "exit_code": null}
+H1053 job I/O: {"executable": "python.exe", "elapsed_seconds": 153.015, "cpu_seconds": 134.344, "job_read_operations": 1506905, "job_read_bytes": 12344953128, "working_set_bytes": 175321088, "exit_code": null}
+H1053 job I/O: {"executable": "python.exe", "elapsed_seconds": 168.297, "cpu_seconds": 146.109, "job_read_operations": 1633192, "job_read_bytes": 13379496232, "working_set_bytes": 186138624, "exit_code": null}
+H1053 job I/O: {"executable": "python.exe", "elapsed_seconds": 183.672, "cpu_seconds": 158.0, "job_read_operations": 1758745, "job_read_bytes": 14408026408, "working_set_bytes": 197304320, "exit_code": null}
+H1053 job I/O: {"executable": "python.exe", "elapsed_seconds": 198.953, "cpu_seconds": 170.094, "job_read_operations": 1885394, "job_read_bytes": 15445535016, "working_set_bytes": 209555456, "exit_code": null}
+H1053 job I/O: {"executable": "python.exe", "elapsed_seconds": 214.281, "cpu_seconds": 180.641, "job_read_operations": 1993908, "job_read_bytes": 16334481704, "working_set_bytes": 220606464, "exit_code": null}
+H1053 job I/O: {"executable": "python.exe", "elapsed_seconds": 229.64, "cpu_seconds": 188.516, "job_read_operations": 2070099, "job_read_bytes": 16958638376, "working_set_bytes": 228220928, "exit_code": null}
+H1053 job I/O: {"executable": "python.exe", "elapsed_seconds": 244.89, "cpu_seconds": 198.844, "job_read_operations": 2179473, "job_read_bytes": 17854630184, "working_set_bytes": 238751744, "exit_code": null}
+H1053 job I/O: {"executable": "python.exe", "elapsed_seconds": 260.109, "cpu_seconds": 210.125, "job_read_operations": 2302926, "job_read_bytes": 18865957160, "working_set_bytes": 250126336, "exit_code": null}
+{
+  "scope": "Exact repaired Solution axiom inventory; no whole proof acceptance.",
+  "assembly_sha256": "36dfd8c8b268688433bba4caa21415abaab36772a095808220b7bca9450c396b",
+  "scanner_sha256": "89d321d9adf7cd713c40443fb3d758b6a025d51f98cef54299d84ae7f1c0407a",
+  "configuration_sha256": "9dc5003de4cfd6c79a23c491bebe2bf2b204adeb1aa42c036b976baf2a52c7b9",
+  "report": {
+    "input": {
+      "size_bytes": 19649257335,
+      "sha256": "220732792d556fa85b18a13de8bfc02eebb0a384c328244872119b76cd93d5b1"
+    },
+    "name_records": 28136886,
+    "axioms": [
+      {
+        "segments": [
+          "propext"
+        ],
+        "byte_offset": 9897,
+        "permitted": true
+      },
+      {
+        "segments": [
+          "Quot",
+          "sound"
+        ],
+        "byte_offset": 10688,
+        "permitted": true
+      },
+      {
+        "segments": [
+          "Classical",
+          "choice"
+        ],
+        "byte_offset": 12966,
+        "permitted": true
+      }
+    ],
+    "all_exported_axioms_permitted": true,
+    "scope": "Inventory of canonical axiom records only. No kernel, reachability, or Comparator verdict."
+  }
+}
+H1053 job I/O: {"executable": "python.exe", "elapsed_seconds": 272.969, "cpu_seconds": 219.516, "job_read_operations": 2398793, "job_read_bytes": 19651224115, "working_set_bytes": 34717696, "exit_code": 0}
+Peak sampled working-set sum: 269.3 MiB; Windows job memory peak counter: 446.0 MiB

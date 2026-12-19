@@ -1,0 +1,298 @@
+{
+  "schema": "h1053-native-proof-replay-v1",
+  "platform": "Windows",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "lean_version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "dependency_objects": "retained",
+  "config": "comparator/series/theorem-9-7.json",
+  "wrapper_declarations": [
+    "PublicationFormalization.H1053.h1053CompanionTheorem97"
+  ],
+  "prior_source_receipt": "archived-comparator-local-v1.json",
+  "scope": "Native export comparison and six kernel modes on the identical Solution export.",
+  "result": "accepted",
+  "sandboxed_comparator": "not_run",
+  "resource_limits": {
+    "cpu_hard_cap_percent": 50,
+    "memory_hard_cap_mib": 12288,
+    "peak_commit_mib": 4671.7
+  },
+  "inputs_sha256": {
+    "comparator/archived/CheckArchivedTargets.lean": "975cf769c9c5fce50f9527cf04c931b4632a1b96adf242918ee355e1cfdd5a49",
+    "comparator/archived/MixedB9Challenge.lean": "8d8b45e4578640ce0161070f4a94e8038e8addbd98d0fbdc896a7948fa4acc2c",
+    "comparator/archived/MixedB9Solution.lean": "135eaab8e69e8e27e82d1bc9a90967c63d552113e097883cdcfc9dabcecfcd87",
+    "comparator/archived/TwoLateChallenge.lean": "9b0c7c7f6cb8c27f368436dfc04d1a621fed9d6b2a5e7a4a5b9c95554d35d3e2",
+    "comparator/archived/TwoLateSolution.lean": "98816c6aab4edb9a70ff3368cc40082b3c4bfac41a0713687ad37164ee80b92b",
+    "comparator/archived/lakefile.toml": "a62efa0aba24cb5d16ca5c297b4b3937fc2b51fb504de04ec52743aee66a9e60",
+    "comparator/archived/mixed-b9.json": "9dc5003de4cfd6c79a23c491bebe2bf2b204adeb1aa42c036b976baf2a52c7b9",
+    "comparator/archived/two-late.json": "f6df1824f907c83a4b8230ce17285620e045a066d105bfabcf1c462fd395971a",
+    "comparator/series/ArchivedTheorem97Boundary.lean": "d695ff74023b3ce6a5945e0964e3a6102fe61c359a6eb92029ae1c3fedf37fc4",
+    "comparator/series/ArchivedTheorem97Challenge.lean": "f405c4bbf40ac9b9416ea0b20f9244ee2b0b74ff399f04d9a95ac32a068557a9",
+    "comparator/series/ArchivedTheorem97Solution.lean": "2c008549cfde8a2e7ecd36a2e3dce9deec8e1a6d8f93aa44c1e985641e4ede1e",
+    "comparator/series/theorem-9-7.json": "26cd1d363ff41aeedbca14b7bbbb4e39c738b012ef9ac7d2fb78b143bad1d43e",
+    "docs/lean-sources/PublicationFormalization/H1053/ConditionalTwoPairedManuscript.lean": "c0132b94bc91629a2f444ea358369d574901b105705ef7afe5c563e808295bd4",
+    "docs/lean-sources/PublicationFormalization/H1053/ConditionalTwoSharedOpenR5.lean": "3ae08f26b2d32cc2bbd1bb00f275257d69dc9f243a31a900034f4554cfef4893",
+    "docs/lean-sources/PublicationFormalization/H1053/F06MixedB9ManuscriptCheckedV55.lean": "65d1efb70b857acf1eb3df614959f1cae010e96cdf8fbea08a4a58b652f1a05b",
+    "lake-manifest.json": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "scripts/comparator_export.py": "9094123e136d10b7b20c3ad037bb760ac18a884cc624946fb606258b25b05c02",
+    "scripts/compare-proof-exports.lean": "5924fbcb0ce65afd80cc075dad7e47576613cd28bb802fe01bb4be6d2a02491a",
+    "docs/lean-sources/PublicationFormalization/H1053/ProfileAlphaSeries.lean": "1f1e6ef1d5a89beadf0ec0ef6f87a9e6706b38b733a0e8b9de7e63db900151ce"
+  },
+  "binary_sha256": {
+    "con-leche.exe": "5dc6d10f2608e217464b92fbcf823dbff3fc82f80f2610654da5d0b5f58e8538",
+    "con-ron.exe": "d9cfda21442da3b5151da9387cecf7ab64ff6a82cede8f6689a36ab92d204f74",
+    "lean.exe": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+    "lean4lean.exe": "fd62cbb629b07e0b6a41d1fca2b3fcdfeb69ee6f69055ec891bb0842396011df",
+    "leanchecker-paranoid.exe": "982581199b1b464b227d78eabcd3ff840aa365a15b264afc9a87448eb2b46c37",
+    "leanchecker.exe": "51f6b4098bb0d5b4a4de5c5f8501fac0c53d7236137b3f32d56b7e2717d05853",
+    "leanexport.exe": "9e5cbe27d714a7c16dc3e35881a6a66c871ec4339c1bb15f640f8998aa0ddcc5",
+    "libLake_shared.dll": "8ccb7a741c3a45a64cacce0427e8a025f9074a688c91529702f881b923b6d04b",
+    "nanoda_bin.exe": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b"
+  },
+  "exports": {
+    "challenge": {
+      "exit_code": 0,
+      "seconds": 15.5,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "leanexport.exe",
+        "ArchivedTheorem97Challenge",
+        "--",
+        "Quot",
+        "Quot.mk",
+        "Quot.lift",
+        "Quot.ind",
+        "PublicationFormalization.H1053.h1053CompanionTheorem97",
+        "propext",
+        "Quot.sound",
+        "Classical.choice",
+        "Nat.add",
+        "Nat.sub",
+        "Nat.mul",
+        "Nat.pow",
+        "Nat.gcd",
+        "Nat.div",
+        "Nat.mod",
+        "Nat.beq",
+        "Nat.ble",
+        "Nat.land",
+        "Nat.lor",
+        "Nat.xor",
+        "Nat.shiftLeft",
+        "Nat.shiftRight",
+        "String.ofList",
+        "Char.ofNat",
+        "List",
+        "eagerReduce",
+        "Nat",
+        "String",
+        "String.mk",
+        "Char",
+        "optParam",
+        "autoParam",
+        "semiOutParam",
+        "outParam",
+        "PublicationFormalization.H1053.h1053WindowBaseSeries",
+        "PublicationFormalization.H1053.h1053LateFamilyFromCoordinates",
+        "PublicationFormalization.H1053.h1053ImageLayer",
+        "PublicationFormalization.H1053.F06IdealLayerQuotient"
+      ],
+      "sha256": "437656e19e59d412f57e4233d02641f43116c9f63fd080865ab75d18d8ba4ca2",
+      "size_bytes": 80545568
+    },
+    "solution": {
+      "exit_code": 0,
+      "seconds": 12.03,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "leanexport.exe",
+        "ArchivedTheorem97Solution",
+        "--",
+        "Quot",
+        "Quot.mk",
+        "Quot.lift",
+        "Quot.ind",
+        "PublicationFormalization.H1053.h1053CompanionTheorem97",
+        "propext",
+        "Quot.sound",
+        "Classical.choice",
+        "Nat.add",
+        "Nat.sub",
+        "Nat.mul",
+        "Nat.pow",
+        "Nat.gcd",
+        "Nat.div",
+        "Nat.mod",
+        "Nat.beq",
+        "Nat.ble",
+        "Nat.land",
+        "Nat.lor",
+        "Nat.xor",
+        "Nat.shiftLeft",
+        "Nat.shiftRight",
+        "String.ofList",
+        "Char.ofNat",
+        "List",
+        "eagerReduce",
+        "Nat",
+        "String",
+        "String.mk",
+        "Char",
+        "optParam",
+        "autoParam",
+        "semiOutParam",
+        "outParam",
+        "PublicationFormalization.H1053.h1053WindowBaseSeries",
+        "PublicationFormalization.H1053.h1053LateFamilyFromCoordinates",
+        "PublicationFormalization.H1053.h1053ImageLayer",
+        "PublicationFormalization.H1053.F06IdealLayerQuotient"
+      ],
+      "sha256": "a068d6376804ae37ef9894f01ffbf20e03275ca98d2b57d6b8a3955cdab264d2",
+      "size_bytes": 231717661
+    }
+  },
+  "local_comparison": {
+    "exit_code": 0,
+    "seconds": 9.36,
+    "log_sha256": "cf75e37b44879234fd85e54b4ebb577370aab5204f0b46d66e2d314da02beb39",
+    "command": [
+      "lean.exe",
+      "--load-dynlib",
+      "libLake_shared.dll",
+      "--run",
+      "scripts/compare-proof-exports.lean",
+      "OUTPUT/challenge.ndjson",
+      "OUTPUT/solution.ndjson",
+      "comparator/series/theorem-9-7.json"
+    ]
+  },
+  "kernels": {
+    "lean-default": {
+      "exit_code": 0,
+      "seconds": 32.94,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "leanchecker.exe",
+        "--silent",
+        "--from-export",
+        "OUTPUT/solution.ndjson"
+      ]
+    },
+    "lean-paranoid": {
+      "exit_code": 0,
+      "seconds": 38.2,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "leanchecker-paranoid.exe",
+        "--silent",
+        "--from-export",
+        "OUTPUT/solution.ndjson"
+      ]
+    },
+    "lean4lean": {
+      "exit_code": 0,
+      "seconds": 42.88,
+      "log_sha256": "34c98e37b246a62da53778aa85bfda81d07d9934deda3f97fe3e70af6533e6ae",
+      "command": [
+        "lean4lean.exe",
+        "--import",
+        "OUTPUT/solution.ndjson"
+      ]
+    },
+    "nanoda": {
+      "exit_code": 0,
+      "seconds": 20.31,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "nanoda_bin.exe",
+        "OUTPUT/nanoda.json"
+      ]
+    },
+    "con-leche": {
+      "exit_code": 0,
+      "seconds": 10.06,
+      "log_sha256": "a8ffa3b5fbaa89120994f8bf1e092f533988d75feffe2b740a416c9da110ba18",
+      "command": [
+        "con-leche.exe",
+        "OUTPUT/solution.ndjson"
+      ]
+    },
+    "con-ron": {
+      "exit_code": 0,
+      "seconds": 12.72,
+      "log_sha256": "76393c8b5667d2ec85b4364ecd2e6b49981451d74d5ac59994a879869c06d216",
+      "command": [
+        "con-ron.exe",
+        "OUTPUT/solution.ndjson"
+      ]
+    }
+  },
+  "source_builds": {
+    "challenge-build": {
+      "exit_code": 0,
+      "seconds": 6.7,
+      "log_sha256": "f230b6760a5c22a098b4ab982a5f7806ff38c491c390ba6cc0de9d3317c15825",
+      "command": [
+        "lean.exe",
+        "--root=comparator/series",
+        "-j",
+        "1",
+        "--trust=0",
+        "-o",
+        "OUTPUT/ArchivedTheorem97Challenge.olean",
+        "comparator/series/ArchivedTheorem97Challenge.lean"
+      ]
+    },
+    "solution-build": {
+      "exit_code": 0,
+      "seconds": 6.95,
+      "log_sha256": "b3d23f0e9901c71b4dfeab60b0d24ce62985b936462f3b57b3c170f8a2bea55b",
+      "command": [
+        "lean.exe",
+        "--root=comparator/series",
+        "-j",
+        "1",
+        "--trust=0",
+        "-o",
+        "OUTPUT/ArchivedTheorem97Solution.olean",
+        "comparator/series/ArchivedTheorem97Solution.lean"
+      ]
+    }
+  },
+  "run": {
+    "exit_code": 0,
+    "sha256": "c1545b1d9c77baf9ea68a1ba3c8dd864c80842db346f7575d0f91ac5bbb6f686",
+    "log": "logs/theorem-9-7-native-proof-replay.log"
+  },
+  "boundary_check": {
+    "exit_code": 0,
+    "seconds": 6.52,
+    "log_sha256": "77f9c91941e86fd44042aad6c0c6039dfcae7af69577256f92ede3d4f9aed832",
+    "command": [
+      "lean.exe",
+      "-j",
+      "1",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "comparator/series/ArchivedTheorem97Boundary.lean"
+    ]
+  },
+  "verified_closure": {
+    "stage": "h1053-profile-alpha-v24-pinned-v1",
+    "plan_sha256": "3EAA34C80A794F55F0EE3061C2D611560D04A0EBEFCEF1B5FB2D1C7AA4270604",
+    "receipts": [
+      [
+        "ProfileAlphaSeries",
+        "829387E1E397F89DBF4FADF9C566FF7EB138CD06F17856FAF3FABDFE5665D800",
+        "DEDD2AD601B69F33127D0D628DA895B4810E48AF3EB7CCAA6C623C4D5F93301B"
+      ]
+    ],
+    "terminal_manifest_sha256": "96D693C0CE88E23BBEDE0A7EF421EE33C88713DA479642099EA3E33DB899033A",
+    "closure_members": 870
+  },
+  "published_declarations": [
+    "PublicationFormalization.H1053.h1053ProfileAlpha_manuscript"
+  ]
+}

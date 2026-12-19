@@ -1,0 +1,57 @@
+{
+  "schema": "h1053-early-relation-reader-application-v1",
+  "result": "Theorem 9.6",
+  "declaration": "PublicationFormalization.H1053.h1053EarlyRelation_manuscript",
+  "source": "examples/consumer/ImportEarlyRelationWitness.lean",
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "verified_closure": {
+    "stage": "h1053-early-relation-v21-r9-pinned-v1",
+    "plan_sha256": "8F4C6E872688FDB4E677E165BCB63D56AB72152868601CDAFB9F518D13D2DCD7",
+    "reused": 3,
+    "receipts": [
+      [
+        "EarlyRelationTraceMargins",
+        "D636B5808B4F472870B1B4056589E4E0831587E5FD04F850E45EB85F235B53DD",
+        "563C856C7CA26837750338C1A3770E257116D84446F8C828673C45E7BDCA4D56"
+      ],
+      [
+        "EarlyRelationSeries",
+        "15AC793B2BAB91723286EB182F9C87A3F737D354C38418DB09824E96140D9DC1",
+        "1C69AE3CBA72F3DC2F1E91D08D0AA60DE9C13789B2BA60A4C9F98D1314C94A6B"
+      ]
+    ],
+    "pending": 0,
+    "terminal_manifest_sha256": "4CD0971B5E8EB34E556D2DC645E1D93BBE37FD4D628FF07ADEC3E5E8CDC7642F",
+    "closure_members": 3190
+  },
+  "resources": {
+    "cpu_hard_cap_percent": 50,
+    "memory_hard_cap_mib": 8192,
+    "peak_commit_mib": 3031.1
+  },
+  "command": "lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportEarlyRelationWitness.lean",
+  "environment": "Set LEAN_PATH to the verified archive library and pinned dependency libraries, and run from the companion repository root.",
+  "run": {
+    "exit_code": 0,
+    "sha256": "24000e7ac1aff0057cb37b56f2bb3b35f0b05cc28abb7402fc4bd5e436755cf0",
+    "original_log_sha256": "00e3d49cc4ced1209e6921aa0e572aafe8a1c760093c388fa1cdcd3a09d1eb27",
+    "log": "logs/theorem-9-6-degree20-application-v1.log",
+    "inputs_sha256": {
+      "examples/consumer/ImportEarlyRelationWitness.lean": "4d4ea0e84a3b73734502323a65fe70e7a72133b7cd09ae5abdeefca2b8c8f9ec",
+      "docs/lean-sources/PublicationFormalization/H1053/EarlyRelationSeries.lean": "fbfc609a5f0fc9b3c8166f667a757467708e9b70f2946d249c3b97bb51ad78a8",
+      "docs/verification/reader-witnesses-v1.json": "671d4ae4ee72685c982e438486c990b14157966bea0ed26079906bafc1f74fda",
+      "examples/witnesses/expected.json": "4723df7b423eba4cf39bf1be3a01d09df041a7a647d81663647a6e12687cbcd8",
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "lake-manifest.json": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b"
+    }
+  },
+  "observed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "degree": 20,
+  "quotient_dimension": 0,
+  "witness_matrix_sha256": "92e32a6881bd6fdcfad221c537fc62d1e220003a3190c4db5b438df09df991a8",
+  "scope": "The socle conditions and Hilbert dimensions are explicit hypotheses. Both numerical rank bounds are proved in Lean."
+}

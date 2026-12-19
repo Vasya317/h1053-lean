@@ -1,0 +1,2 @@
+'PublicationFormalization.H1053.f05P9S1VerifiedFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PublicationFormalization.H1053.f05P9S1HybridThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]

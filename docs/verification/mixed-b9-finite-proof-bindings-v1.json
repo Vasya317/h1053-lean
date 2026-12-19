@@ -1,0 +1,62 @@
+{
+  "schema": "h1053-mixed-b9-finite-proof-bindings-v1",
+  "scope": "Exact archive source locators, endpoint rank directions, the Lefschetz degree range, and membership of the rank declarations in the rooted V55 graph. No new rank or kernel replay.",
+  "python": "3.12.16",
+  "command": [
+    "python",
+    "-B",
+    "examples/witnesses/check_finite_proof_bindings.py",
+    "<published-directory>",
+    "--expected",
+    "docs/verification/mixed-b9-finite-proof-bindings-v1.json"
+  ],
+  "recorded_graph_command": [
+    "python",
+    "-B",
+    "examples/witnesses/check_finite_proof_bindings.py",
+    "<published-directory>",
+    "--target-plan",
+    "<pinned-v55-target-plan.sqlite3>",
+    "--target-plan-sha256",
+    "9da213bbc50363d99b4736b8b6e5202ac21d7e65823e39cb4262427aad20b2f3"
+  ],
+  "finite_replay_receipt": "mixed-b9-finite-replay-v1.json",
+  "result": {
+    "rank_directions": {
+      "cover": 285,
+      "injection": 117,
+      "obligations": 402,
+      "unique_lists": 387,
+      "edges": 403,
+      "dimension_balance": {
+        "cover_square": 117,
+        "cover_strict": 168,
+        "injection_square": 15,
+        "injection_strict": 102
+      },
+      "strict_degree_shifts": 12,
+      "edges_with_strict_shifts": 12,
+      "minimum_socle_margin_for_strict_shifts": 14
+    },
+    "source_requests": 274,
+    "direct_requests": 65,
+    "adapted_requests": 209,
+    "source_files": 211,
+    "source_links_sha256": "f17f02dad969f056de17acbaba3a987b8c6152fb065137c151c5507a32c04a6f",
+    "rooted_proof_graph": {
+      "graph_sha256": "25c25a436e15b265e6d86df69fd5bb05e115d08218cce34c78126ee24eef4c38",
+      "plan_sha256": "9da213bbc50363d99b4736b8b6e5202ac21d7e65823e39cb4262427aad20b2f3",
+      "distinct_rank_declarations_on_rooted_graph": 213
+    }
+  },
+  "run": {
+    "exit_code": 0,
+    "sha256": "65ded5bc791f2e86146ef6df9768a3c7bc2ee2fc6e1870a2d101ed015bb41660",
+    "log": "logs/mixed-b9-finite-proof-bindings-v1.log",
+    "inputs_sha256": {
+      "examples/witnesses/check_finite_proof_bindings.py": "63fe602e1af2dd63eefcf81c2dd77671a0604960e23785f3463161456ab4f3a2",
+      "examples/witnesses/replay_finite.py": "32baf5c6a3067f7ddffd05346e1b3a0bc0f6bac03bc31a3262f8ee1634566df9",
+      "docs/verification/mixed-b9-finite-replay-v1.json": "f5e7e0a64355b705bd39fe58f0d113687984ea387ac002ccf32f42585ac085ef"
+    }
+  }
+}

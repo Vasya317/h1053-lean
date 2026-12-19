@@ -1,0 +1,90 @@
+{
+  "schema": "h1053-prime-avoidance-application-v1",
+  "scope": "Exact arithmetic replay of the common specialization for Theorems 9.2 and 9.4. The Hessian certificate applies in characteristic zero. The calculation does not run Lean.",
+  "command": [
+    "python",
+    "-B",
+    "examples/witnesses/check_prime_avoidance.py",
+    "--expected",
+    "docs/verification/prime-avoidance-application-v1.json"
+  ],
+  "runtime": "Python 3.12.16",
+  "result": {
+    "delta": 2,
+    "offset": 2,
+    "socle_degree": 5,
+    "socle_basis_exponents": [
+      [
+        2,
+        2,
+        1
+      ]
+    ],
+    "variable_actions_sha256": "9b6762ce21ecf7d70cf4dc8ae5d151d0e1b262f073b7db241473f498d8a335cc",
+    "late_form_exponents": [
+      1,
+      1,
+      1
+    ],
+    "late_form_degree": 3,
+    "normal_basis_sha256": "b68f1937d928c3b1355d5ef4f18ee9f0edb272b2648c0440930443093e55a4ba",
+    "quadratic_hessian": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -2
+      ]
+    ],
+    "quadratic_hessian_determinant": 2,
+    "hilbert_dimensions": [
+      1,
+      3,
+      5,
+      5,
+      3,
+      1
+    ],
+    "multiplication_ranks": [
+      0,
+      0,
+      0,
+      1,
+      3,
+      1
+    ],
+    "multiplication_images_sha256": "918a01080379215047be1818f7bb390aee0b599fb40b1b6f02ef089db7b2f3e6",
+    "first_nonpositive_degree": 4,
+    "quotient_dimensions": [
+      1,
+      3,
+      5,
+      4,
+      0,
+      0
+    ]
+  },
+  "run": {
+    "exit_code": 0,
+    "log": "logs/prime-avoidance-application-v1.log",
+    "sha256": "27b996f5025862120e5a05f42520f3af54e8b45b3c1b2c8fa0614bf9343cfae6",
+    "inputs_sha256": {
+      "examples/witnesses/check_prime_avoidance.py": "5c736d93ae2baf9281b4ec6b61e03c337b05b718088055d22ef759c9a267fd46",
+      "examples/witnesses/verify.py": "621f5fc0a2d5082a36b644ac5eade2a3fd790018a33364a88ae73d55a57b8312",
+      "examples/worked_ranks.py": "b4fedf2f4d80fa660f5fb89c5f884e643ed41a3ba25dd47a2459a87f9c0a80d9",
+      "examples/witnesses/cases.json": "22e948f776c7abc1cc198ceda427f1794c07ae797f9893144dfe37efb3212b0f",
+      "examples/witnesses/expected.json": "4723df7b423eba4cf39bf1be3a01d09df041a7a647d81663647a6e12687cbcd8",
+      "PublicationFormalization/H1053/PrimeEarlyWindowManuscript.lean": "42494338f71877b4aa13653b174f15974ee0236f2c8fa171f9d1e6ee48a6a31a",
+      "docs/lean-sources/PublicationFormalization/H1053/FixedAvoidProductsManuscript.lean": "83537b9ae22fc6e569c174096a6aab3fad1d15dd66c95d315dee7ceb2b5731f7"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+name = "h1053_archive_comparator"
+reservoir = false
+defaultTargets = []
+
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "publication_formalization"
+path = "../lean"
+
+[[lean_lib]]
+name = "H1053ArchiveComparator"
+roots = [
+  "MixedB9Challenge", "MixedB9Solution",
+  "TwoLateDefinitionsChallenge", "TwoLateV2Challenge", "TwoLateSolution",
+  "TwoLateMixedChallenge", "TwoLateMixedSolution",
+  "ArchivedTheorem94Challenge", "ArchivedTheorem94Solution",
+  "ArchivedTheorem94Statement", "ArchivedTheorem94V2Challenge", "ArchivedTheorem94V2Solution",
+  "ArchivedTheorem95Challenge", "ArchivedTheorem95Solution",
+  "ArchivedTheorem96Challenge", "ArchivedTheorem96Solution",
+  "ArchivedTheorem97Challenge", "ArchivedTheorem97Solution",
+  "ArchivedTheorem98Challenge", "ArchivedTheorem98Solution",
+  "ArchivedTheorem99Challenge", "ArchivedTheorem99Solution",
+  "ArchivedTheorem910Challenge", "ArchivedTheorem910Solution",
+]

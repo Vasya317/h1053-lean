@@ -1,0 +1,82 @@
+{
+  "schema": "h1053-theorem-9-10-grid-basis-v1",
+  "scope": "Finite data for the homogeneous grid basis, constant weights, and exact rational rank minors in degree 82.",
+  "python": "3.12.16",
+  "command": [
+    "python",
+    "-B",
+    "examples/witnesses/check_grid_regular_basis.py",
+    "--expected",
+    "docs/verification/theorem-9-10-grid-basis-v1.json"
+  ],
+  "result": {
+    "axes": {
+      "4": {
+        "coordinates": 3,
+        "homogeneous_equation_coefficients": [
+          0,
+          -6,
+          11,
+          -6,
+          1
+        ],
+        "vandermonde_determinant": 12
+      },
+      "7": {
+        "coordinates": 12,
+        "homogeneous_equation_coefficients": [
+          0,
+          720,
+          -1764,
+          1624,
+          -735,
+          175,
+          -21,
+          1
+        ],
+        "vandermonde_determinant": 24883200
+      }
+    },
+    "grid_points": 885842380864,
+    "constant_apolar_weight": 1,
+    "evaluation_surjective_from_degree": 81,
+    "hilbert_profile_through_six": [
+      1,
+      16,
+      136,
+      816,
+      3873,
+      15456,
+      53856
+    ],
+    "socle_degree": 88,
+    "dual_degree": 6,
+    "multiplication_degree": 82,
+    "form_degrees": [
+      81,
+      82
+    ],
+    "complementary_degrees_for_eval_through_seven": [
+      81,
+      88
+    ],
+    "first_minor_determinant": 1,
+    "joint_minor_determinant": 2,
+    "first_rank": 16,
+    "joint_rank": 17,
+    "quotient_dimension": 53839
+  },
+  "run": {
+    "exit_code": 0,
+    "log": "logs/theorem-9-10-grid-basis-v1.log",
+    "sha256": "38f7453d7912bdbf9236d4ff7ca44b24338e336cc9822c025c97ed5cc49e0c6f",
+    "inputs_sha256": {
+      "examples/witnesses/check_grid_regular_basis.py": "4182762de274ba60b4bbb72724d753a1cd992485e3c30f41534b89e75036c008",
+      "examples/witnesses/check_dense_rank_minors.py": "051250070bc987ed9e58592d29aa84100d9f9afd86d4a76cfa27f6eeca8a25aa",
+      "examples/witnesses/verify.py": "621f5fc0a2d5082a36b644ac5eade2a3fd790018a33364a88ae73d55a57b8312",
+      "examples/worked_ranks.py": "b4fedf2f4d80fa660f5fb89c5f884e643ed41a3ba25dd47a2459a87f9c0a80d9",
+      "examples/witnesses/cases.json": "22e948f776c7abc1cc198ceda427f1794c07ae797f9893144dfe37efb3212b0f",
+      "docs/verification/theorem-9-10-pairing-v1.json": "df0ff47b441629f9b17266680140f8f68a043618f0fc8c183fcb0a4656afa2a9"
+    }
+  }
+}

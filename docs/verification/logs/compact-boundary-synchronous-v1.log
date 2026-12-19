@@ -1,0 +1,7 @@
+Lean 4.36.0, Windows
+Windows hard caps active: CPU 50%, committed job memory 24576 MiB
+Exact module SHA-256: 32fdd1b14c6079a71b98f070cc6f2a740159a13d15d820686d40ea98a781ca6c
+lake env lean -j 1 --trust=0 -DwarningAsError=true -DElab.async=false -o <isolated-output>/PublicationFormalization/H1053/F05B5BoundaryCoverReplay.olean PublicationFormalization/H1053/F05B5BoundaryCoverReplay.lean
+libc++abi: terminating due to uncaught exception of type std::bad_alloc: std::bad_alloc
+Lean exit code: 3221226505
+Peak sampled working-set sum: 22093.4 MiB; Windows job memory peak counter: 24579.8 MiB

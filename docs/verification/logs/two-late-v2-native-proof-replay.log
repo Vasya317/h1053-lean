@@ -1,0 +1,64 @@
+H1053 native proof replay for two-late-v2
+Windows Job CPU cap: 50%; committed-memory cap: 12288 MiB
+Peak committed job memory: 4778.7 MiB
+
+TwoLateDefinitionsChallenge exited 0 in 9.16 s.
+Command: lean.exe --root=comparator/archived -j 1 --trust=0 -o OUTPUT/TwoLateDefinitionsChallenge.olean comparator/archived/TwoLateDefinitionsChallenge.lean
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+challenge-build exited 0 in 7.12 s.
+Command: lean.exe --root=comparator/archived -j 1 --trust=0 -o OUTPUT/TwoLateV2Challenge.olean comparator/archived/TwoLateV2Challenge.lean
+Raw log SHA-256: 352a81717bffe4873e305dcdfb9724f18115bf85dd8daa0c67f227060a8540ab
+comparator/archived/TwoLateV2Challenge.lean:36:15: warning: declaration uses `sorry`
+comparator/archived/TwoLateV2Challenge.lean:47:15: warning: declaration uses `sorry`
+
+solution-build exited 0 in 7.12 s.
+Command: lean.exe --root=comparator/archived -j 1 --trust=0 -o OUTPUT/TwoLateSolution.olean comparator/archived/TwoLateSolution.lean
+Raw log SHA-256: 3b0f6c882669704ee8cee1b23df1ab6bbbc1f5d06224f927e7694001e5fd4734
+'PublicationFormalization.H1053.h1053CompanionTheorem911' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PublicationFormalization.H1053.h1053CompanionCorollary912' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+challenge-export exited 0 in 7.62 s.
+Command: leanexport.exe TwoLateV2Challenge -- Quot Quot.mk Quot.lift Quot.ind PublicationFormalization.H1053.h1053CompanionTheorem911 PublicationFormalization.H1053.h1053CompanionCorollary912 propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam PublicationFormalization.H1053.H1053HasSecondAdjunctionOpen PublicationFormalization.H1053.H1053HasTwoLateRankCoefficientOpen PublicationFormalization.H1053.H1053HasTwoLateSharedOpen PublicationFormalization.H1053.h1053LateGroupWidth
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+solution-export exited 0 in 13.05 s.
+Command: leanexport.exe TwoLateSolution -- Quot Quot.mk Quot.lift Quot.ind PublicationFormalization.H1053.h1053CompanionTheorem911 PublicationFormalization.H1053.h1053CompanionCorollary912 propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam PublicationFormalization.H1053.H1053HasSecondAdjunctionOpen PublicationFormalization.H1053.H1053HasTwoLateRankCoefficientOpen PublicationFormalization.H1053.H1053HasTwoLateSharedOpen PublicationFormalization.H1053.h1053LateGroupWidth
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+local-comparison exited 0 in 9.0 s.
+Command: lean.exe --load-dynlib libLake_shared.dll --run scripts/compare-proof-exports.lean OUTPUT/challenge.ndjson OUTPUT/solution.ndjson comparator/archived/two-late-v2.json
+Raw log SHA-256: cf75e37b44879234fd85e54b4ebb577370aab5204f0b46d66e2d314da02beb39
+PASS: exact statement, exact bodies of conclusion definitions and allowed solution axioms
+
+lean-default exited 0 in 44.62 s.
+Command: leanchecker.exe --silent --from-export OUTPUT/solution.ndjson
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+lean-paranoid exited 0 in 52.12 s.
+Command: leanchecker-paranoid.exe --silent --from-export OUTPUT/solution.ndjson
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+lean4lean exited 0 in 55.88 s.
+Command: lean4lean.exe --import OUTPUT/solution.ndjson
+Raw log SHA-256: 7b42f9375b7cd00e590afa8ed3b640cfbe83b1e101a600cac5d07efc49e1c93d
+[anonymous]:thmDecl _private.PublicationFormalization.H1053.ConditionalTwoMacaulayLift.0.PublicationFormalization.H1053.h1053TwoGroupMacaulayFiniteTail._proof_1_1: lean4lean took 6366
+checked 30880 declarations
+
+nanoda exited 0 in 29.5 s.
+Command: nanoda_bin.exe OUTPUT/nanoda.json
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+con-leche exited 3 in 66.64 s.
+Command: con-leche.exe OUTPUT/solution.ndjson
+Raw log SHA-256: 7ddb68e60643b2ad5b67db77c39e58d9165429c7468a694828f70d58ef88dda6
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: internal error: fuel exhausted: whnf loop [at theorem PublicationFormalization.H1053.h1053TwoLateManuscript_middle, fold position 30867] (--verified) t=66.5s
+
+con-ron exited 3 in 22.75 s.
+Command: con-ron.exe OUTPUT/solution.ndjson
+Raw log SHA-256: bd2ffe5b1b1952f4193bfc03c9ab6b0f708e7e541ad8723b53e436094cdaee37
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: error: fuel exhausted: whnf loop [at thm PublicationFormalization.H1053.h1053TwoLateManuscript_middle, fold position 30867] (--verified) t=22.550s
+
+PARTIAL: matching exported conclusions, four accepted modes, and two fuel limits.

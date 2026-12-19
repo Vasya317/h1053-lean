@@ -1,0 +1,52 @@
+{
+  "schema": "h1053-bound-reader-application-v1",
+  "results": [
+    "Lemma 5.1"
+  ],
+  "scope": "Centered singleton average on triples of six coordinates with squared-norm contraction by one fifth.",
+  "source": "examples/consumer/ImportSubsetAverage.lean",
+  "applied_declaration": "PublicationFormalization.H1053.h1053SubsetAverageAndLefschetzR2",
+  "consequence": "centeredSingletonAverage",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "examples/consumer/ImportSubsetAverage.lean"
+  ],
+  "proof_object_provenance": {
+    "stage": "h1053-00-subset-average-v27-r2-pinned-v1",
+    "plan_sha256": "86117BF3781D374261207B9237E7D5613C1E2D73FA19AF835507EA5FC218BFEC",
+    "receipts": [
+      [
+        "SubsetAverageManuscriptR2",
+        "EC58AD387B705F2C979B60E4AFCC10E004A4B9241AEEF277A048DBDE28CBA5BD",
+        "A70C522892236931200AA08ED67C40C4523120A8EB598EEB3D33562C92BD7F4E"
+      ]
+    ],
+    "terminal_manifest_sha256": "9E5E7D553FBC0B2FB18F0CD41E6D1ADEDA91C06ABE1855F0919F078119CD6D60",
+    "closure_members": 254
+  },
+  "resource_limits": {
+    "cpu_percent": 50,
+    "memory_mib": 4096
+  },
+  "peak_job_commit_mib": 2880.7,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/subset-average-application-v1.log",
+    "sha256": "83ef0cb7aaf9ec0c27659aef7dc0306ac1fce1d192fdd5ae4b27c8b7ac7230e8",
+    "original_log_sha256": "2d784aee23b96a11fcf9e84c98e955f8edced2cbb58618b56fd54efef4dd7ba7",
+    "inputs_sha256": {
+      "docs/verification/retained-root-imports-v2.json": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+      "examples/consumer/ImportSubsetAverage.lean": "e6778ec5f492a0ef8c39808207392f2fc7722a97bc7e2d55b7cdcf60e8b94c33"
+    }
+  }
+}

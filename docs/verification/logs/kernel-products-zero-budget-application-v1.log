@@ -1,0 +1,31 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 4096 MiB
+{
+  "published_declaration": "PublicationFormalization.H1053.h1053FixedCokernel_mixedKernelProducts_zero",
+  "applied_declarations": [
+    "PublicationFormalization.H1053.h1053FixedCokernel_mixedKernelProducts_zero",
+    "PublicationFormalization.H1053.h1053FixedCokernel_kernelProducts_zero"
+  ],
+  "root_receipt_sha256": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+  "verified_closure": {
+    "stage": "h1053-16-proof-graph-cokernel-combined-v43-s28-r2-pinned-v1",
+    "plan_sha256": "97E9DDF43736B7900FD801464824F0C3025C7ED204F16545AB0AF1CA7EC528C3",
+    "receipts": [
+      [
+        "FixedCokernelMixedMinimum",
+        "8B8FA0FECED7FA9DCA22C30ADF8F920BC4F31AA9DEC243749B110C9A79A81372",
+        "39C17EE7C233F0054A8CBDB891CAA12F3EDDFCFF0857553C0D7937C526FC83FC"
+      ]
+    ],
+    "terminal_manifest_sha256": "4E063A388537050B0EFD4C35BA0894E706A9EFF68784A959524A4AB27B50A248",
+    "closure_members": 552
+  },
+  "example_sha256": "5e00c711678303cd6bac0800d23ba3687f5070614b2e59d6d67898f96f46b091"
+}
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportKernelProducts.lean
+'_private.examples.consumer.ImportKernelProducts.0.H1053Consumer.mixedKernelProductsFromZeroBudget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: mixedKernelProductsFromZeroBudget; source SHA-256 5e00c711678303cd6bac0800d23ba3687f5070614b2e59d6d67898f96f46b091
+Peak sampled working-set sum: 1020.4 MiB; Windows job memory peak counter: 3492.5 MiB

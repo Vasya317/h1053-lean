@@ -1,0 +1,89 @@
+{
+  "schema": "h1053-v55-repaired-definition-closure-v2",
+  "assembly_sha256": "36dfd8c8b268688433bba4caa21415abaab36772a095808220b7bca9450c396b",
+  "exports": {
+    "challenge": {
+      "size_bytes": 35706541,
+      "sha256": "6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c"
+    },
+    "solution": {
+      "size_bytes": 19649257335,
+      "sha256": "220732792d556fa85b18a13de8bfc02eebb0a384c328244872119b76cd93d5b1"
+    }
+  },
+  "local_receipt_sha256": "9cff238449196dc7c0e4d46344a33bfc1cab7f512a2e6f2a8c73845e96f59c72",
+  "wrapper": {
+    "scope": "Exact exported wrapper type and level parameter structure",
+    "exports": {
+      "challenge": {
+        "size_bytes": 35706541,
+        "sha256": "6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c"
+      },
+      "solution": {
+        "size_bytes": 19649257335,
+        "sha256": "220732792d556fa85b18a13de8bfc02eebb0a384c328244872119b76cd93d5b1"
+      }
+    },
+    "wrapper": {
+      "name": "PublicationFormalization.H1053.h1053CompanionTheorem12",
+      "levels": [
+        "8e3ec35ef1dd5b4aee2af55961a6b8870336bd68c645aede77a1840b71f21012",
+        "92d608296930d6b86646cdf83016e3a5debc897ea8c2483fe3f610bf5dc54f9a"
+      ],
+      "type": "a24d8024936960574652c1015b68e167628a593c6b98425430e0ed3d404210ed"
+    },
+    "kind": "thm",
+    "declaration_sha256": {
+      "challenge": "4b6098546a55cb5e5e30d1a47939afe42afa2977eedf6a7c7550659db076388f",
+      "solution": "be0b930c8a79025f11080c4c8a6aa1e160517c7ee70b82cc51f33389429e6b2c"
+    }
+  },
+  "prefix": {
+    "size_bytes": 383257601,
+    "sha256": "fdaf205b27f79a2610a58648f8938cc7dbf3d6a1b08dddd7f348fad36a61014a",
+    "matched_records": 8156
+  },
+  "challenge_closure_sha256": "fdc6faa26624f9a5c96216ba120793e1c970545a0f89ba2f24443f55771224c2",
+  "unchanged_exact_records": 8156,
+  "run": {
+    "exit_code": 0,
+    "lean_version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "lean_sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+    "lake_dll_sha256": "8ccb7a741c3a45a64cacce0427e8a025f9074a688c91529702f881b923b6d04b",
+    "configuration_sha256": "9dc5003de4cfd6c79a23c491bebe2bf2b204adeb1aa42c036b976baf2a52c7b9",
+    "comparison_script_sha256": "e172215532e78d1f160684bef52e1fd1e71b4ddfa7eff12736731f2015e781d2",
+    "command": [
+      "lean",
+      "-j",
+      "1",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "--load-dynlib",
+      "CHECKER_BIN/libLake_shared.dll",
+      "--run",
+      "scripts/compare-v55-definition-prefix.lean",
+      "EXPORTS/challenge.ndjson",
+      "EXPORTS/solution-prefix.ndjson",
+      "comparator/archived/mixed-b9.json"
+    ],
+    "transcript": {
+      "log": "logs/v55-final-definition-closure.log",
+      "sha256": "ccd28282ee3935ee69ec1f78e35ff11608f140aa40cb0d4f10f2bb6a910c5069"
+    }
+  },
+  "wrapper_command": [
+    "python",
+    "-B",
+    "scripts/compare_v55_wrapper_type.py",
+    "docs/verification/theorem-1-2-v55-repaired-exports-v2.json",
+    "EXPORTS"
+  ],
+  "prefix_command": [
+    "python",
+    "-B",
+    "scripts/extract_v55_definition_prefix.py",
+    "EXPORTS/solution.ndjson",
+    "docs/verification/theorem-1-2-v55-repaired-definition-closure-v2.json",
+    "EXPORTS/solution-prefix.ndjson"
+  ]
+}

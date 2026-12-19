@@ -1,0 +1,24 @@
+H1053 expanded compact rebuild on Windows. The source inventory contains 209 modules.
+Excerpts from the build transcripts follow. Machine-specific paths are omitted.
+
+Initial build with no prebuilt H1053 objects and pinned third-party dependencies
+Windows hard caps active: CPU 50%, committed job memory 12288 MiB
+INTERNAL PANIC: out of memory
+Building PublicationFormalization.H1053.F05B5BoundaryCoverReplay (40s)
+libc++abi: terminating due to uncaught exception of type std::bad_alloc: std::bad_alloc
+error: build failed
+Peak sampled working-set sum: 10638.1 MiB; Windows job memory peak counter: 12496.2 MiB
+
+Isolated dependency build with scratch build outputs retained
+Windows hard caps active: CPU 50%, committed job memory 24576 MiB
+Built PublicationFormalization.H1053.F05MixedDirectPadding (8.4s)
+Build completed successfully (4268 jobs).
+Peak sampled working-set sum: 1265.8 MiB; Windows job memory peak counter: 2989.3 MiB
+
+Isolated boundary module build with scratch build outputs retained
+Windows hard caps active: CPU 50%, committed job memory 24576 MiB
+Building PublicationFormalization.H1053.F05B5BoundaryCoverReplay (83s)
+libc++abi: terminating due to uncaught exception of type std::bad_alloc: std::bad_alloc
+error: Lean exited with code 3221226505
+error: build failed
+Peak sampled working-set sum: 22853.6 MiB; Windows job memory peak counter: 24579.8 MiB

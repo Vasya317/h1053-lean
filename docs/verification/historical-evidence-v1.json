@@ -1,0 +1,244 @@
+{
+  "schema": "h1053-historical-evidence-v1",
+  "archive_sha256": "6c718d0737fd25bdb9f200e9c681771de069afe62d2fc981c13c1d87d4efbace",
+  "archived_axiom_list_sha256": "45179a77cef51e685a0245aff94cd07ae702f03d6b4373f1611fc7c4bcf8c22f",
+  "archive_root_count": 360,
+  "archived_axioms": {
+    "PublicationFormalization.H1053.f05IdealCoordinateTorsion_manuscript": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053AllCubicShadow_manuscript": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053CappedHybrid_chart_dimension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053CoordinateShorteningManuscriptR2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053CoordinateTailManuscript": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053EarlyRelation_manuscript": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053FixedAvoidProducts_manuscript": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053FixedCokernel_gradedProductBudget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053FixedCokernel_gradedRelationSpace_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053FixedCokernel_jointProposition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053FixedCokernel_kernelProducts_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053FixedCokernel_mixedKernelProducts_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053FixedCokernel_mixedMinimum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053FixedCokernel_monomialTheorem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053FixedCokernel_vectorIdeal_floor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053GeometricallyPrimeWindow_manuscript": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053HilbertSeries_from_gradedRanks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053HilbertSeries_on_commonRankOpen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053JointFreeWindowManuscriptR3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053LateGradedLayerMap_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053LateGraded_commonOpen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053LinearBlocksManuscript": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053LowProductsFullFiniteListR2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053LowProductsSurvive_descendsR3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053MixedB9_manuscript": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053MonomialLefschetzManuscript": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053MonomialPerfectPairing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053MonomialVariableB_T1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053OneRelation_manuscript": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053ProfileAlpha_manuscript": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053ProfileThree_manuscript": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053QuadraticFull": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053RankReduction_manuscript": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053RegularWindow_manuscript": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053SmallGeneralFactors_manuscript": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053SmallMixedExampleR3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053StablePointsManuscriptR2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053SubsetAverageAndLefschetzR2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053TwoLateManuscript_both_ranks_coefficient_open": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053TwoLateManuscript_rank_coefficient_open": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.h1053TwoLatePairedManuscript": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "theorem_1_1_exports": {
+    "challenge": {
+      "size_bytes": 35799438,
+      "sha256": "f3f2fbec45d8acd4ca71b806eda20c8a306e352c4fe09801f6962374c7507c07"
+    },
+    "solution": {
+      "size_bytes": 280641905,
+      "sha256": "ce50fdbe776e5f15d5038e28d75df4ccfc0d77eec3f744878d8970a9c34d0322"
+    }
+  },
+  "scope": "Axiom evidence read from the exact published archive and the historical Theorem 1.1 export pair.",
+  "command": [
+    "python",
+    "-B",
+    "scripts/check_archived_evidence.py",
+    ".restore/h1053/H1053-0.1.0.zip",
+    "--theorem-1-1-exports",
+    "export-directory"
+  ],
+  "run": {
+    "exit_code": 0,
+    "sha256": "1312b4a21dd50f51b7ed23b2ded1e36cbc0b907b88b88eb5a966163470f9eb23",
+    "log": "logs/historical-evidence-v1.log",
+    "inputs_sha256": {
+      "scripts/check_archived_evidence.py": "92110ac98e8238bff6141aab5cc42176edfbd170b17bd3354fa830dae842998a",
+      "docs/numbered-results.json": "5f5098c79ff0ea48c67a8d671903bcfc42da200bf7edb9a7df4a16e7f1141974",
+      "release.json": "4ac7337bb99c23691ca1bbd3f89fe37fd6fc8a8617c701a0f3cbabfd52280982",
+      "docs/verification/theorem-1-1-statement-match-v1.json": "9477d469d569b9a0cabd224a9c9395ff05c7463ec2ce1bf9e825a9271cbd84d6",
+      "docs/verification/theorem-1-1-hosted-comparator-v1.json": "e46bea5d553ab08f268114ea1aeaaf60b675a2db18eba1046c648df631bbe507"
+    }
+  }
+}

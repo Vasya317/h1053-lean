@@ -1,0 +1,44 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 8192 MiB
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+PASS: same definition, altered supporting value rejected
+PASS: challenge.ndjson SHA-256, 35799438 bytes
+PASS: solution.ndjson SHA-256, 280641905 bytes
+PASS: theorem-1-1, 2 definition closures
+PASS: challenge export SHA-256 a66861d7baa4721bbb9bb94afb21ad0eee51ada27b0215c4aef182f1f4270ac0
+PASS: solution export SHA-256 9e5199bdc0751e39f4a73a057dbb3deeca7c752716278b5d7023380eb6465e1f
+PASS: corollary-6-7, 2 definition closures
+PASS: challenge export SHA-256 eadce5bb4f88a049f3e27fe9131d0885a430a81ef19a998454e54884aa728e7b
+PASS: solution export SHA-256 d1ac6c1e293344db644175e0ac91279746f6b51220070459f11ce1330968abf4
+PASS: theorem-6-3, 6 definition closures
+PASS: challenge export SHA-256 ba8d00140c2528ce642c173159a22782349dc5e619f0c0b8f5df8cc6ac3047db
+PASS: solution export SHA-256 ff598a718fa26d4500ae63e10d8af1afbf2cfb85941926080daece0fa111a687
+PASS: theorem-9-10, 5 definition closures
+PASS: challenge export SHA-256 6bd03223fee6591dd4a4cb95be78783a2ddf62ceda213d6361b6fa44d61cf8d5
+PASS: solution export SHA-256 61a7bee655d3cd2e316a6474676015913fba6154e4204ddc597a43d4a79b0c86
+PASS: theorem-9-2, 4 definition closures
+PASS: challenge export SHA-256 18fe6a69258b73d4f2c4681401ae99e2d106f23121127ca2fd25f0adf4a5e4e6
+PASS: solution export SHA-256 57d36fa33fe3dee11665b47d97319bab46f12f618d2ef2c17a004597d86c0256
+PASS: theorem-9-4-v2, 5 definition closures
+PASS: challenge export SHA-256 efc326ebf30a5140faa0914e28171d262aab9a32a2058dd4ffa32167ce826e91
+PASS: solution export SHA-256 2dca35cec6dc1fc324d261dab5be5e4df50cc4676d61d2a1c886ebe8eeffe92c
+PASS: theorem-9-5, 4 definition closures
+PASS: challenge export SHA-256 c725c5edaa0251904906be7d8089602df614f0833f3e4fdb7223bcbc69a3956d
+PASS: solution export SHA-256 2ee8a27b2ac8a5f6ebfad813dd39d8acda45f24481118246bce0e23408249f5b
+PASS: theorem-9-6, 4 definition closures
+PASS: challenge export SHA-256 437656e19e59d412f57e4233d02641f43116c9f63fd080865ab75d18d8ba4ca2
+PASS: solution export SHA-256 a068d6376804ae37ef9894f01ffbf20e03275ca98d2b57d6b8a3955cdab264d2
+PASS: theorem-9-7, 4 definition closures
+PASS: challenge export SHA-256 0e3468c9bef32fc33b6181797a98a4d4932779d19160f737e044523a1b7a95fe
+PASS: solution export SHA-256 e853e3c2b4ce65b4d5c1e7bd42a7327c8ea10a2af1487e67d6d9b305b35bbdc7
+PASS: theorem-9-8, 4 definition closures
+PASS: challenge export SHA-256 803eb0c039d2974b75a5870be71468f0849c8db61dfa8ccea86586631fb29109
+PASS: solution export SHA-256 e9c5ec5e4a1fceba6be00ca6b2bda6bd944b979f3c5ec86ecde9e456cc55d7f0
+PASS: theorem-9-9, 4 definition closures
+PASS: challenge export SHA-256 b81ab688a8d7593ca299c976329acf245141a8679268563bab93f6f4793427a1
+PASS: solution export SHA-256 0ba08192bcce14e8884a375c0f1b7a3838c766faf61460c0aa3563b17e895cbe
+PASS: two-late-mixed, 3 definition closures
+PASS: challenge export SHA-256 ed66ec44f16bb141837f9b52b427030f1f75fff524dc1270c9758544f4c5d48f
+PASS: solution export SHA-256 2f07504a288f2697805fc20339b52980abb8ae7a98a1b00d53b5542417020943
+PASS: two-late-v2, 4 definition closures
+Peak sampled working-set sum: 756.6 MiB; Windows job memory peak counter: 1082.9 MiB

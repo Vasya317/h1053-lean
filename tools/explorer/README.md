@@ -22,8 +22,10 @@ same server and links each node to its Lean source on GitHub.
   theorem windows with `N > 2B`, cross terms have degree greater than `N`.
   The positive truncation therefore agrees with that of the corresponding
   first-order expression in the paper. Quotient conclusions are labelled with
-  the applicable theorems. The two-late-degree preset illustrates the
-  conditional single-layer rank and dimension from Theorem 9.11.
+  the applicable theorems. The two-late-degree preset uses the
+  [certified degree-150 example](../../docs/verification/theorem-9-11-specialization-v1.json)
+  of Theorem 9.11 with offset `u = 6`. Other inputs require the
+  first-group rank premise for their own base and layer.
 - **Certificate Explorer** reads 274 physical witnesses and 402 endpoint
   obligations across 387 distinct endpoint lists. Choose an obligation to
   see its degree assignment and witness. The Appendix A.1 shortcut opens the

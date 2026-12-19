@@ -1,0 +1,206 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+[AllCubicShadowManuscript]
+'PublicationFormalization.H1053.h1053AllCubicShadow_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[ConditionalTwoPairedManuscript]
+'PublicationFormalization.H1053.h1053TwoLateManuscript_rank_coefficient_open' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PublicationFormalization.H1053.h1053TwoLatePairedManuscript' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 2 exact Lean declarations loaded from 1 retained modules.
+
+[ConditionalTwoSharedOpenR5]
+'PublicationFormalization.H1053.h1053TwoLateManuscript_both_ranks_coefficient_open' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[CoordinateShorteningManuscriptR2]
+'PublicationFormalization.H1053.h1053CoordinateShorteningManuscriptR2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[CoordinateTailManuscript]
+'PublicationFormalization.H1053.h1053CoordinateTailManuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[CoordinateTorsionManuscript]
+'PublicationFormalization.H1053.f05IdealCoordinateTorsion_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[EarlyRelationSeries]
+'PublicationFormalization.H1053.h1053EarlyRelation_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[FixedAvoidProductsManuscript]
+'PublicationFormalization.H1053.h1053FixedAvoidProducts_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[FreeWindowManuscriptScopeR3]
+'PublicationFormalization.H1053.h1053JointFreeWindowManuscriptR3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[HybridCappedManuscript]
+'PublicationFormalization.H1053.h1053CappedHybrid_chart_dimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[LinearBlocksManuscript]
+'PublicationFormalization.H1053.h1053LinearBlocksManuscript' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[LowProductsManuscriptScopeR2]
+'PublicationFormalization.H1053.h1053LowProductsFullFiniteListR2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[LowProductsScalarDescentR3]
+'PublicationFormalization.H1053.h1053LowProductsSurvive_descendsR3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[MonomialLefschetzManuscript]
+'PublicationFormalization.H1053.h1053MonomialLefschetzManuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[MonomialPerfectPairingManuscript]
+'PublicationFormalization.H1053.h1053MonomialPerfectPairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[MonomialVariableB]
+'PublicationFormalization.H1053.h1053MonomialVariableB_T1' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[OneRelationMain]
+'PublicationFormalization.H1053.h1053OneRelation_manuscript' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[PrimeEarlyWindowManuscript]
+'PublicationFormalization.H1053.h1053GeometricallyPrimeWindow_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[ProfileAlphaSeries]
+'PublicationFormalization.H1053.h1053ProfileAlpha_manuscript' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[ProfileThreeSeries]
+'PublicationFormalization.H1053.h1053ProfileThree_manuscript' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[QuadLinearHilbertSeries]
+'PublicationFormalization.H1053.h1053QuadraticFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[RankReductionManuscript]
+'PublicationFormalization.H1053.h1053RankReduction_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[RegularWindowSeries]
+'PublicationFormalization.H1053.h1053RegularWindow_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[SmallGeneralFactorsManuscript]
+'PublicationFormalization.H1053.h1053SmallGeneralFactors_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[SmallMixedExampleManuscriptR3]
+'PublicationFormalization.H1053.h1053SmallMixedExampleR3' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[StablePointsManuscriptScopeR2]
+'PublicationFormalization.H1053.h1053StablePointsManuscriptR2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[SubsetAverageManuscriptR2]
+'PublicationFormalization.H1053.h1053SubsetAverageAndLefschetzR2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[FixedCokernelGradedBudget]
+'PublicationFormalization.H1053.h1053FixedCokernel_gradedProductBudget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PublicationFormalization.H1053.h1053FixedCokernel_gradedRelationSpace_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 2 exact Lean declarations loaded from 1 retained modules.
+
+[FixedCokernelJointProposition]
+'PublicationFormalization.H1053.h1053FixedCokernel_jointProposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[FixedCokernelKernelProducts]
+'PublicationFormalization.H1053.h1053FixedCokernel_kernelProducts_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[FixedCokernelMixedMinimum]
+'PublicationFormalization.H1053.h1053FixedCokernel_mixedKernelProducts_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PublicationFormalization.H1053.h1053FixedCokernel_mixedMinimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 2 exact Lean declarations loaded from 1 retained modules.
+
+[FixedCokernelMonomialTheorem]
+'PublicationFormalization.H1053.h1053FixedCokernel_monomialTheorem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[FixedCokernelVectorIdeal]
+'PublicationFormalization.H1053.h1053FixedCokernel_vectorIdeal_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+
+[GradedRankOpen]
+'PublicationFormalization.H1053.h1053HilbertSeries_on_commonRankOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PublicationFormalization.H1053.h1053LateGraded_commonOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 2 exact Lean declarations loaded from 1 retained modules.
+
+[GradedRankToHilbert]
+'PublicationFormalization.H1053.h1053HilbertSeries_from_gradedRanks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PublicationFormalization.H1053.h1053LateGradedLayerMap_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: 2 exact Lean declarations loaded from 1 retained modules.

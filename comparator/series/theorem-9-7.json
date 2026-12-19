@@ -1,0 +1,18 @@
+{
+  "challenge_module": "ArchivedTheorem97Challenge",
+  "solution_module": "ArchivedTheorem97Solution",
+  "theorem_names": [
+    "PublicationFormalization.H1053.h1053CompanionTheorem97"
+  ],
+  "definition_names": [
+    "PublicationFormalization.H1053.h1053WindowBaseSeries",
+    "PublicationFormalization.H1053.h1053LateFamilyFromCoordinates",
+    "PublicationFormalization.H1053.h1053ImageLayer",
+    "PublicationFormalization.H1053.F06IdealLayerQuotient"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

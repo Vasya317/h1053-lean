@@ -1,0 +1,57 @@
+{
+  "axes": {
+    "4": {
+      "coordinates": 3,
+      "homogeneous_equation_coefficients": [
+        0,
+        -6,
+        11,
+        -6,
+        1
+      ],
+      "vandermonde_determinant": 12
+    },
+    "7": {
+      "coordinates": 12,
+      "homogeneous_equation_coefficients": [
+        0,
+        720,
+        -1764,
+        1624,
+        -735,
+        175,
+        -21,
+        1
+      ],
+      "vandermonde_determinant": 24883200
+    }
+  },
+  "grid_points": 885842380864,
+  "constant_apolar_weight": 1,
+  "evaluation_surjective_from_degree": 81,
+  "hilbert_profile_through_six": [
+    1,
+    16,
+    136,
+    816,
+    3873,
+    15456,
+    53856
+  ],
+  "socle_degree": 88,
+  "dual_degree": 6,
+  "multiplication_degree": 82,
+  "form_degrees": [
+    81,
+    82
+  ],
+  "complementary_degrees_for_eval_through_seven": [
+    81,
+    88
+  ],
+  "first_minor_determinant": 1,
+  "joint_minor_determinant": 2,
+  "first_rank": 16,
+  "joint_rank": 17,
+  "quotient_dimension": 53839
+}

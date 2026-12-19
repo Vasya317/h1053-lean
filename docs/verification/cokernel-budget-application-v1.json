@@ -1,0 +1,64 @@
+{
+  "schema": "h1053-bound-reader-application-v1",
+  "results": [
+    "Lemma 8.1"
+  ],
+  "scope": "Coordinatewise relation-space membership and two zero-rank consequences of the graded and monomial product budgets.",
+  "source": "examples/consumer/ImportCokernelBudget.lean",
+  "applied_declaration": "PublicationFormalization.H1053.h1053FixedCokernel_monomialTheorem",
+  "consequence": "gradedRelationMembership",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "examples/consumer/ImportCokernelBudget.lean"
+  ],
+  "proof_object_provenance": {
+    "stage": "h1053-16-proof-graph-cokernel-combined-v43-s14-r2-pinned-v1",
+    "plan_sha256": "39DA5DBF04E41794C91473C093525C8B859F2BBA48BD80CAA02BCFEBEBA5459C",
+    "receipts": [
+      [
+        "FixedCokernelMonomialTheorem",
+        "22C04E44F9E45002CCCD2D8D891729280200AB0F1813408E3A987E1D349C7F80",
+        "7F1B045CE04EE1A15C75764AEAAEDF3F6576B61805735DC2597F3F1606267286"
+      ]
+    ],
+    "terminal_manifest_sha256": "96652AB519FD52B2C5066D4949D659E668627B366D08AF78B1EA6FB52045AA86",
+    "closure_members": 366
+  },
+  "resource_limits": {
+    "cpu_percent": 50,
+    "memory_mib": 4096
+  },
+  "peak_job_commit_mib": 2911.1,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/cokernel-budget-application-v1.log",
+    "sha256": "4e022b8983a374b61223f9a7654a45872b07d9d83a86f62b6ec4932285c90e56",
+    "original_log_sha256": "049e99eac32420df6c6d8706edbd9539dd3bd9bbcb6ca31f1c1c764156ad385d",
+    "inputs_sha256": {
+      "docs/verification/retained-root-imports-v2.json": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+      "examples/consumer/ImportCokernelBudget.lean": "178b7534823fcdfdbc23a1c1cb95e6f1a47f239fb806ba454bdbfd5b5fe2ba8c",
+      "docs/lean-sources/PublicationFormalization/H1053/FixedCokernelMonomialTheorem.lean": "05b1fc9a210deb893e2a4830f558b1bcf58bc13147eec31f55eb8f7ebf66a564",
+      "docs/lean-sources/PublicationFormalization/H1053/FixedCokernelGradedBudget.lean": "7cd813e6f77e3d87fff87ebf170daba8015cdd25bfb7ce14d198f40c9d017e55"
+    }
+  },
+  "applied_declarations": [
+    "PublicationFormalization.H1053.h1053FixedCokernel_monomialTheorem",
+    "PublicationFormalization.H1053.h1053FixedCokernel_gradedRelationSpace_eq",
+    "PublicationFormalization.H1053.h1053FixedCokernel_gradedProductBudget"
+  ],
+  "consequences": [
+    "gradedRelationMembership",
+    "zeroProductBudgetWhenInvariantIsKernel",
+    "monomialInvariantSourceZeroRank"
+  ]
+}

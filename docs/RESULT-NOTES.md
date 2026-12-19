@@ -42,6 +42,10 @@ subspace in degree 3. The pairing with degree 1 gives a linear multiple
 spanning degree 4. Thus the quotient has Hilbert series $1+3t+4t^2+t^3$.
 The [explicit computation](TWO-CUBICS.md) exhibits the two ranks and
 the different degree-3 dimension when the cubics coincide.
+The [Lean example](../PublicationFormalization/H1053/SmallMixedExampleManuscriptR3.lean#L64)
+gives the series on a coefficient open. The
+[perfect-pairing declaration](../PublicationFormalization/H1053/MonomialPerfectPairingManuscript.lean#L10)
+also appears under Lemma 3.2 and is counted once in the declaration total.
 
 [Both manuscript editions and Lean](RESULTS.md#result-example-13) · [Verification evidence](VERIFICATION.md#evidence-example-13)
 
@@ -66,6 +70,24 @@ positive predicted rank. Regard them all as polynomials in the same
 coefficients of the late forms. The product is nonzero and has a nonzero
 evaluation, yielding one coefficient open for every layer.
 
+The four Lean declarations identify distinct steps of this argument.
+
+| Declaration | Role in Lemma 3.1 |
+|---|---|
+| [`h1053LateGradedLayerMap_range`](../PublicationFormalization/H1053/GradedRankToHilbert.lean#L36) | Identifies the range of the layer map with the degree-$s$ subspace of the ideal of late generators. The map uses only the indices with $e_i\le s$. |
+| [`h1053HilbertSeries_from_gradedRanks`](../PublicationFormalization/H1053/GradedRankToHilbert.lean#L136) | Takes the ranks of one tuple through $N$, the degree-one generation condition, vanishing above $N$, and the base coefficients. It returns the positive-truncation formula for every actual quotient dimension. |
+| [`h1053LateGraded_commonOpen`](lean-sources/PublicationFormalization/H1053/GradedRankOpen.lean#L110) | Takes one rank witness for each layer over an infinite field and produces a single nonempty principal open of coefficient tuples satisfying all those ranks. |
+| [`h1053HilbertSeries_on_commonRankOpen`](lean-sources/PublicationFormalization/H1053/GradedRankOpen.lean#L151) | Combines the common open with the rank-to-series conclusion. Each coefficient tuple on that open has the prescribed quotient dimensions. |
+
+In the two-cubics example, let `a, c` be the coefficients of `xz², yz²`
+in the first cubic and `b, d` the coefficients of the same monomials in the
+second. The selected degree-three minor is `ad-bc`. In degree four,
+multiplying the first cubic by `y` gives coefficient `a` at `xyz²`.
+The common rank-open polynomial `a(ad-bc)` evaluates to 1 at the two
+displayed cubics. The ranks are 2 and 1 in those degrees. The quotient has
+dimensions `(1,3,4,1,0)` through degree four. These minors and dimensions
+are recorded in the [arithmetic replay](verification/other-reader-results-v2.json).
+
 [Both manuscript editions and Lean](RESULTS.md#result-lemma-31) · [Verification evidence](VERIFICATION.md#evidence-lemma-31)
 
 ### Lemma 3.2
@@ -80,6 +102,11 @@ basis $(xyz,xz^2,yz^2)$ in degree three pairs with $(z,y,x)$ in degree
 one, in that order. Associativity gives
 $\tau((fq)w)=\tau(q(fw))$, so the transpose of multiplication by $f$
 is multiplication by the same element on the complementary layers.
+
+The [Lean reader application](verification/squarefree-pairing-application-v1.json)
+uses the declaration shared with Example 1.3. In the three-variable
+squarefree quotient, a linear form whose products with all quadratics have
+zero top coefficient is zero.
 
 [Both manuscript editions and Lean](RESULTS.md#result-lemma-32) · [Verification evidence](VERIFICATION.md#evidence-lemma-32)
 
@@ -152,6 +179,11 @@ matrix of multiplication gives the same injectivity in any characteristic
 zero field. Perfect pairing also gives the dual surjectivity used to
 [replace a block in Appendix A.1](THEOREM-1.2.md#how-one-witness-covers-two-lists).
 
+The [Lean reader application](verification/squarefree-lefschetz-application-v1.json)
+uses degrees one and four at the boundary $u+t=N=5$. In the five-variable
+squarefree quotient over $\mathbb Q$, it proves that multiplying a nonzero
+linear form by the cube of the sum of the variables gives a nonzero quartic.
+
 [Both manuscript editions and Lean](RESULTS.md#result-lemma-61) · [Verification evidence](VERIFICATION.md#evidence-lemma-61)
 
 ### Proposition 6.2
@@ -202,8 +234,9 @@ joint conclusion.
 
 ### Lemma 6.4
 
-Write $A=D[x]/(x^{c+1})$, $G=A/I$ for a homogeneous ideal $I$, and assume
-$\dim A_a>0$. The kernel of $x:G_a\to G_{a+1}$ has dimension at least
+Let $D$ be a tensor product over the field of truncated polynomial algebras
+in the remaining variables, and let $c\ge1$. Write $A=D[x]/(x^{c+1})$ and
+$G=A/I$ for a homogeneous ideal $I$. Assume $\dim A_a>0$. The kernel of $x:G_a\to G_{a+1}$ has dimension at least
 $(\dim D_{a-c}/\dim A_a)\dim G_a$. Passing to leading monomials with $x$
 last relates colon by $x$ to the initial ideal. Counting the portions of
 surviving coordinate strings gives the bound. Indeed, if $xm$ is an
@@ -280,6 +313,12 @@ monomial base and in the jointly general polynomial-ring setting. The
 variable bound implies $N>2B$ and makes the coordinate-tail inequality
 uniform in every remaining layer. The proof uses the direct and Lefschetz
 layers first and then deforms the pure-power specialization.
+
+For `B = 5` and `n = 19`, the published bound compares 40 with 39 and
+rejects the case. Replacing `2n+1` by `2n+3` compares 40 with 41 and
+admits it. The [arithmetic replay](verification/other-reader-results-v2.json)
+checks both inequalities. The [Lean boundary test](../scripts/check-variable-bound-type-v2.lean)
+checks the same separation against the archived theorem type.
 
 [Both manuscript editions and Lean](RESULTS.md#result-corollary-67) · [Verification evidence](VERIFICATION.md#evidence-corollary-67)
 
@@ -497,6 +536,11 @@ $\delta$. There are no earlier relations. In degree $\delta$ the
 product-avoidance condition keeps products of nonzero classes alive, giving
 the hypothesis of Lemma 9.1.
 
+The [Lean reader application](verification/fixed-avoidance-degree-four-application-v1.json)
+uses defining degrees $(2,3,3)$, $\delta=2$, and a single late cubic. It
+proves that the fourth layer can vanish when the first and fourth base
+dimensions are both three and the regularity and avoidance hypotheses hold.
+
 [Both manuscript editions and Lean](RESULTS.md#result-theorem-94) · [Verification evidence](VERIFICATION.md#evidence-theorem-94)
 
 ### Theorem 9.5
@@ -509,6 +553,10 @@ has the fixed-base formula. Divisors of $f$ bound the possible kernels in
 the early multiplication maps. The resulting incidence counts yield
 maximal rank up to the central surjective layer. The argument allows
 reducible or non-squarefree $f$.
+
+The [Lean reader application](verification/theorem-9-5-degree8-application-v1.json)
+uses offsets $4,3$ at socle degree $10$. It proves zero quotient dimension
+in degree $8$ under the stated cubic-window, socle, and Hilbert dimension hypotheses.
 
 [Both manuscript editions and Lean](RESULTS.md#result-theorem-95) · [Verification evidence](VERIFICATION.md#evidence-theorem-95)
 
@@ -524,6 +572,11 @@ This bounds the rank loss on passing from polynomial multiplication to
 the quotient. Incidence gives injectivity before the central layer and
 the central dimension bound gives surjectivity there.
 
+The [Lean reader application](verification/theorem-9-6-degree20-application-v1.json)
+uses offsets $5,3$ at socle degree $22$. It checks the upper and central
+dimension inequalities from the stated Hilbert dimensions and proves zero
+quotient dimension in degree $20$.
+
 [Both manuscript editions and Lean](RESULTS.md#result-theorem-96) · [Verification evidence](VERIFICATION.md#evidence-theorem-96)
 
 ### Theorem 9.7
@@ -535,7 +588,12 @@ up to $B$ has the fixed-base formula. Estimates on linear and quadratic
 multiples of subspaces with independent leading monomials constrain the
 bad strata without a regularity or generation hypothesis on the window.
 
-[Both manuscript editions and Lean](RESULTS.md#result-theorem-97) · [Verification evidence](VERIFICATION.md#evidence-theorem-97)
+The [Lean reader application](verification/two-step-degree83-application-v1.json)
+uses offsets $6,5$ at socle degree $87$. It gives degree-$83$ quotient
+dimension $3873-136-16=3721$ from the stated two-step profile, dimensions,
+and positive prefix.
+
+[Both manuscript editions and Lean](RESULTS.md#result-theorem-97) · [Verification evidence](VERIFICATION.md#evidence-theorem-97) · [Fixed-base calculation](verification/profile-formula-applications-v1.json)
 
 ### Theorem 9.8
 
@@ -549,7 +607,12 @@ The proof uses the extra dimension data to bound the rank-loss strata
 and obtain the first surjective layer. The early window need only have
 the prescribed dimensions.
 
-[Both manuscript editions and Lean](RESULTS.md#result-theorem-98) · [Verification evidence](VERIFICATION.md#evidence-theorem-98)
+The [Lean reader application](verification/three-step-degree151-application-v1.json)
+uses offsets $8,7$ at socle degree $156$. It gives degree-$151$ quotient
+dimension $53127-1771-231=51125$ from the stated three-step profile,
+dimensions, and positive prefix.
+
+[Both manuscript editions and Lean](RESULTS.md#result-theorem-98) · [Verification evidence](VERIFICATION.md#evidence-theorem-98) · [Fixed-base calculation](verification/profile-formula-applications-v1.json)
 
 ### Theorem 9.9
 
@@ -561,7 +624,12 @@ fixed-base formula. Koszul exactness gives the early ideal dimensions
 and controls the ambiguities in representing products by the generators.
 This bounds the kernels needed for the rank argument.
 
-[Both manuscript editions and Lean](RESULTS.md#result-theorem-99) · [Verification evidence](VERIFICATION.md#evidence-theorem-99)
+The [Lean reader application](verification/regular-window-degree50-application-v1.json)
+uses offsets $6,5$ at socle degree $54$. It gives degree-$50$ quotient
+dimension $713-55-10=648$ under the stated two-quartic regular-window,
+dimension, and positivity hypotheses.
+
+[Both manuscript editions and Lean](RESULTS.md#result-theorem-99) · [Verification evidence](VERIFICATION.md#evidence-theorem-99) · [Fixed-base calculation](verification/profile-formula-applications-v1.json)
 
 ### Theorem 9.10
 

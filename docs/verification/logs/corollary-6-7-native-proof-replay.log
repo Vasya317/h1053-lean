@@ -1,0 +1,57 @@
+H1053 native proof replay for corollary-6-7
+Windows Job CPU cap: 50%; committed-memory cap: 12288 MiB
+Peak committed job memory: 3702.8 MiB
+
+challenge-build exited 0 in 6.16 s.
+Command: lean.exe --root=. -j 1 --trust=0 -o OUTPUT/VariableBoundChallenge.olean VariableBoundChallenge.lean
+Raw log SHA-256: fbe52d6c7841859af0b750cc3e394cb4d8855bd36855927542eb4f3e82b0060c
+VariableBoundChallenge.lean:12:15: warning: declaration uses `sorry`
+
+solution-build exited 0 in 7.24 s.
+Command: lean.exe --root=. -j 1 --trust=0 -o OUTPUT/VariableBoundSolution.olean VariableBoundSolution.lean
+Raw log SHA-256: 479a1e3133d3626c1b0612fcb8114e468e4b65be8f52037cfa217321604e6eb4
+'H1053Companion.corollary_6_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+challenge-export exited 0 in 4.5 s.
+Command: leanexport.exe VariableBoundChallenge -- Quot Quot.mk Quot.lift Quot.ind H1053Companion.corollary_6_7 propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam PublicationFormalization.H1053.F06MixedHilbertSumFormula PublicationFormalization.H1053.F06JointRegularHilbertFormula
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+solution-export exited 0 in 8.91 s.
+Command: leanexport.exe VariableBoundSolution -- Quot Quot.mk Quot.lift Quot.ind H1053Companion.corollary_6_7 propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam PublicationFormalization.H1053.F06MixedHilbertSumFormula PublicationFormalization.H1053.F06JointRegularHilbertFormula
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+local-comparison exited 0 in 6.28 s.
+Command: lean.exe --load-dynlib libLake_shared.dll --run scripts/compare-proof-exports.lean OUTPUT/challenge.ndjson OUTPUT/solution.ndjson comparator/corollary-6-7.json
+Raw log SHA-256: cf75e37b44879234fd85e54b4ebb577370aab5204f0b46d66e2d314da02beb39
+PASS: exact statement, exact bodies of conclusion definitions and allowed solution axioms
+
+lean-default exited 0 in 19.94 s.
+Command: leanchecker.exe --silent --from-export OUTPUT/solution.ndjson
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+lean-paranoid exited 0 in 24.5 s.
+Command: leanchecker-paranoid.exe --silent --from-export OUTPUT/solution.ndjson
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+lean4lean exited 0 in 25.73 s.
+Command: lean4lean.exe --import OUTPUT/solution.ndjson
+Raw log SHA-256: 3290da97c54276e4849c8014df964d475cf7145dee1c9a017e2e20cba4e8d68a
+checked 25459 declarations
+
+nanoda exited 0 in 11.25 s.
+Command: nanoda_bin.exe OUTPUT/nanoda.json
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+con-leche exited 0 in 8.2 s.
+Command: con-leche.exe OUTPUT/solution.ndjson
+Raw log SHA-256: 9d64ed9f80e032aa089ef4f5ca6aa0d3dcbad79f56e32f2e5cfd6ac2592485ec
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 25458 declarations (--verified)
+
+con-ron exited 0 in 10.92 s.
+Command: con-ron.exe OUTPUT/solution.ndjson
+Raw log SHA-256: 9a07ab3162310cb54bc4c5f8bd539a5093bf367ba4d3b527c06cb5cb24b6d36c
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 25458 declarations (--verified)
+
+PASS: matching exported conclusions and all six kernel replay modes.

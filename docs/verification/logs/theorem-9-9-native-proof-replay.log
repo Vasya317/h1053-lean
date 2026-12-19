@@ -1,0 +1,62 @@
+H1053 native proof replay for theorem-9-9
+Windows Job CPU cap: 50%; committed-memory cap: 12288 MiB
+Peak committed job memory: 4682.6 MiB
+
+challenge-build exited 0 in 7.28 s.
+Command: lean.exe --root=comparator/series -j 1 --trust=0 -o OUTPUT/ArchivedTheorem99Challenge.olean comparator/series/ArchivedTheorem99Challenge.lean
+Raw log SHA-256: 9693da87ecc0262bb91db91801520389aaa90bdc459d4caef462c4b8e7f105d7
+comparator/series/ArchivedTheorem99Challenge.lean:20:15: warning: declaration uses `sorry`
+
+solution-build exited 0 in 7.02 s.
+Command: lean.exe --root=comparator/series -j 1 --trust=0 -o OUTPUT/ArchivedTheorem99Solution.olean comparator/series/ArchivedTheorem99Solution.lean
+Raw log SHA-256: b8f3505d4e197d0b84399953e043349d914e81ca1fd632c5dad16153f10bb629
+'PublicationFormalization.H1053.h1053CompanionTheorem99' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+challenge-export exited 0 in 7.61 s.
+Command: leanexport.exe ArchivedTheorem99Challenge -- Quot Quot.mk Quot.lift Quot.ind PublicationFormalization.H1053.h1053CompanionTheorem99 propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam PublicationFormalization.H1053.h1053WindowBaseSeries PublicationFormalization.H1053.h1053LateFamilyFromCoordinates PublicationFormalization.H1053.h1053ImageLayer PublicationFormalization.H1053.F06IdealLayerQuotient
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+solution-export exited 0 in 12.31 s.
+Command: leanexport.exe ArchivedTheorem99Solution -- Quot Quot.mk Quot.lift Quot.ind PublicationFormalization.H1053.h1053CompanionTheorem99 propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam PublicationFormalization.H1053.h1053WindowBaseSeries PublicationFormalization.H1053.h1053LateFamilyFromCoordinates PublicationFormalization.H1053.h1053ImageLayer PublicationFormalization.H1053.F06IdealLayerQuotient
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+local-comparison exited 0 in 9.38 s.
+Command: lean.exe --load-dynlib libLake_shared.dll --run scripts/compare-proof-exports.lean OUTPUT/challenge.ndjson OUTPUT/solution.ndjson comparator/series/theorem-9-9.json
+Raw log SHA-256: cf75e37b44879234fd85e54b4ebb577370aab5204f0b46d66e2d314da02beb39
+PASS: exact statement, exact bodies of conclusion definitions and allowed solution axioms
+
+lean-default exited 0 in 34.94 s.
+Command: leanchecker.exe --silent --from-export OUTPUT/solution.ndjson
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+lean-paranoid exited 0 in 40.02 s.
+Command: leanchecker-paranoid.exe --silent --from-export OUTPUT/solution.ndjson
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+lean4lean exited 0 in 43.41 s.
+Command: lean4lean.exe --import OUTPUT/solution.ndjson
+Raw log SHA-256: e78887ed3cb7c9a814e958e323ad2b77669ed61961cfdaf3f4cbe5e87429f98e
+checked 30166 declarations
+
+nanoda exited 0 in 21.28 s.
+Command: nanoda_bin.exe OUTPUT/nanoda.json
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+con-leche exited 0 in 11.72 s.
+Command: con-leche.exe OUTPUT/solution.ndjson
+Raw log SHA-256: f1b20bf4d8fdcd6a4f166fa695811aa51a0a31a24ec736195d662ff655478423
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 30165 declarations (--verified)
+
+con-ron exited 0 in 13.86 s.
+Command: con-ron.exe OUTPUT/solution.ndjson
+Raw log SHA-256: 36c96f800dae488b749436b97a1d1cb014543600161627524a0c95e1f82566e8
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 30165 declarations (--verified)
+
+boundary-check exited 0 in 6.94 s.
+Command: lean.exe -j 1 --trust=0 -DwarningAsError=true comparator/series/ArchivedTheorem99Boundary.lean
+Raw log SHA-256: 40d79f21d0fdc6987f6bce36be1c955f322ee0d65f620bd79f9af6cfcd0f81dc
+PASS: Theorem 9.9 rejects replacing its strict socle bound with a weak bound.
+
+PASS: matching exported conclusions and all six kernel replay modes.

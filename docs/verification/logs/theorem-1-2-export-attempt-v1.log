@@ -1,0 +1,12 @@
+Lean 4.36.0, lean4export 3.1.0, Windows
+Terminal verification recorded 1042812 pinned source and object members.
+Windows hard caps active: CPU 50%, committed job memory 24576 MiB
+challenge-build: exit 0, 6.0 s
+challenge-export: exit 0, 8.6 s
+solution-build: exit 0, 7.4 s
+'PublicationFormalization.H1053.h1053CompanionTheorem12' depends on axioms: [propext, Classical.choice, Quot.sound]
+solution-export: exit 1, 1472.4 s
+uncaught exception: failed to read file '<V55>/lib/lean/PublicationFormalization/H1053/H1053ArchiveB9u5Case145SharedLu0816To0823.olean.private'
+Peak sampled working-set sum: 2074.9 MiB; Windows job memory peak counter: 24576.1 MiB
+Follow-up file read: 105520 bytes, SHA-256 matches the pinned MEMBERS.json entry.
+Challenge export: 35706541 bytes. Solution output: 0 bytes.

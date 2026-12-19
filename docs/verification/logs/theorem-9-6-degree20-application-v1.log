@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'_private.examples.consumer.ImportEarlyRelationWitness.0.H1053Consumer.earlyRelationDegree20' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: Theorem 9.6 gives zero degree-20 quotient dimension; source SHA-256 4d4ea0e84a3b73734502323a65fe70e7a72133b7cd09ae5abdeefca2b8c8f9ec
+Peak sampled working-set sum: 884.3 MiB; Windows job memory peak counter: 3031.1 MiB

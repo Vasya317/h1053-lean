@@ -1,0 +1,20 @@
+2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798  /work/lean-4.36.0-linux/bin/leanchecker
+e2c403b411497bbc325d0a26bf57ba0132271750bf6d84e32cd61a9db4777252  /work/lean-4.36.0-linux/lib/lean/libleanshared.so
+60cf338083594ba7dda9103b6ded0d12c9aa87b159602b1001b92252bd92fdf7  /bootstrap/good.ndjson
+dc30d3930b80196e733630c6d52ecd3a528bd83bf53ecf6254164624926c8b10  /bootstrap/bad.ndjson
+BEFORE GOOD
+  /work/lean-4.36.0-linux/lib/lean/libleanshared.so replay_enter                                               0
+  /work/lean-4.36.0-linux/lib/lean/libleanshared.so replay_return                                              0
+  /work/lean-4.36.0-linux/lib/lean/libleanshared.so kernel_return                                              0
+AFTER GOOD
+  /work/lean-4.36.0-linux/lib/lean/libleanshared.so replay_enter                                            2400
+  /work/lean-4.36.0-linux/lib/lean/libleanshared.so replay_return                                           2400
+  /work/lean-4.36.0-linux/lib/lean/libleanshared.so kernel_return                                           2400
+GOOD EXACT COUNTERS PASS
+NEGATIVE TEST REJECTED
+AFTER BAD
+  /work/lean-4.36.0-linux/lib/lean/libleanshared.so replay_enter                                            2401
+  /work/lean-4.36.0-linux/lib/lean/libleanshared.so replay_return                                           2401
+  /work/lean-4.36.0-linux/lib/lean/libleanshared.so kernel_return                                           2401
+COUNTER SMOKE PASS
+H1053_STOCK_TRACE_SMOKE_EXIT=0

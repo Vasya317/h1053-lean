@@ -1,0 +1,13 @@
+Input binding: windows_read_share_and_sha256
+Input: challenge.ndjson 35706541 bytes SHA-256 6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c
+Input: v55-definition-closure-solution-prefix-v1.ndjson 383257601 bytes SHA-256 fdaf205b27f79a2610a58648f8938cc7dbf3d6a1b08dddd7f348fad36a61014a
+Input: mixed-b9.json 404 bytes SHA-256 9dc5003de4cfd6c79a23c491bebe2bf2b204adeb1aa42c036b976baf2a52c7b9
+Input: compare_v55_definition_prefix.lean 1501 bytes SHA-256 e172215532e78d1f160684bef52e1fd1e71b4ddfa7eff12736731f2015e781d2
+Input: lean.exe 83456 bytes SHA-256 f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532
+Input: libLake_shared.dll 12651520 bytes SHA-256 8ccb7a741c3a45a64cacce0427e8a025f9074a688c91529702f881b923b6d04b
+Command: ["lean", "-j", "1", "--trust=0", "-DwarningAsError=true", "--load-dynlib", "CHECKER_BIN/libLake_shared.dll", "--run", "scripts/compare-v55-definition-prefix.lean", "EXPORTS/challenge.ndjson", "EXPORTS/solution-prefix.ndjson", "comparator/archived/mixed-b9.json"]
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Windows hard caps active: CPU 50%, committed job memory 8192 MiB
+PASS: exact V55 transitive definition and theorem-type dependency closure (2 definitions)
+Peak sampled working-set sum: 1079.5 MiB; Windows job memory peak counter: 1398.5 MiB
+Verified input identities after run. Exit code: 0

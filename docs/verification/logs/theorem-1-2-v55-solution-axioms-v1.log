@@ -1,0 +1,40 @@
+Read-only axiom inventory: Python 3.12.16, one logical processor (affinity 0x80000000), cap 1024 MiB
+Windows hard caps active: CPU 50%, committed job memory 1024 MiB
+{
+  "input": {
+    "size_bytes": 19649256597,
+    "sha256": "f54415e45784b7a8a4641824fca468bdaaa82cadc18e8c2545ca9faa2e67b5fc"
+  },
+  "name_records": 28136886,
+  "axioms": [
+    {
+      "segments": [
+        "propext"
+      ],
+      "byte_offset": 9897,
+      "permitted": true
+    },
+    {
+      "segments": [
+        "Quot",
+        "sound"
+      ],
+      "byte_offset": 10688,
+      "permitted": true
+    },
+    {
+      "segments": [
+        "Classical",
+        "choice"
+      ],
+      "byte_offset": 12966,
+      "permitted": true
+    }
+  ],
+  "all_exported_axioms_permitted": true,
+  "scope": "Inventory of canonical axiom records only. No kernel, reachability, or Comparator verdict.",
+  "member": "solution",
+  "assembly_sha256": "15fae62c646680d1bff243f50b5124d7769c2908595c5dbbb4ef0ae23dad771f",
+  "config_sha256": "9dc5003de4cfd6c79a23c491bebe2bf2b204adeb1aa42c036b976baf2a52c7b9"
+}
+Peak sampled working-set sum: 245.1 MiB; Windows job memory peak counter: 444.4 MiB

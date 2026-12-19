@@ -1,0 +1,19 @@
+{
+  "challenge_module": "ArchivedTheorem910Challenge",
+  "solution_module": "ArchivedTheorem910Solution",
+  "theorem_names": [
+    "PublicationFormalization.H1053.h1053CompanionTheorem910"
+  ],
+  "definition_names": [
+    "PublicationFormalization.H1053.stablePointsDegreeEvaluation",
+    "PublicationFormalization.H1053.stablePointsApolarIdeal",
+    "PublicationFormalization.H1053.stablePointsBaseHilbert",
+    "PublicationFormalization.H1053.stablePointsProfile",
+    "PublicationFormalization.H1053.F06IdealLayerQuotient"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "binary_sha256": "6f7afccc7e558a70b6e93ac1c8d21252eb9f80a0deb69ebae5544612ddb66188",
+  "release_source_archive_sha256": "17f0bcd2194588f8f5fecf47615947e4cdc4b6ce6114cc686f88da9c126266dd",
+  "scheduler_source_sha256": "675ac87c8195e00431186c96485636cd473b635e2cf5706163a9d1114489216e",
+  "scheduler_lf_sha256": "5c2413fd845bb3b4ccfeca50793202f624896584a64d1796f13bdbe436b8e2d6",
+  "scope": "A subsequent group start in the same claimed contiguous chunk is reachable only after the preceding kernel call returned successfully."
+}

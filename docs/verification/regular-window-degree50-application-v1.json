@@ -1,0 +1,112 @@
+{
+  "schema": "h1053-bound-reader-application-v1",
+  "results": [
+    "Theorem 9.9"
+  ],
+  "scope": "Degree-50 quotient dimension 648 at offsets 6 and 5, assuming agreement with two regular quartic generators, stated dimensions and positivity.",
+  "source": "examples/consumer/ImportRegularWindowProfile.lean",
+  "applied_declaration": "PublicationFormalization.H1053.h1053RegularWindow_manuscript",
+  "consequence": "regularWindowDegree50",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "examples/consumer/ImportRegularWindowProfile.lean"
+  ],
+  "proof_object_provenance": {
+    "stage": "h1053-profile-regular-v20-pinned-v1",
+    "plan_sha256": "4BD5C904015931AA4BFA34E961DB276704A452465C3E0B1DD1F1954B7836706B",
+    "receipts": [
+      [
+        "F05HomogeneousIdealColon",
+        "C3BA9FB73F13B8D8B76C7853F6D7E25DF40C25407B03D8C05E06F91A9B4CDCB4",
+        "0B29F098BB4EE695C08FF2F55A5AF0D73A0B658602A3114106AADB2838E84779"
+      ],
+      [
+        "ProfileBlockRank",
+        "6711C1F3CD2877DE6EBC3356F10195BFCDC5D370D76535083C724FA4B93C4331",
+        "2B416100919A7C5B896769D4DA5F4ED83256E36432E654BA77474D86ECB508CD"
+      ],
+      [
+        "ProfileAlphaActualMargins",
+        "7F26DAFD61F2EABA2360E6F8A25B6609C628343B03DC8CA6A0D430DC6548577C",
+        "BC77902E609F532F8227E8807FF27629D4904606F22FCE8A86F76212889ECFA2"
+      ],
+      [
+        "F03GradedSocleDuality",
+        "56624FDB770122CBBB84F257E33C5159A4BE678561FAE4E85CA9B6C5967467BA",
+        "6E116EC46EF8708D098C1972BF675B1A10F6E71EA0461A25E51AF9B0892021B5"
+      ],
+      [
+        "ConditionalTwoSocleVariableMatrix",
+        "F76E8D82066C68469A97CC4DBBEEC73A1354EE6472DB52119CDF3578389B0DC8",
+        "73D3D0B067DD623B0C59761961D31D9887778E23A2624F27125C4F37003482E7"
+      ],
+      [
+        "ProfileAlphaFullLayer",
+        "BABFA341E913B4F2D09AEC5487C324901862E791EF2C8933ED072E27379A80A6",
+        "52162B4F077C22E8B512DED53E8E5E3949E8D42FE82A2D9843377EADC76B898B"
+      ],
+      [
+        "ProfileAlphaTraceBridge",
+        "75F9B63C08652A766ED0FB29D83DD539AB7A5812BDB7B89E641D5642C94E379E",
+        "0A194C318FD54CAE55038099F60265E33E472CA28AC40B9BE24C773D5E7A276E"
+      ],
+      [
+        "ProfileAlphaPrefix",
+        "C8E3A0181CF408F58BCC85DB43581BF2115E7B908FD322AE223C5E12C9674975",
+        "09764A007F174684EFAC73A5D785F3437D3B06FB6177C31E1F96487F1ACE1635"
+      ],
+      [
+        "ProfileAlphaSeries",
+        "80112DDBFAD9AF8B7FBB3CE2E9DBAE99D9D5CBD05A127FF39195F7CE1E45F835",
+        "DEDD2AD601B69F33127D0D628DA895B4810E48AF3EB7CCAA6C623C4D5F93301B"
+      ],
+      [
+        "RegularWindowMappedBlocks",
+        "691D24C225AD54B00A27BA21C660D11E304407D986FB0636816CAB0B9D8F60D3",
+        "B14BB75BF66D3B5A9D6AA6F100CE048C564E5C9D1352BBEDF679C88DCEC3DC46"
+      ],
+      [
+        "RegularWindowActualMargins",
+        "D2E483A2C82094A798651040E7F5768EAD461D9598669FC8DE77F9BBA66E60AC",
+        "85FE21B73CCDACF75CCE71DFA014942018E905DB3B7F8A9A184C88EA9D6F0BAD"
+      ],
+      [
+        "RegularWindowOpen",
+        "973FBD7742A207913DBAE362482D7DB40EC0ACCE3C1A7B00CAF7E3AB6947158F",
+        "C2EEA2F90C3519D65CD19CDE7883F4BE98147681E68E2EBD2212303E21C03493"
+      ],
+      [
+        "RegularWindowSeries",
+        "8D50CC652D03EBDDDB3277234DB05790E6C4E9792C05B1C735B389B7D258147B",
+        "E60ABF22ED93E8B2054D1D9E69E2C4E1F69C40E1CDAFB738DD2032102C2C9DC3"
+      ]
+    ],
+    "terminal_manifest_sha256": "67CC52E447B9C9A2D44EF743F5F99825268B3BA004F58AB53B5716473D4E094F",
+    "closure_members": 3160
+  },
+  "resource_limits": {
+    "cpu_percent": 50,
+    "memory_mib": 4096
+  },
+  "peak_job_commit_mib": 3124.1,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/regular-window-degree50-application-v1.log",
+    "sha256": "d11cb813c34516bf300a755266c3d45312f845106a6bc83d3278b33df7a69a4f",
+    "original_log_sha256": "69b912dfc2e3989741e126099b5b1b554b7a9ead18a255ab682345f5ffbac1b3",
+    "inputs_sha256": {
+      "docs/verification/retained-root-imports-v2.json": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+      "examples/consumer/ImportRegularWindowProfile.lean": "7412f39ee2ddb42388e1780a028ec1a41888d7486566d5c3024e355e537f55e8"
+    }
+  }
+}

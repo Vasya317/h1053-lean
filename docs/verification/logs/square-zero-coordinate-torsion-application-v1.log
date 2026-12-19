@@ -1,0 +1,27 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 4096 MiB
+{
+  "published_declaration": "PublicationFormalization.H1053.f05IdealCoordinateTorsion_manuscript",
+  "root_receipt_sha256": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+  "verified_closure": {
+    "stage": "h1053-00-coordinate-torsion-manuscript-v32-pinned-v1",
+    "plan_sha256": "2C96F570A705B445EFC1F7F1AD4ED94CEE0B4CB0FB25DE8DFD2F5239A2D2060D",
+    "receipts": [
+      [
+        "CoordinateTorsionManuscript",
+        "46F2C2E99FA5D22F7BA24A1024477416793F2A7492878EB61BD855771B26A2E2",
+        "C4AE3B33A1E84CC55EE80CFB09C379A7006829FDE6E3F790E499FE1A9BFD215E"
+      ]
+    ],
+    "terminal_manifest_sha256": "E2DEB7110803F2F9505E89877D8A9810861141AD099ECBBF5538854B59DC0E33",
+    "closure_members": 384
+  },
+  "example_sha256": "8b255c2d4bcd78063a7dc22223ef4a68745100eeb188bb8bb85c1701c42a7431"
+}
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportCoordinateTorsion.lean
+'_private.examples.consumer.ImportCoordinateTorsion.0.H1053Consumer.squareZeroCoordinateTorsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: squareZeroCoordinateTorsion; source SHA-256 8b255c2d4bcd78063a7dc22223ef4a68745100eeb188bb8bb85c1701c42a7431
+Peak sampled working-set sum: 854.8 MiB; Windows job memory peak counter: 2891.1 MiB

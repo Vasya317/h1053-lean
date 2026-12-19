@@ -1,0 +1,102 @@
+{
+  "schema": "h1053-v55-challenge-boundary-v1",
+  "assembly_sha256": "36dfd8c8b268688433bba4caa21415abaab36772a095808220b7bca9450c396b",
+  "repair_receipt_sha256": "c7b23edce786953b42fe6e80b7754c57656166b1b640d7d37c9048572be66e32",
+  "report": {
+    "scope": "Complete Challenge interface and intentional placeholder; independent Solution verdicts are recorded separately.",
+    "assembly_sha256": "36dfd8c8b268688433bba4caa21415abaab36772a095808220b7bca9450c396b",
+    "configuration_sha256": "9dc5003de4cfd6c79a23c491bebe2bf2b204adeb1aa42c036b976baf2a52c7b9",
+    "challenge_source_sha256": "8d8b45e4578640ce0161070f4a94e8038e8addbd98d0fbdc896a7948fa4acc2c",
+    "target": "PublicationFormalization.H1053.h1053CompanionTheorem12",
+    "axiom_inventory": {
+      "input": {
+        "size_bytes": 35706541,
+        "sha256": "6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c"
+      },
+      "name_records": 49607,
+      "axioms": [
+        {
+          "segments": [
+            "propext"
+          ],
+          "byte_offset": 978823,
+          "permitted": true
+        },
+        {
+          "segments": [
+            "Quot",
+            "sound"
+          ],
+          "byte_offset": 1124474,
+          "permitted": true
+        },
+        {
+          "segments": [
+            "Classical",
+            "choice"
+          ],
+          "byte_offset": 2604879,
+          "permitted": true
+        },
+        {
+          "segments": [
+            "sorryAx"
+          ],
+          "byte_offset": 35701659,
+          "permitted": true
+        }
+      ],
+      "all_exported_axioms_permitted": true,
+      "scope": "Inventory of canonical axiom records only. No kernel, reachability, or Comparator verdict."
+    },
+    "declaration_inventory": {
+      "input": {
+        "size_bytes": 35706541,
+        "sha256": "6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c"
+      },
+      "declaration_records": {
+        "axiom": 4,
+        "def": 2706,
+        "inductive": 360,
+        "opaque": 1,
+        "quot": 4,
+        "thm": 5090
+      },
+      "expected_additions": {
+        "axiom": 4,
+        "def": 2706,
+        "inductive": 360,
+        "opaque": 1,
+        "quot": 1,
+        "thm": 5090
+      },
+      "expected_lean4lean_final_count": 8162,
+      "expected_con_final_count": 8165,
+      "expected_nanoda_final_count": 8927
+    },
+    "placeholder_references": [
+      {
+        "declaration": "PublicationFormalization.H1053.h1053CompanionTheorem12",
+        "kind": "thm",
+        "field": "value",
+        "references_sorryAx": true,
+        "references_target": false
+      }
+    ]
+  },
+  "run": {
+    "exit_code": 0,
+    "script_sha256": "52849f42f6445951c72db51a6ccb9ddbf0ea9b013796e3e8531da420c6e5d5da",
+    "command": [
+      "python",
+      "-B",
+      "scripts/check_v55_challenge_boundary.py",
+      "EXPORTS/challenge.ndjson",
+      "docs/verification/theorem-1-2-v55-repaired-exports-v2.json"
+    ],
+    "transcript": {
+      "log": "logs/theorem-1-2-v55-challenge-boundary-v1.log",
+      "sha256": "d682e20438bb44848d1eced3fe5141cecf3cfa64e446ef8fcb41c2365952e100"
+    }
+  }
+}

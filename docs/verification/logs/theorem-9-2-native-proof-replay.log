@@ -1,0 +1,57 @@
+H1053 native proof replay for theorem-9-2
+Windows Job CPU cap: 50%; committed-memory cap: 12288 MiB
+Peak committed job memory: 3608.7 MiB
+
+challenge-build exited 0 in 7.81 s.
+Command: lean.exe --root=. -j 1 --trust=0 -o OUTPUT/PrimeWindowChallenge.olean PrimeWindowChallenge.lean
+Raw log SHA-256: facbdd16e4536ae614ed079959a318796d3c67161dba1ef4dc0aa5f01c386530
+PrimeWindowChallenge.lean:22:15: warning: declaration uses `sorry`
+
+solution-build exited 0 in 8.17 s.
+Command: lean.exe --root=. -j 1 --trust=0 -o OUTPUT/PrimeWindowSolution.olean PrimeWindowSolution.lean
+Raw log SHA-256: 1b5e855f791c70a7b05047b9867c76b993258caa140a92e3db416332c63c6285
+'PublicationFormalization.H1053.h1053CompanionTheorem92' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+challenge-export exited 0 in 24.95 s.
+Command: leanexport.exe PrimeWindowChallenge -- Quot Quot.mk Quot.lift Quot.ind PublicationFormalization.H1053.h1053CompanionTheorem92 propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam PublicationFormalization.H1053.h1053WindowBaseSeries PublicationFormalization.H1053.h1053LateFamilyFromCoordinates PublicationFormalization.H1053.h1053ImageLayer PublicationFormalization.H1053.F06IdealLayerQuotient
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+solution-export exited 0 in 10.47 s.
+Command: leanexport.exe PrimeWindowSolution -- Quot Quot.mk Quot.lift Quot.ind PublicationFormalization.H1053.h1053CompanionTheorem92 propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam PublicationFormalization.H1053.h1053WindowBaseSeries PublicationFormalization.H1053.h1053LateFamilyFromCoordinates PublicationFormalization.H1053.h1053ImageLayer PublicationFormalization.H1053.F06IdealLayerQuotient
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+local-comparison exited 0 in 8.41 s.
+Command: lean.exe --load-dynlib libLake_shared.dll --run scripts/compare-proof-exports.lean OUTPUT/challenge.ndjson OUTPUT/solution.ndjson comparator/theorem-9-2.json
+Raw log SHA-256: cf75e37b44879234fd85e54b4ebb577370aab5204f0b46d66e2d314da02beb39
+PASS: exact statement, exact bodies of conclusion definitions and allowed solution axioms
+
+lean-default exited 0 in 24.94 s.
+Command: leanchecker.exe --silent --from-export OUTPUT/solution.ndjson
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+lean-paranoid exited 0 in 26.09 s.
+Command: leanchecker-paranoid.exe --silent --from-export OUTPUT/solution.ndjson
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+lean4lean exited 0 in 27.94 s.
+Command: lean4lean.exe --import OUTPUT/solution.ndjson
+Raw log SHA-256: 45c5a7bfc622f98a734ee70fbe0673fc209216ae43112a6c83205edcd57732ca
+checked 25149 declarations
+
+nanoda exited 0 in 13.52 s.
+Command: nanoda_bin.exe OUTPUT/nanoda.json
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+con-leche exited 0 in 9.11 s.
+Command: con-leche.exe OUTPUT/solution.ndjson
+Raw log SHA-256: 2585cbecc7936b0ad2a3f3b1f20477eaa8610918fcad4909fcf074e6532e42d5
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 25148 declarations (--verified)
+
+con-ron exited 0 in 11.19 s.
+Command: con-ron.exe OUTPUT/solution.ndjson
+Raw log SHA-256: f96cfd936c0968997894a06d39d4180879a8c96e9c92beb42826a091d1904b7b
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 25148 declarations (--verified)
+
+PASS: matching exported conclusions and all six kernel replay modes.

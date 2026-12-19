@@ -1,0 +1,151 @@
+H1053 compact source builds and root checks with the verified historical boundary object.
+
+compact-retained-boundary-v1 completed with partial before allocation failure.
+Peak Windows job commit: 12291.8 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B5BoundaryMaxRank.olean PublicationFormalization/H1053/F05B5BoundaryMaxRank.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B5SquarefreeElevenReplay.olean PublicationFormalization/H1053/F05B5SquarefreeElevenReplay.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B5SquarefreeElevenHilbertSeries.olean PublicationFormalization/H1053/F05B5SquarefreeElevenHilbertSeries.lean
+Lean returned exit 0.
+
+compact-retained-seven-isolated-v1 completed with successful.
+Peak Windows job commit: 14132.2 MiB. Cap: 24576 MiB and 50% CPU.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B5SevenReplay.olean PublicationFormalization/H1053/F05B5SevenReplay.lean
+Lean returned exit 0.
+
+compact-retained-boundary-v2 completed with successful.
+Peak Windows job commit: 7613.0 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B5SevenHilbertSeries.olean PublicationFormalization/H1053/F05B5SevenHilbertSeries.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B5FiniteCubicMaxRank.olean PublicationFormalization/H1053/F05B5FiniteCubicMaxRank.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B5ResidualAssembly.olean PublicationFormalization/H1053/F05B5ResidualAssembly.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B5ResidualLUAssembly.olean PublicationFormalization/H1053/F05B5ResidualLUAssembly.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B5LargeHilbertSeries.olean PublicationFormalization/H1053/F05B5LargeHilbertSeries.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B5FullHilbertSeries.olean PublicationFormalization/H1053/F05B5FullHilbertSeries.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05QuarticIncidence.olean PublicationFormalization/H1053/F05QuarticIncidence.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B6LargeHilbertSeries.olean PublicationFormalization/H1053/F05B6LargeHilbertSeries.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B6MidReplay.olean PublicationFormalization/H1053/F05B6MidReplay.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B6SmallReplay.olean PublicationFormalization/H1053/F05B6SmallReplay.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B6EndpointReplay.olean PublicationFormalization/H1053/F05B6EndpointReplay.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B6EndpointAssembly.olean PublicationFormalization/H1053/F05B6EndpointAssembly.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B6EndpointCase46.olean PublicationFormalization/H1053/F05B6EndpointCase46.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B6EndpointCase47.olean PublicationFormalization/H1053/F05B6EndpointCase47.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B6EndpointCase48.olean PublicationFormalization/H1053/F05B6EndpointCase48.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B6EndpointCase49.olean PublicationFormalization/H1053/F05B6EndpointCase49.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B6EndpointCase50.olean PublicationFormalization/H1053/F05B6EndpointCase50.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B6EndpointCase51.olean PublicationFormalization/H1053/F05B6EndpointCase51.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B6EndpointCase52.olean PublicationFormalization/H1053/F05B6EndpointCase52.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B6EndpointCase53.olean PublicationFormalization/H1053/F05B6EndpointCase53.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B6EndpointCase54.olean PublicationFormalization/H1053/F05B6EndpointCase54.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B6EndpointCase55.olean PublicationFormalization/H1053/F05B6EndpointCase55.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05B6EndpointDimension12.olean PublicationFormalization/H1053/F05B6EndpointDimension12.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05CubicCoverGrid.olean PublicationFormalization/H1053/F05CubicCoverGrid.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05CubicArchivePoint.olean PublicationFormalization/H1053/F05CubicArchivePoint.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05CoverLateRank.olean PublicationFormalization/H1053/F05CoverLateRank.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05LargeDimensionLateRank.olean PublicationFormalization/H1053/F05LargeDimensionLateRank.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F06JointAtLargeDimension.olean PublicationFormalization/H1053/F06JointAtLargeDimension.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F06JointRegularLargeDimension.olean PublicationFormalization/H1053/F06JointRegularLargeDimension.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F06ArbitraryCapB4Assembly.olean PublicationFormalization/H1053/F06ArbitraryCapB4Assembly.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F06SmallB4Rank.olean PublicationFormalization/H1053/F06SmallB4Rank.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F06SmallB3Rank.olean PublicationFormalization/H1053/F06SmallB3Rank.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F06B4LowDimension.olean PublicationFormalization/H1053/F06B4LowDimension.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F06JointFiniteVerifiedRanges.olean PublicationFormalization/H1053/F06JointFiniteVerifiedRanges.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/MonomialVariableB.olean PublicationFormalization/H1053/MonomialVariableB.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/QuadLinearHilbertSeries.olean PublicationFormalization/H1053/QuadLinearHilbertSeries.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/SmallGeneralFactorsManuscript.olean PublicationFormalization/H1053/SmallGeneralFactorsManuscript.lean
+Lean returned exit 0.
+
+$ lean -j 1 --trust=0 -DwarningAsError=true --root=<root-check-dir> <root-check-dir>/CompactProofRoots.lean
+'PublicationFormalization.H1053.h1053QuadraticFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PublicationFormalization.H1053.h1053MonomialPerfectPairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PublicationFormalization.H1053.h1053SmallMixedExampleR3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PublicationFormalization.H1053.h1053HilbertSeries_from_gradedRanks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PublicationFormalization.H1053.h1053LateGradedLayerMap_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PublicationFormalization.H1053.h1053SmallGeneralFactors_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PublicationFormalization.H1053.h1053MonomialVariableB_T1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PublicationFormalization.H1053.h1053GeometricallyPrimeWindow_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,52 @@
+{
+  "schema": "h1053-bound-reader-application-v1",
+  "results": [
+    "Lemma 9.1"
+  ],
+  "scope": "Nonzero linear classes over Q have nonzero product when the low products survive after scalar extension.",
+  "source": "examples/consumer/ImportLowProductDescent.lean",
+  "applied_declaration": "PublicationFormalization.H1053.h1053LowProductsSurvive_descendsR3",
+  "consequence": "rationalLinearProductsSurvive",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "examples/consumer/ImportLowProductDescent.lean"
+  ],
+  "proof_object_provenance": {
+    "stage": "h1053-00-low-products-scalar-descent-v27-r3-pinned-v1",
+    "plan_sha256": "660F4895788EBB5B25A01B994675A4634EF20B9F6F4F4F48DE4792735F834CCA",
+    "receipts": [
+      [
+        "LowProductsScalarDescentR3",
+        "63DEBBE42B3D43797E8F918D2A552574C1838B9672464C8C34E9492D665835F8",
+        "0442CE3C8B0B8D844458241BC3BA5303243CE1E986638123E30B632D275EC6FB"
+      ]
+    ],
+    "terminal_manifest_sha256": "724BEA26CB3BC0BC92C6AE04A39AE1F9B89BE2C502E74EC4F5E5086D5BA6C97C",
+    "closure_members": 390
+  },
+  "resource_limits": {
+    "cpu_percent": 50,
+    "memory_mib": 4096
+  },
+  "peak_job_commit_mib": 2937.9,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/low-product-descent-application-v1.log",
+    "sha256": "18c909098f71fb3bcc9b5b73c017fa2a9bca2328e8446c2719862a35e44e031c",
+    "original_log_sha256": "1b461cfa4ad3064395f0b8e81529c853f3e4d5bb87db142843ad9e8ccaea0069",
+    "inputs_sha256": {
+      "docs/verification/retained-root-imports-v2.json": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+      "examples/consumer/ImportLowProductDescent.lean": "1bc15b4e10405f44cf7c84bac8848ddeecea1e6ede28f5b3d1e7b66edac238fa"
+    }
+  }
+}

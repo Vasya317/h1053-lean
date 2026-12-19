@@ -1,0 +1,52 @@
+{
+  "schema": "h1053-bound-reader-application-v1",
+  "results": [
+    "Corollary 9.3"
+  ],
+  "scope": "With no extra forms, the generic base of three quadrics has a one-dimensional cubic layer and a zero quartic layer.",
+  "source": "examples/consumer/ImportEmptyFreeWindow.lean",
+  "applied_declaration": "PublicationFormalization.H1053.h1053JointFreeWindowManuscriptR3",
+  "consequence": "emptyFreeWindowTopAndAbove",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "examples/consumer/ImportEmptyFreeWindow.lean"
+  ],
+  "proof_object_provenance": {
+    "stage": "h1053-00-free-window-manuscript-v26-r3-pinned-v1",
+    "plan_sha256": "B64A22C76E88E4CDC1B92918CD534F3D0A8D0C9FF3ADEE51ECA7C528111C2D15",
+    "receipts": [
+      [
+        "FreeWindowManuscriptScopeR3",
+        "DDF79FBD183C0293A1C38E1E43F6A548BBABDE6130DAF65A08EAE1415B0D5CED",
+        "BD45272C64DF91DE2B7A060B5329E666E5AAD75DD2A111E300694CAD379FD93D"
+      ]
+    ],
+    "terminal_manifest_sha256": "70A132E49792D64918F14C526FBBA0D507CFA408DB0397C1DCB0A671F226CF5E",
+    "closure_members": 810
+  },
+  "resource_limits": {
+    "cpu_percent": 50,
+    "memory_mib": 4096
+  },
+  "peak_job_commit_mib": 3039.0,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/empty-free-window-application-v1.log",
+    "sha256": "319c818b5dff2801f9b8714a536a66c6e974d9af623d1a16b3d42218b3e17700",
+    "original_log_sha256": "ca33dbd8c7ad701662565e7ce7ecd958becfab29943803d0e4281972e524663f",
+    "inputs_sha256": {
+      "docs/verification/retained-root-imports-v2.json": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+      "examples/consumer/ImportEmptyFreeWindow.lean": "93da50e74708c0960b62ef79c70897ddda3f1624e00d0e0bb87bc9a1e24eb0b9"
+    }
+  }
+}

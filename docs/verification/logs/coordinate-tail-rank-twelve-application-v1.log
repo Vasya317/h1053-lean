@@ -1,0 +1,27 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 4096 MiB
+{
+  "published_declaration": "PublicationFormalization.H1053.h1053CoordinateTailManuscript",
+  "root_receipt_sha256": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+  "verified_closure": {
+    "stage": "h1053-00-coordinate-tail-manuscript-v32-pinned-v1",
+    "plan_sha256": "6CE03A5459BF4E802062BCFCC68184F0B5873146C05964391E339867590C9B8D",
+    "receipts": [
+      [
+        "CoordinateTailManuscript",
+        "6AD107B78448D8AC774C6A58A4F09EDDD126D6318244CDF37CABA471642E2F38",
+        "429AB6983A71DD8D5F2D9C5EDCFCC5885FC1A2271956E4E4FA915443AA366AF9"
+      ]
+    ],
+    "terminal_manifest_sha256": "414F078131A073F9CD0BA4D22ACBB1E535F4F0A5FE3DB76C8BECDE0DB57C0E2E",
+    "closure_members": 774
+  },
+  "example_sha256": "5282113e618ed1e4592b3fad0bf791b5154bf60cf43a6124f073362076e4f981"
+}
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportCoordinateTail.lean
+'_private.examples.consumer.ImportCoordinateTail.0.H1053Consumer.coordinateTailRankTwelve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: coordinateTailRankTwelve; source SHA-256 5282113e618ed1e4592b3fad0bf791b5154bf60cf43a6124f073362076e4f981
+Peak sampled working-set sum: 1115.8 MiB; Windows job memory peak counter: 3267.7 MiB

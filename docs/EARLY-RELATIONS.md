@@ -60,6 +60,9 @@ minors give the same ranks over $\mathbb Q$. In degrees 0 through 10
 the quotient dimensions are
 $(1,3,6,9,12,13,11,5,0,0,0)$. The replay checks this particular
 specialization. The divisor argument handles the general statement.
+The [integer minor replay](../examples/witnesses/README.md#replay-the-dense-integer-minors)
+records an exact nonzero determinant for each of the five active layers
+and checks the first nonpositive coefficient at degree 8.
 
 [Exact Lean declaration](lean-sources/PublicationFormalization/H1053/OneRelationMain.lean#L266).
 The parameter `hwindow` is the equivalence between homogeneous
@@ -112,6 +115,13 @@ At the center, $p_3-\rho=35-15=20\ge15=h_2$.
 `python -B examples/worked_ranks.py` reproduces both checks by
 counting standard monomials. They establish the hypotheses of
 Theorem 9.6 for this list.
+
+For the same base, take $(x_1+x_2+x_3+x_4+x_5)^{17}$ and
+$x_2^4x_3^5x_4^5x_5^5$ in degrees 17 and 19. The
+[integer minor replay](../examples/witnesses/README.md#replay-the-dense-integer-minors)
+checks exact ranks $(1,5,16,15,5,1)$ across degrees 17 through 22.
+The quotient dimensions in those degrees are $(110,60,18,0,0,0)$.
+The first nonpositive coefficient in the Hilbert formula is in degree 20.
 
 [Exact Lean declaration](lean-sources/PublicationFormalization/H1053/EarlyRelationSeries.lean#L231).
 It takes `imax` and `hmax` for attainment and uses `hupper` and

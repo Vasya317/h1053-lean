@@ -1,0 +1,28 @@
+{
+  "schema": "h1053-theorem-1-2-live-axioms-v1",
+  "date": "2026-12-16",
+  "platform": "Windows",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "declaration": "PublicationFormalization.H1053.h1053MixedB9_manuscript",
+  "command": ["python", "-B", "scripts/check_retained_roots.py", "<restored-proof-project>", "--declaration", "PublicationFormalization.H1053.h1053MixedB9_manuscript", "--lean", "<pinned-lean>"],
+  "axioms": ["Classical.choice", "Quot.sound", "propext"],
+  "verified_members_manifest_sha256": "2cf1c724a161bdf496f56cc16b8f30745ce594386ba9f50143e36212a9016316",
+  "scope": "A fresh import and direct axiom query of the named theorem from the verified retained V55 objects.",
+  "cpu_hard_cap_percent": 50,
+  "memory_hard_cap_mib": 8192,
+  "peak_job_commit_mib": 4219.1,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/theorem-1-2-live-axioms-v1.log",
+    "sha256": "82b2af58659544714571a6eddf98fabc1504cd7760ac3d0d00a19a86cf10f152",
+    "original_log_sha256": "d95ae96693f4163801319d1e56378c8ccce4397359b001d535dea18f5cd1ea21",
+    "inputs_sha256": {
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "lake-manifest.json": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b",
+      "scripts/check_retained_roots.py": "fd906ee1d308c29bd4dc697e6bec5ee4c248bc18a7e8b1127049dfb3672a246f",
+      "docs/numbered-results.json": "5f5098c79ff0ea48c67a8d671903bcfc42da200bf7edb9a7df4a16e7f1141974",
+      "docs/lean-sources/PublicationFormalization/H1053/F06MixedB9ManuscriptCheckedV55.lean": "65d1efb70b857acf1eb3df614959f1cae010e96cdf8fbea08a4a58b652f1a05b"
+    }
+  }
+}

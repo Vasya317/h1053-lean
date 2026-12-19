@@ -1,0 +1,104 @@
+{
+  "schema": "h1053-two-late-newer-kernels-v1",
+  "platform": "Windows",
+  "export_toolchain": "leanprover/lean4:v4.36.0",
+  "checker_distribution": "Lean (version 4.37.0-rc1, x86_64-w64-windows-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "checker_sha256": {
+    "con-leche.exe": "9f86dcccba6b6a7ab1e70dd218e8468b9c760a4f113ad8f5ffcc2a0af0a14745",
+    "con-ron.exe": "c0f9e399992ca088ca06080f811f440f3be44e637e008f87766ebd83f170e0eb"
+  },
+  "dynamic_library_sha256": {
+    "libc++.dll": "c356e40f2f685b001b2108d5f57f4a19de24d5ecae4a714b1960696864f09f86",
+    "libclang-cpp.dll": "d72e8e8f6350f52d2c4704e026f55309411ac2210669963e39ec3f1049b3d24c",
+    "libInit_shared.dll": "0fb3cd7d07f21c6deed1293c4637619b285e1d7eec1cb3365dfecb8c75e495ee",
+    "libLake_shared.dll": "0ada0c6f1020ae74e1cdebb83b42b74152cb8ffd4a13df989fe4cf6b2b72e4c4",
+    "libleanshared.dll": "f203dd8249fea8513232013729c081e5db267d9add9269ed4c02356ea9fbef9b",
+    "libleanshared_1.dll": "b1f0208d18745f53e25b8da420c5ba9a5aa91dc0b64bbc2b10b48465457235f6",
+    "libleanshared_2.dll": "7808b2d4c6846c0daedb91001e13271eeda7d59fa8de2ba3cff2f6c10646cf9f",
+    "libleanshared_3.dll": "bd051ba42f7753965350fc51a210e11023caddc38866030bbb76f9fb8bfd4c89",
+    "libLLVM-23.dll": "a845e7b6e60e8e0129a4dc1dfe8ccc38e1385d861499547923e40c184285d5ba",
+    "zlib1.dll": "7833ff5dff1c954d10116615d6a479d75430683b876013ec4ae0d88396204d06"
+  },
+  "resource_limits": {
+    "cpu_hard_cap_percent": 50,
+    "memory_hard_cap_mib": 12288,
+    "peak_commit_mib": 1013.9
+  },
+  "scope": "Independent native verified-mode rechecks of the original paired-export Solution files.",
+  "targets": {
+    "two-late-v2": {
+      "baseline_receipt": "two-late-v2-native-proof-replay-v1.json",
+      "published_declarations": [
+        "PublicationFormalization.H1053.h1053TwoLateManuscript_both_ranks_coefficient_open",
+        "PublicationFormalization.H1053.h1053TwoLatePairedManuscript"
+      ],
+      "challenge_sha256": "ed66ec44f16bb141837f9b52b427030f1f75fff524dc1270c9758544f4c5d48f",
+      "solution_sha256": "2f07504a288f2697805fc20339b52980abb8ae7a98a1b00d53b5542417020943",
+      "checkers": {
+        "con-leche": {
+          "command": [
+            "con-leche.exe",
+            "--verified",
+            "--jobs=1",
+            "<solution.ndjson>"
+          ],
+          "exit_code": 0,
+          "seconds": 22.74,
+          "raw_log_sha256": "cf35a9a5128a4f797efba70014e83676821e832030cc70e745579597e633d529"
+        },
+        "con-ron": {
+          "command": [
+            "con-ron.exe",
+            "--verified",
+            "--jobs=1",
+            "<solution.ndjson>"
+          ],
+          "exit_code": 0,
+          "seconds": 16.86,
+          "raw_log_sha256": "777cd823826bb5677804d42e303eaa9478ed0ba4c74c3ed6dad761269ff37ea2"
+        }
+      }
+    },
+    "two-late-mixed": {
+      "baseline_receipt": "two-late-mixed-native-proof-replay-v1.json",
+      "published_declarations": [
+        "PublicationFormalization.H1053.h1053TwoLateManuscript_rank_coefficient_open"
+      ],
+      "challenge_sha256": "b81ab688a8d7593ca299c976329acf245141a8679268563bab93f6f4793427a1",
+      "solution_sha256": "0ba08192bcce14e8884a375c0f1b7a3838c766faf61460c0aa3563b17e895cbe",
+      "checkers": {
+        "con-leche": {
+          "command": [
+            "con-leche.exe",
+            "--verified",
+            "--jobs=1",
+            "<solution.ndjson>"
+          ],
+          "exit_code": 0,
+          "seconds": 22.53,
+          "raw_log_sha256": "f3f6d6f806c17afc81eaee27df831ceed5c426a31e780463059c62de339a525d"
+        },
+        "con-ron": {
+          "command": [
+            "con-ron.exe",
+            "--verified",
+            "--jobs=1",
+            "<solution.ndjson>"
+          ],
+          "exit_code": 0,
+          "seconds": 16.28,
+          "raw_log_sha256": "de178382e93d8e2e5f054e4612091fabd6b083d60fb17ae09cee8b20644adbb7"
+        }
+      }
+    }
+  },
+  "run": {
+    "exit_code": 0,
+    "log": "logs/two-late-newer-kernels-v1.log",
+    "sha256": "64df091fd669748a779badcdc38f1caae753e23eb3c645b2683749b9fc1b8fc4",
+    "inputs_sha256": {
+      "docs/verification/two-late-v2-native-proof-replay-v1.json": "e1db85a6ca01c2e6b22eac476d07a7808dc7d30f4715d9099b4c1ca3b84cea5e",
+      "docs/verification/two-late-mixed-native-proof-replay-v1.json": "25c94077af5304a11f658ab2988cb587daa9995405ece7e76e1ac38b845b2b7c"
+    }
+  }
+}

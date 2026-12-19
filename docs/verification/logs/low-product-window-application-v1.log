@@ -1,0 +1,30 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 4096 MiB
+{
+  "published_declaration": "PublicationFormalization.H1053.h1053LowProductsFullFiniteListR2",
+  "applied_declarations": [
+    "PublicationFormalization.H1053.h1053LowProductsFullFiniteListR2"
+  ],
+  "root_receipt_sha256": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+  "verified_closure": {
+    "stage": "h1053-00-low-products-manuscript-v27-r2-pinned-v1",
+    "plan_sha256": "9404BA4DECB1EF8F3BD4E0C7F5E1A1836336B5306E1E57DE327498EEBE99BE86",
+    "receipts": [
+      [
+        "LowProductsManuscriptScopeR2",
+        "26D06B89BBF1233B64771C0C8B2316A3479FA99843DD97F42AFEAF3E9349F744",
+        "0A8441C59BDA68208212F1F9C9DA4316E9A44A11EA32CE57DAEE614D351B1022"
+      ]
+    ],
+    "terminal_manifest_sha256": "326E0EC438FF3F06CDE7E206760F248E84135122E91B2293A7B22F40835578DB",
+    "closure_members": 222
+  },
+  "example_sha256": "01061cbf4bf657d78a21c03d4afe432eb07aec94d418d2d5c2e227bed3161606"
+}
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportLowProductWindow.lean
+'_private.examples.consumer.ImportLowProductWindow.0.H1053Consumer.lowProductsFourthLayer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: lowProductsFourthLayer; source SHA-256 01061cbf4bf657d78a21c03d4afe432eb07aec94d418d2d5c2e227bed3161606
+Peak sampled working-set sum: 857.1 MiB; Windows job memory peak counter: 2883.4 MiB

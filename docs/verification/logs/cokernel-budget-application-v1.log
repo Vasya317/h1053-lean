@@ -1,0 +1,38 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 4096 MiB
+{
+  "published_declaration": "PublicationFormalization.H1053.h1053FixedCokernel_monomialTheorem",
+  "applied_declarations": [
+    "PublicationFormalization.H1053.h1053FixedCokernel_monomialTheorem",
+    "PublicationFormalization.H1053.h1053FixedCokernel_gradedRelationSpace_eq",
+    "PublicationFormalization.H1053.h1053FixedCokernel_gradedProductBudget"
+  ],
+  "root_receipt_sha256": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+  "verified_closure": {
+    "stage": "h1053-16-proof-graph-cokernel-combined-v43-s14-r2-pinned-v1",
+    "plan_sha256": "39DA5DBF04E41794C91473C093525C8B859F2BBA48BD80CAA02BCFEBEBA5459C",
+    "receipts": [
+      [
+        "FixedCokernelMonomialTheorem",
+        "22C04E44F9E45002CCCD2D8D891729280200AB0F1813408E3A987E1D349C7F80",
+        "7F1B045CE04EE1A15C75764AEAAEDF3F6576B61805735DC2597F3F1606267286"
+      ]
+    ],
+    "terminal_manifest_sha256": "96652AB519FD52B2C5066D4949D659E668627B366D08AF78B1EA6FB52045AA86",
+    "closure_members": 366
+  },
+  "example_sha256": "178b7534823fcdfdbc23a1c1cb95e6f1a47f239fb806ba454bdbfd5b5fe2ba8c"
+}
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportCokernelBudget.lean
+'_private.examples.consumer.ImportCokernelBudget.0.H1053Consumer.gradedRelationMembership' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.examples.consumer.ImportCokernelBudget.0.H1053Consumer.zeroProductBudgetWhenInvariantIsKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.examples.consumer.ImportCokernelBudget.0.H1053Consumer.monomialInvariantSourceZeroRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: gradedRelationMembership, zeroProductBudgetWhenInvariantIsKernel, monomialInvariantSourceZeroRank; source SHA-256 178b7534823fcdfdbc23a1c1cb95e6f1a47f239fb806ba454bdbfd5b5fe2ba8c
+Peak sampled working-set sum: 868.3 MiB; Windows job memory peak counter: 2911.1 MiB

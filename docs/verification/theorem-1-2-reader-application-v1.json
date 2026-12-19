@@ -1,0 +1,53 @@
+{
+  "schema": "h1053-theorem-1-2-reader-application-v1",
+  "platform": "Windows",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "applied_declaration": "PublicationFormalization.H1053.h1053MixedB9_manuscript",
+  "base": {
+    "quadrics": 7,
+    "cubics": 6,
+    "socle_degree": 19
+  },
+  "offset_multiplicities": {
+    "8": 2,
+    "9": 15
+  },
+  "allowed_axioms_observed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "verified_closure": {
+    "stage": "h1053-19-mixed-b9-manuscript-unconditional-v55-pinned-v1",
+    "plan_sha256": "D932F43B892AD97DD929020A42FDE86C44E2D91CC82A356241BBC5096D421889",
+    "receipts": [
+      [
+        "F06MixedB9ManuscriptCheckedV55",
+        "A863A8ABC240DE8187F60B9FFD83210EECCB277AE5BD820DA06032D2C0055671",
+        "2E1AFFB9EC5E41B8419F281A7B022C859897F421CB85087FC621759989A23C4E"
+      ]
+    ],
+    "terminal_manifest_sha256": "2CF1C724A161BDF496F56CC16B8F30745CE594386BA9F50143E36212A9016316",
+    "closure_members": 1042812
+  },
+  "source_compile_command": "lake env lean -j 1 --trust=0 -DwarningAsError=true ../../../examples/consumer/ImportMixedB9Example.lean",
+  "resources": {
+    "memory_cap_mib": 12288,
+    "cpu_cap_percent": 50,
+    "peak_commit_mib": 4217.4
+  },
+  "scope": "A concrete use of the exact archived theorem with retained source and object closure bytes verified before import.",
+  "run": {
+    "exit_code": 0,
+    "sha256": "4093463fe9718740a437d80a519c985c51bcc05f1b6ad678ca149adecaa1ae2f",
+    "original_log_sha256": "65d1dc2094b918949551036f18403920a4a4d745ac0ed0aa7e610a28349b0ef5",
+    "log": "logs/theorem-1-2-reader-application-v1.log",
+    "inputs_sha256": {
+      "examples/consumer/ImportMixedB9Example.lean": "c05013901195bd8a43fa5760607fd7d956dd66cbd100c64b445e04e222a77656",
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "lake-manifest.json": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b",
+      "docs/lean-sources/PublicationFormalization/H1053/F06MixedB9ManuscriptCheckedV55.lean": "65d1efb70b857acf1eb3df614959f1cae010e96cdf8fbea08a4a58b652f1a05b"
+    }
+  }
+}

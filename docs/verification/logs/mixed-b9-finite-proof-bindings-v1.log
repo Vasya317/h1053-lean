@@ -1,0 +1,28 @@
+{
+  "rank_directions": {
+    "cover": 285,
+    "injection": 117,
+    "obligations": 402,
+    "unique_lists": 387,
+    "edges": 403,
+    "dimension_balance": {
+      "cover_square": 117,
+      "cover_strict": 168,
+      "injection_square": 15,
+      "injection_strict": 102
+    },
+    "strict_degree_shifts": 12,
+    "edges_with_strict_shifts": 12,
+    "minimum_socle_margin_for_strict_shifts": 14
+  },
+  "source_requests": 274,
+  "direct_requests": 65,
+  "adapted_requests": 209,
+  "source_files": 211,
+  "source_links_sha256": "f17f02dad969f056de17acbaba3a987b8c6152fb065137c151c5507a32c04a6f",
+  "rooted_proof_graph": {
+    "graph_sha256": "25c25a436e15b265e6d86df69fd5bb05e115d08218cce34c78126ee24eef4c38",
+    "plan_sha256": "9da213bbc50363d99b4736b8b6e5202ac21d7e65823e39cb4262427aad20b2f3",
+    "distinct_rank_declarations_on_rooted_graph": 213
+  }
+}

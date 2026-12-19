@@ -1,0 +1,40 @@
+{
+  "schema": "h1053-corollary-9-12-reader-application-v1",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "platform": "Windows",
+  "applied_declaration": "PublicationFormalization.H1053.h1053TwoLatePairedManuscript",
+  "example": "examples/consumer/ImportPairedTwoLate.lean",
+  "command_from_restored_lean_project": "lake env lean -j 1 --trust=0 -DwarningAsError=true ../../../examples/consumer/ImportPairedTwoLate.lean",
+  "scope": "A specialization over the rationals. It assumes both base profiles, full Hilbert agreement and both explicit first-group ranks.",
+  "inputs": {
+    "variables": 21,
+    "socle_degree": 156,
+    "checked_layer": 150,
+    "first_group_count": 4,
+    "first_group_degree": 147,
+    "first_group_rank_hypothesis": 7084,
+    "second_group_count": 5,
+    "second_group_degree": 148,
+    "common_target_dimension": 230167
+  },
+  "observed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "cpu_hard_cap_percent": 50,
+  "memory_hard_cap_mib": 8192,
+  "peak_commit_mib": 2940.4,
+  "run": {
+    "exit_code": 0,
+    "sha256": "34a4dc0a4025d08d5be1f8825736745250eab6a7a300ab57dda1247c16285157",
+    "original_log_sha256": "c48893b4e0c67ad0035267ebb73a682ff64f461f3f9588a38d4cd0b5eff0208d",
+    "log": "logs/corollary-9-12-reader-application-v1.log",
+    "inputs_sha256": {
+      "examples/consumer/ImportPairedTwoLate.lean": "53228ad2ea8a342943340c33d041fdfc0d9006a4a00e1ce88d3afea1a14c93d5",
+      "docs/lean-sources/PublicationFormalization/H1053/ConditionalTwoPairedManuscript.lean": "c0132b94bc91629a2f444ea358369d574901b105705ef7afe5c563e808295bd4",
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "lake-manifest.json": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b"
+    }
+  }
+}

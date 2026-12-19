@@ -1,0 +1,9 @@
+{
+  "schema": "h1053-nanoda-stack-pin-v1",
+  "checker_distribution": "Lean (version 4.37.0-rc1, x86_64-w64-windows-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "official_archive_sha256": "4b3640dca9ec9e21a731866ddbd1281c3aa27f50b625f766d4d0c982d7cfe36a",
+  "checker_sha256": {
+    "nanoda_bin.exe": "f50fea903a8b44bb6f713fa973d10933194fe4873f085e780df5b470117d7c00"
+  },
+  "stack_size_bytes": 134217728
+}

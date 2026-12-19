@@ -53,6 +53,23 @@ const known = (value, predicate) => value == null ? null : predicate(value);
 const condition = (label, state) => ({ label, state });
 const guide = (path) => "https://github.com/Vasya317/h1053-lean/blob/main/docs/" + path;
 
+export const TWO_LATE_WITNESS = Object.freeze({
+  degrees: Object.freeze([5, 5, 5, ...Array(18).fill(9)]),
+  offsets: Object.freeze([9, 9, 9, 9, 8, 8, 8, 8, 8]),
+  layer: 6,
+  firstRank: 7084n,
+});
+
+export function hasCertifiedFirstRank(input) {
+  const { degrees, offsets, layer, h } = input;
+  const fixture = TWO_LATE_WITNESS;
+  return input.base === "monomial" && input.character === 0 && input.n === 21
+    && input.socle === 156 && input.bound === 9 && layer === fixture.layer
+    && degrees.length === fixture.degrees.length && degrees.every((d, i) => d === fixture.degrees[i])
+    && offsets.length === fixture.offsets.length && offsets.every((offset, i) => offset === fixture.offsets[i])
+    && h[2] === 231n && h[3] === 1771n && h[6] === 230167n;
+}
+
 export function evaluateTheorems(input) {
   const { base, degrees, offsets, n, socle: N, bound: B, character, infinite, h,
     delta, depth: r, sequenceLength: m, layer: u, premises } = input;
@@ -90,7 +107,7 @@ export function evaluateTheorems(input) {
     lowProducts(delta, Array.from({ length: steps + 1 }, (_, i) => 3n * choose(n + i - 1, i)));
   const dMin = degrees.length ? Math.min(...degrees) : null;
   const prime = premises.prime ?? (monomial && dMin != null && B < dMin ? true : null);
-  const avoidanceWindow = premises.regularDefining === true || monomial ? dMin : delta;
+  const avoidanceWindow = monomial ? dMin : delta;
   const U0 = Math.floor(B / 2);
   const Rho = idealDimension(B);
   const h0 = dimension(U0);
@@ -140,7 +157,9 @@ export function evaluateTheorems(input) {
     condition("At least three variables", known(n, (value) => value >= 3)),
     condition("Every offset is below the smallest defining degree", known(dMin, (d) => offsets.every((b) => b < d)))]);
   add("Theorem 9.4", "EARLY-WINDOW.md#theorem-94-a-first-relation-space-avoiding-products", [baseCondition,
-    condition("At least three variables", known(n, (value) => value >= 3)), inRange(avoidanceWindow),
+    condition("At least three variables", known(n, (value) => value >= 3)),
+    condition("The minimum defining degree is at least two", known(avoidanceWindow, (value) => value >= 2)),
+    inRange(avoidanceWindow),
     condition("N > 2δ for the minimum defining degree δ", avoidanceWindow == null ? null : strict(avoidanceWindow)),
     assume("The fixed defining forms are a regular sequence", monomial ? true : premises.regularDefining),
     assume("The degree-δ relation space contains no nonzero product of positive degrees",
@@ -183,7 +202,8 @@ export function evaluateTheorems(input) {
     condition("Both offsets 8 and 9 occur and the list has no other offsets",
       firstCount > 0 && secondCount > 0 && firstCount + secondCount === offsets.length),
     condition("A valid target layer N − u is selected", N == null || u == null ? null : u >= 0 && u <= N),
-    assume("The offset-9 group already has maximal rank in this layer", premises.firstRank)], "layer");
+    assume("The offset-9 group already has maximal rank in this layer",
+      hasCertifiedFirstRank(input) ? true : premises.firstRank)], "layer");
   return list;
 }
 

@@ -1,0 +1,44 @@
+{
+  "schema": "h1053-theorem-9-10-degree82-application-v1",
+  "declaration": "PublicationFormalization.H1053.h1053StablePointsManuscriptR2",
+  "source": "examples/consumer/ImportStablePointsWitness.lean",
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "verified_closure": {
+    "stage": "h1053-00-stable-points-manuscript-v26-r2-pinned-v1",
+    "plan_sha256": "BEFE24B3FC6BC63520E58A048E7227D7BFF10F2B38B436CB8F78834348BF66FC",
+    "receipts": [
+      [
+        "StablePointsManuscriptScopeR2",
+        "EAFEC51A0BBA8DAA4C316875BBD6800BBFBE4A5E4942F8D15A1E76835FAA41E6",
+        "D6A6A1DF6C4D726BA745FFA4CD13EFF750AE7971A97F988BE1B9776AA6720C56"
+      ]
+    ],
+    "terminal_manifest_sha256": "D86BD5B99EA78A32ED7B5173559E7E020E4D118E706F3EF66854E28E1F636FD9",
+    "closure_members": 702
+  },
+  "resources": {
+    "cpu_hard_cap_percent": 50,
+    "memory_hard_cap_mib": 8192,
+    "peak_commit_mib": 2981.4
+  },
+  "command": "lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportStablePointsWitness.lean",
+  "environment": "Set LEAN_PATH to the verified archive library and the pinned dependency libraries. Run from the repository root.",
+  "run": {
+    "exit_code": 0,
+    "sha256": "f176e03fbf367e9f78e69bac4170ad6fa818969fe1af95eddff4cec0d5d3085e",
+    "original_log_sha256": "1d5a15ff3c722f78315f1bd4429baa572a098ee4b29c878c35f986fe9ba53af0",
+    "log": "logs/theorem-9-10-degree82-application-v1.log",
+    "inputs_sha256": {
+      "examples/consumer/ImportStablePointsWitness.lean": "0ab2ae38957c27d9c02ec867f8de70e044e026734f859ef8d30027c30129a335",
+      "docs/lean-sources/PublicationFormalization/H1053/StablePointsManuscriptScopeR2.lean": "583c452d38843a658307e5322abfe5ac35d2e5d6c2ca99032114e61e536cd50b",
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "lake-manifest.json": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b"
+    }
+  },
+  "observed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Over the rationals, the degree-81 and degree-82 forms leave quotient dimension 53839 in degree 82 at socle degree 88. The verified Lean application takes the nonzero point and weight data, interpolation surjectivity and low Hilbert profile as hypotheses."
+}

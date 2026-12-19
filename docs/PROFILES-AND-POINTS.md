@@ -171,6 +171,70 @@ onward. Thus $N\ge88$ meets the late evaluation premise. The script
 reproduces these counts without enumerating the point set and checks
 the finite Macaulay inequalities used for the residual layers.
 
+### Replay the fixed-grid multiplication ranks
+
+Work over $\mathbb Q$. In the affine chart $z=1$, let
+$S_i=\{0,\ldots,s_i-1\}$ with $(s_1,\ldots,s_{15})=(4,4,4,7,\ldots,7)$.
+The homogeneous forms $F_i=\prod_{a\in S_i}(x_i-az)$ form a regular
+sequence. At each step $F_i$ is monic in the new variable $x_i$, so
+multiplication by it is injective over the quotient by the preceding forms.
+Successive monic division gives the homogeneous degree-$d$ basis
+$z^{d-|\alpha|}x^\alpha$ with $0\le\alpha_i<s_i$ and $|\alpha|\le d$.
+Evaluation at the grid is independent on this basis because the full
+evaluation matrix for the bounded exponents is a tensor product of
+invertible Vandermonde matrices. For $d\ge81$ all bounded exponents are
+present, so evaluation is onto.
+
+Use $N=88$ and give every grid point weight 1 in the inverse system.
+Its degree-88 functional sends $z^{88}$ to $4^3\cdot7^{12}$, which
+is nonzero over $\mathbb Q$.
+For degrees $d\le7$, evaluation in complementary degree $88-d$ is
+surjective. The weighted apolar pairing therefore identifies the
+degree-$d$ apolar quotient with the degree-$d$ evaluation image.
+With $u=6$, the target multiplication layer is 82 and its dimension is
+$h_6=53856$.
+
+Let $L_p$ be the degree-81 homogenized tensor product of the univariate
+Lagrange indicators for point $p$. Each factor has value 1 at its chosen
+node and 0 at the other nodes, giving $L_p(q)=1$ exactly when $q=p$ on
+the grid. Take the degree-81 form $\sum_{p\in\{0,e_1,\ldots,e_{15}\}}L_p$
+and the degree-82 form $zL_{2e_1}$. On the first support, the multipliers
+$z,x_1,\ldots,x_{15}$ give all sixteen weight vectors in the first
+multiplication block. The second form has a constant multiplier and
+adds the weight at $2e_1$.
+
+Testing against degree-six homogenizations of $1,x_1,\ldots,x_{15}$
+and $x_1(x_1-1)$ separates all seventeen support points. The resulting
+evaluation matrix has determinant of absolute value 2. The first
+multiplication block has rank 16, and the two blocks together have
+rank 17. These ranks attain the source dimensions, so the resulting
+quotient dimension in degree 82 is $53856-17=53839$.
+
+The [pairing receipt](verification/theorem-9-10-pairing-v1.json) records
+the hashes of both restricted pairings. Replay it from the repository root.
+
+```sh
+python -B examples/witnesses/check_grid_pairing.py --expected docs/verification/theorem-9-10-pairing-v1.json
+```
+
+The [grid basis receipt](verification/theorem-9-10-grid-basis-v1.json)
+records the coefficients of the monic coordinate equations and the
+univariate Vandermonde determinants. Inclusion-exclusion counts the
+bounded exponents and verifies that degree 80 is one dimension short
+of the full evaluation space. Exact integer elimination on the
+weighted pairings gives determinants 1 and 2 for the two maximal
+minors. The reconstructed pairings match the original matrix hashes.
+
+```sh
+python -B examples/witnesses/check_grid_regular_basis.py --expected docs/verification/theorem-9-10-grid-basis-v1.json
+```
+
+The [Lean reader example](../examples/consumer/ImportStablePointsWitness.lean)
+applies Theorem 9.10 to this degree calculation under the stated point,
+weight, interpolation and low-profile hypotheses. Its
+[receipt](verification/theorem-9-10-degree82-application-v1.json) records the
+degree-82 dimension, command, pinned archive closure and axiom report.
+
 [Exact Lean source](lean-sources/PublicationFormalization/H1053/StablePointsManuscriptScopeR2.lean#L12).
 Use the [paper-to-Lean map](RESULTS.md) for all coordinates and the
 [archive restore instructions](REPRODUCE.md) for proof replay.

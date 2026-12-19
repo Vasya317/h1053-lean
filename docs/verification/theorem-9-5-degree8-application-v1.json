@@ -1,0 +1,50 @@
+{
+  "schema": "h1053-early-relation-reader-application-v1",
+  "result": "Theorem 9.5",
+  "declaration": "PublicationFormalization.H1053.h1053OneRelation_manuscript",
+  "source": "examples/consumer/ImportOneRelationWitness.lean",
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "verified_closure": {
+    "stage": "h1053-one-relation-v20-pinned-v1",
+    "plan_sha256": "378E746420FF18F1D9A75E400FD22D16A912CF5AB8D203991E688B9497B4B346",
+    "receipts": [
+      [
+        "OneRelationMain",
+        "A6E7497ACC34A6F65FA555E890EE5F47EFCDA18237F4E8847E3899AFACE90DAC",
+        "DBFC483D4698CD85A4E876B48F2EFDF259F12174417AF26DB07F318376DB5911"
+      ]
+    ],
+    "terminal_manifest_sha256": "B1D06F077C3A2C3E0B6B8E73889DC7AFF201264279B2DAA9FBF8167914956E31",
+    "closure_members": 2728
+  },
+  "resources": {
+    "cpu_hard_cap_percent": 50,
+    "memory_hard_cap_mib": 8192,
+    "peak_commit_mib": 3030.5
+  },
+  "command": "lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportOneRelationWitness.lean",
+  "environment": "Set LEAN_PATH to the verified archive library and pinned dependency libraries, and run from the companion repository root.",
+  "run": {
+    "exit_code": 0,
+    "sha256": "ac1a617770144bfcb2edbde3f76832daeccb8f3948c101f1610f9ad4d05143ee",
+    "original_log_sha256": "b75be65414c2260abda53b88fb3b159552923a315e663d21ee2de84d9ecfa7c4",
+    "log": "logs/theorem-9-5-degree8-application-v1.log",
+    "inputs_sha256": {
+      "examples/consumer/ImportOneRelationWitness.lean": "9c4d4206775027be628db30d08f8b97d0258191c8db6057e8390968d7dbd8a18",
+      "docs/lean-sources/PublicationFormalization/H1053/OneRelationMain.lean": "79b7888a76323f1abc1550b65bee6082ec3d2d2085ec194719c2c8cdd5a0e64b",
+      "docs/verification/reader-witnesses-v1.json": "671d4ae4ee72685c982e438486c990b14157966bea0ed26079906bafc1f74fda",
+      "examples/witnesses/expected.json": "4723df7b423eba4cf39bf1be3a01d09df041a7a647d81663647a6e12687cbcd8",
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "lake-manifest.json": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b"
+    }
+  },
+  "observed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "degree": 8,
+  "quotient_dimension": 0,
+  "witness_matrix_sha256": "307e416eed39b8cae9af9abea60d871e880573301e1517abd4fc6e853b092447",
+  "scope": "The cubic window, socle conditions and three Hilbert dimensions are explicit hypotheses."
+}

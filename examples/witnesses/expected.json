@@ -1,0 +1,223 @@
+{
+  "inputs_sha256": "22e948f776c7abc1cc198ceda427f1794c07ae797f9893144dfe37efb3212b0f",
+  "results": {
+    "1.1": {
+      "ranks": [
+        0,
+        0,
+        0,
+        1,
+        5,
+        1
+      ],
+      "quotient_dimensions": [
+        1,
+        5,
+        10,
+        9,
+        0,
+        0
+      ],
+      "matrix_sha256": "368726fbd2418f7cbd66b784f4b57a9857e454d91e335d5466d2f90f796fc1af"
+    },
+    "1.2": {
+      "rank": 5531,
+      "shape": [
+        5531,
+        5538
+      ],
+      "matrix_sha256": "4eb2da11c2a06dd1e5eaadcf3d557bb7a1103f7f6b9e24813a9c036da3e1e9f8"
+    },
+    "6.3": {
+      "ranks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        4,
+        6,
+        3,
+        1
+      ],
+      "quotient_dimensions": [
+        1,
+        3,
+        6,
+        10,
+        12,
+        11,
+        6,
+        0,
+        0,
+        0
+      ],
+      "matrix_sha256": "25845361dec047937720a7069d9d766810be5b4f789e6fd5069287a7a31b39dc"
+    },
+    "9.2": {
+      "ranks": [
+        0,
+        0,
+        0,
+        1,
+        3,
+        1
+      ],
+      "quotient_dimensions": [
+        1,
+        3,
+        5,
+        4,
+        0,
+        0
+      ],
+      "matrix_sha256": "d1e0eb00c3c4e4e06eef54f58ff5668b52e1ad20940a32a4972c7fb7e0622ac4"
+    },
+    "9.4": {
+      "ranks": [
+        0,
+        0,
+        0,
+        1,
+        3,
+        1
+      ],
+      "quotient_dimensions": [
+        1,
+        3,
+        5,
+        4,
+        0,
+        0
+      ],
+      "matrix_sha256": "d1e0eb00c3c4e4e06eef54f58ff5668b52e1ad20940a32a4972c7fb7e0622ac4"
+    },
+    "9.5": {
+      "ranks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        4,
+        6,
+        3,
+        1
+      ],
+      "quotient_dimensions": [
+        1,
+        3,
+        6,
+        9,
+        12,
+        13,
+        11,
+        5,
+        0,
+        0,
+        0
+      ],
+      "matrix_sha256": "307e416eed39b8cae9af9abea60d871e880573301e1517abd4fc6e853b092447"
+    },
+    "9.6": {
+      "ranks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        5,
+        16,
+        15,
+        5,
+        1
+      ],
+      "quotient_dimensions": [
+        1,
+        5,
+        15,
+        34,
+        65,
+        111,
+        171,
+        240,
+        309,
+        369,
+        411,
+        426,
+        411,
+        369,
+        309,
+        240,
+        171,
+        110,
+        60,
+        18,
+        0,
+        0,
+        0
+      ],
+      "matrix_sha256": "92e32a6881bd6fdcfad221c537fc62d1e220003a3190c4db5b438df09df991a8"
+    },
+    "9.7": {
+      "degree": 83,
+      "first_rank": 136,
+      "rank": 152,
+      "quotient_dimension": 3721,
+      "matrix_sha256": "da097051b3ffea76b1e244325bb9ff480c116e1d80f9a4e9f893fcd74893025d",
+      "pivot_sha256": "7b2fd2b5e92ea79b6d72c9af6d1097da8b74a266b234994b2d9b8703199e554d",
+      "forms_sha256": "a6740ce28fa21b5c1516371d6328009d06b49ab4ed29e557be3fe22c06d8c33b"
+    },
+    "9.8": {
+      "degree": 151,
+      "first_rank": 1771,
+      "rank": 2002,
+      "quotient_dimension": 51125,
+      "matrix_sha256": "e5744910f21c82248331dd90ccf9b43cc31781aec4df2d23bef2a22a98340d09",
+      "pivot_sha256": "f58698ff06342461c263f10d32706902b57fd1b493385194a607f7d0d3b781c5",
+      "forms_sha256": "63fa6ee172f0e6148cb2f004b7af86f5727327336c39aa4ab33be2d44f8f471e"
+    },
+    "9.9": {
+      "degree": 50,
+      "first_rank": 55,
+      "rank": 65,
+      "quotient_dimension": 648,
+      "matrix_sha256": "2984a4786b091bc87ad6653cb3a657cd0d8b72432c042cc9ad3f824b965de377",
+      "pivot_sha256": "37ebd4c45eba77b1a38e11496e2eda5ff8e25205d58da24debacdf8688c47319",
+      "forms_sha256": "a7d1914eaac3e5333a47193380e44d5efc42da6a3948e5e17144cfb9feed2186"
+    },
+    "9.10": {
+      "degree": 82,
+      "first_rank": 16,
+      "rank": 17,
+      "quotient_dimension": 53839,
+      "matrix_sha256": "0e8c6f0cea2a43cd973cf3fe89e62dccc22f1f5d1dcf5191c46aa811c884ef7e",
+      "forms_sha256": "9b39f02bb81cf7c71eea218d373c1d3c39785942795fd42fa77be1388be47ed2"
+    },
+    "9.11": {
+      "degree": 150,
+      "first_rank": 7084,
+      "rank": 8239,
+      "quotient_dimension": 221928,
+      "matrix_sha256": "c6dac0b4a4ec0617c46707175af758541b1aa7a3def96d809647bd7d0511b754",
+      "pivot_sha256": "93abc6eaf31ea2128e237add17146a2b5d816d057ce6088f921d29ce1dd6d211",
+      "forms_sha256": "99d6e5a1a8c24913171a2edfa1608d413a867c098213fd403b9f86083540beb3"
+    }
+  }
+}

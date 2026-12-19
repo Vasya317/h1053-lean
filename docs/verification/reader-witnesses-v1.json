@@ -1,0 +1,42 @@
+{
+  "schema": "h1053-theorem-witness-replay-v1",
+  "date": "2026-12-16",
+  "platform": "Windows",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "theorems": [
+    "1.1",
+    "1.2",
+    "6.3",
+    "9.2",
+    "9.4",
+    "9.5",
+    "9.6",
+    "9.7",
+    "9.8",
+    "9.9",
+    "9.10",
+    "9.11"
+  ],
+  "scope": "Concrete arithmetic witnesses for the 12 principal theorems. They cover the inputs or layers specified in the fixtures.",
+  "run": {
+    "exit_code": 0,
+    "log": "logs/witness-replay.log",
+    "sha256": "b8808d58b6b94a9cac3fbd012310f9ff41ff44b0e420c0de8fbddc799fafb9b0",
+    "original_log_sha256": "26585c7a313df7165ee0c6afad0c2b2f5120ccfbf77d99482e8ce47732b11925",
+    "sampled_working_set_peak_mib": 91.9,
+    "job_peak_commit_mib": 80.5,
+    "resource_limits": {
+      "memory_mib": 8192,
+      "cpu_percent": 50
+    },
+    "command": "python -B examples/witnesses/verify.py",
+    "inputs_sha256": {
+      "examples/witnesses/cases.json": "22e948f776c7abc1cc198ceda427f1794c07ae797f9893144dfe37efb3212b0f",
+      "examples/witnesses/expected.json": "4723df7b423eba4cf39bf1be3a01d09df041a7a647d81663647a6e12687cbcd8",
+      "examples/witnesses/verify.py": "621f5fc0a2d5082a36b644ac5eade2a3fd790018a33364a88ae73d55a57b8312",
+      "examples/worked_ranks.py": "b4fedf2f4d80fa660f5fb89c5f884e643ed41a3ba25dd47a2459a87f9c0a80d9",
+      "examples/rank-witness/SHA256SUMS": "e4ffa5f88e6c52e8aa4c826c5f2c15f2c513e158b5cb1f26d1de9a1fdad73e3c"
+    }
+  }
+}

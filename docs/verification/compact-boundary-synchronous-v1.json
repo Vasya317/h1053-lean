@@ -1,0 +1,29 @@
+{
+  "schema": "h1053-compact-boundary-synchronous-v1",
+  "date": "2026-12-16",
+  "platform": "Windows",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "module": "PublicationFormalization/H1053/F05B5BoundaryCoverReplay.lean",
+  "source_sha256": "32fdd1b14c6079a71b98f070cc6f2a740159a13d15d820686d40ea98a781ca6c",
+  "command": ["lake", "env", "lean", "-j", "1", "--trust=0", "-DwarningAsError=true", "-DElab.async=false", "-o", "<isolated-output>/PublicationFormalization/H1053/F05B5BoundaryCoverReplay.olean", "PublicationFormalization/H1053/F05B5BoundaryCoverReplay.lean"],
+  "scope": "A synchronous attempt against prior scratch dependencies, restricted to Lean object output.",
+  "outcome": "allocation_failure",
+  "lean_exit_code": 3221226505,
+  "produced_target_object": false,
+  "cpu_hard_cap_percent": 50,
+  "memory_hard_cap_mib": 24576,
+  "peak_sampled_working_set_mib": 22093.4,
+  "peak_job_commit_mib": 24579.8,
+  "run": {
+    "exit_code": 1,
+    "sha256": "9e597ea7c2789dade45a211be376d85ab2347a4eedc1afb4ced766df87ebac5c",
+    "original_log_sha256": "a371810afcf7b098fc899518bdb0540941073a215a804564f1106ee835edb471",
+    "log": "logs/compact-boundary-synchronous-v1.log",
+    "inputs_sha256": {
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "lake-manifest.json": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b",
+      "docs/compact-sources.json": "07e857765fe650db1ad131055a2a958a607f31f8918ddde2d34dc1445d628ebc"
+    }
+  }
+}

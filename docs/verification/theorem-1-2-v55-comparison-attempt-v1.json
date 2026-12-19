@@ -1,0 +1,43 @@
+{
+  "schema": "h1053-v55-comparison-resource-attempt-v1",
+  "configuration": "comparator/archived/mixed-b9.json",
+  "result": "allocation_failure",
+  "inputs_sha256": {
+    "comparator/archived/mixed-b9.json": "9dc5003de4cfd6c79a23c491bebe2bf2b204adeb1aa42c036b976baf2a52c7b9",
+    "scripts/compare-proof-exports.lean": "5924fbcb0ce65afd80cc075dad7e47576613cd28bb802fe01bb4be6d2a02491a"
+  },
+  "step": {
+    "exit_code": 4294967295,
+    "binary_sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+    "resource_usage": {
+      "cpu_cap_percent": 50,
+      "memory_cap_mib": 24576,
+      "peak_working_set_mib": 24149.5,
+      "peak_commit_mib": 24579.8,
+      "working_set_ceiling_reached": false
+    },
+    "proof_binding": "windows_read_share_and_sha256",
+    "seconds": 1888.78,
+    "status": "unaccepted",
+    "command": [
+      "CHECKER_BIN/lean.exe",
+      "-j",
+      "1",
+      "--load-dynlib",
+      "CHECKER_BIN/libLake_shared.dll",
+      "--run",
+      "scripts/compare-proof-exports.lean",
+      "EXPORTS/challenge.ndjson",
+      "EXPORTS/solution.ndjson",
+      "CHECKOUT/comparator/archived/mixed-b9.json"
+    ],
+    "lean_distribution": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "raw_log_sha256": "b3c444fcd233dfd69c4344cd28d6bb1181054d905d786c7dfbc3323da36faff8",
+    "export_pair_sha256": {
+      "challenge": "6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c",
+      "solution": "f54415e45784b7a8a4641824fca468bdaaa82cadc18e8c2545ca9faa2e67b5fc"
+    },
+    "log": "logs/theorem-1-2-v55-comparison-attempt-v1.log",
+    "log_sha256": "f37c89fad4bad2e64e41838019f02f539fedce76768edc412aa301567f593c94"
+  }
+}

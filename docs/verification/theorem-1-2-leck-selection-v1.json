@@ -1,0 +1,27 @@
+{
+  "scope": "Exact complement of completed groups proven by consecutive starts in the pinned stock Leck 0.5.0 claimed ranges. Every last traced group in each range is selected conservatively.",
+  "expected_groups": 2787559,
+  "old_workers": 28,
+  "old_chunk_size": 3111,
+  "original_stock_binary_sha256": "6f7afccc7e558a70b6e93ac1c8d21252eb9f80a0deb69ebae5544612ddb66188",
+  "ordered_solution_sha256": "461a00c445d50684a9a8ba7e2a0057bb8e9497468a39ba84c56b5c87c1452287",
+  "trace_prefix_bytes": 431905078,
+  "trace_prefix_sha256": "93d03fdf525884ce7f1a2b8b090d83d1a2d91854c1f85c33909d4248d894d7e4",
+  "trace_unique_starts": 2762413,
+  "proven_groups": 2761516,
+  "selected_groups": 26043,
+  "selected_groups_sha256": "8d3aa06646e5850307742a48a3801de42e88afcf9baef0d36a91185038dca74d",
+  "original_completed_bitmap_sha256": "e58e39276efdac37395ceebdb8c336e3d6a3798afef515fa0c405b958d6f2230",
+  "current_slow_roots_first": [
+    50869,
+    53586,
+    93718,
+    118952,
+    374030,
+    376431,
+    381668,
+    382659,
+    385836,
+    398334
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "h1053-v55-repaired-linux-preflight-v1",
+  "scope": "Exact repaired export pair staged in an isolated Debian guest with verified Comparator runtime. No proof verdict.",
+  "assembly_sha256": "36dfd8c8b268688433bba4caa21415abaab36772a095808220b7bca9450c396b",
+  "exports": {
+    "challenge": {
+      "size_bytes": 35706541,
+      "sha256": "6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c"
+    },
+    "solution": {
+      "size_bytes": 19649257335,
+      "sha256": "220732792d556fa85b18a13de8bfc02eebb0a384c328244872119b76cd93d5b1"
+    }
+  },
+  "local_preflight_receipt_sha256": "6c4d0dbb8a1c0c928e482d83e424d8f1a5547630ccc24433e93b9d65e8c9d2ea",
+  "configuration_sha256": "9dc5003de4cfd6c79a23c491bebe2bf2b204adeb1aa42c036b976baf2a52c7b9",
+  "proof_binding": "windows_read_share_and_sha256",
+  "runtime": {
+    "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "bubblewrap_version": "bubblewrap 0.8.0",
+    "binary_sha256": {
+      "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+      "lake": "42678ccbc2605e2f892540dc7236e009fdd1224e823d104dfd72725d2f1a52d2",
+      "bwrap": "85580dd52ed366ece8844e90fa75ac7c4de8802963071344e123221fb9f6f11e"
+    },
+    "lean_archive_sha256": "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb",
+    "bubblewrap_package_sha256": "3cc9134a3286ad01a323dcd924ba123eb634cefaeec82d774257e06308aeaadb"
+  },
+  "preflight": {
+    "exit_code": 0,
+    "guest_vcpus": 1,
+    "guest_memory_mib": 2048,
+    "accelerator": "whpx",
+    "intake_seed_sha256": "ebfb77f1ba0eb04a25cead9e722116a28c00f825e0f3c1adcc6ae90ef18baaef",
+    "replay_seed_sha256": "bf4813eaa5e84c901d1fb35839b131629e2e51c21f7ead9f231fcb445c79937b",
+    "transcript": {
+      "log": "logs/v55-final-linux-preflight.log",
+      "sha256": "83ad7d3ed2cd74c61714519a70de2ab4d6a68ee4dfbf075f94ac771318d89276"
+    }
+  }
+}

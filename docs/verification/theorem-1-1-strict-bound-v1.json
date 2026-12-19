@@ -1,0 +1,44 @@
+{
+  "schema": "h1053-theorem-1-1-strict-bound-v1",
+  "declarations": [
+    "PublicationFormalization.H1053.h1053QuadraticFull"
+  ],
+  "source": "scripts/check-quadratic-type.lean",
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "verified_closure": {
+    "stage": "h1053-14-proof-graph-quadratic-main-v43-s1-r2-pinned-v1",
+    "plan_sha256": "C2827FADB6F7C0AE6BE5DD66CA271AA229E23CE8C18C43041B37C5D2452B75C6",
+    "receipts": [
+      [
+        "QuadLinearHilbertSeries",
+        "C25458E3757EDAB1294AACAE4A4426EBC1B872872D985BB0256C32162658E75D",
+        "01270DF89F3C6758F3BB85C386086B403BB45D30800852029CCDFD3AAF4370ED"
+      ]
+    ],
+    "terminal_manifest_sha256": "B55C5B1016060D58EA99E4E7120E083074A234A39A2A5BF4D733092D7EF04940",
+    "closure_members": 1056
+  },
+  "resources": {
+    "cpu_hard_cap_percent": 50,
+    "memory_hard_cap_mib": 8192,
+    "peak_commit_mib": 3886.7
+  },
+  "command": "lake env lean -j 1 --trust=0 -DwarningAsError=true ../../../scripts/check-quadratic-type.lean",
+  "run": {
+    "exit_code": 0,
+    "sha256": "3d476d17ed34917266e605ec5acc43930f332456f2fc2141e2ccfeb8eb3d804a",
+    "original_log_sha256": "8ee4d6dac6acdd813b7e8d439de19d3deb2ae48503c28e7676bb53ed12c7b876",
+    "log": "logs/theorem-1-1-strict-bound-v1.log",
+    "inputs_sha256": {
+      "scripts/check-quadratic-type.lean": "84bce6b869dcb487bb51fd033242df201a8b584f4e2264679b1246607f0ce8e7",
+      "PublicationFormalization/H1053/QuadLinearHilbertSeries.lean": "bc8d554f5152a9891814aecc39c14ed02aa363647439b13c771882787d6c9bec",
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "lake-manifest.json": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b"
+    }
+  },
+  "negative_bound_rejected": true,
+  "separating_case": {
+    "B": 2,
+    "n": 4
+  }
+}

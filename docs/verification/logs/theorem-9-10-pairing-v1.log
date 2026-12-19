@@ -1,0 +1,8 @@
+{
+  "first_rank": 16,
+  "joint_rank": 17,
+  "degree_six_target_dimension": 53856,
+  "quotient_dimension": 53839,
+  "first_pairing_sha256": "da61acda4a590367fd0ff5788e9b45ff9dd2ea7fe350b75ead8ab60f212e36ff",
+  "joint_pairing_sha256": "3fa9455f99e64a76ca70edbffe94bad8941ea0f52617873c64b3061dc0055149"
+}

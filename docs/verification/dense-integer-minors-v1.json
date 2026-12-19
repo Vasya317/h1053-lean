@@ -1,0 +1,669 @@
+{
+  "schema": "h1053-dense-integer-minors-v1",
+  "scope": "Independent reconstruction of four fixed integer multiplication families. Exact determinants of maximal minors lift the ranks modulo 101 to the rationals. The checked quotients match positive truncation.",
+  "python": "3.12.16",
+  "command": [
+    "python",
+    "-B",
+    "examples/witnesses/check_dense_rank_minors.py",
+    "--expected",
+    "docs/verification/dense-integer-minors-v1.json"
+  ],
+  "result": {
+    "prime": 101,
+    "theorems": {
+      "1.1": {
+        "base_degrees": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "late_degrees": [
+          3,
+          4
+        ],
+        "offsets": [
+          2,
+          1
+        ],
+        "socle_degree": 5,
+        "hypotheses": {
+          "early_window": 2
+        },
+        "ranks": [
+          0,
+          0,
+          0,
+          1,
+          5,
+          1
+        ],
+        "quotient_dimensions": [
+          1,
+          5,
+          10,
+          9,
+          0,
+          0
+        ],
+        "first_nonpositive_formula_degree": 4,
+        "matrix_sha256": "368726fbd2418f7cbd66b784f4b57a9857e454d91e335d5466d2f90f796fc1af",
+        "minors": [
+          {
+            "degree": 3,
+            "shape": [
+              10,
+              1
+            ],
+            "rows": [
+              0
+            ],
+            "columns": [
+              0
+            ],
+            "integer_determinant": "6",
+            "determinant_mod_101": 6
+          },
+          {
+            "degree": 4,
+            "shape": [
+              5,
+              6
+            ],
+            "rows": [
+              0,
+              3,
+              2,
+              1,
+              4
+            ],
+            "columns": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "integer_determinant": "-31104",
+            "determinant_mod_101": 4
+          },
+          {
+            "degree": 5,
+            "shape": [
+              1,
+              15
+            ],
+            "rows": [
+              0
+            ],
+            "columns": [
+              0
+            ],
+            "integer_determinant": "6",
+            "determinant_mod_101": 6
+          }
+        ]
+      },
+      "6.3": {
+        "base_degrees": [
+          4,
+          4,
+          4
+        ],
+        "late_degrees": [
+          5,
+          6
+        ],
+        "offsets": [
+          4,
+          3
+        ],
+        "socle_degree": 9,
+        "hypotheses": {
+          "early_window": 4
+        },
+        "ranks": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          4,
+          6,
+          3,
+          1
+        ],
+        "quotient_dimensions": [
+          1,
+          3,
+          6,
+          10,
+          12,
+          11,
+          6,
+          0,
+          0,
+          0
+        ],
+        "first_nonpositive_formula_degree": 7,
+        "matrix_sha256": "25845361dec047937720a7069d9d766810be5b4f789e6fd5069287a7a31b39dc",
+        "minors": [
+          {
+            "degree": 5,
+            "shape": [
+              12,
+              1
+            ],
+            "rows": [
+              0
+            ],
+            "columns": [
+              0
+            ],
+            "integer_determinant": "10",
+            "determinant_mod_101": 10
+          },
+          {
+            "degree": 6,
+            "shape": [
+              10,
+              4
+            ],
+            "rows": [
+              0,
+              1,
+              2,
+              9
+            ],
+            "columns": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "integer_determinant": "-2000",
+            "determinant_mod_101": 20
+          },
+          {
+            "degree": 7,
+            "shape": [
+              6,
+              9
+            ],
+            "rows": [
+              0,
+              1,
+              3,
+              2,
+              4,
+              5
+            ],
+            "columns": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "integer_determinant": "28000000",
+            "determinant_mod_101": 73
+          },
+          {
+            "degree": 8,
+            "shape": [
+              3,
+              16
+            ],
+            "rows": [
+              0,
+              1,
+              2
+            ],
+            "columns": [
+              0,
+              1,
+              4
+            ],
+            "integer_determinant": "-2000",
+            "determinant_mod_101": 20
+          },
+          {
+            "degree": 9,
+            "shape": [
+              1,
+              22
+            ],
+            "rows": [
+              0
+            ],
+            "columns": [
+              0
+            ],
+            "integer_determinant": "10",
+            "determinant_mod_101": 10
+          }
+        ]
+      },
+      "9.5": {
+        "base_degrees": [
+          3,
+          5,
+          5
+        ],
+        "late_degrees": [
+          6,
+          7
+        ],
+        "offsets": [
+          4,
+          3
+        ],
+        "socle_degree": 10,
+        "hypotheses": {
+          "relation_degree": 3,
+          "early_window": 4
+        },
+        "ranks": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          4,
+          6,
+          3,
+          1
+        ],
+        "quotient_dimensions": [
+          1,
+          3,
+          6,
+          9,
+          12,
+          13,
+          11,
+          5,
+          0,
+          0,
+          0
+        ],
+        "first_nonpositive_formula_degree": 8,
+        "matrix_sha256": "307e416eed39b8cae9af9abea60d871e880573301e1517abd4fc6e853b092447",
+        "minors": [
+          {
+            "degree": 6,
+            "shape": [
+              12,
+              1
+            ],
+            "rows": [
+              0
+            ],
+            "columns": [
+              0
+            ],
+            "integer_determinant": "15",
+            "determinant_mod_101": 15
+          },
+          {
+            "degree": 7,
+            "shape": [
+              9,
+              4
+            ],
+            "rows": [
+              0,
+              1,
+              2,
+              8
+            ],
+            "columns": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "integer_determinant": "2625",
+            "determinant_mod_101": 100
+          },
+          {
+            "degree": 8,
+            "shape": [
+              6,
+              9
+            ],
+            "rows": [
+              0,
+              1,
+              3,
+              2,
+              4,
+              5
+            ],
+            "columns": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "integer_determinant": "192937500",
+            "determinant_mod_101": 28
+          },
+          {
+            "degree": 9,
+            "shape": [
+              3,
+              15
+            ],
+            "rows": [
+              0,
+              1,
+              2
+            ],
+            "columns": [
+              0,
+              1,
+              4
+            ],
+            "integer_determinant": "-47250",
+            "determinant_mod_101": 18
+          },
+          {
+            "degree": 10,
+            "shape": [
+              1,
+              21
+            ],
+            "rows": [
+              0
+            ],
+            "columns": [
+              0
+            ],
+            "integer_determinant": "15",
+            "determinant_mod_101": 15
+          }
+        ]
+      },
+      "9.6": {
+        "base_degrees": [
+          3,
+          6,
+          6,
+          6,
+          6
+        ],
+        "late_degrees": [
+          17,
+          19
+        ],
+        "offsets": [
+          5,
+          3
+        ],
+        "socle_degree": 22,
+        "hypotheses": {
+          "early_ideal_dimension": 15,
+          "upper_bounds": [
+            {
+              "u": 3,
+              "source": 16,
+              "target_minus_early_relations": 19
+            },
+            {
+              "u": 4,
+              "source": 5,
+              "target_minus_early_relations": 50
+            },
+            {
+              "u": 5,
+              "source": 1,
+              "target_minus_early_relations": 96
+            }
+          ],
+          "central_bound": 20,
+          "central_target": 15
+        },
+        "ranks": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          5,
+          16,
+          15,
+          5,
+          1
+        ],
+        "quotient_dimensions": [
+          1,
+          5,
+          15,
+          34,
+          65,
+          111,
+          171,
+          240,
+          309,
+          369,
+          411,
+          426,
+          411,
+          369,
+          309,
+          240,
+          171,
+          110,
+          60,
+          18,
+          0,
+          0,
+          0
+        ],
+        "first_nonpositive_formula_degree": 20,
+        "matrix_sha256": "92e32a6881bd6fdcfad221c537fc62d1e220003a3190c4db5b438df09df991a8",
+        "minors": [
+          {
+            "degree": 17,
+            "shape": [
+              111,
+              1
+            ],
+            "rows": [
+              0
+            ],
+            "columns": [
+              0
+            ],
+            "integer_determinant": "102918816",
+            "determinant_mod_101": 18
+          },
+          {
+            "degree": 18,
+            "shape": [
+              65,
+              5
+            ],
+            "rows": [
+              0,
+              2,
+              1,
+              3,
+              10
+            ],
+            "columns": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "integer_determinant": "5011773460308013513904707143267385344000",
+            "determinant_mod_101": 5
+          },
+          {
+            "degree": 19,
+            "shape": [
+              34,
+              16
+            ],
+            "rows": [
+              0,
+              2,
+              11,
+              3,
+              9,
+              8,
+              6,
+              7,
+              5,
+              10,
+              4,
+              12,
+              1,
+              13,
+              14,
+              15
+            ],
+            "columns": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "integer_determinant": "13776864290156946552429419432039793060844383403776022516741304912099395912845331279955581599571117856333035953192960000000",
+            "determinant_mod_101": 45
+          },
+          {
+            "degree": 20,
+            "shape": [
+              15,
+              39
+            ],
+            "rows": [
+              0,
+              3,
+              12,
+              4,
+              10,
+              9,
+              7,
+              8,
+              6,
+              5,
+              1,
+              13,
+              11,
+              2,
+              14
+            ],
+            "columns": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              7,
+              10,
+              11,
+              13,
+              16,
+              20,
+              21,
+              23,
+              26,
+              30
+            ],
+            "integer_determinant": "336349225833909827940171372852534010274521079193750549725129514455551658028450470702040566395779244539380760576000000000000000",
+            "determinant_mod_101": 100
+          },
+          {
+            "degree": 21,
+            "shape": [
+              5,
+              80
+            ],
+            "rows": [
+              0,
+              3,
+              2,
+              1,
+              4
+            ],
+            "columns": [
+              0,
+              1,
+              5,
+              15,
+              35
+            ],
+            "integer_determinant": "-3247629202279592757010250228837265702912000",
+            "determinant_mod_101": 93
+          },
+          {
+            "degree": 22,
+            "shape": [
+              1,
+              145
+            ],
+            "rows": [
+              0
+            ],
+            "columns": [
+              0
+            ],
+            "integer_determinant": "102918816",
+            "determinant_mod_101": 18
+          }
+        ]
+      }
+    }
+  },
+  "run": {
+    "exit_code": 0,
+    "sha256": "e4fe4e522c19504ef93d99c2381d91c34dcdbe930f16ed1c48723b9f49676608",
+    "log": "logs/dense-integer-minors-v1.log",
+    "inputs_sha256": {
+      "examples/witnesses/check_dense_rank_minors.py": "051250070bc987ed9e58592d29aa84100d9f9afd86d4a76cfa27f6eeca8a25aa",
+      "examples/witnesses/check_profile_formula.py": "5e32acf1593daf0524afa34575764962c31ba3fff96f202c63116be52353116d",
+      "examples/witnesses/verify.py": "621f5fc0a2d5082a36b644ac5eade2a3fd790018a33364a88ae73d55a57b8312",
+      "examples/witnesses/cases.json": "22e948f776c7abc1cc198ceda427f1794c07ae797f9893144dfe37efb3212b0f",
+      "examples/witnesses/expected.json": "4723df7b423eba4cf39bf1be3a01d09df041a7a647d81663647a6e12687cbcd8",
+      "examples/worked_ranks.py": "b4fedf2f4d80fa660f5fb89c5f884e643ed41a3ba25dd47a2459a87f9c0a80d9"
+    }
+  }
+}

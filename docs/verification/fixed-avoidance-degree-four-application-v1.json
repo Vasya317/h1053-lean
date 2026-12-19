@@ -1,0 +1,52 @@
+{
+  "schema": "h1053-bound-reader-application-v1",
+  "results": [
+    "Theorem 9.4"
+  ],
+  "scope": "Zero degree-four quotient from a cubic with defining degrees 2, 3, 3 and window delta two. Regularity, avoidance and base dimensions are explicit hypotheses.",
+  "source": "examples/consumer/ImportFixedAvoidance.lean",
+  "applied_declaration": "PublicationFormalization.H1053.h1053FixedAvoidProducts_manuscript",
+  "consequence": "fixedAvoidanceDegreeFour",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "examples/consumer/ImportFixedAvoidance.lean"
+  ],
+  "proof_object_provenance": {
+    "stage": "h1053-00-fixed-avoid-products-manuscript-v39-r3-pinned-v1",
+    "plan_sha256": "2548CF175DB966C1B739A1B06CAADF79942F29B9EB245AB8684AE0121879E592",
+    "receipts": [
+      [
+        "FixedAvoidProductsManuscript",
+        "F3BF7A6CA31C543A0880C130F4CA15ED3EF5CD4C1A1F7764187F2864F87C0CA6",
+        "ABB71DB0B567E61C1D6F672447A14DC9F4D6EFAEA699E4AD321F56E966413C20"
+      ]
+    ],
+    "terminal_manifest_sha256": "AA2F9B2CD7A14437B620D860AFE2469C7560A023E2BA8F3675761E2E95FD9F06",
+    "closure_members": 420
+  },
+  "resource_limits": {
+    "cpu_percent": 50,
+    "memory_mib": 4096
+  },
+  "peak_job_commit_mib": 3388.0,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/fixed-avoidance-degree-four-application-v1.log",
+    "sha256": "ea8dfd212a478a4a7fd7ce286235a99ab7c05e48a7db2740c7152a87e3694595",
+    "original_log_sha256": "ea70514e733d785601d46f1d12274b1dfd557ff854309015b74891460650f12b",
+    "inputs_sha256": {
+      "docs/verification/retained-root-imports-v2.json": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+      "examples/consumer/ImportFixedAvoidance.lean": "891a33302fd69b13887e20fa92ebc1ae327cc47fdf4adcee3dd787e7055fd31a"
+    }
+  }
+}

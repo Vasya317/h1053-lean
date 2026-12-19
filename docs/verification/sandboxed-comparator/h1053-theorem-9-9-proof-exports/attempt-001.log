@@ -1,0 +1,7 @@
+PASS: challenge.ndjson SHA-256, 80565979 bytes
+PASS: solution.ndjson SHA-256, 228876645 bytes
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+PASS: sandboxed Comparator
+PASS: 1 theorem types and 4 definition dependency closures

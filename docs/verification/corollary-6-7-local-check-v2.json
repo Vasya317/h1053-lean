@@ -1,0 +1,60 @@
+{
+  "schema": "h1053-variable-bound-type-check-v2",
+  "date": "2026-12-16",
+  "platform": "Windows",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "resource_limits": {
+    "cpu_hard_cap_percent": 50,
+    "memory_hard_cap_mib": 8192
+  },
+  "published_declaration": "PublicationFormalization.H1053.h1053MonomialVariableB_T1",
+  "inputs_sha256": {
+    "lake-manifest.json": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "VariableBoundChallenge.lean": "cb6adb0563ec8f9f11b8eb3eacd7fa3a2eb440f576b1d1e726b64d693236089a",
+    "VariableBoundSolution.lean": "750b14004cc8ff0ec72b5bdb0dc908ec515c95b409e9ba06e25c6b1d0371dade",
+    "comparator/corollary-6-7.json": "b1f3e4ec9b567cbce3d0e74f4da3d9b0c956b57a4e868bb511fe198d18fd0338",
+    "scripts/check-variable-bound-type.lean": "b6c8482a841ff3be6819ed253c55e96e9a845d04020bd88dde01c088718b8615",
+    "PublicationFormalization/H1053/MonomialVariableB.lean": "296da5e0d5fbfcdce3fe50390c8166ff00d972efb13029e65f1d0a715473fc74",
+    "scripts/check-variable-bound-type-v2.lean": "d299b71f816e899dc812aa668f9ac88d77916620b75060f69022393e009b7199"
+  },
+  "source_build": {
+    "command": "lake --no-cache --fail-fast --no-ansi build +VariableBoundChallenge:olean +VariableBoundSolution:olean",
+    "exit_code": 0,
+    "observed_solution_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependency_objects_reused": true,
+    "job_peak_commit_mib": 3062.8,
+    "log": "logs/comparator-variable-bound-source.log",
+    "sha256": "877b27fea3d055cc08a475ee5ea8c339c215195d0fd01056857d811606cf3155",
+    "original_crlf_log_sha256": "dfe6e6c75323fc06dbe495b142c275a626e7014ee8e5e0bb8423538aebeed261"
+  },
+  "local_type_check": {
+    "command": "lean -j 1 --trust=0 -DwarningAsError=true scripts/check-variable-bound-type-v2.lean",
+    "reproduce_with_pinned_lake_project": "lake env lean -j 1 --trust=0 -DwarningAsError=true scripts/check-variable-bound-type-v2.lean",
+    "retained_dependency_objects": true,
+    "verified_mathlib_and_transitive_manifest_revisions": true,
+    "exit_code": 0,
+    "strict_type_match": true,
+    "negative_control": "Replace B^2 + 3*B < 2*n + 1 with B^2 + 3*B < 2*n + 3.",
+    "negative_control_boundary": {
+      "B": 5,
+      "n": 19,
+      "published_accepts": false,
+      "weaker_accepts": true
+    },
+    "negative_control_rejected_as_type_mismatch": true,
+    "job_peak_commit_mib": 3298.3,
+    "sampled_working_set_peak_mib": 833.8,
+    "log": "logs/comparator-variable-bound-type-v2.log",
+    "sha256": "142d575514c765a19766b11d4178c560be9ddeff94c9c77daef34ae826f5d9bb"
+  },
+  "proof_export_status": "not_generated",
+  "sandboxed_comparator_status": "not_run",
+  "independent_kernel_status": "not_run",
+  "source_build_receipt": "corollary-6-7-local-check-v1.json"
+}

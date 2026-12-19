@@ -1,0 +1,35 @@
+{
+  "schema": "h1053-manuscript-statement-text-v1",
+  "editions": [
+    {
+      "edition": "v0.1.0",
+      "doi": "10.5281/zenodo.25042269",
+      "tex_sha256": "9fc5f224ecaf175b7c22db9e04c3339d9e5d778b6bcbce7318a4db025764961d"
+    },
+    {
+      "edition": "v0.1.1",
+      "doi": "10.5281/zenodo.25277287",
+      "tex_sha256": "3a1e3373fa64b6e8eadc8e742c39c7197d877cac9d2d0b72df8528b590b6379b"
+    }
+  ],
+  "identical_statement_environments": 32,
+  "lean_source_locators_verified": 41,
+  "command": [
+    "python",
+    "-B",
+    "scripts/check_manuscript_statements.py",
+    "v0.1.0/manuscript.tex",
+    "v0.1.1/manuscript.tex"
+  ],
+  "scope": "Line-ending-normalized statement text and exact Lean source locators.",
+  "run": {
+    "exit_code": 0,
+    "sha256": "6ccfa1b59a7c732da094d8683899b78b6bfaa59b0ca90568652654cc95d61fcb",
+    "log": "logs/manuscript-statement-text-v1.log",
+    "inputs_sha256": {
+      "scripts/check_manuscript_statements.py": "647feed4631653bda24b567e0c1be2b2d2ef2991587e73c63e5052e4b2bb02b4",
+      "docs/numbered-results.json": "5f5098c79ff0ea48c67a8d671903bcfc42da200bf7edb9a7df4a16e7f1141974",
+      "docs/numbered-results-navigation.json": "01d50b4d026c5df41d23236b2f0529094a8b0081e9e04e9ecc12275de498ef34"
+    }
+  }
+}

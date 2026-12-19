@@ -1,0 +1,61 @@
+{
+  "schema": "h1053-bound-reader-application-v1",
+  "results": [
+    "Corollary 8.3"
+  ],
+  "scope": "Kernel products vanish when the invariant source equals the kernel or when the coordinate budget is at most the kernel dimension.",
+  "source": "examples/consumer/ImportKernelProducts.lean",
+  "applied_declaration": "PublicationFormalization.H1053.h1053FixedCokernel_mixedKernelProducts_zero",
+  "consequence": "mixedKernelProductsFromZeroBudget",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "examples/consumer/ImportKernelProducts.lean"
+  ],
+  "proof_object_provenance": {
+    "stage": "h1053-16-proof-graph-cokernel-combined-v43-s28-r2-pinned-v1",
+    "plan_sha256": "97E9DDF43736B7900FD801464824F0C3025C7ED204F16545AB0AF1CA7EC528C3",
+    "receipts": [
+      [
+        "FixedCokernelMixedMinimum",
+        "8B8FA0FECED7FA9DCA22C30ADF8F920BC4F31AA9DEC243749B110C9A79A81372",
+        "39C17EE7C233F0054A8CBDB891CAA12F3EDDFCFF0857553C0D7937C526FC83FC"
+      ]
+    ],
+    "terminal_manifest_sha256": "4E063A388537050B0EFD4C35BA0894E706A9EFF68784A959524A4AB27B50A248",
+    "closure_members": 552
+  },
+  "resource_limits": {
+    "cpu_percent": 50,
+    "memory_mib": 4096
+  },
+  "peak_job_commit_mib": 3492.5,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/kernel-products-zero-budget-application-v1.log",
+    "sha256": "ec4fab3fdf88d20a1757684224828b403e84389ed1ca4c41e12d9768f08121a8",
+    "original_log_sha256": "9968ee47d6ff5f0f06b54b6fe4f34d99323d792da8522102f610307395021e19",
+    "inputs_sha256": {
+      "docs/verification/retained-root-imports-v2.json": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+      "examples/consumer/ImportKernelProducts.lean": "5e00c711678303cd6bac0800d23ba3687f5070614b2e59d6d67898f96f46b091",
+      "docs/lean-sources/PublicationFormalization/H1053/FixedCokernelMixedMinimum.lean": "60099c979344e1ac033c1fc589170ea429c509380eff07d59546366c3f7edcea",
+      "docs/lean-sources/PublicationFormalization/H1053/FixedCokernelKernelProducts.lean": "5d2eef41d191aa578be9f018f830232d12fa5773fd00e34293aaba7561864606"
+    }
+  },
+  "applied_declarations": [
+    "PublicationFormalization.H1053.h1053FixedCokernel_mixedKernelProducts_zero",
+    "PublicationFormalization.H1053.h1053FixedCokernel_kernelProducts_zero"
+  ],
+  "consequences": [
+    "mixedKernelProductsFromZeroBudget"
+  ]
+}

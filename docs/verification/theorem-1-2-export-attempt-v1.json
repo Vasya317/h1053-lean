@@ -1,0 +1,70 @@
+{
+  "schema": "h1053-theorem-1-2-export-attempt-v1",
+  "date": "2026-12-16",
+  "platform": "Windows",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0",
+    "format_version": "3.1.0",
+    "binary_sha256": "9e5cbe27d714a7c16dc3e35881a6a66c871ec4339c1bb15f640f8998aa0ddcc5"
+  },
+  "inputs_sha256": {
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "lake-manifest.json": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b",
+    "comparator/archived/MixedB9Challenge.lean": "8d8b45e4578640ce0161070f4a94e8038e8addbd98d0fbdc896a7948fa4acc2c",
+    "comparator/archived/MixedB9Solution.lean": "135eaab8e69e8e27e82d1bc9a90967c63d552113e097883cdcfc9dabcecfcd87",
+    "comparator/archived/mixed-b9.json": "9dc5003de4cfd6c79a23c491bebe2bf2b204adeb1aa42c036b976baf2a52c7b9"
+  },
+  "archived_declaration": "PublicationFormalization.H1053.h1053MixedB9_manuscript",
+  "comparison_target": "PublicationFormalization.H1053.h1053CompanionTheorem12",
+  "verified_members_manifest_sha256": "2cf1c724a161bdf496f56cc16b8f30745ce594386ba9f50143e36212a9016316",
+  "verified_closure_members": 1042812,
+  "repeat": {
+    "cwd": ".restore/h1053/driver, prepared as described in comparator/archived/README.md, with the verified V55 closure on LEAN_PATH",
+    "wrapper_command": "lake build +MixedB9Challenge:olean +MixedB9Solution:olean",
+    "challenge_command": "python ../../../scripts/comparator_export.py challenge challenge.ndjson --config mixed-b9.json",
+    "solution_command": "python ../../../scripts/comparator_export.py solution solution.ndjson --config mixed-b9.json"
+  },
+  "wrapper_builds": {
+    "challenge": {"exit_code": 0, "object_sha256": "630774eede6a6c4410b7a6d14b10348ddfe267ee431635e69b0107b64077c5eb"},
+    "solution": {
+      "exit_code": 0,
+      "object_sha256": "4ec670733077bbb6d502ddf83b65ace381c5eac686dfbd086343795fca04b701",
+      "observed_axioms": ["Classical.choice", "Quot.sound", "propext"]
+    }
+  },
+  "export": {
+    "challenge": {
+      "exit_code": 0,
+      "size_bytes": 35706541,
+      "sha256": "6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c"
+    },
+    "solution": {
+      "exit_code": 1,
+      "size_bytes": 0,
+      "elapsed_seconds": 1472.4,
+      "exporter_stderr_sha256": "310557b44eee3666bb2a86e6a6c34411fe66f196c0ed399744a4247fbee5f9f2",
+      "diagnostic": "failed to read file",
+      "file": "PublicationFormalization/H1053/H1053ArchiveB9u5Case145SharedLu0816To0823.olean.private",
+      "file_follow_up_sha256": "2c39345831fe403e47d30d9c32d46a6b330f2a080c21c4bd115d2a8b2d733e34",
+      "file_follow_up_bytes": 105520,
+      "file_follow_up_matches_pinned_member": true
+    }
+  },
+  "resources": {
+    "cpu_hard_cap_percent": 50,
+    "memory_hard_cap_mib": 24576,
+    "peak_sampled_working_set_mib": 2074.9,
+    "peak_job_commit_mib": 24576.1
+  },
+  "comparison": "not_run",
+  "comparator": "not_run",
+  "kernel_replay": "not_run",
+  "run": {
+    "exit_code": 1,
+    "log": "logs/theorem-1-2-export-attempt-v1.log",
+    "sha256": "58d9c2fe7907760f0f4a862c689d25f858aac337461c35720fbb3ae6eabf3034",
+    "original_launcher_log_sha256": "7b4609c49e6437d5b3c0bfcc32e15e0e991508697787f777dd598b068ef51377"
+  }
+}

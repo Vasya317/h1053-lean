@@ -1,0 +1,51 @@
+{
+  "status": "accepted",
+  "exit_code": 0,
+  "selected": 26043,
+  "started": 26043,
+  "completed": 26043,
+  "trace_errors": [],
+  "terminal": {
+    "selected": 26043,
+    "total": 2787559,
+    "check_seconds": 1129.303
+  },
+  "workers": 18,
+  "elapsed_seconds": 1206.297,
+  "sha256_postcheck": true,
+  "decoded": {
+    "declarations": 2789555,
+    "expressions": 247807434,
+    "seconds": 29.063
+  },
+  "input_binding": "windows_read_share_and_sha256",
+  "input_hashes": {
+    "challenge": {
+      "size_bytes": 35706541,
+      "sha256": "6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c"
+    },
+    "original_repaired_solution": {
+      "size_bytes": 19649257335,
+      "sha256": "220732792d556fa85b18a13de8bfc02eebb0a384c328244872119b76cd93d5b1"
+    },
+    "checker_solution": {
+      "size_bytes": 19649257335,
+      "sha256": "461a00c445d50684a9a8ba7e2a0057bb8e9497468a39ba84c56b5c87c1452287"
+    },
+    "selection": {
+      "size_bytes": 175692,
+      "sha256": "8d3aa06646e5850307742a48a3801de42e88afcf9baef0d36a91185038dca74d"
+    }
+  },
+  "binary_sha256": "b160182a772506613714f26837d508df89102d1ee93ba6efe78d2f9477729626",
+  "source_selection_patch_sha256": "b5f7fbb06a018b6df72c8fc0c648c7f7790a32559e0032a738f035c9eb417eee",
+  "selection_receipt_sha256": "833e4b495c2dd855a1b80de2af99d046dafd1d884eba2bfa18fa8cc3a55d6aa9",
+  "log_sha256": "a466f6feea6b2d0c9d2c3648b3bab176644403f46000e5d635e1cf168dea81fa",
+  "prior_evidence": {
+    "assembly_sha256": "36dfd8c8b268688433bba4caa21415abaab36772a095808220b7bca9450c396b",
+    "inventory_sha256": "7095a3b430d99e4a332cba115bfb15df1033be8a4c4c2fc15f34e1c6d4a14438",
+    "type_definition_closure_sha256": "9cff238449196dc7c0e4d46344a33bfc1cab7f512a2e6f2a8c73845e96f59c72",
+    "permutation_sha256": "a3296144cd11a3301375ac9538943ad7d0b846009915b9ac492067af4d57fc66"
+  },
+  "native_terminal_receipt_sha256": "094f4206cfc8d7f5f580dbe2f2ac0d222a95910afb123e322daf11d4621459f1"
+}

@@ -1,0 +1,30 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 4096 MiB
+{
+  "published_declaration": "PublicationFormalization.H1053.h1053RankReduction_manuscript",
+  "applied_declarations": [
+    "PublicationFormalization.H1053.h1053RankReduction_manuscript"
+  ],
+  "root_receipt_sha256": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+  "verified_closure": {
+    "stage": "h1053-00-rank-reduction-manuscript-v35-r4-pinned-v1",
+    "plan_sha256": "B4A4597DCAF88F4AA5A8D17CD236E78086B9F4A2C2C11EBC884AC2C68AE6DBA1",
+    "receipts": [
+      [
+        "RankReductionManuscript",
+        "56992744FCF0ACFE1C217C7DF453B2641BAA5A2684603C7B4A7396FBD557D87C",
+        "F1C81CB494979825D2998D47858DE7D5F07C2380FEBF47AD49C38965F99DF00F"
+      ]
+    ],
+    "terminal_manifest_sha256": "4CE16D08A2F30570928E40FBD7CFD1A5C0E0B5AAE5FE312CD7E94328BE089268",
+    "closure_members": 990
+  },
+  "example_sha256": "2136de368f5a5a237bb19ccce58e1c1b97bc5766ce68772136cce86c48112369"
+}
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportRankReduction.lean
+'_private.examples.consumer.ImportRankReduction.0.H1053Consumer.rankReductionSingleQuartic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: rankReductionSingleQuartic; source SHA-256 2136de368f5a5a237bb19ccce58e1c1b97bc5766ce68772136cce86c48112369
+Peak sampled working-set sum: 858.0 MiB; Windows job memory peak counter: 2992.1 MiB

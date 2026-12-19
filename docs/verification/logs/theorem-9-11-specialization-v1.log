@@ -1,0 +1,60 @@
+{
+  "base_degrees": [
+    5,
+    5,
+    5,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9
+  ],
+  "socle_degree": 156,
+  "early_ideal_dimensions": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    63,
+    693,
+    5313
+  ],
+  "target_degree": 150,
+  "target_dimension": 230167,
+  "first_form_degree": 147,
+  "first_source_degree": 3,
+  "first_source_dimension": 1771,
+  "second_form_degree": 148,
+  "second_source_degree": 2,
+  "second_source_dimension": 231,
+  "forms_sha256": "99d6e5a1a8c24913171a2edfa1608d413a867c098213fd403b9f86083540beb3",
+  "coefficient_table_sha256": "1372de5a33422c3c4bb5e6d3761f01208dee1e63dd60a9ca900692ed7c2d1d8d",
+  "matrix_sha256": "c6dac0b4a4ec0617c46707175af758541b1aa7a3def96d809647bd7d0511b754",
+  "first_minor": {
+    "size": 7084,
+    "determinant_in_pivot_order": 1,
+    "pivot_sha256": "93d153060d4879d2011e73d9c5d6950186ffc4860b5c0e631bf8d636f1932c50"
+  },
+  "combined_minor": {
+    "size": 8239,
+    "determinant_in_pivot_order": 1,
+    "pivot_sha256": "b6fccc9fc7edb277e8d9fec235b4269ea39fc2208678cdeb1d8ab786875ea3a9"
+  },
+  "added_rank_modulo_first_image": 1155,
+  "quotient_dimension": 221928
+}

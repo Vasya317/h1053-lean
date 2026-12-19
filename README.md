@@ -47,7 +47,9 @@ to see where these tools enter the arguments.
 Use the [interactive tools](tools/explorer/README.md) to check theorem
 hypotheses, calculate Hilbert coefficients and trace archived certificates.
 The [verification matrix](docs/VERIFICATION.md) records the available
-evidence for each numbered result.
+evidence for each numbered result. Replay the [twelve theorem witnesses](examples/witnesses/README.md)
+and the [twenty other cases](docs/REPRODUCE.md#replay-the-remaining-numbered-results)
+with their recorded inputs and outputs.
 See [formalization metadata](formalization.yaml),
 [published provenance](docs/published-provenance.md) and the
 [offline rank and pairing reference](docs/downloads/) for supporting material.
@@ -64,9 +66,29 @@ python scripts/verify.py --bootstrap
 Lake reads the Lean 4.36.0 pin and the exact Mathlib dependency graph.
 The verification checks the bytes of all 209 Lean source files copied from
 Zenodo, builds the compact package, and checks transitive axioms of its eight
-named proof roots. The original catalogue covers **32 numbered results and
-41 distinct Lean declarations**. The full archive supplies the other
-33 named declarations, including Theorem 1.2 and its rank certificates.
+named proof roots. The [first clean compact build](docs/verification/compact-clean-rebuild-v1.json)
+covered 184 source modules and four named proof roots. The [expanded check](docs/verification/reader-applications-v2.json)
+covered 209 source modules and eight named proof roots with retained dependency objects.
+The [compact continuation](docs/verification/compact-retained-boundary-v1.json)
+compiled 208 of those modules from source, used the hash-verified retained
+boundary object, and checked all eight named proof roots again.
+The [fresh compact source build](docs/verification/compact-fresh-source-build-v1.json)
+compiled all 209 project sources with a newly compiled boundary and checked
+the allowed axioms of all eight named proof roots on that resulting library.
+The [verification matrix](docs/VERIFICATION.md) links a checked Lean application
+for each of the **41 declarations across 32 numbered results**. The full archive
+supplies the 33 declarations outside the compact package, including Theorem 1.2
+and its rank certificates. The [complete proof export reconstruction](docs/REPRODUCE.md#reconstruct-the-complete-theorem-12-proof-export)
+provides the pinned archive parts, exact replacement receipts and verification
+commands for that theorem. The 15 strengthened comparison targets have
+independent Challenge/Solution exports, exact definition comparisons,
+negative controls and full independent kernel coverage through their
+assigned verification routes. Fourteen use the sandboxed Comparator and
+six modes; Theorem 1.2 uses the
+[partitioned independent Leck replay](docs/verification/theorem-1-2-v55-leck-partitioned-replay-v1.json)
+with all 2,787,559 groups accounted for. The
+[proof-data release](https://github.com/Vasya317/h1053-lean/releases/tag/proof-exports-uniform-v1)
+provides the exact export parts and replay traces.
 
 Run the applications of Example 1.3, Theorem 6.3, Corollary 6.7, and
 Theorem 9.2 from the separate Lake project after restoring the pinned

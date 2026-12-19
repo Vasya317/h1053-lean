@@ -1,0 +1,308 @@
+Windows hard caps active: CPU 50%, committed job memory 8192 MiB
+PASS 479 package members; manifest sha256 6ea6d5951580176aa830b36c20df3cf91bc081aa0b37dfec0e5b56941698af08
+Extracted 480 files into a temporary directory.
+Verified archived bindings for 274 transcripts and 211 Lean sources.
+Verified 402 obligations, 387 lists and 403 degree assignments.
+[001/274] PASS independent reduction b7 4 rank 513
+[002/274] PASS independent reduction b7 2 rank 663
+[003/274] PASS independent reduction b7 3 rank 663
+[004/274] PASS independent reduction b7 1 rank 656
+[005/274] PASS independent reduction b7 5 rank 509
+[006/274] PASS independent reduction b7 6 rank 516
+[007/274] PASS independent reduction b7 7 rank 516
+[008/274] PASS independent reduction b7 8 rank 516
+[009/274] PASS independent reduction b7 12 rank 400
+[010/274] PASS independent reduction b7 9 rank 516
+[011/274] PASS independent reduction b7 11 rank 516
+[012/274] PASS independent reduction b7 10 rank 516
+[013/274] PASS independent reduction b7 13 rank 400
+[014/274] PASS independent reduction b7 14 rank 400
+[015/274] PASS independent reduction b7 15 rank 400
+[016/274] PASS independent reduction b7 16 rank 916
+[017/274] PASS independent reduction b7 19 rank 985
+[018/274] PASS independent reduction b7 17 rank 1237
+[019/274] PASS independent reduction b7 20 rank 780
+[020/274] PASS independent reduction b7 18 rank 1238
+[021/274] PASS independent reduction b7 21 rank 615
+[022/274] PASS independent reduction b7 24 rank 1051
+[023/274] PASS independent reduction b7 22 rank 1318
+[024/274] PASS independent reduction b7 23 rank 1319
+[025/274] PASS independent reduction b7 25 rank 1055
+[026/274] PASS independent reduction b7 27 rank 840
+[027/274] PASS independent reduction b7 26 rank 1055
+[028/274] PASS independent reduction b7 28 rank 1397
+[029/274] PASS independent reduction b7 29 rank 1399
+[030/274] PASS independent reduction b7 30 rank 1401
+[031/274] PASS independent reduction b7 31 rank 1401
+[032/274] PASS independent reduction b7 32 rank 1126
+[033/274] PASS independent reduction b7 33 rank 1126
+[034/274] PASS independent reduction b7 35 rank 891
+[035/274] PASS independent reduction b7 34 rank 1126
+[036/274] PASS independent reduction b7 36 rank 901
+[037/274] PASS independent reduction b7 37 rank 901
+[038/274] PASS independent reduction b7 38 rank 1195
+[039/274] PASS independent reduction b7 39 rank 1188
+[040/274] PASS independent reduction b7 40 rank 1198
+[041/274] PASS independent reduction b7 41 rank 1198
+[042/274] PASS independent reduction b7 42 rank 1198
+[043/274] PASS independent reduction b7 43 rank 1198
+[044/274] PASS independent reduction b8 4 rank 2233
+[045/274] PASS independent reduction b8 5 rank 1717
+[046/274] PASS independent reduction b8 2 rank 2896
+[047/274] PASS independent reduction b8 1 rank 2896
+[048/274] PASS independent reduction b8 3 rank 2896
+[049/274] PASS independent reduction b8 6 rank 1717
+[050/274] PASS independent reduction b8 7 rank 1717
+[051/274] PASS independent reduction b8 8 rank 1717
+[052/274] PASS independent reduction b8 9 rank 1317
+[053/274] PASS independent reduction b8 10 rank 1008
+[054/274] PASS independent reduction b8 11 rank 1008
+[055/274] PASS independent reduction b8 12 rank 1008
+[056/274] PASS independent reduction b8 13 rank 1008
+[057/274] PASS independent reduction b8 14 rank 1008
+[058/274] PASS independent reduction b8 15 rank 1491
+[059/274] PASS independent reduction b8 16 rank 1491
+[060/274] PASS independent reduction b8 18 rank 1491
+[061/274] PASS independent reduction b8 17 rank 1491
+[062/274] PASS independent reduction b8 19 rank 1148
+[063/274] PASS independent reduction b8 21 rank 1674
+[064/274] PASS independent reduction b8 20 rank 2772
+[065/274] PASS independent reduction b8 22 rank 3058
+[066/274] PASS independent reduction b8 23 rank 3058
+[067/274] PASS independent reduction b8 25 rank 4626
+[068/274] PASS independent reduction b8 24 rank 5382
+[069/274] PASS independent reduction b8 27 rank 6279
+[070/274] PASS independent reduction b8 26 rank 6279
+[071/274] PASS independent reduction b9u5 1 rank 5775
+[072/274] PASS independent reduction b9u5 2 rank 5775
+[073/274] PASS independent reduction b9u5 3 rank 5775
+[074/274] PASS independent reduction b9u5 4 rank 5775
+[075/274] PASS independent reduction b9u5 5 rank 5775
+[076/274] PASS independent reduction b9u5 6 rank 5775
+[077/274] PASS independent reduction b9u5 9 rank 4537
+[078/274] PASS independent reduction b9u5 10 rank 4537
+[079/274] PASS independent reduction b9u5 7 rank 5775
+[080/274] PASS independent reduction b9u5 8 rank 5775
+[081/274] PASS independent reduction b9u5 11 rank 4537
+[082/274] PASS independent reduction b9u5 12 rank 4537
+[083/274] PASS independent reduction b9u5 13 rank 4537
+[084/274] PASS independent reduction b9u5 14 rank 4537
+[085/274] PASS independent reduction b9u5 15 rank 4537
+[086/274] PASS independent reduction b9u5 16 rank 4537
+[087/274] PASS independent reduction b9u5 18 rank 4537
+[088/274] PASS independent reduction b9u5 17 rank 4537
+[089/274] PASS independent reduction b9u5 19 rank 4537
+[090/274] PASS independent reduction b9u5 20 rank 4537
+[091/274] PASS independent reduction b9u5 22 rank 4537
+[092/274] PASS independent reduction b9u5 21 rank 4537
+[093/274] PASS independent reduction b9u5 23 rank 4537
+[094/274] PASS independent reduction b9u5 24 rank 4537
+[095/274] PASS independent reduction b9u5 26 rank 4537
+[096/274] PASS independent reduction b9u5 25 rank 4537
+[097/274] PASS independent reduction b9u5 27 rank 4537
+[098/274] PASS independent reduction b9u5 31 rank 3552
+[099/274] PASS independent reduction b9u5 28 rank 4537
+[100/274] PASS independent reduction b9u5 32 rank 3552
+[101/274] PASS independent reduction b9u5 30 rank 4537
+[102/274] PASS independent reduction b9u5 29 rank 4537
+[103/274] PASS independent reduction b9u5 33 rank 3552
+[104/274] PASS independent reduction b9u5 34 rank 3552
+[105/274] PASS independent reduction b9u5 35 rank 3552
+[106/274] PASS independent reduction b9u5 36 rank 3552
+[107/274] PASS independent reduction b9u5 37 rank 3552
+[108/274] PASS independent reduction b9u5 38 rank 3552
+[109/274] PASS independent reduction b9u5 39 rank 3552
+[110/274] PASS independent reduction b9u5 40 rank 3552
+[111/274] PASS independent reduction b9u5 41 rank 3552
+[112/274] PASS independent reduction b9u5 42 rank 3552
+[113/274] PASS independent reduction b9u5 43 rank 3552
+[114/274] PASS independent reduction b9u5 44 rank 3552
+[115/274] PASS independent reduction b9u5 45 rank 3552
+[116/274] PASS independent reduction b9u5 46 rank 3552
+[117/274] PASS independent reduction b9u5 47 rank 3552
+[118/274] PASS independent reduction b9u5 49 rank 3552
+[119/274] PASS independent reduction b9u5 48 rank 3552
+[120/274] PASS independent reduction b9u5 50 rank 3552
+[121/274] PASS independent reduction b9u5 51 rank 3552
+[122/274] PASS independent reduction b9u5 53 rank 3552
+[123/274] PASS independent reduction b9u5 52 rank 3552
+[124/274] PASS independent reduction b9u5 54 rank 3552
+[125/274] PASS independent reduction b9u5 55 rank 3552
+[126/274] PASS independent reduction b9u5 56 rank 3552
+[127/274] PASS independent reduction b9u5 57 rank 3552
+[128/274] PASS independent reduction b9u5 58 rank 2772
+[129/274] PASS independent reduction b9u5 61 rank 2772
+[130/274] PASS independent reduction b9u5 59 rank 2772
+[131/274] PASS independent reduction b9u5 60 rank 2772
+[132/274] PASS independent reduction b9u5 62 rank 2772
+[133/274] PASS independent reduction b9u5 63 rank 2772
+[134/274] PASS independent reduction b9u5 64 rank 2772
+[135/274] PASS independent reduction b9u5 65 rank 2772
+[136/274] PASS independent reduction b9u5 66 rank 2772
+[137/274] PASS independent reduction b9u5 67 rank 2772
+[138/274] PASS independent reduction b9u5 69 rank 2772
+[139/274] PASS independent reduction b9u5 68 rank 2772
+[140/274] PASS independent reduction b9u5 70 rank 2772
+[141/274] PASS independent reduction b9u5 71 rank 2772
+[142/274] PASS independent reduction b9u5 73 rank 2772
+[143/274] PASS independent reduction b9u5 72 rank 2772
+[144/274] PASS independent reduction b9u5 74 rank 2772
+[145/274] PASS independent reduction b9u5 75 rank 2772
+[146/274] PASS independent reduction b9u5 76 rank 2772
+[147/274] PASS independent reduction b9u5 77 rank 2772
+[148/274] PASS independent reduction b9u5 78 rank 2772
+[149/274] PASS independent reduction b9u5 79 rank 2772
+[150/274] PASS independent reduction b9u5 82 rank 2157
+[151/274] PASS independent reduction b9u5 81 rank 2772
+[152/274] PASS independent reduction b9u5 80 rank 2772
+[153/274] PASS independent reduction b9u5 83 rank 2157
+[154/274] PASS independent reduction b9u5 84 rank 2157
+[155/274] PASS independent reduction b9u5 85 rank 2157
+[156/274] PASS independent reduction b9u5 86 rank 2157
+[157/274] PASS independent reduction b9u5 88 rank 2157
+[158/274] PASS independent reduction b9u5 87 rank 2157
+[159/274] PASS independent reduction b9u5 89 rank 2157
+[160/274] PASS independent reduction b9u5 90 rank 2157
+[161/274] PASS independent reduction b9u5 92 rank 2157
+[162/274] PASS independent reduction b9u5 91 rank 2157
+[163/274] PASS independent reduction b9u5 93 rank 2157
+[164/274] PASS independent reduction b9u5 94 rank 2157
+[165/274] PASS independent reduction b9u5 95 rank 2157
+[166/274] PASS independent reduction b9u5 96 rank 2157
+[167/274] PASS independent reduction b9u5 97 rank 2157
+[168/274] PASS independent reduction b9u5 98 rank 2157
+[169/274] PASS independent reduction b9u5 99 rank 1674
+[170/274] PASS independent reduction b9u5 100 rank 1674
+[171/274] PASS independent reduction b9u5 101 rank 1674
+[172/274] PASS independent reduction b9u5 102 rank 1674
+[173/274] PASS independent reduction b9u5 103 rank 1674
+[174/274] PASS independent reduction b9u5 104 rank 1674
+[175/274] PASS independent reduction b9u5 105 rank 1674
+[176/274] PASS independent reduction b9u5 106 rank 1674
+[177/274] PASS independent reduction b9u5 107 rank 1674
+[178/274] PASS independent reduction b9u5 108 rank 1674
+[179/274] PASS independent reduction b9u5 109 rank 1674
+[180/274] PASS independent reduction b9u5 111 rank 1296
+[181/274] PASS independent reduction b9u5 110 rank 1296
+[182/274] PASS independent reduction b9u5 112 rank 1296
+[183/274] PASS independent reduction b9u5 113 rank 1296
+[184/274] PASS independent reduction b9u5 114 rank 1296
+[185/274] PASS independent reduction b9u5 115 rank 1296
+[186/274] PASS independent reduction b9u5 116 rank 1296
+[187/274] PASS independent reduction b9u5 117 rank 1296
+[188/274] PASS independent reduction b9u5 120 rank 4953
+[189/274] PASS independent reduction b9u5 121 rank 4953
+[190/274] PASS independent reduction b9u5 119 rank 4953
+[191/274] PASS independent reduction b9u5 122 rank 4953
+[192/274] PASS independent reduction b9u5 118 rank 6272
+[193/274] PASS independent reduction b9u5 123 rank 4953
+[194/274] PASS independent reduction b9u5 124 rank 4953
+[195/274] PASS independent reduction b9u5 126 rank 3898
+[196/274] PASS independent reduction b9u5 127 rank 3898
+[197/274] PASS independent reduction b9u5 128 rank 3898
+[198/274] PASS independent reduction b9u5 125 rank 4953
+[199/274] PASS independent reduction b9u5 131 rank 3898
+[200/274] PASS independent reduction b9u5 129 rank 3898
+[201/274] PASS independent reduction b9u5 130 rank 3898
+[202/274] PASS independent reduction b9u5 132 rank 3898
+[203/274] PASS independent reduction b9u5 134 rank 3898
+[204/274] PASS independent reduction b9u5 133 rank 3898
+[205/274] PASS independent reduction b9u5 135 rank 3898
+[206/274] PASS independent reduction b9u5 136 rank 3898
+[207/274] PASS independent reduction b9u5 137 rank 3898
+[208/274] PASS independent reduction b9u5 139 rank 3898
+[209/274] PASS independent reduction b9u5 138 rank 3898
+[210/274] PASS independent reduction b9u5 140 rank 3898
+[211/274] PASS independent reduction b9u5 142 rank 3898
+[212/274] PASS independent reduction b9u5 141 rank 3898
+[213/274] PASS independent reduction b9u5 143 rank 3898
+[214/274] PASS independent reduction b9u5 145 rank 3058
+[215/274] PASS independent reduction b9u5 147 rank 3058
+[216/274] PASS independent reduction b9u5 146 rank 3058
+[217/274] PASS independent reduction b9u5 144 rank 3898
+[218/274] PASS independent reduction b9u5 148 rank 3058
+[219/274] PASS independent reduction b9u5 150 rank 3058
+[220/274] PASS independent reduction b9u5 149 rank 3058
+[221/274] PASS independent reduction b9u5 151 rank 3058
+[222/274] PASS independent reduction b9u5 152 rank 3058
+[223/274] PASS independent reduction b9u5 154 rank 3058
+[224/274] PASS independent reduction b9u5 153 rank 3058
+[225/274] PASS independent reduction b9u5 155 rank 3058
+[226/274] PASS independent reduction b9u5 157 rank 5382
+[227/274] PASS independent reduction b9u5 156 rank 5382
+[228/274] PASS independent reduction b9u5 158 rank 5382
+[229/274] PASS independent reduction b9u5 159 rank 5382
+[230/274] PASS independent reduction b9u5 160 rank 5382
+[231/274] PASS independent reduction b9u5 161 rank 5382
+[232/274] PASS independent reduction b9u5 162 rank 5382
+[233/274] PASS independent reduction b9u5 163 rank 5382
+[234/274] PASS independent reduction b9u5 164 rank 5382
+[235/274] PASS independent reduction b9u5 166 rank 5382
+[236/274] PASS independent reduction b9u5 165 rank 5382
+[237/274] PASS independent reduction b9u5 167 rank 5382
+[238/274] PASS independent reduction b9u5 168 rank 4256
+[239/274] PASS independent reduction b9u5 169 rank 4256
+[240/274] PASS independent reduction b9u5 170 rank 4256
+[241/274] PASS independent reduction b9u5 171 rank 4256
+[242/274] PASS independent reduction b9u5 173 rank 3355
+[243/274] PASS independent reduction b9u5 176 rank 2637
+[244/274] PASS independent reduction b9u5 174 rank 3355
+[245/274] PASS independent reduction b9u5 175 rank 3355
+[246/274] PASS independent reduction b9u5 172 rank 4256
+[247/274] PASS independent reduction b9u5 177 rank 2637
+[248/274] PASS independent reduction b9u5 178 rank 2637
+[249/274] PASS independent reduction b9u5 180 rank 5824
+[250/274] PASS independent reduction b9u5 182 rank 5824
+[251/274] PASS independent reduction b9u5 181 rank 5824
+[252/274] PASS independent reduction b9u6 2 rank 5531
+[253/274] PASS independent reduction b9u6 3 rank 5531
+[254/274] PASS independent reduction b9u6 1 rank 5531
+[255/274] PASS independent reduction b9u5 179 rank 7308
+[256/274] PASS independent reduction b9u6 4 rank 5531
+[257/274] PASS independent reduction b9u6 6 rank 5531
+[258/274] PASS independent reduction b9u6 5 rank 5531
+[259/274] PASS independent reduction b9u6 7 rank 5531
+[260/274] PASS independent reduction b9u6 10 rank 5531
+[261/274] PASS independent reduction b9u6 8 rank 5531
+[262/274] PASS independent reduction b9u6 9 rank 5531
+[263/274] PASS independent reduction b9u6 11 rank 5531
+[264/274] PASS independent reduction b9u6 13 rank 5531
+[265/274] PASS independent reduction b9u6 12 rank 5531
+[266/274] PASS independent reduction b9u6 14 rank 5531
+[267/274] PASS independent reduction b9u6 15 rank 5531
+[268/274] PASS independent reduction b9u6 16 rank 5531
+[269/274] PASS independent reduction b9u6 17 rank 5531
+[270/274] PASS independent reduction b9u6 18 rank 5531
+[271/274] PASS independent reduction b9u6 19 rank 5531
+[272/274] PASS independent reduction b9u6 20 rank 5531
+[273/274] PASS independent reduction b9u6 21 rank 5531
+[274/274] PASS independent reduction b9u6 22 rank 5531
+{
+  "archived_status_binding": "historical_hash_differs_from_public_derivative",
+  "historical_status_mismatches": [
+    {
+      "finding": "F03-TRANSPORT-DEFINITIONS",
+      "member": "STATIC_INPUT_INVENTORY_V5.json",
+      "historical_sha256": "dd523bf6f158a35748acbcd2cf60e4fa9933cbfcd3250784af974992e6861e2c",
+      "public_derivative_sha256": "8156264b288db4c56136732a99b7866fd0ff0e98431ef34ab688029b3a01cdc9"
+    }
+  ],
+  "archive_sha256": {
+    "B9_CERTIFICATES.zip": "8564387c362fc8cfd70228c9fed6a14b09956f697fb481521b5cde43e15b4f69",
+    "H1053-Lean-source.zip": "44a081ab521c28de7fcd1dbcf77f4f3113d5d6ec923f2c3de1de546d4f803b1d",
+    "endpoint-witness-map.json": "ab04cb680462bd52baa3a898555207c63011980cb60892c10de09b4e770d5565",
+    "rank-protocol-index.json": "828968894daf186276301dc2c20b1c7597fd19fabfab480d03ef99ff0bba6dd1",
+    "mathematical-scope.json": "0f790259df3aaf2bca041500786039afdb8b69f515aaf1449d9043452b0a9b80"
+  },
+  "lean_sources": 211,
+  "transcripts_bound": 274,
+  "transcripts_replayed": 274,
+  "endpoints": {
+    "cover": 285,
+    "injection": 117,
+    "obligations": 402,
+    "unique_lists": 387,
+    "edges": 403
+  }
+}
+Peak sampled working-set sum: 375.9 MiB; Windows job memory peak counter: 302.4 MiB

@@ -1,0 +1,4 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 24576 MiB
+INTERNAL PANIC: out of memory
+Peak sampled working-set sum: 24149.5 MiB; Windows job memory peak counter: 24579.8 MiB

@@ -1,0 +1,27 @@
+{
+  "schema": "h1053-v55-leck-ordering-reproduction-v1",
+  "status": "accepted",
+  "exit_code": 0,
+  "ordering_sha256": "a3296144cd11a3301375ac9538943ad7d0b846009915b9ac492067af4d57fc66",
+  "script_sha256": "3d468b44a1afee3b4931ce2fe6e677ac1675ded64d2fd02a47e2305a18e855c7",
+  "first_receipt_sha256": "cf1bd55ece0c2fc2dfb18d667534501958aa646917e1b79e155019bec186cd30",
+  "second_receipt_sha256": "c7b23edce786953b42fe6e80b7754c57656166b1b640d7d37c9048572be66e32",
+  "input_sha256": "f54415e45784b7a8a4641824fca468bdaaa82cadc18e8c2545ca9faa2e67b5fc",
+  "output_sha256": "461a00c445d50684a9a8ba7e2a0057bb8e9497468a39ba84c56b5c87c1452287",
+  "output_bytes": 19649257335,
+  "declaration_records": 2787559,
+  "command": [
+    "python",
+    "-B",
+    "scripts/order_v55_solution_for_leck.py",
+    "ORIGINAL/solution.ndjson",
+    "docs/verification/theorem-1-2-v55-repaired-exports-v1.json",
+    "docs/verification/theorem-1-2-v55-repaired-exports-v2.json",
+    "docs/verification/theorem-1-2-v55-leck-ordering-v1.json",
+    "ORDERED/solution.ndjson"
+  ],
+  "log": {
+    "path": "logs/theorem-1-2-v55-leck-ordering-reproduction-v1.log",
+    "sha256": "c97abbb3ae37296321520e0baa5cc830c2e101c23b66523b41ee75896978fa83"
+  }
+}

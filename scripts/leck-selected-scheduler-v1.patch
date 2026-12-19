@@ -1,0 +1,149 @@
+--- a/kernel/src/check.rs
++++ b/kernel/src/check.rs
+@@ -228,6 +228,22 @@
+         self.check_from(jobs, 0, std::time::Instant::now())
+             .map(|_| ())
+     }
++    /// Replay explicitly selected groups of this exact, fully decoded export.
++    /// The kernel and declaration environment are unmodified.
++    pub fn check_selected(&self, jobs: usize, groups: &[usize]) -> R<()> {
++        if groups.is_empty() {
++            return Err(Error::unsupported("empty group selection"));
++        }
++        let mut seen = vec![false; self.groups.len()];
++        for &i in groups {
++            if i >= seen.len() || seen[i] {
++                return Err(Error::unsupported("duplicate or out-of-range group"));
++            }
++            seen[i] = true;
++        }
++        self.check_schedule(jobs, 0, std::time::Instant::now(), None, Some(groups))
++            .map(|_| ())
++    }
+     pub(crate) fn check_from(
+         &self,
+         jobs: usize,
+@@ -243,6 +259,16 @@
+         origin: std::time::Instant,
+         fetch: Option<&crate::literal::Fetch<'_>>,
+     ) -> R<Vec<WorkerSpan>> {
++        self.check_schedule(jobs, first, origin, fetch, None)
++    }
++    fn check_schedule(
++        &self,
++        jobs: usize,
++        first: usize,
++        origin: std::time::Instant,
++        fetch: Option<&crate::literal::Fetch<'_>>,
++        selected: Option<&[usize]>,
++    ) -> R<Vec<WorkerSpan>> {
+         use std::thread;
+         let count = self.groups.len();
+         if first == count {
+@@ -251,11 +277,16 @@
+         crate::prelude::validate(self, self.groups[first].first)?;
+         // A worker can run out of work while another is still checking
+         // a claimed chunk. Overshoot is normal and must never cancel it.
+-        let remaining = self.decls.len() - self.groups[first].first as usize;
+-        let next = AtomicUsize::new(first);
++        let remaining = selected.map_or_else(
++            || self.decls.len() - self.groups[first].first as usize,
++            |ids| ids.iter().map(|&i| (self.groups[i].end - self.groups[i].first) as usize).sum(),
++        );
++        let work_first = if selected.is_some() { 0 } else { first };
++        let work_end = selected.map_or(count, |ids| ids.len());
++        let next = AtomicUsize::new(work_first);
+         let cancelled = AtomicBool::new(false);
+-        let workers = jobs.clamp(1, 256).min(count - first);
+-        let chunk = if count - first < 4096 {
++        let workers = jobs.clamp(1, 256).min(work_end - work_first);
++        let chunk = if selected.is_some() || count - first < 4096 {
+             1
+         } else if count - first < 80_000 {
+             12
+@@ -306,10 +337,11 @@
+                         check.h.big.fixed.pool = naturals.pool.clone();
+                         loop {
+                             let lo = next.fetch_add(chunk, Ordering::Relaxed);
+-                            if lo >= count {
++                            if lo >= work_end {
+                                 break;
+                             }
+-                            for i in lo..(lo + chunk).min(count) {
++                            for position in lo..(lo + chunk).min(work_end) {
++                                let i = selected.map_or(position, |ids| ids[position]);
+                                 if cancelled.load(Ordering::Relaxed) {
+                                     return Ok(span);
+                                 }
+@@ -335,6 +367,9 @@
+                                 if let Err(err) = result {
+                                     cancelled.store(true, Ordering::Relaxed);
+                                     return Err(err.at(self.names.display(decl.name)));
++                                }
++                                if selected.is_some() && trace {
++                                    eprintln!("+{i} {}", self.names.display(decl.name));
+                                 }
+                                 total += check.steps;
+                                 if stats && check.steps >= 125000 {
+--- a/kernel/src/main.rs
++++ b/kernel/src/main.rs
+@@ -8,9 +8,16 @@
+     let mut jobs = 4;
+     let mut debug = false;
+     let mut parse = false;
++    let mut group_path = None;
+     while let Some(a) = args.next() {
+         match a.to_str() {
+             Some("--parse-only") => parse = true,
++            Some("--groups-file") => {
++                if group_path.is_some() {
++                    return Err(Error::unsupported("duplicate group selection file"));
++                }
++                group_path = Some(args.next().ok_or_else(|| Error::unsupported("expected group selection file"))?);
++            }
+             Some("--stats") => debug = true,
+             Some("--jobs" | "-j") => {
+                 jobs = args
+@@ -20,7 +27,7 @@
+                     .ok_or_else(|| Error::unsupported("expected 1 to 256 jobs"))?
+             }
+             Some("--help" | "-h") => {
+-                println!("leck-kernel [--jobs N] [--stats] FILE.ndjson");
++                println!("leck-kernel [--jobs N] [--stats] [--groups-file IDS.txt] FILE.ndjson");
+                 return Ok(());
+             }
+             Some("--version" | "-V") => {
+@@ -46,14 +53,25 @@
+         return Err(Error::unsupported("parsed only"));
+     }
+     let checking = std::time::Instant::now();
+-    p.check(jobs)?;
+-    if debug {
+-        eprintln!(
+-            "checked {} groups in {:.3}s (total {:.3}s)",
+-            p.groups(),
+-            checking.elapsed().as_secs_f64(),
+-            start.elapsed().as_secs_f64()
+-        );
++    if let Some(group_path) = group_path {
++        let text = std::fs::read_to_string(group_path)
++            .map_err(|e| Error::unsupported(format!("read groups: {e}")))?;
++        let groups: Vec<usize> = text.lines().map(|line| {
++            line.parse::<usize>().map_err(|_| Error::unsupported("invalid group ID"))
++        }).collect::<Result<_, _>>()?;
++        p.check_selected(jobs, &groups)?;
++        eprintln!("checked {} selected groups of {} in {:.3}s (total {:.3}s)",
++            groups.len(), p.groups(), checking.elapsed().as_secs_f64(), start.elapsed().as_secs_f64());
++    } else {
++        p.check(jobs)?;
++        if debug {
++            eprintln!(
++                "checked {} groups in {:.3}s (total {:.3}s)",
++                p.groups(),
++                checking.elapsed().as_secs_f64(),
++                start.elapsed().as_secs_f64()
++            );
++        }
+     }
+     Ok(())
+ }

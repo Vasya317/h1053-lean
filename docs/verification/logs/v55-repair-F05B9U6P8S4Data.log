@@ -1,0 +1,3 @@
+'PublicationFormalization.H1053.f05P8S4VerifiedFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PublicationFormalization.H1053.f05P8S4ForwardThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PublicationFormalization.H1053.f05P8S4ForwardGap' depends on axioms: [propext, Classical.choice, Quot.sound]

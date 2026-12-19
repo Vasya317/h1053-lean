@@ -1,0 +1,27 @@
+{
+  "scope": "Exact exported wrapper type and level parameter structure",
+  "exports": {
+    "challenge": {
+      "size_bytes": 35706541,
+      "sha256": "6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c"
+    },
+    "solution": {
+      "size_bytes": 19649256597,
+      "sha256": "f54415e45784b7a8a4641824fca468bdaaa82cadc18e8c2545ca9faa2e67b5fc"
+    }
+  },
+  "wrapper": {
+    "name": "PublicationFormalization.H1053.h1053CompanionTheorem12",
+    "levels": [
+      "8e3ec35ef1dd5b4aee2af55961a6b8870336bd68c645aede77a1840b71f21012",
+      "92d608296930d6b86646cdf83016e3a5debc897ea8c2483fe3f610bf5dc54f9a"
+    ],
+    "type": "a24d8024936960574652c1015b68e167628a593c6b98425430e0ed3d404210ed"
+  },
+  "kind": "thm",
+  "declaration_sha256": {
+    "challenge": "4b6098546a55cb5e5e30d1a47939afe42afa2977eedf6a7c7550659db076388f",
+    "solution": "be0b930c8a79025f11080c4c8a6aa1e160517c7ee70b82cc51f33389429e6b2c"
+  },
+  "proof_binding": "windows_read_share_and_sha256"
+}

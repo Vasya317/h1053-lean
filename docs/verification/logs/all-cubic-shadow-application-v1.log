@@ -1,0 +1,27 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 4096 MiB
+{
+  "published_declaration": "PublicationFormalization.H1053.h1053AllCubicShadow_manuscript",
+  "root_receipt_sha256": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+  "verified_closure": {
+    "stage": "h1053-00-all-cubic-shadow-manuscript-v38-pinned-v1",
+    "plan_sha256": "934A28E61CF6264499148CA09E2207D4B6F8D51EE2A1DD9E7899C97D0B2525F6",
+    "receipts": [
+      [
+        "AllCubicShadowManuscript",
+        "5543F8584291C0B57E4F13F058866EF065B59F9AFDC57307D8FA7EB1A1752E39",
+        "40CFD2BF7495304C26809B4E9E22D335EBA0B673B9CF686885D4808E254CFA1D"
+      ]
+    ],
+    "terminal_manifest_sha256": "A0423E565078C9D0A9D77696D3C28AF9AC479AE88E9A7B8B6EBC2811A20B08C4",
+    "closure_members": 480
+  },
+  "example_sha256": "affe3b4367d1bb775494d144d3fcd7bee382baefcda4609411680eaa9faedaba"
+}
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportAllCubicShadow.lean
+'_private.examples.consumer.ImportAllCubicShadow.0.H1053Consumer.allCubicShadowFraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: allCubicShadowFraction; source SHA-256 affe3b4367d1bb775494d144d3fcd7bee382baefcda4609411680eaa9faedaba
+Peak sampled working-set sum: 1008.8 MiB; Windows job memory peak counter: 3472.0 MiB

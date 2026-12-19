@@ -1,0 +1,58 @@
+{
+  "schema": "h1053-v55-solution-axiom-inventory-v1",
+  "report": {
+    "input": {
+      "size_bytes": 19649256597,
+      "sha256": "f54415e45784b7a8a4641824fca468bdaaa82cadc18e8c2545ca9faa2e67b5fc"
+    },
+    "name_records": 28136886,
+    "axioms": [
+      {
+        "segments": [
+          "propext"
+        ],
+        "byte_offset": 9897,
+        "permitted": true
+      },
+      {
+        "segments": [
+          "Quot",
+          "sound"
+        ],
+        "byte_offset": 10688,
+        "permitted": true
+      },
+      {
+        "segments": [
+          "Classical",
+          "choice"
+        ],
+        "byte_offset": 12966,
+        "permitted": true
+      }
+    ],
+    "all_exported_axioms_permitted": true,
+    "scope": "Inventory of canonical axiom records only. No kernel, reachability, or Comparator verdict.",
+    "member": "solution",
+    "assembly_sha256": "15fae62c646680d1bff243f50b5124d7769c2908595c5dbbb4ef0ae23dad771f",
+    "config_sha256": "9dc5003de4cfd6c79a23c491bebe2bf2b204adeb1aa42c036b976baf2a52c7b9"
+  },
+  "run": {
+    "command": [
+      "python",
+      "-B",
+      "scripts/check_v55_export_axioms.py",
+      "EXPORTS/solution.ndjson"
+    ],
+    "python": "3.12.16",
+    "scanner_sha256": "89d321d9adf7cd713c40443fb3d758b6a025d51f98cef54299d84ae7f1c0407a",
+    "log": "logs/theorem-1-2-v55-solution-axioms-v1.log",
+    "sha256": "eb7a62c3b1c6eea6c461df0bb6181ad3abf7a17f876315d08e40c968e9abb975",
+    "raw_log_sha256": "e060bf450da2566e172dee469000c0ebd22223d43a89404eb9bd5bd4b7f8840c",
+    "exit_code": 0,
+    "cpu_affinity_mask": "0x80000000",
+    "memory_cap_mib": 1024,
+    "peak_working_set_mib": 245.1,
+    "peak_commit_mib": 444.4
+  }
+}

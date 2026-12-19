@@ -1,0 +1,525 @@
+{
+  "schema": "h1053-definition-dependency-comparison-v1",
+  "scope": "Native exact definition dependency closure; no Comparator or kernel verdict",
+  "checker_sha256": "bef29cce9db70f70c1b532c3149acb0d5515bea2de667017b3f51e727d84a28b",
+  "lean_version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "binary_sha256": {
+    "lean.exe": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+    "libLake_shared.dll": "8ccb7a741c3a45a64cacce0427e8a025f9074a688c91529702f881b923b6d04b"
+  },
+  "plan_sha256": "5d742a1c81f9ad9d8d9c98c970b53d25dd47f78097c0acd218c9692f0db5514a",
+  "negative_control_sha256": "a83ff52dd67047eb44542bd4881d7f71b1d996d89418b54e354592748021f78b",
+  "targets": {
+    "theorem-1-1": {
+      "passed": true,
+      "exit_code": 0,
+      "declarations": [
+        "PublicationFormalization.H1053.h1053QuadraticFull"
+      ],
+      "theorem_targets": [
+        "H1053Companion.theorem_1_1"
+      ],
+      "definition_targets": [
+        "PublicationFormalization.H1053.F06MixedHilbertSumFormula",
+        "PublicationFormalization.H1053.F06JointRegularHilbertFormula"
+      ],
+      "config_sha256": "7808d2472429d02a9644d4b17a399088ae5346d62abcbfaa07e0801b1ec4e072",
+      "exports_sha256": {
+        "challenge": "f3f2fbec45d8acd4ca71b806eda20c8a306e352c4fe09801f6962374c7507c07",
+        "solution": "ce50fdbe776e5f15d5038e28d75df4ccfc0d77eec3f744878d8970a9c34d0322"
+      },
+      "command": [
+        "lean",
+        "-j",
+        "1",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "--load-dynlib",
+        "<lean-bin>/libLake_shared.dll",
+        "--run",
+        "scripts/compare-export-definition-closure.lean",
+        "<challenge.ndjson>",
+        "<solution.ndjson>",
+        "comparator.json"
+      ],
+      "log": "theorem-1-1.log",
+      "log_sha256": "46cd8a971323b88b537912ad17331b26bcda8309fe160aeb47284701bc4cefae"
+    },
+    "corollary-6-7": {
+      "passed": true,
+      "exit_code": 0,
+      "declarations": [
+        "PublicationFormalization.H1053.h1053MonomialVariableB_T1"
+      ],
+      "theorem_targets": [
+        "H1053Companion.corollary_6_7"
+      ],
+      "definition_targets": [
+        "PublicationFormalization.H1053.F06MixedHilbertSumFormula",
+        "PublicationFormalization.H1053.F06JointRegularHilbertFormula"
+      ],
+      "config_sha256": "b1f3e4ec9b567cbce3d0e74f4da3d9b0c956b57a4e868bb511fe198d18fd0338",
+      "exports_sha256": {
+        "challenge": "a66861d7baa4721bbb9bb94afb21ad0eee51ada27b0215c4aef182f1f4270ac0",
+        "solution": "9e5199bdc0751e39f4a73a057dbb3deeca7c752716278b5d7023380eb6465e1f"
+      },
+      "command": [
+        "lean",
+        "-j",
+        "1",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "--load-dynlib",
+        "<lean-bin>/libLake_shared.dll",
+        "--run",
+        "scripts/compare-export-definition-closure.lean",
+        "<challenge.ndjson>",
+        "<solution.ndjson>",
+        "comparator/corollary-6-7.json"
+      ],
+      "log": "corollary-6-7.log",
+      "log_sha256": "46cd8a971323b88b537912ad17331b26bcda8309fe160aeb47284701bc4cefae"
+    },
+    "theorem-6-3": {
+      "passed": true,
+      "exit_code": 0,
+      "declarations": [
+        "PublicationFormalization.H1053.h1053SmallGeneralFactors_manuscript"
+      ],
+      "theorem_targets": [
+        "H1053Companion.theorem_6_3"
+      ],
+      "definition_targets": [
+        "PublicationFormalization.H1053.F06MixedHilbertSumFormula",
+        "PublicationFormalization.H1053.f06JointDegrees",
+        "PublicationFormalization.H1053.f06WideCap",
+        "PublicationFormalization.H1053.f06BaselinePolynomial",
+        "PublicationFormalization.H1053.f06FamilyFromCoefficients",
+        "PublicationFormalization.H1053.F06IdealLayerQuotient"
+      ],
+      "config_sha256": "521fdadce663956da2cd9bd403fb4589bbbe3472205aced5a24a00a33e08791b",
+      "exports_sha256": {
+        "challenge": "eadce5bb4f88a049f3e27fe9131d0885a430a81ef19a998454e54884aa728e7b",
+        "solution": "d1ac6c1e293344db644175e0ac91279746f6b51220070459f11ce1330968abf4"
+      },
+      "command": [
+        "lean",
+        "-j",
+        "1",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "--load-dynlib",
+        "<lean-bin>/libLake_shared.dll",
+        "--run",
+        "scripts/compare-export-definition-closure.lean",
+        "<challenge.ndjson>",
+        "<solution.ndjson>",
+        "comparator/theorem-6-3.json"
+      ],
+      "log": "theorem-6-3.log",
+      "log_sha256": "bc26683b10c8ead7e5e1a35ecd944fa8a824e5bff63111ce59d837e1f534f150"
+    },
+    "theorem-9-10": {
+      "passed": true,
+      "exit_code": 0,
+      "declarations": [
+        "PublicationFormalization.H1053.h1053StablePointsManuscriptR2"
+      ],
+      "theorem_targets": [
+        "PublicationFormalization.H1053.h1053CompanionTheorem910"
+      ],
+      "definition_targets": [
+        "PublicationFormalization.H1053.stablePointsDegreeEvaluation",
+        "PublicationFormalization.H1053.stablePointsApolarIdeal",
+        "PublicationFormalization.H1053.stablePointsBaseHilbert",
+        "PublicationFormalization.H1053.stablePointsProfile",
+        "PublicationFormalization.H1053.F06IdealLayerQuotient"
+      ],
+      "config_sha256": "ad914895baf3bb80752ef2f713aff3f80a00c94bef8772052e55e47adc548202",
+      "exports_sha256": {
+        "challenge": "ba8d00140c2528ce642c173159a22782349dc5e619f0c0b8f5df8cc6ac3047db",
+        "solution": "ff598a718fa26d4500ae63e10d8af1afbf2cfb85941926080daece0fa111a687"
+      },
+      "command": [
+        "lean",
+        "-j",
+        "1",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "--load-dynlib",
+        "<lean-bin>/libLake_shared.dll",
+        "--run",
+        "scripts/compare-export-definition-closure.lean",
+        "<challenge.ndjson>",
+        "<solution.ndjson>",
+        "comparator/series/theorem-9-10.json"
+      ],
+      "log": "theorem-9-10.log",
+      "log_sha256": "40c614a8334361fa856b7f4de6bccf1df758fec3ad8c5f8246e642b4ca22e995"
+    },
+    "theorem-9-2": {
+      "passed": true,
+      "exit_code": 0,
+      "declarations": [
+        "PublicationFormalization.H1053.h1053GeometricallyPrimeWindow_manuscript"
+      ],
+      "theorem_targets": [
+        "PublicationFormalization.H1053.h1053CompanionTheorem92"
+      ],
+      "definition_targets": [
+        "PublicationFormalization.H1053.h1053WindowBaseSeries",
+        "PublicationFormalization.H1053.h1053LateFamilyFromCoordinates",
+        "PublicationFormalization.H1053.h1053ImageLayer",
+        "PublicationFormalization.H1053.F06IdealLayerQuotient"
+      ],
+      "config_sha256": "f81d9e3d176deb5d4e2064333254c611ac962a12c873e1c6529f06134194cb36",
+      "exports_sha256": {
+        "challenge": "6bd03223fee6591dd4a4cb95be78783a2ddf62ceda213d6361b6fa44d61cf8d5",
+        "solution": "61a7bee655d3cd2e316a6474676015913fba6154e4204ddc597a43d4a79b0c86"
+      },
+      "command": [
+        "lean",
+        "-j",
+        "1",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "--load-dynlib",
+        "<lean-bin>/libLake_shared.dll",
+        "--run",
+        "scripts/compare-export-definition-closure.lean",
+        "<challenge.ndjson>",
+        "<solution.ndjson>",
+        "comparator/theorem-9-2.json"
+      ],
+      "log": "theorem-9-2.log",
+      "log_sha256": "9cd7c82c55fa66b3ccaef4da327ac3595c91b84de1ab522c04a9fc2de3d27c10"
+    },
+    "theorem-9-4-v2": {
+      "passed": true,
+      "exit_code": 0,
+      "declarations": [
+        "PublicationFormalization.H1053.h1053FixedAvoidProducts_manuscript"
+      ],
+      "theorem_targets": [
+        "PublicationFormalization.H1053.h1053CompanionTheorem94"
+      ],
+      "definition_targets": [
+        "PublicationFormalization.H1053.h1053WindowBaseSeries",
+        "PublicationFormalization.H1053.h1053LateFamilyFromCoordinates",
+        "PublicationFormalization.H1053.h1053ImageLayer",
+        "PublicationFormalization.H1053.F06IdealLayerQuotient",
+        "PublicationFormalization.H1053.H1053Comparison94Statement"
+      ],
+      "config_sha256": "50c76b9175e8989ca448271edfa217005b10520a9520316d100ffd522dff1c5e",
+      "exports_sha256": {
+        "challenge": "18fe6a69258b73d4f2c4681401ae99e2d106f23121127ca2fd25f0adf4a5e4e6",
+        "solution": "57d36fa33fe3dee11665b47d97319bab46f12f618d2ef2c17a004597d86c0256"
+      },
+      "command": [
+        "lean",
+        "-j",
+        "1",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "--load-dynlib",
+        "<lean-bin>/libLake_shared.dll",
+        "--run",
+        "scripts/compare-export-definition-closure.lean",
+        "<challenge.ndjson>",
+        "<solution.ndjson>",
+        "comparator/series/theorem-9-4-v2.json"
+      ],
+      "log": "theorem-9-4-v2.log",
+      "log_sha256": "40c614a8334361fa856b7f4de6bccf1df758fec3ad8c5f8246e642b4ca22e995"
+    },
+    "theorem-9-5": {
+      "passed": true,
+      "exit_code": 0,
+      "declarations": [
+        "PublicationFormalization.H1053.h1053OneRelation_manuscript"
+      ],
+      "theorem_targets": [
+        "PublicationFormalization.H1053.h1053CompanionTheorem95"
+      ],
+      "definition_targets": [
+        "PublicationFormalization.H1053.h1053WindowBaseSeries",
+        "PublicationFormalization.H1053.h1053LateFamilyFromCoordinates",
+        "PublicationFormalization.H1053.h1053ImageLayer",
+        "PublicationFormalization.H1053.F06IdealLayerQuotient"
+      ],
+      "config_sha256": "a2d191094124bc975c82c7b443bc71ab95313b74361d94e371aa4f42428990a5",
+      "exports_sha256": {
+        "challenge": "efc326ebf30a5140faa0914e28171d262aab9a32a2058dd4ffa32167ce826e91",
+        "solution": "2dca35cec6dc1fc324d261dab5be5e4df50cc4676d61d2a1c886ebe8eeffe92c"
+      },
+      "command": [
+        "lean",
+        "-j",
+        "1",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "--load-dynlib",
+        "<lean-bin>/libLake_shared.dll",
+        "--run",
+        "scripts/compare-export-definition-closure.lean",
+        "<challenge.ndjson>",
+        "<solution.ndjson>",
+        "comparator/series/theorem-9-5.json"
+      ],
+      "log": "theorem-9-5.log",
+      "log_sha256": "9cd7c82c55fa66b3ccaef4da327ac3595c91b84de1ab522c04a9fc2de3d27c10"
+    },
+    "theorem-9-6": {
+      "passed": true,
+      "exit_code": 0,
+      "declarations": [
+        "PublicationFormalization.H1053.h1053EarlyRelation_manuscript"
+      ],
+      "theorem_targets": [
+        "PublicationFormalization.H1053.h1053CompanionTheorem96"
+      ],
+      "definition_targets": [
+        "PublicationFormalization.H1053.h1053WindowBaseSeries",
+        "PublicationFormalization.H1053.h1053LateFamilyFromCoordinates",
+        "PublicationFormalization.H1053.h1053ImageLayer",
+        "PublicationFormalization.H1053.F06IdealLayerQuotient"
+      ],
+      "config_sha256": "5b7aa199866e84ad9bc30c9ee801a1d50b54c91534deb5cde6868fee206258b1",
+      "exports_sha256": {
+        "challenge": "c725c5edaa0251904906be7d8089602df614f0833f3e4fdb7223bcbc69a3956d",
+        "solution": "2ee8a27b2ac8a5f6ebfad813dd39d8acda45f24481118246bce0e23408249f5b"
+      },
+      "command": [
+        "lean",
+        "-j",
+        "1",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "--load-dynlib",
+        "<lean-bin>/libLake_shared.dll",
+        "--run",
+        "scripts/compare-export-definition-closure.lean",
+        "<challenge.ndjson>",
+        "<solution.ndjson>",
+        "comparator/series/theorem-9-6.json"
+      ],
+      "log": "theorem-9-6.log",
+      "log_sha256": "9cd7c82c55fa66b3ccaef4da327ac3595c91b84de1ab522c04a9fc2de3d27c10"
+    },
+    "theorem-9-7": {
+      "passed": true,
+      "exit_code": 0,
+      "declarations": [
+        "PublicationFormalization.H1053.h1053ProfileAlpha_manuscript"
+      ],
+      "theorem_targets": [
+        "PublicationFormalization.H1053.h1053CompanionTheorem97"
+      ],
+      "definition_targets": [
+        "PublicationFormalization.H1053.h1053WindowBaseSeries",
+        "PublicationFormalization.H1053.h1053LateFamilyFromCoordinates",
+        "PublicationFormalization.H1053.h1053ImageLayer",
+        "PublicationFormalization.H1053.F06IdealLayerQuotient"
+      ],
+      "config_sha256": "26cd1d363ff41aeedbca14b7bbbb4e39c738b012ef9ac7d2fb78b143bad1d43e",
+      "exports_sha256": {
+        "challenge": "437656e19e59d412f57e4233d02641f43116c9f63fd080865ab75d18d8ba4ca2",
+        "solution": "a068d6376804ae37ef9894f01ffbf20e03275ca98d2b57d6b8a3955cdab264d2"
+      },
+      "command": [
+        "lean",
+        "-j",
+        "1",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "--load-dynlib",
+        "<lean-bin>/libLake_shared.dll",
+        "--run",
+        "scripts/compare-export-definition-closure.lean",
+        "<challenge.ndjson>",
+        "<solution.ndjson>",
+        "comparator/series/theorem-9-7.json"
+      ],
+      "log": "theorem-9-7.log",
+      "log_sha256": "9cd7c82c55fa66b3ccaef4da327ac3595c91b84de1ab522c04a9fc2de3d27c10"
+    },
+    "theorem-9-8": {
+      "passed": true,
+      "exit_code": 0,
+      "declarations": [
+        "PublicationFormalization.H1053.h1053ProfileThree_manuscript"
+      ],
+      "theorem_targets": [
+        "PublicationFormalization.H1053.h1053CompanionTheorem98"
+      ],
+      "definition_targets": [
+        "PublicationFormalization.H1053.h1053WindowBaseSeries",
+        "PublicationFormalization.H1053.h1053LateFamilyFromCoordinates",
+        "PublicationFormalization.H1053.h1053ImageLayer",
+        "PublicationFormalization.H1053.F06IdealLayerQuotient"
+      ],
+      "config_sha256": "d3464e764499f5c69c7c7e5ade9b73fe4a7ecf4a3086b6bad42e7af5733d77f4",
+      "exports_sha256": {
+        "challenge": "0e3468c9bef32fc33b6181797a98a4d4932779d19160f737e044523a1b7a95fe",
+        "solution": "e853e3c2b4ce65b4d5c1e7bd42a7327c8ea10a2af1487e67d6d9b305b35bbdc7"
+      },
+      "command": [
+        "lean",
+        "-j",
+        "1",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "--load-dynlib",
+        "<lean-bin>/libLake_shared.dll",
+        "--run",
+        "scripts/compare-export-definition-closure.lean",
+        "<challenge.ndjson>",
+        "<solution.ndjson>",
+        "comparator/series/theorem-9-8.json"
+      ],
+      "log": "theorem-9-8.log",
+      "log_sha256": "9cd7c82c55fa66b3ccaef4da327ac3595c91b84de1ab522c04a9fc2de3d27c10"
+    },
+    "theorem-9-9": {
+      "passed": true,
+      "exit_code": 0,
+      "declarations": [
+        "PublicationFormalization.H1053.h1053RegularWindow_manuscript"
+      ],
+      "theorem_targets": [
+        "PublicationFormalization.H1053.h1053CompanionTheorem99"
+      ],
+      "definition_targets": [
+        "PublicationFormalization.H1053.h1053WindowBaseSeries",
+        "PublicationFormalization.H1053.h1053LateFamilyFromCoordinates",
+        "PublicationFormalization.H1053.h1053ImageLayer",
+        "PublicationFormalization.H1053.F06IdealLayerQuotient"
+      ],
+      "config_sha256": "816adbefa4dafcb86abe04d0264b347ac02b60d89c068bdb13d8e55c8e78a049",
+      "exports_sha256": {
+        "challenge": "803eb0c039d2974b75a5870be71468f0849c8db61dfa8ccea86586631fb29109",
+        "solution": "e9c5ec5e4a1fceba6be00ca6b2bda6bd944b979f3c5ec86ecde9e456cc55d7f0"
+      },
+      "command": [
+        "lean",
+        "-j",
+        "1",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "--load-dynlib",
+        "<lean-bin>/libLake_shared.dll",
+        "--run",
+        "scripts/compare-export-definition-closure.lean",
+        "<challenge.ndjson>",
+        "<solution.ndjson>",
+        "comparator/series/theorem-9-9.json"
+      ],
+      "log": "theorem-9-9.log",
+      "log_sha256": "9cd7c82c55fa66b3ccaef4da327ac3595c91b84de1ab522c04a9fc2de3d27c10"
+    },
+    "two-late-mixed": {
+      "passed": true,
+      "exit_code": 0,
+      "declarations": [
+        "PublicationFormalization.H1053.h1053TwoLateManuscript_rank_coefficient_open"
+      ],
+      "theorem_targets": [
+        "PublicationFormalization.H1053.h1053CompanionTheorem911MixedOnly"
+      ],
+      "definition_targets": [
+        "PublicationFormalization.H1053.H1053HasSecondAdjunctionOpen",
+        "PublicationFormalization.H1053.H1053HasTwoLateRankCoefficientOpen",
+        "PublicationFormalization.H1053.h1053LateGroupWidth"
+      ],
+      "config_sha256": "e102be1a68b307e1293a530dcc94a2bd4ff09316a52e4d7d2574e229a5c4e1a8",
+      "exports_sha256": {
+        "challenge": "b81ab688a8d7593ca299c976329acf245141a8679268563bab93f6f4793427a1",
+        "solution": "0ba08192bcce14e8884a375c0f1b7a3838c766faf61460c0aa3563b17e895cbe"
+      },
+      "command": [
+        "lean",
+        "-j",
+        "1",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "--load-dynlib",
+        "<lean-bin>/libLake_shared.dll",
+        "--run",
+        "scripts/compare-export-definition-closure.lean",
+        "<challenge.ndjson>",
+        "<solution.ndjson>",
+        "comparator/archived/two-late-mixed.json"
+      ],
+      "log": "two-late-mixed.log",
+      "log_sha256": "f1b409eaed7940cbdee7c3332a373bbfed8d438805df622142c3a0f370e59ef7"
+    },
+    "two-late-v2": {
+      "passed": true,
+      "exit_code": 0,
+      "declarations": [
+        "PublicationFormalization.H1053.h1053TwoLateManuscript_both_ranks_coefficient_open",
+        "PublicationFormalization.H1053.h1053TwoLatePairedManuscript"
+      ],
+      "theorem_targets": [
+        "PublicationFormalization.H1053.h1053CompanionTheorem911",
+        "PublicationFormalization.H1053.h1053CompanionCorollary912"
+      ],
+      "definition_targets": [
+        "PublicationFormalization.H1053.H1053HasSecondAdjunctionOpen",
+        "PublicationFormalization.H1053.H1053HasTwoLateRankCoefficientOpen",
+        "PublicationFormalization.H1053.H1053HasTwoLateSharedOpen",
+        "PublicationFormalization.H1053.h1053LateGroupWidth"
+      ],
+      "config_sha256": "f88a3250a57c8acf63a5563519aeb391cc0f491aafb3048b3b02ec5aebe8c44b",
+      "exports_sha256": {
+        "challenge": "ed66ec44f16bb141837f9b52b427030f1f75fff524dc1270c9758544f4c5d48f",
+        "solution": "2f07504a288f2697805fc20339b52980abb8ae7a98a1b00d53b5542417020943"
+      },
+      "command": [
+        "lean",
+        "-j",
+        "1",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "--load-dynlib",
+        "<lean-bin>/libLake_shared.dll",
+        "--run",
+        "scripts/compare-export-definition-closure.lean",
+        "<challenge.ndjson>",
+        "<solution.ndjson>",
+        "comparator/archived/two-late-v2.json"
+      ],
+      "log": "two-late-v2.log",
+      "log_sha256": "835df4ded50f2cb28f46774578c248e8de808d9de029698364d589ec83536613"
+    }
+  },
+  "pending_export": [
+    "PublicationFormalization.H1053.h1053MixedB9_manuscript"
+  ],
+  "unavailable_declarations": [
+    "PublicationFormalization.H1053.h1053MixedB9_manuscript"
+  ],
+  "greatest_job_commit_mib": 1082.9,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/definition-dependency-comparison-v1.log",
+    "sha256": "a0e42f252f13d8b3b539ee4f79f6d4e6c3f6ea33775c96b62907992880198add",
+    "original_log_sha256": "b7465562613b264418f2041047bd360b9a4617dfbe815bec3491a7963fe2db5c",
+    "inputs_sha256": {
+      "scripts/compare-export-definition-closure.lean": "bef29cce9db70f70c1b532c3149acb0d5515bea2de667017b3f51e727d84a28b",
+      "comparator.json": "7808d2472429d02a9644d4b17a399088ae5346d62abcbfaa07e0801b1ec4e072",
+      "comparator/corollary-6-7.json": "b1f3e4ec9b567cbce3d0e74f4da3d9b0c956b57a4e868bb511fe198d18fd0338",
+      "comparator/theorem-6-3.json": "521fdadce663956da2cd9bd403fb4589bbbe3472205aced5a24a00a33e08791b",
+      "comparator/series/theorem-9-10.json": "ad914895baf3bb80752ef2f713aff3f80a00c94bef8772052e55e47adc548202",
+      "comparator/theorem-9-2.json": "f81d9e3d176deb5d4e2064333254c611ac962a12c873e1c6529f06134194cb36",
+      "comparator/series/theorem-9-4-v2.json": "50c76b9175e8989ca448271edfa217005b10520a9520316d100ffd522dff1c5e",
+      "comparator/series/theorem-9-5.json": "a2d191094124bc975c82c7b443bc71ab95313b74361d94e371aa4f42428990a5",
+      "comparator/series/theorem-9-6.json": "5b7aa199866e84ad9bc30c9ee801a1d50b54c91534deb5cde6868fee206258b1",
+      "comparator/series/theorem-9-7.json": "26cd1d363ff41aeedbca14b7bbbb4e39c738b012ef9ac7d2fb78b143bad1d43e",
+      "comparator/series/theorem-9-8.json": "d3464e764499f5c69c7c7e5ade9b73fe4a7ecf4a3086b6bad42e7af5733d77f4",
+      "comparator/series/theorem-9-9.json": "816adbefa4dafcb86abe04d0264b347ac02b60d89c068bdb13d8e55c8e78a049",
+      "comparator/archived/two-late-mixed.json": "e102be1a68b307e1293a530dcc94a2bd4ff09316a52e4d7d2574e229a5c4e1a8",
+      "comparator/archived/two-late-v2.json": "f88a3250a57c8acf63a5563519aeb391cc0f491aafb3048b3b02ec5aebe8c44b"
+    }
+  }
+}
