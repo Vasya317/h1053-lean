@@ -10,11 +10,12 @@ Challenge and Solution modules, wrapper name, definition list and permitted axio
 [Independent Challenge checks](verification/independent-challenges-v1.json) cover 15/15 declarations. The Lean frontend
 checked transitive first-party imports, and each pinned export contains its
 configured wrapper without the corresponding published proof name.
-Recorded comparisons cover 15/15 negative controls, 15/15 export pairs, 15/15 definition closures.
+Recorded comparisons cover 15/15 negative controls, 15/15 targets with paired exports, 15/15 definition closures.
+There are 14 distinct Challenge/Solution export pairs. The shared-rank declaration of Theorem 9.11 and Corollary 9.12 share one pair.
 The sandboxed Comparator route covers 14/14 assigned targets.
-The six-mode route records these full-export acceptances: Lean default 14/14, Lean paranoid 14/14, lean4lean 14/14, NanoDa 14/14, con-ron 14/14, con-leche 14/14.
+The six-mode route records 84 accepted target-mode combinations: Lean default 14/14, Lean paranoid 14/14, lean4lean 14/14, NanoDa 14/14, con-ron 14/14, con-leche 14/14.
 Theorem 1.2 has a separate [independent Leck route](verification/theorem-1-2-v55-leck-partitioned-replay-v1.json) with the exact paired comparison and a full kernel acceptance.
-At least one full kernel has accepted 15/15 targets.
+All 15 comparison targets have complete kernel coverage through their assigned verification routes.
 
 The [definition-dependency check](verification/definition-dependency-comparison-v1.json)
 walks the configured definition bodies on 13 exact export pairs covering

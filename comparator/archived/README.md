@@ -68,8 +68,10 @@ cp comparator/archived/lakefile-uniform.toml .restore/h1053/driver-uniform/lakef
 cp lean-toolchain .restore/h1053/driver-uniform/
 cd .restore/h1053/driver-uniform
 lake update
-lake comparator --config two-late-v2.json --paranoid
+lake comparator --config two-late-v2.json
 ```
+
+The recorded two-late verdicts use the Lean-mode sandboxed Comparator and the separately pinned supplemental verified con checkers in [REPRODUCE.md](../../docs/REPRODUCE.md#supplemental-two-late-kernel-replays). The paranoid configuration is an additional experiment.
 
 The v2 Challenge places the shared rank definition in a separate module
 so that its generated proof dependencies match the published definition.

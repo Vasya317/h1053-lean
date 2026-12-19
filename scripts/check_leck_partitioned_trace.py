@@ -58,7 +58,6 @@ def verify_prefix(roster, prefix, selected_file):
         raise ValueError("Duplicate or wrong number of selected IDs")
     if selected!={i for i in range(EXPECTED) if not accepted[i]}:
         raise ValueError("Selected IDs are not the exact complement of accepted groups")
-    print(f"PASS: {sum(accepted)} prior successful groups + {len(selected)} selected groups = {EXPECTED}")
     return row,selected
 
 
@@ -70,30 +69,37 @@ def verify_remainder(receipt, path, selected):
         raise ValueError("Selected terminal acceptance, binary or exact count differs")
     if ORDERED not in {x["sha256"] for x in run["input_hashes"].values()}:
         raise ValueError("Selected checker did not bind the exact ordered export")
-    starts=set()
-    accepted=set()
-    markers=[]
-    digest=hashlib.sha256()
-    stream=gzip.open(path,"rb") if path.suffix==".gz" else path.open("rb")
+    verify_selected_trace(path, selected, run["log_sha256"])
+
+
+def verify_selected_trace(path, selected, expected_digest=None):
+    """Check every start and completion and one terminal verdict for the exact roster."""
+    starts = set()
+    accepted = set()
+    terminal = False
+    digest = hashlib.sha256()
+    stream = gzip.open(path, "rb") if path.suffix == ".gz" else path.open("rb")
     with stream:
         for line in stream:
             digest.update(line)
-            if match:=START.match(line):
-                i=int(match[1])
-                if i not in selected or i in starts:
+            if match := START.match(line):
+                i = int(match[1])
+                if terminal or i not in selected or i in starts:
                     raise ValueError(f"Unexpected selected group start: {i}")
                 starts.add(i)
-            elif match:=DONE.match(line):
-                i=int(match[1])
-                if i not in selected or i not in starts or i in accepted:
+            elif match := DONE.match(line):
+                i = int(match[1])
+                if terminal or i not in selected or i not in starts or i in accepted:
                     raise ValueError(f"Unexpected selected group completion: {i}")
                 accepted.add(i)
-            elif match:=END.match(line):
-                markers.append((int(match[1]),int(match[2])))
-    if (digest.hexdigest()!=run["log_sha256"] or starts!=accepted or accepted!=selected
-            or markers!=[(len(selected),EXPECTED)]):
+            elif match := END.match(line):
+                if terminal or accepted != selected or (int(match[1]), int(match[2])) != (len(selected), EXPECTED):
+                    raise ValueError("Selected terminal count or position differs")
+                terminal = True
+    if ((expected_digest is not None and digest.hexdigest() != expected_digest)
+            or starts != accepted or accepted != selected or not terminal):
         raise ValueError("Selected checker trace lacks exact full complement acceptance")
-    print(f"PASS: {len(accepted)} selected kernel acceptances, exact full union {EXPECTED}/{EXPECTED}")
+    return digest.hexdigest()
 
 
 def verify_summary(row, directory):
@@ -163,6 +169,23 @@ def verify_summary(row, directory):
         raise ValueError("Selected checker provenance or scheduler-only source patch differs")
     if original["binary_sha256"] != STOCK_BINARY:
         raise ValueError("Original trace scheduling source does not identify the stock binary")
+    provenance = json.loads((directory / "theorem-1-2-leck-stock-prefix-provenance-v1.json").read_bytes())
+    if (provenance["schema"] != "h1053-leck-stock-prefix-provenance-v1"
+            or provenance["tool"] != "leck-kernel 0.5.0"
+            or provenance["commit"] != "091210930832fdd5ee3df20ffb74b290037abb38"
+            or provenance["command"] != ["leck-kernel.exe", "-j", "28", "--stats", "solution.ndjson"]
+            or provenance["environment"] != {"LECK_KERNEL_TRACE": "1"}
+            or provenance["workers"] != 28 or not provenance["sha256_postcheck"]
+            or provenance["binary_sha256"] != STOCK_BINARY
+            or provenance["scheduler_source_sha256"] != original["scheduler_source_sha256"]
+            or provenance["ordered_input"] != row["checker_solution"]
+            or provenance["whole_export_status"] != "unaccepted" or provenance["exit_code"] != 4294967295
+            or provenance["trace_starts"] != selection["trace_unique_starts"]
+            or provenance["prefix_bytes"] != selection["trace_prefix_bytes"]
+            or provenance["prefix_sha256"] != selection["trace_prefix_sha256"]
+            or provenance["established_groups"] != selection["proven_groups"]
+            or provenance["selection_receipt_sha256"] != sha(paths["selection_receipt"])):
+        raise ValueError("Stock-prefix provenance differs from the accepted partition")
     if (controls["status"] != "accepted" or controls["binary_sha256"] != SELECTED_BINARY
             or controls["source_patch_sha256"] != sha(patch)
             or controls["known_full_reference_groups"] != 22889
@@ -182,13 +205,16 @@ def verify_summary(row, directory):
     return paths
 
 
-def verify_trace_assets(row, directory, original_trace, selected_trace):
+def verify_trace_assets(row, directory, original_trace, selected_trace, controls):
     paths = verify_summary(row, directory)
     for path, key in ((original_trace, "original_trace"), (selected_trace, "selected_trace")):
         asset = row[key]
         if path.suffix == ".gz" and (path.stat().st_size != asset["compressed_bytes"]
                                       or sha(path) != asset["compressed_sha256"]):
             raise ValueError(f"Compressed proof-data asset differs: {key}")
+    asset = row["control_archive"]
+    if controls.stat().st_size != asset["compressed_bytes"] or sha(controls) != asset["compressed_sha256"]:
+        raise ValueError("Control archive size or SHA-256 differs")
     _, selected = verify_prefix(paths["selection_receipt"], original_trace, paths["selection_ids"])
     verify_remainder(paths["selected_run"], selected_trace, selected)
 
@@ -197,7 +223,16 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("roster",type=Path);p.add_argument("prefix",type=Path);p.add_argument("ids",type=Path)
     p.add_argument("--receipt",type=Path);p.add_argument("--trace",type=Path)
+    p.add_argument("--fresh-trace",type=Path)
     args=p.parse_args()
-    _,selected=verify_prefix(args.roster,args.prefix,args.ids)
-    if bool(args.receipt)!=bool(args.trace):p.error("--receipt and --trace must be supplied together")
-    if args.receipt:verify_remainder(args.receipt,args.trace,selected)
+    if bool(args.receipt)!=bool(args.trace) or (args.fresh_trace and args.receipt):
+        p.error("Supply --receipt and --trace together, or --fresh-trace alone")
+    row,selected=verify_prefix(args.roster,args.prefix,args.ids)
+    if args.receipt:
+        verify_remainder(args.receipt,args.trace,selected)
+        print(f"PASS_UNION: {EXPECTED}/{EXPECTED} groups verified")
+    elif args.fresh_trace:
+        digest=verify_selected_trace(args.fresh_trace,selected)
+        print(f"PASS_FRESH_TRACE: {len(selected)} selected groups; SHA-256 {digest}")
+    else:
+        print(f"PASS_PREFIX_ROSTER: {row['proven_groups']} established completions; {len(selected)} selected completions remain unverified")

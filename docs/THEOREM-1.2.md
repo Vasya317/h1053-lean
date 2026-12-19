@@ -185,10 +185,13 @@ gives the exact archive parts, SHA-256 checks and reconstruction commands.
 The restored Solution has the same exported theorem type and checked
 definition dependencies. Its [restoration receipt](verification/theorem-1-2-v55-repaired-exports-v2.json)
 records the two changed proof closures and their individual independent
-kernel checks. The selected full replay for this companion update is the
-stock Linux Comparator, which includes Lean default on the complete
-Solution. The [whole-export evidence](VERIFICATION.md#evidence-theorem-12)
-records the actual verdict and the independently checked proof scope.
+kernel checks. Theorem 1.2 combines an exact exported-type, definition-dependency
+and permitted-axiom comparison with independent Leck verification. Stock Leck
+v0.5.0 establishes completion of 2,761,516 groups. The selected-group v0.5.6
+build verifies the complementary 26,043 groups of the same ordered Solution.
+The stock Linux Comparator is an additional reproduction route. The
+[whole-export evidence](VERIFICATION.md#evidence-theorem-12) records the
+complete partitioned kernel coverage and its scope.
 
 The [result map](RESULTS.md) covers the other results and identifies their
 evidence and availability.

@@ -296,6 +296,8 @@ exact statement, definition and permitted-axiom comparisons together with
 its independent full-export Leck replay. The
 [verification matrix](VERIFICATION.md) links each route to its evidence.
 
+The [stock-prefix provenance receipt](verification/theorem-1-2-leck-stock-prefix-provenance-v1.json) records the original command, checker and scheduler identities, ordered input, postcheck, exact prefix and unaccepted whole-export termination. The completed groups provide the retained first part of the partitioned acceptance.
+
 These routes run separately from the ordinary smoke workflow. The
 [hosted compact batch](https://github.com/Vasya317/h1053-lean/actions/runs/50168318254/job/154709354098)
 and the [Theorem 9.10 pilot](https://github.com/Vasya317/h1053-lean/actions/runs/50158018252/job/154673060289)
