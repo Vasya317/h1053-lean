@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'_private.examples.consumer.ImportOneRelationWitness.0.H1053Consumer.oneRelationDegree8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: Theorem 9.5 gives zero degree-8 quotient dimension; source SHA-256 9c4d4206775027be628db30d08f8b97d0258191c8db6057e8390968d7dbd8a18
+Peak sampled working-set sum: 887.4 MiB; Windows job memory peak counter: 3030.5 MiB

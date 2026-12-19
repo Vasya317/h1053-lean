@@ -1,0 +1,52 @@
+{
+  "config": "comparator/series/theorem-9-8.json",
+  "mode": "lean",
+  "wrappers": [
+    "PublicationFormalization.H1053.h1053CompanionTheorem98"
+  ],
+  "published": [
+    "PublicationFormalization.H1053.h1053ProfileThree_manuscript"
+  ],
+  "archive_sha256": "6167b04bd75043c8bff80e35ba868e4e169cfe5635eb3795dd69eb56cb3d4c9d",
+  "receipt_sha256": "4b0b2640ce8aa1200994c091f9dfcf9d61c010dcd5b2205dd720e77ec20675eb",
+  "exports": {
+    "challenge": {
+      "size_bytes": 80545791,
+      "sha256": "0e3468c9bef32fc33b6181797a98a4d4932779d19160f737e044523a1b7a95fe"
+    },
+    "solution": {
+      "size_bytes": 248411556,
+      "sha256": "e853e3c2b4ce65b4d5c1e7bd42a7327c8ea10a2af1487e67d6d9b305b35bbdc7"
+    }
+  },
+  "config_sha256": "d3464e764499f5c69c7c7e5ade9b73fe4a7ecf4a3086b6bad42e7af5733d77f4",
+  "runtime": {
+    "platform": "linux",
+    "python": "3.12.16",
+    "verify_only": false,
+    "inputs_sha256": {
+      "scripts/replay_comparator.py": "7aeef60d2ea7da249bed3d909acab866d5002db0b80aa1961ca21e2de9ef0f13",
+      "scripts/check_native_exports.py": "2fbb31f47fca94d58d63c66b46e58864ee7b8fa19a3dc236347e1ddd93f8d22d",
+      "scripts/compare-export-definition-closure.lean": "bef29cce9db70f70c1b532c3149acb0d5515bea2de667017b3f51e727d84a28b",
+      "scripts/replay_comparator_batch.py": "5dbf4f90bcc3e85c2727331a62ecfec658932bffe96eb976b20157eba7b61ae0",
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "lakefile.toml": "19ec641f38235ee918dd34812447b64a550d6ba70196b0097b8daac300ed0bf9",
+      "lake-manifest.json": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b"
+    },
+    "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "lean_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "lake_sha256": "42678ccbc2605e2f892540dc7236e009fdd1224e823d104dfd72725d2f1a52d2",
+    "bubblewrap_version": "bubblewrap 0.6.1",
+    "bubblewrap_sha256": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c"
+  },
+  "command": [
+    "python3",
+    "-B",
+    "scripts/replay_comparator.py",
+    "h1053-theorem-9-8-proof-exports.tar.gz",
+    "--native-receipt",
+    "docs/verification/theorem-9-8-native-proof-replay-v1.json",
+    "--kernel-mode",
+    "lean"
+  ]
+}

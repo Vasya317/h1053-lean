@@ -1,0 +1,68 @@
+H1053 native proof replay for theorem-9-4-v2
+Windows Job CPU cap: 50%; committed-memory cap: 12288 MiB
+Peak committed job memory: 4064.3 MiB
+
+ArchivedTheorem94Statement exited 0 in 7.64 s.
+Command: lean.exe --root=comparator/series -j 1 --trust=0 -o OUTPUT/ArchivedTheorem94Statement.olean comparator/series/ArchivedTheorem94Statement.lean
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+challenge-build exited 0 in 6.75 s.
+Command: lean.exe --root=comparator/series -j 1 --trust=0 -o OUTPUT/ArchivedTheorem94V2Challenge.olean comparator/series/ArchivedTheorem94V2Challenge.lean
+Raw log SHA-256: 45605d13dec7cea96b03195933625090c38bb0b29724cf97d9c56f2699333cd7
+comparator/series/ArchivedTheorem94V2Challenge.lean:11:15: warning: declaration uses `sorry`
+
+solution-build exited 0 in 6.67 s.
+Command: lean.exe --root=comparator/series -j 1 --trust=0 -o OUTPUT/ArchivedTheorem94V2Solution.olean comparator/series/ArchivedTheorem94V2Solution.lean
+Raw log SHA-256: 1f5cbaef859237677d562c03e0b8ce47811e0a5e3648c11791c967ab5e6d43c5
+'PublicationFormalization.H1053.h1053CompanionTheorem94' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+challenge-export exited 0 in 9.62 s.
+Command: leanexport.exe ArchivedTheorem94V2Challenge -- Quot Quot.mk Quot.lift Quot.ind PublicationFormalization.H1053.h1053CompanionTheorem94 propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam PublicationFormalization.H1053.h1053WindowBaseSeries PublicationFormalization.H1053.h1053LateFamilyFromCoordinates PublicationFormalization.H1053.h1053ImageLayer PublicationFormalization.H1053.F06IdealLayerQuotient PublicationFormalization.H1053.H1053Comparison94Statement
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+solution-export exited 0 in 12.95 s.
+Command: leanexport.exe ArchivedTheorem94V2Solution -- Quot Quot.mk Quot.lift Quot.ind PublicationFormalization.H1053.h1053CompanionTheorem94 propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam PublicationFormalization.H1053.h1053WindowBaseSeries PublicationFormalization.H1053.h1053LateFamilyFromCoordinates PublicationFormalization.H1053.h1053ImageLayer PublicationFormalization.H1053.F06IdealLayerQuotient PublicationFormalization.H1053.H1053Comparison94Statement
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+local-comparison exited 0 in 11.83 s.
+Command: lean.exe --load-dynlib libLake_shared.dll --run scripts/compare-proof-exports.lean OUTPUT/challenge.ndjson OUTPUT/solution.ndjson comparator/series/theorem-9-4-v2.json
+Raw log SHA-256: cf75e37b44879234fd85e54b4ebb577370aab5204f0b46d66e2d314da02beb39
+PASS: exact statement, exact bodies of conclusion definitions and allowed solution axioms
+
+lean-default exited 0 in 39.45 s.
+Command: leanchecker.exe --silent --from-export OUTPUT/solution.ndjson
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+lean-paranoid exited 0 in 45.06 s.
+Command: leanchecker-paranoid.exe --silent --from-export OUTPUT/solution.ndjson
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+lean4lean exited 0 in 48.58 s.
+Command: lean4lean.exe --import OUTPUT/solution.ndjson
+Raw log SHA-256: 0ade164f3744e78c215e9d5e2d9601596a647acc740a34db2fde47fb7073ff14
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₃': lean4lean took 1019
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1064
+checked 36324 declarations
+
+nanoda exited 0 in 23.56 s.
+Command: nanoda_bin.exe OUTPUT/nanoda.json
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+con-leche exited 0 in 13.06 s.
+Command: con-leche.exe OUTPUT/solution.ndjson
+Raw log SHA-256: 06d895b1a937c53a2938c65299ffe4b7f9afabb64846c4b31ed06e3c52e1dcc4
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 36323 declarations (--verified)
+
+con-ron exited 0 in 16.75 s.
+Command: con-ron.exe OUTPUT/solution.ndjson
+Raw log SHA-256: 6c1912a3bc706b0badc7bc9a731db9229de96026ee7078f288aaf78e3ca8043d
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 36323 declarations (--verified)
+
+boundary-check exited 0 in 6.91 s.
+Command: lean.exe -j 1 --trust=0 -DwarningAsError=true comparator/series/ArchivedTheorem94Boundary.lean
+Raw log SHA-256: 655aec6357cd8a477a81452f4eb55e6d85674461f3e89f15eac5912cd0e781be
+PASS: Theorem 9.4 rejects replacing its strict socle bound with a weak bound.
+
+PASS: matching exported conclusions and all six kernel replay modes.

@@ -1,0 +1,34 @@
+{
+  "schema": "h1053-v55-portable-repair-reproduction-v2",
+  "assembly_sha256": "36dfd8c8b268688433bba4caa21415abaab36772a095808220b7bca9450c396b",
+  "exports": {
+    "challenge": {
+      "size_bytes": 35706541,
+      "sha256": "6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c"
+    },
+    "solution": {
+      "size_bytes": 19649257335,
+      "sha256": "220732792d556fa85b18a13de8bfc02eebb0a384c328244872119b76cd93d5b1"
+    }
+  },
+  "repair_receipt_sha256": "c7b23edce786953b42fe6e80b7754c57656166b1b640d7d37c9048572be66e32",
+  "first_repair_receipt_sha256": "cf1bd55ece0c2fc2dfb18d667534501958aa646917e1b79e155019bec186cd30",
+  "local_terminal_receipt_sha256": "4c84c91ebfc1456b921c1197df21063f70e3f4543d21e728c4c21aafed7c71ca",
+  "run": {
+    "exit_code": 0,
+    "script_sha256": "d8093603612dcec75d48e8c15c9dfe3b95a2291a697a5b3da655816a54330323",
+    "command": [
+      "python",
+      "-B",
+      "scripts/repair_v55_solution_v2.py",
+      "ORIGINAL/solution.ndjson",
+      "docs/verification/theorem-1-2-v55-repaired-exports-v1.json",
+      "docs/verification/theorem-1-2-v55-repaired-exports-v2.json",
+      "EXPORTS/solution.ndjson"
+    ],
+    "transcript": {
+      "log": "logs/v55-final-repair-reproduction.log",
+      "sha256": "0e5845b57f4a460e47d915c3673696fe7c5f317170552d7128923ca5b75aabaa"
+    }
+  }
+}

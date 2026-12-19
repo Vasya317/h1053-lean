@@ -16,7 +16,7 @@ def primitives : Array Name :=
   (#["Nat.add", "Nat.sub", "Nat.mul", "Nat.pow", "Nat.gcd", "Nat.div", "Nat.mod",
      "Nat.beq", "Nat.ble", "Nat.land", "Nat.lor", "Nat.xor", "Nat.shiftLeft",
      "Nat.shiftRight", "String.ofList", "Char.ofNat", "List", "eagerReduce",
-     "Nat", "String", "String.mk", "optParam", "autoParam", "semiOutParam",
+     "Nat", "String", "String.mk", "Char", "optParam", "autoParam", "semiOutParam",
      "outParam"] : Array String).map String.toName
 
 public def main (args : List String) : IO Unit := do

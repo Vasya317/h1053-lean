@@ -1,0 +1,13 @@
+Windows hard caps active: CPU 50%, committed job memory 1024 MiB
+decoded 1 declarations, 7 expressions in 0.001s
+checked 1 groups in 0.000s (total 0.001s)
+H1053 job I/O: {"executable": "leck-kernel.exe", "elapsed_seconds": 0.047, "cpu_seconds": 0.047, "job_read_operations": 57, "job_read_bytes": 653400, "working_set_bytes": 0, "exit_code": 0}
+Peak sampled working-set sum: 0.0 MiB; Windows job memory peak counter: 21.9 MiB
+CONTROL positive exit 0 seconds 0.047 SHA-256 8592ac01ef458298a8009a2d8431f075c0b8fb857724346ecebb90e4b6c229cb
+Windows hard caps active: CPU 50%, committed job memory 1024 MiB
+decoded 1 declarations, 7 expressions in 0.001s
+invalid: h1053VerifierProbe: type mismatch: Sort(0) has type Sort(1) but expected Pi(1, Scope(3, 0))
+H1053 job I/O: {"executable": "leck-kernel.exe", "elapsed_seconds": 0.047, "cpu_seconds": 0.016, "job_read_operations": 57, "job_read_bytes": 653422, "working_set_bytes": 0, "exit_code": 1}
+Peak sampled working-set sum: 0.0 MiB; Windows job memory peak counter: 21.7 MiB
+CONTROL negative exit 1 seconds 0.047 SHA-256 dc30d3930b80196e733630c6d52ecd3a528bd83bf53ecf6254164624926c8b10
+LECK CONTROLS PASS

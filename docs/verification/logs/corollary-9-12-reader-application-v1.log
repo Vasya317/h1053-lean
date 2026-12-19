@@ -1,0 +1,6 @@
+Lean 4.36.0, Windows
+Windows hard caps active: CPU 50%, committed job memory 8192 MiB
+'_private.examples.consumer.ImportPairedTwoLate.0.H1053Consumer.pairedDegree150' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Peak sampled working-set sum: 785.6 MiB; Windows job memory peak counter: 2940.4 MiB

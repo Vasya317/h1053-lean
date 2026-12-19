@@ -1,0 +1,7 @@
+Windows hard caps active: CPU 50%, committed job memory 8192 MiB
+PASS: ImportH1053 in the independent Git consumer from 9ec9210bff3edc4da7edd00bbdabd7ab416da542
+PASS: ImportTwoCubics in the independent Git consumer from 9ec9210bff3edc4da7edd00bbdabd7ab416da542
+PASS: ImportWidthFour in the independent Git consumer from 9ec9210bff3edc4da7edd00bbdabd7ab416da542
+PASS: ImportVariableBound in the independent Git consumer from 9ec9210bff3edc4da7edd00bbdabd7ab416da542
+PASS: ImportPrimeWindow in the independent Git consumer from 9ec9210bff3edc4da7edd00bbdabd7ab416da542
+Peak sampled working-set sum: 1454.3 MiB; Windows job memory peak counter: 4546.0 MiB

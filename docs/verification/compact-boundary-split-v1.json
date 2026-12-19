@@ -1,0 +1,57 @@
+{
+  "schema": "h1053-compact-boundary-split-v1",
+  "module": "PublicationFormalization/H1053/F05B5BoundaryCoverReplay.lean",
+  "archived_source_sha256": "32fdd1b14c6079a71b98f070cc6f2a740159a13d15d820686d40ea98a781ca6c",
+  "derived_source_sha256": "5487d8ebff00562cf148d5ffd6f196959a384161270a7e0823a7654f508da18d",
+  "retained_manifest_sha256": "B1D06F077C3A2C3E0B6B8E73889DC7AFF201264279B2DAA9FBF8167914956E31",
+  "row_count": 18,
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "python",
+    "scripts/replay_compact_boundary.py",
+    "<prepared-compact-workspace>",
+    "<fresh-output>",
+    "--lean",
+    "<Lean-4.36.0-executable>"
+  ],
+  "observed_axioms": {
+    "PublicationFormalization.H1053.f05B5BoundaryCoverCounts": [],
+    "PublicationFormalization.H1053.f05B5Boundary_minimalCoverRank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PublicationFormalization.H1053.f05B5Boundary_reduceCover": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "derived_objects_sha256": {
+    "F05B5BoundaryCoverReplay.olean": "70dd8a9f99ff2ec963480851d1a1d3d9c7524cd9bb86b4acf097449b790b2ea1",
+    "F05B5BoundaryCoverReplay.olean.private": "9451910dcab6c252d8e2648a8d893f98cb3253b8c1422f9e591b18189679545e",
+    "F05B5BoundaryCoverReplay.olean.server": "ac4a53d8479852b1fd555b2e18085f84ce401aef49b0a4afc7b9f491f54d5b83"
+  },
+  "limits": {
+    "commit_mib": 8192,
+    "cpu_percent": 50
+  },
+  "peak_working_set_mib": 2251.4,
+  "peak_job_commit_mib": 4171.5,
+  "scope": "The derived source preserves all 18 archived rows and checks two exact theorem types and the boundary count definition type and body. A retained input environment supplies its imports.",
+  "fresh_original_sources_added": 0,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/compact-boundary-split-v1.log",
+    "sha256": "41e7269a0ba7d9847b8c9c353ee35380d2227939a03cb3329e5adb3e40b93919",
+    "original_log_sha256": "0b181ce75fd0c82d28327f40a12784778ff24ed5b204e52d699ff974e8f5b0b9",
+    "inputs_sha256": {
+      "scripts/replay_compact_boundary.py": "77b3eb09ac92fdf14d6b2d9ca43e55ea7b2dc161189ed7413fee096c4d9ea8d0",
+      "scripts/compare-boundary-types.lean": "1765821a31041daaf3fdcf8f9a69d826a2fda9ed7cc74c2deebf7b793a303bfb",
+      "docs/verification/compact-retained-boundary-v1.json": "fdd0186d9239acca078e7645b04e65364c1c8ad8d8ae7821ab7f4b740f009f7d",
+      "docs/compact-sources.json": "07e857765fe650db1ad131055a2a958a607f31f8918ddde2d34dc1445d628ebc",
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "lakefile.toml": "19ec641f38235ee918dd34812447b64a550d6ba70196b0097b8daac300ed0bf9",
+      "lake-manifest.json": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b"
+    }
+  }
+}

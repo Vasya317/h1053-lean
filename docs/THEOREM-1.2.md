@@ -130,6 +130,29 @@ The command tests the matrix in step 2. The transfer in step 3 is a
 characteristic-zero argument. The full proof contains the reductions and
 remaining witnesses that cover the other lists and layers.
 
+## Replay the published finite index
+
+The [full finite replay](verification/mixed-b9-finite-replay-v1.json) records 274 independent reductions
+and checks their archived bindings for all 402 rank obligations and 387 lists. The
+[reader command](../examples/witnesses/README.md#archived-finite-replay-for-theorem-12) also checks the
+403 indexed degree assignments and reports the historical status-file digest mismatch.
+
+The [rank-direction and proof binding check](verification/mixed-b9-finite-proof-bindings-v1.json)
+recomputes the source and target dimensions for each obligation from
+`(1+t+t²)^p(1+t)^s`. Among the 285 surjectivity obligations, 117 have equal
+dimensions. Among the 117 injectivity obligations, 15 have equal dimensions.
+Twelve indexed assignments strictly raise a source degree from $b$ to
+$a$. In all twelve, the bound $a+b\le N$ needed for Lefschetz injectivity
+and its dual surjectivity holds. The smallest margin $N-a-b$ is 14.
+
+The same check locates the Lean declarations for all 274 transcripts.
+For 65 requests, the scope index points directly to declarations on the
+proof graph rooted at `h1053MixedB9_manuscript`. In the other 209, the
+indexed Lean witness uses an archived rank declaration in the same source
+file. Those rank declarations are on the rooted graph. The public command
+reconstructs the dimensions and source locators, and can write their full
+index with `--write-locators`.
+
 ## Find the exact Lean statement
 
 The declaration is `PublicationFormalization.H1053.h1053MixedB9_manuscript`
@@ -139,14 +162,33 @@ in the [v0.1.0 proof archive](https://doi.org/10.5281/zenodo.25042269).
 
 | In the paper | In Lean |
 | --- | --- |
-| Characteristic zero and the fixed monomial base | The `MixedB9Statement` formulation uses defining exponents minus one, so each entry is `1` or `2`. |
+| Characteristic zero and the fixed monomial base | The [`MixedB9Statement`](lean-sources/PublicationFormalization/H1053/MixedB9ReadOnlyStatement.lean#L9) formulation uses defining exponents minus one, so each entry is `1` or `2`. |
 | Offset list and range | The statement quantifies over a finite index type and offsets, `B ≤ 9` and `2 * B < N`, with top degree computed from the exponents minus one. |
 | One open for the entire Hilbert series | [`F06MixedHilbertSumFormula`](../PublicationFormalization/H1053/F05B6LargeHilbertSeries.lean#L33) expresses the layer dimensions coefficient by coefficient on the common nonvanishing locus. |
 | Rank inputs to the proof | The declaration applies `mixedB9Statement_of_ranksAfterP7S6` and fills the remaining rank fields from the archived witness modules. |
 
-Use the [targeted restore route](REPRODUCE.md#c-import-only-theorem-12) and
-[Lean import example](../examples/consumer/ImportMixedH1053.lean) for the
-full declaration. The [assurance guide](ASSURANCE.md) records the distinct
-checks for the compact library and the public Comparator replay of Theorem 1.1.
+Use the [targeted restore route](REPRODUCE.md#c-import-only-theorem-12) to
+build the named declaration and run its
+[Lean import example](../examples/consumer/ImportMixedH1053.lean).
+The [Lean application over the rationals](../examples/consumer/ImportMixedB9Example.lean)
+uses seven quadrics and six cubics, so the top degree is $7+2\cdot6=19$.
+It supplies a finite list of seventeen offsets, two equal to 8 and
+fifteen equal to 9, with $2\cdot9<19$. The conclusion is the fixed-base
+Hilbert-sum formula for that list. See the
+[application receipt](verification/theorem-1-2-reader-application-v1.json)
+and the [verification matrix](VERIFICATION.md#evidence-theorem-12) for the
+recorded commands and proof-export status.
+## Reconstruct the complete proof export
+
+The [complete restoration guide](REPRODUCE.md#reconstruct-the-complete-theorem-12-proof-export)
+gives the exact archive parts, SHA-256 checks and reconstruction commands.
+The restored Solution has the same exported theorem type and checked
+definition dependencies. Its [restoration receipt](verification/theorem-1-2-v55-repaired-exports-v2.json)
+records the two changed proof closures and their individual independent
+kernel checks. The selected full replay for this companion update is the
+stock Linux Comparator, which includes Lean default on the complete
+Solution. The [whole-export evidence](VERIFICATION.md#evidence-theorem-12)
+records the actual verdict and the independently checked proof scope.
+
 The [result map](RESULTS.md) covers the other results and identifies their
 evidence and availability.

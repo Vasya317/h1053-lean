@@ -1,0 +1,27 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 4096 MiB
+{
+  "published_declaration": "PublicationFormalization.H1053.h1053ProfileAlpha_manuscript",
+  "root_receipt_sha256": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+  "verified_closure": {
+    "stage": "h1053-profile-alpha-v24-pinned-v1",
+    "plan_sha256": "3EAA34C80A794F55F0EE3061C2D611560D04A0EBEFCEF1B5FB2D1C7AA4270604",
+    "receipts": [
+      [
+        "ProfileAlphaSeries",
+        "829387E1E397F89DBF4FADF9C566FF7EB138CD06F17856FAF3FABDFE5665D800",
+        "DEDD2AD601B69F33127D0D628DA895B4810E48AF3EB7CCAA6C623C4D5F93301B"
+      ]
+    ],
+    "terminal_manifest_sha256": "96D693C0CE88E23BBEDE0A7EF421EE33C88713DA479642099EA3E33DB899033A",
+    "closure_members": 870
+  },
+  "example_sha256": "1b664e3e6edbd96d480c9684b59a9da0693d3dd8a3c51a571e8a3239fc4ed21e"
+}
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportTwoStepProfile.lean
+'_private.examples.consumer.ImportTwoStepProfile.0.H1053Consumer.twoStepDegree83' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: twoStepDegree83; source SHA-256 1b664e3e6edbd96d480c9684b59a9da0693d3dd8a3c51a571e8a3239fc4ed21e
+Peak sampled working-set sum: 901.7 MiB; Windows job memory peak counter: 3113.8 MiB

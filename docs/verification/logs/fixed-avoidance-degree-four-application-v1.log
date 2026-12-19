@@ -1,0 +1,27 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 4096 MiB
+{
+  "published_declaration": "PublicationFormalization.H1053.h1053FixedAvoidProducts_manuscript",
+  "root_receipt_sha256": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+  "verified_closure": {
+    "stage": "h1053-00-fixed-avoid-products-manuscript-v39-r3-pinned-v1",
+    "plan_sha256": "2548CF175DB966C1B739A1B06CAADF79942F29B9EB245AB8684AE0121879E592",
+    "receipts": [
+      [
+        "FixedAvoidProductsManuscript",
+        "F3BF7A6CA31C543A0880C130F4CA15ED3EF5CD4C1A1F7764187F2864F87C0CA6",
+        "ABB71DB0B567E61C1D6F672447A14DC9F4D6EFAEA699E4AD321F56E966413C20"
+      ]
+    ],
+    "terminal_manifest_sha256": "AA2F9B2CD7A14437B620D860AFE2469C7560A023E2BA8F3675761E2E95FD9F06",
+    "closure_members": 420
+  },
+  "example_sha256": "891a33302fd69b13887e20fa92ebc1ae327cc47fdf4adcee3dd787e7055fd31a"
+}
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportFixedAvoidance.lean
+'_private.examples.consumer.ImportFixedAvoidance.0.H1053Consumer.fixedAvoidanceDegreeFour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: fixedAvoidanceDegreeFour; source SHA-256 891a33302fd69b13887e20fa92ebc1ae327cc47fdf4adcee3dd787e7055fd31a
+Peak sampled working-set sum: 1019.2 MiB; Windows job memory peak counter: 3388.0 MiB

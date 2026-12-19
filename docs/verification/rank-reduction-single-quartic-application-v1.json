@@ -1,0 +1,52 @@
+{
+  "schema": "h1053-bound-reader-application-v1",
+  "results": [
+    "Proposition 4.1"
+  ],
+  "scope": "Rank one in degree four for one quartic over Q, under the explicit algebraic-closure chart inequalities.",
+  "source": "examples/consumer/ImportRankReduction.lean",
+  "applied_declaration": "PublicationFormalization.H1053.h1053RankReduction_manuscript",
+  "consequence": "rankReductionSingleQuartic",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "examples/consumer/ImportRankReduction.lean"
+  ],
+  "proof_object_provenance": {
+    "stage": "h1053-00-rank-reduction-manuscript-v35-r4-pinned-v1",
+    "plan_sha256": "B4A4597DCAF88F4AA5A8D17CD236E78086B9F4A2C2C11EBC884AC2C68AE6DBA1",
+    "receipts": [
+      [
+        "RankReductionManuscript",
+        "56992744FCF0ACFE1C217C7DF453B2641BAA5A2684603C7B4A7396FBD557D87C",
+        "F1C81CB494979825D2998D47858DE7D5F07C2380FEBF47AD49C38965F99DF00F"
+      ]
+    ],
+    "terminal_manifest_sha256": "4CE16D08A2F30570928E40FBD7CFD1A5C0E0B5AAE5FE312CD7E94328BE089268",
+    "closure_members": 990
+  },
+  "resource_limits": {
+    "cpu_percent": 50,
+    "memory_mib": 4096
+  },
+  "peak_job_commit_mib": 2992.1,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/rank-reduction-single-quartic-application-v1.log",
+    "sha256": "ed6305130f2b5a82ded0c7cf4c82a093bf376ac5c581d488628e53660cb56d68",
+    "original_log_sha256": "6474a19eff5551fc24e9c6fda866f1c66613cefac0dab0e1d1a500f49d5ee1df",
+    "inputs_sha256": {
+      "docs/verification/retained-root-imports-v2.json": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+      "examples/consumer/ImportRankReduction.lean": "2136de368f5a5a237bb19ccce58e1c1b97bc5766ce68772136cce86c48112369"
+    }
+  }
+}

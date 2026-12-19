@@ -1,0 +1,52 @@
+{
+  "schema": "h1053-bound-reader-application-v1",
+  "results": [
+    "Lemma 6.4"
+  ],
+  "scope": "Positive coordinate torsion for a nonzero degree-one layer at c = d = 1 with the stated cap ideal containment.",
+  "source": "examples/consumer/ImportCoordinateTorsion.lean",
+  "applied_declaration": "PublicationFormalization.H1053.f05IdealCoordinateTorsion_manuscript",
+  "consequence": "squareZeroCoordinateTorsion",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "examples/consumer/ImportCoordinateTorsion.lean"
+  ],
+  "proof_object_provenance": {
+    "stage": "h1053-00-coordinate-torsion-manuscript-v32-pinned-v1",
+    "plan_sha256": "2C96F570A705B445EFC1F7F1AD4ED94CEE0B4CB0FB25DE8DFD2F5239A2D2060D",
+    "receipts": [
+      [
+        "CoordinateTorsionManuscript",
+        "46F2C2E99FA5D22F7BA24A1024477416793F2A7492878EB61BD855771B26A2E2",
+        "C4AE3B33A1E84CC55EE80CFB09C379A7006829FDE6E3F790E499FE1A9BFD215E"
+      ]
+    ],
+    "terminal_manifest_sha256": "E2DEB7110803F2F9505E89877D8A9810861141AD099ECBBF5538854B59DC0E33",
+    "closure_members": 384
+  },
+  "resource_limits": {
+    "cpu_percent": 50,
+    "memory_mib": 4096
+  },
+  "peak_job_commit_mib": 2891.1,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/square-zero-coordinate-torsion-application-v1.log",
+    "sha256": "cf8062712696024e52a226011fc5641a90bd5ce8d05368a36bfb74e7e382cab5",
+    "original_log_sha256": "6c2017d16f08b4ac2862649a4b0c5f8c731a3f57dd94b91188901a24fc39d3de",
+    "inputs_sha256": {
+      "docs/verification/retained-root-imports-v2.json": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+      "examples/consumer/ImportCoordinateTorsion.lean": "8b255c2d4bcd78063a7dc22223ef4a68745100eeb188bb8bb85c1701c42a7431"
+    }
+  }
+}

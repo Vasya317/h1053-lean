@@ -10,6 +10,17 @@ from verify import ROOT, sha, unique_roots
 EDITORIAL_INDEX_SHA256 = "01d50b4d026c5df41d23236b2f0529094a8b0081e9e04e9ecc12275de498ef34"
 
 
+
+ARCHIVED_DEFINITION_SHA256 = {
+    "PublicationFormalization/H1053/ConditionalTwoManuscriptTheorem.lean":
+        "0ca51547d27bbd2f4ef5c48677abe7187c4930e901b0b08e99d0d643ab894277",
+    "PublicationFormalization/H1053/ConditionalTwoSecondOpen.lean":
+        "2ced290daf72c675d0a8152f6fbf51df9fad13fbaf63b598878e307c15413114",
+    "PublicationFormalization/H1053/MixedB9ReadOnlyStatement.lean":
+        "5b7fac1cd46332abe02ea6c97bf9a9a2aade6e56503852d6e7a60d3585b1f110",
+}
+
+
 def render():
     docs = ROOT / "docs"
     source = docs / "numbered-results.json"
@@ -48,11 +59,13 @@ def render():
     }
     snapshots = {path.relative_to(source_snapshots).as_posix()
                  for path in source_snapshots.rglob("*.lean")}
-    if not set(published_paths) - compact.keys() <= snapshots <= published_paths.keys():
-        raise ValueError("The archived source snapshot set differs from the published index")
+    snapshot_hashes = published_paths | ARCHIVED_DEFINITION_SHA256
+    required_snapshots = (published_paths.keys() - compact.keys()) | ARCHIVED_DEFINITION_SHA256.keys()
+    if not required_snapshots <= snapshots <= snapshot_hashes.keys():
+        raise ValueError("The archived source snapshots differ from the indexed and pinned files")
     for path in snapshots:
-        if sha(source_snapshots / path) != published_paths[path]:
-            raise ValueError(f"Archived source snapshot differs from the published index: {path}")
+        if sha(source_snapshots / path) != snapshot_hashes[path]:
+            raise ValueError(f"Archived source snapshot has an unexpected SHA-256: {path}")
     record = json.loads((ROOT / "release.json").read_bytes())["record"]
     archive_paper = f"https://zenodo.org/records/{record}/preview/manuscript.pdf?include_deleted=0#page="
     editorial_paper = "https://zenodo.org/records/25277287/preview/H1053-v0.1.1.pdf?include_deleted=0#page="
@@ -76,7 +89,9 @@ def render():
     }
     applications = {
         "Theorem 1.1": "[Compact Lean application](../examples/consumer/ImportH1053.lean)",
-        "Theorem 1.2": "[Archive Lean import](../examples/consumer/ImportMixedH1053.lean)",
+        "Theorem 1.2": "[Rational Lean application](../examples/consumer/ImportMixedB9Example.lean)"
+                       " · [Archive import](../examples/consumer/ImportMixedH1053.lean)"
+                       " · [Finite rank replay](../examples/witnesses/README.md#archived-finite-replay-for-theorem-12)",
         "Example 1.3": "[Compact Lean application](../examples/consumer/ImportTwoCubics.lean) · [Direct calculation](TWO-CUBICS.md#compute-the-quotient)",
         "Theorem 6.3": "[Compact Lean application](../examples/consumer/ImportWidthFour.lean) · [Specialization replay](ARBITRARY-DEGREES.md#replay-the-worked-cases)",
         "Corollary 6.7": "[Compact Lean application](../examples/consumer/ImportVariableBound.lean) · [Arithmetic replay](ARBITRARY-DEGREES.md#replay-the-worked-cases)",
@@ -87,13 +102,19 @@ def render():
         "Theorem 9.7": "[Profile replay](../examples/worked_ranks.py)",
         "Theorem 9.8": "[Profile replay](../examples/worked_ranks.py)",
         "Theorem 9.9": "[Profile replay](../examples/worked_ranks.py)",
-        "Theorem 9.10": "[Profile and bounds replay](../examples/worked_ranks.py)",
-        "Theorem 9.11": "[Archive Lean application](../examples/consumer/ImportTwoLateDegrees.lean) · [Conditional arithmetic](TWO-LATE-DEGREES.md#conditional-numerical-example)",
-        "Corollary 9.12": "[Conditional arithmetic](TWO-LATE-DEGREES.md#conditional-numerical-example)",
+        "Theorem 9.10": "[Fixed-grid pairing replay](PROFILES-AND-POINTS.md#replay-the-fixed-grid-multiplication-ranks)",
+        "Theorem 9.11": "[Degree-150 Lean application](../examples/consumer/ImportTwoLateWitness.lean)"
+                        " · [Conditional degree-14 case](TWO-LATE-DEGREES.md#conditional-numerical-example)",
+        "Corollary 9.12": "[Paired-base Lean application](../examples/consumer/ImportPairedTwoLate.lean)"
+                          " · [Explicit transport](TWO-LATE-DEGREES.md#a-paired-base-specialization-in-degree-150)",
     }
     theorem_labels = {row["label"] for row in rows if row["label"].startswith("Theorem ")}
     if not theorem_labels <= walkthroughs.keys() or not theorem_labels <= applications.keys():
         raise ValueError("Every numbered theorem needs a guide and a replay or Lean application")
+    other_cases = json.loads((docs / "verification/other-reader-results-v2.json").read_bytes())["results"]
+    if set(other_cases) != titles.keys() - theorem_labels:
+        raise ValueError("Every other numbered result needs a recorded arithmetic or boundary case")
+    fallback = "[Arithmetic or boundary case](REPRODUCE.md#replay-the-remaining-numbered-results)"
     uses = {name: [] for name in roots}
     out = [
         "# Paper-to-Lean map", "",
@@ -105,17 +126,16 @@ def render():
         "- **Compact** declarations are available in the pinned Git package. "
         "**Archive** links open [exact source snapshots](lean-sources/README.md). "
         "Import them from the [restored Zenodo proof project](REPRODUCE.md).",
-        "- The **application** column gives the supplied examples. An archive import "
-        "exercises the import route. A matrix replay verifies a specific witness.",
-        "- The **Comparator** column records public Comparator evidence for the "
-        "result. The archived Lean evidence is a separate record. "
-        "[Read what each check establishes](ASSURANCE.md).",
+        "- The **application** column links to Lean consumers, archive imports, or "
+        "specific arithmetic and boundary checks.",
+        "- The **verification** column links to the recorded Comparator, native export, and "
+        "kernel evidence. [Read what each check establishes](ASSURANCE.md).",
         "- Machine-readable locators: [v0.1.1 navigation](numbered-results-navigation.json) "
         "and [original v0.1.0 index](numbered-results.json).",
         f"- The [location receipt]({receipt_path}) records the PDF destinations and "
         "TeX statement boundaries checked against both exact manuscript editions.",
         "",
-        "| Result and subject | v0.1.1 PDF | v0.1.0 PDF | Lean declaration and access | Walkthrough | Application | Comparator |",
+        "| Result and subject | v0.1.1 PDF | v0.1.0 PDF | Lean declaration and access | Walkthrough | Application | Verification |",
         "| --- | --- | --- | --- | --- | --- | --- |",
     ]
     for row, editorial_row in zip(rows, editorial_rows, strict=True):
@@ -137,15 +157,15 @@ def render():
                 entries.append(f"**Compact:** [{declaration}](../{path}#L{line})")
             else:
                 entries.append(f"**Archive:** [{declaration}](lean-sources/{path}#L{line})")
-        comparator = (
+        verification = (
             "[Hosted replay](ASSURANCE.md#replay-theorem-11-without-rebuilding)"
-            if label == "Theorem 1.1" else "No public run"
+            if label == "Theorem 1.1" else f"[Evidence](VERIFICATION.md#evidence-{anchor})"
         )
         out.append(
             f"| <a name=\"result-{anchor}\"></a>{name}: {titles[label]} | [p. {editorial_page}]({editorial_paper}{editorial_page}) "
             f"| [p. {page}]({archive_paper}{page}) | {'<br>'.join(entries)} "
-            f"| {walkthroughs.get(label, 'See result note')} | {applications.get(label, 'None supplied')} "
-            f"| {comparator} |"
+            f"| {walkthroughs.get(label, 'See result note')} | {applications.get(label, fallback)} "
+            f"| {verification} |"
         )
     out.extend(["", "## Lean to paper", "",
                 "| Lean declaration | Paper results |", "| --- | --- |"])

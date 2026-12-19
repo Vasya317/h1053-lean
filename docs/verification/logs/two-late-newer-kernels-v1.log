@@ -1,0 +1,26 @@
+H1053 replay of the unchanged Theorem 9.11 and Corollary 9.12 exports
+Lean (version 4.37.0-rc1, x86_64-w64-windows-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+
+two-late-v2
+SHA-256 Solution: 2f07504a288f2697805fc20339b52980abb8ae7a98a1b00d53b5542417020943
+$ con-leche.exe --verified --jobs=1 <solution.ndjson>
+con-leche: stats: phases: parse 0.8s (index 0.1s), check 21.8s
+con-leche: stats: check (one worker): 21.891s wall, 1 worker, 30883 records, busy 21.880s (99.9%)
+con-leche: stats: slowest checks: 4.710s theorem _private.PublicationFormalization.H1053.ConditionalTwoMacaulayLift.0.PublicationFormalization.H1053.h1053TwoGroupMacaulayFiniteTail._proof_1_1 (#30723); 0.064s theorem PublicationFormalization.H1053.h1053GeneratedChart_rankBudget (#30591); 0.061s theorem PublicationFormalization.H1053.h1053TwoLateManuscript_coefficient (#30860); 0.058s theorem PublicationFormalization.H1053.h1053TwoLateManuscript_middle (#30841); 0.057s theorem PublicationFormalization.H1053.h1053HilbertCoeff_add_trueMixedRank (#21251)
+con-leche: accepted 30883 declarations (--verified)
+
+$ con-ron.exe --verified --jobs=1 <solution.ndjson>
+con-ron: accepted 30883 declarations (--verified)
+
+two-late-mixed
+SHA-256 Solution: 0ba08192bcce14e8884a375c0f1b7a3838c766faf61460c0aa3563b17e895cbe
+$ con-leche.exe --verified --jobs=1 <solution.ndjson>
+con-leche: stats: phases: parse 0.8s (index 0.1s), check 21.6s
+con-leche: stats: check (one worker): 21.663s wall, 1 worker, 30860 records, busy 21.651s (99.9%)
+con-leche: stats: slowest checks: 4.621s theorem _private.PublicationFormalization.H1053.ConditionalTwoMacaulayLift.0.PublicationFormalization.H1053.h1053TwoGroupMacaulayFiniteTail._proof_1_1 (#30703); 0.063s theorem _private.PublicationFormalization.H1053.ConditionalTwoManuscriptTheorem.0.PublicationFormalization.H1053.h1053TwoLateManuscript_rank_of_coefficient._proof_1_2 (#30850); 0.060s theorem PublicationFormalization.H1053.h1053GeneratedChart_rankBudget (#30571); 0.058s theorem PublicationFormalization.H1053.h1053Ideal_map_noLowerSocle (#25598); 0.054s theorem PublicationFormalization.H1053.h1053TwoLateManuscript_middle (#30821)
+con-leche: accepted 30860 declarations (--verified)
+
+$ con-ron.exe --verified --jobs=1 <solution.ndjson>
+con-ron: accepted 30860 declarations (--verified)
+
+Windows job peak commit: 1013.9 MiB at a cap of 12288 MiB and 50% CPU.

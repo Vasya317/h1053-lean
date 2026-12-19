@@ -1,0 +1,30 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 4096 MiB
+{
+  "published_declaration": "PublicationFormalization.H1053.h1053LowProductsSurvive_descendsR3",
+  "applied_declarations": [
+    "PublicationFormalization.H1053.h1053LowProductsSurvive_descendsR3"
+  ],
+  "root_receipt_sha256": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+  "verified_closure": {
+    "stage": "h1053-00-low-products-scalar-descent-v27-r3-pinned-v1",
+    "plan_sha256": "660F4895788EBB5B25A01B994675A4634EF20B9F6F4F4F48DE4792735F834CCA",
+    "receipts": [
+      [
+        "LowProductsScalarDescentR3",
+        "63DEBBE42B3D43797E8F918D2A552574C1838B9672464C8C34E9492D665835F8",
+        "0442CE3C8B0B8D844458241BC3BA5303243CE1E986638123E30B632D275EC6FB"
+      ]
+    ],
+    "terminal_manifest_sha256": "724BEA26CB3BC0BC92C6AE04A39AE1F9B89BE2C502E74EC4F5E5086D5BA6C97C",
+    "closure_members": 390
+  },
+  "example_sha256": "1bc15b4e10405f44cf7c84bac8848ddeecea1e6ede28f5b3d1e7b66edac238fa"
+}
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportLowProductDescent.lean
+'_private.examples.consumer.ImportLowProductDescent.0.H1053Consumer.rationalLinearProductsSurvive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: rationalLinearProductsSurvive; source SHA-256 1bc15b4e10405f44cf7c84bac8848ddeecea1e6ede28f5b3d1e7b66edac238fa
+Peak sampled working-set sum: 847.6 MiB; Windows job memory peak counter: 2937.9 MiB

@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+mimalloc 3.4.5: arena_eager_commit=0, purge_decommits=1, purge_delay=0
+Windows job configured at 24576 MiB and 50% CPU.
+Exact module SHA-256: 32fdd1b14c6079a71b98f070cc6f2a740159a13d15d820686d40ea98a781ca6c
+$ lake env lean -j 1 --trust=0 -DwarningAsError=true -DElab.async=false -o <isolated-output>/PublicationFormalization/H1053/F05B5BoundaryCoverReplay.olean PublicationFormalization/H1053/F05B5BoundaryCoverReplay.lean
+Lean stopped with std::bad_alloc and exit status 3221226505. No object was emitted.
+Peak sampled working-set sum: 22093.8 MiB; Windows job memory peak counter: 24579.8 MiB
+Original launcher log SHA-256: 3c5c2dc466a4384df29bdfdc08ee75b45293688108cc9cd130305ce2d4d3b803

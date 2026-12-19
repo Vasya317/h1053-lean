@@ -1,0 +1,30 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 4096 MiB
+{
+  "published_declaration": "PublicationFormalization.H1053.h1053FixedCokernel_jointProposition",
+  "applied_declarations": [
+    "PublicationFormalization.H1053.h1053FixedCokernel_jointProposition"
+  ],
+  "root_receipt_sha256": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+  "verified_closure": {
+    "stage": "h1053-16-proof-graph-cokernel-combined-v43-s17-r2-pinned-v1",
+    "plan_sha256": "8EABF17E39B6FEEE6530B7649BEEFA8E1695B5BFAAB29F91D1C6DD93030D0FB8",
+    "receipts": [
+      [
+        "FixedCokernelJointProposition",
+        "602BDD093F4A3C2AD91B9AE8E8354AC13D5C8F06DE03163AC5A76F7AEF9C2873",
+        "F801A906F571C23119858F1AC7394FD899364867905B6D65E952377D9453CD27"
+      ]
+    ],
+    "terminal_manifest_sha256": "AB4FA8C579402C17798FE009A17C38CF776ACFA226CCB9FF349BB773A6C674F3",
+    "closure_members": 72
+  },
+  "example_sha256": "d15791f59fa8c5f2bc27457a2b80ed5bba859ce0c513142197f384cb45dc3477"
+}
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportJointCokernel.lean
+'_private.examples.consumer.ImportJointCokernel.0.H1053Consumer.jointMapsVanishAtRankZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: jointMapsVanishAtRankZero; source SHA-256 d15791f59fa8c5f2bc27457a2b80ed5bba859ce0c513142197f384cb45dc3477
+Peak sampled working-set sum: 821.9 MiB; Windows job memory peak counter: 2759.1 MiB

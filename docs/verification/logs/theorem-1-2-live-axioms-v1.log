@@ -1,0 +1,5 @@
+Windows hard caps active: CPU 50%, committed job memory 8192 MiB
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'PublicationFormalization.H1053.h1053MixedB9_manuscript' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 1 exact Lean declarations loaded from 1 retained modules.
+Peak sampled working-set sum: 1038.4 MiB; Windows job memory peak counter: 4219.1 MiB

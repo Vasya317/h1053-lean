@@ -1,0 +1,40 @@
+{
+  "schema": "h1053-leck-selected-build-v1",
+  "upstream_version": "0.5.6",
+  "upstream_commit": "767e8cbfafc428c4c8f92965db670c3caa909aa7",
+  "upstream_release_sha256": "af37fbbf9185de633209c4b5e3d7c3edece8b786863957242dceb5ff35217e11",
+  "source_archive_sha256": "66aa28163901588c4ad1f9896706bdf5ef69cb6993c8524d706a30406e3a67f9",
+  "source_audit_sha256": "5ce97269c719ec02d76f9f14ea6848a2a92593ff55b5ea1e8cdda4cb7ca77481",
+  "scheduler_patch_sha256": "b5f7fbb06a018b6df72c8fc0c648c7f7790a32559e0032a738f035c9eb417eee",
+  "cargo_lock_sha256": "3afb730f6da1a0ad91dfa464037753d5fc6fced700dade71314c37a53ea5ed95",
+  "rust_toolchain": "1.99.0-x86_64-pc-windows-gnu",
+  "rustc_sha256": "cbd682cf84ccc20bfde002443274f9768f777b68afef63da4462abb490c0a4ff",
+  "cargo_sha256": "ef158b64cfedc443156b060d61c18d05298d1d4c010857b0623333963524fd1b",
+  "llvm_mingw_release": "20261215-msvcrt-x86_64",
+  "llvm_mingw_zip_sha256": "e390be04258b2d8b18d9c62b4cbdca0e91cc590201f4a3ecf0572a14d5c14278",
+  "clang_sha256": "c6eaf34e9c4231dafa3d0db8864b48a5e2af5a318b8641a8a86bc6b771bfdd45",
+  "llvm_ar_sha256": "fcfc69f3ef6e9b093f3ac336126dec8166f644ed0b5f2e4eaff82a26a0357a6b",
+  "compiler_flags": {
+    "RUSTFLAGS": "-C link-self-contained=yes -C linker-flavor=gcc -C link-arg=-fuse-ld=lld -C target-cpu=native",
+    "CARGO_PROFILE_RELEASE_LTO": "thin",
+    "CARGO_PROFILE_RELEASE_CODEGEN_UNITS": "8"
+  },
+  "build_command": [
+    "cargo",
+    "build",
+    "--offline",
+    "--locked",
+    "--release",
+    "--jobs",
+    "8",
+    "-p",
+    "leck-kernel",
+    "--features",
+    "malachite",
+    "--bin",
+    "leck-kernel"
+  ],
+  "build_log_sha256": "60c9934c32cfcee6a5f9042977f629e4c9bc14dbce0d6f483b73782e90384294",
+  "binary_sha256": "b160182a772506613714f26837d508df89102d1ee93ba6efe78d2f9477729626",
+  "control_receipt_sha256": "f6b9bafb3b54cf969ee453a8ea04e5cb8cda4c95fe46a0fad0c05c3402a2b805"
+}

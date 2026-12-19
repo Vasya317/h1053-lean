@@ -1,0 +1,10 @@
+Lean 4.36.0, LeanExport.Basic format 3.1.0, Windows
+Private Lean object parts were retained. Compiler IR was omitted for the designated H1053 objects.
+Challenge: job cap 8192 MiB, CPU 50%, peak job commit 5488.7 MiB.
+Challenge: exit 0, 35706541 bytes, SHA-256 6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c.
+The Challenge output matches the stock exporter byte for byte.
+Solution: job cap 24576 MiB, CPU 50%, peak job commit 24576.0 MiB.
+Solution: exit 1, 0 output bytes, peak sampled working-set sum 3869.5 MiB.
+uncaught exception: failed to read file '<V55>/lib/lean/PublicationFormalization/H1053/H1053ArchiveB9u5Case069SharedRowR20008To0015.olean.private'
+The named object is separately readable and matches the V55 member digest.
+The dependent comparison and kernel replay did not launch.

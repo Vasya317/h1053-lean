@@ -1,0 +1,74 @@
+{
+  "schema": "h1053-v55-definition-closure-v1",
+  "configuration": "comparator/archived/mixed-b9.json",
+  "exports": {
+    "challenge": {
+      "size_bytes": 35706541,
+      "sha256": "6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c"
+    },
+    "solution": {
+      "size_bytes": 19649256597,
+      "sha256": "f54415e45784b7a8a4641824fca468bdaaa82cadc18e8c2545ca9faa2e67b5fc"
+    }
+  },
+  "prefix": {
+    "size_bytes": 383257601,
+    "sha256": "fdaf205b27f79a2610a58648f8938cc7dbf3d6a1b08dddd7f348fad36a61014a",
+    "matched_records": 8156
+  },
+  "challenge_closure_sha256": "fdc6faa26624f9a5c96216ba120793e1c970545a0f89ba2f24443f55771224c2",
+  "challenge_closure_count_with_wrapper": 8631,
+  "inputs_sha256": {
+    "comparator/archived/mixed-b9.json": "9dc5003de4cfd6c79a23c491bebe2bf2b204adeb1aa42c036b976baf2a52c7b9",
+    "scripts/compare-v55-definition-prefix.lean": "e172215532e78d1f160684bef52e1fd1e71b4ddfa7eff12736731f2015e781d2",
+    "scripts/extract_v55_definition_prefix.py": "a521f87091af2ec8ea8de9a418588cb6bb856df880c795b4f60a5fbb68679587",
+    "scripts/compare_v55_wrapper_type.py": "6b7d49178ee0a0b1db416512d83d0e6b6f6fc1af4d19eb1cfb91a1a6907fbac8"
+  },
+  "prefix_reproduction": [
+    "python",
+    "-B",
+    "scripts/extract_v55_definition_prefix.py",
+    "EXPORTS/solution.ndjson",
+    "docs/verification/theorem-1-2-v55-definition-closure-v1.json",
+    "EXPORTS/solution-prefix.ndjson"
+  ],
+  "type_comparison": {
+    "command": [
+      "python",
+      "-B",
+      "scripts/compare_v55_wrapper_type.py",
+      "docs/verification/theorem-1-2-v55-exports-v1.json",
+      "EXPORTS"
+    ],
+    "log": "logs/theorem-1-2-v55-wrapper-type-v1.log",
+    "sha256": "a198f41d858000e0ddc9c9c97538e140c89513cdfd9c0b079ca0e657980d5aa0",
+    "expected_replay_sha256": "a0f4e8ce11f69066c114f0a1ea8c579692af43cf091a6de89a258ff7c87bc2a9",
+    "exit_code": 0
+  },
+  "run": {
+    "command": [
+      "lean",
+      "-j",
+      "1",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "--load-dynlib",
+      "CHECKER_BIN/libLake_shared.dll",
+      "--run",
+      "scripts/compare-v55-definition-prefix.lean",
+      "EXPORTS/challenge.ndjson",
+      "EXPORTS/solution-prefix.ndjson",
+      "comparator/archived/mixed-b9.json"
+    ],
+    "lean_version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "proof_binding": "windows_read_share_and_sha256",
+    "log": "logs/theorem-1-2-v55-definition-closure-v1.log",
+    "original_log_sha256": "076dff32f8678a9b532271eaa44474eebefbdd542430dd041871837537ef79b1",
+    "exit_code": 0,
+    "cpu_cap_percent": 50,
+    "memory_cap_mib": 8192,
+    "peak_working_set_mib": 1079.5,
+    "peak_commit_mib": 1398.5,
+    "sha256": "2d3f40a4f3de7bb6b4e4c2476927024796cea12b5b153715daead19867093cc7"
+  }
+}

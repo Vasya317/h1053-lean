@@ -1,0 +1,419 @@
+{
+  "schema": "h1053-v55-transport-export-repair-v2",
+  "scope": "Exact reconstruction of the complete Solution from unchanged pinned sources. The two replaced theorem bodies have independent proof-closure checks. Whole-export verdicts are separate evidence.",
+  "original_transfer_receipt_sha256": "44700c47c718cefc9d24809434d35721897d6cffffe2ffbf9f97e45b91d5da11",
+  "predecessor_repair_receipt_sha256": "cf1bd55ece0c2fc2dfb18d667534501958aa646917e1b79e155019bec186cd30",
+  "predecessor_assembly_sha256": "7675fe53bfbcffcaf8c4a5a411f8b665ede5c08e1fae62a1ddade8cf5ae78582",
+  "final_assembly_sha256": "36dfd8c8b268688433bba4caa21415abaab36772a095808220b7bca9450c396b",
+  "original_solution": {
+    "size_bytes": 19649256597,
+    "sha256": "f54415e45784b7a8a4641824fca468bdaaa82cadc18e8c2545ca9faa2e67b5fc"
+  },
+  "predecessor_solution": {
+    "size_bytes": 19649256801,
+    "sha256": "a84d021994eab36bd75a5eab914ad71f78446ba2c2b7c733fc84f22a4cb2912b"
+  },
+  "exports": {
+    "challenge": {
+      "size_bytes": 35706541,
+      "sha256": "6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c"
+    },
+    "solution": {
+      "size_bytes": 19649257335,
+      "sha256": "220732792d556fa85b18a13de8bfc02eebb0a384c328244872119b76cd93d5b1"
+    }
+  },
+  "original_next_expression_id": 247807424,
+  "repaired_next_expression_id": 247807434,
+  "new_expressions": [
+    {
+      "app": {
+        "arg": 8283350,
+        "fn": 8295627
+      },
+      "ie": 247807424
+    },
+    {
+      "app": {
+        "arg": 8283350,
+        "fn": 8198941
+      },
+      "ie": 247807425
+    },
+    {
+      "app": {
+        "arg": 247807425,
+        "fn": 2927
+      },
+      "ie": 247807426
+    },
+    {
+      "app": {
+        "arg": 247807426,
+        "fn": 247807424
+      },
+      "ie": 247807427
+    },
+    {
+      "app": {
+        "arg": 8284924,
+        "fn": 247807427
+      },
+      "ie": 247807428
+    },
+    {
+      "app": {
+        "arg": 8317267,
+        "fn": 8295627
+      },
+      "ie": 247807429
+    },
+    {
+      "app": {
+        "arg": 8317267,
+        "fn": 8198941
+      },
+      "ie": 247807430
+    },
+    {
+      "app": {
+        "arg": 247807430,
+        "fn": 2927
+      },
+      "ie": 247807431
+    },
+    {
+      "app": {
+        "arg": 247807431,
+        "fn": 247807429
+      },
+      "ie": 247807432
+    },
+    {
+      "app": {
+        "arg": 8321127,
+        "fn": 247807432
+      },
+      "ie": 247807433
+    }
+  ],
+  "replaced_theorems": [
+    {
+      "name_id": 323582,
+      "original_row_sha256": "4bde6deab1c8b2c12fbd01a31f1dd25c8c72efda053532090a0435df1faec448",
+      "repaired_row_sha256": "0ce4afe8895961912e20b01c4d214361cc96c798c0a8933c1faeb0d5dfff39bb",
+      "original": {
+        "thm": {
+          "all": [
+            323582
+          ],
+          "levelParams": [],
+          "name": 323582,
+          "type": 8284923,
+          "value": 8284924
+        }
+      },
+      "repaired": {
+        "thm": {
+          "all": [
+            323582
+          ],
+          "levelParams": [],
+          "name": 323582,
+          "type": 8284923,
+          "value": 247807428
+        }
+      }
+    },
+    {
+      "name_id": 324405,
+      "original_row_sha256": "a7ebb1a884b63ca6979d122b4847bb1813b59476009c53c6afac27da5f074f5c",
+      "repaired_row_sha256": "18dc98adda79bcbdc4080515f419375229e8efd398b6ee91205f25b367b489c6",
+      "original": {
+        "thm": {
+          "all": [
+            324405
+          ],
+          "levelParams": [],
+          "name": 324405,
+          "type": 8321126,
+          "value": 8321127
+        }
+      },
+      "repaired": {
+        "thm": {
+          "all": [
+            324405
+          ],
+          "levelParams": [],
+          "name": 324405,
+          "type": 8321126,
+          "value": 247807433
+        }
+      }
+    }
+  ],
+  "source_rebuild": {
+    "lean_version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "source_receipt_sha256": "1c552c37b41a7b5ee7e436673929b3a9bd2acfe6983e7bc2ebe6c84ed588ad94",
+    "rank_export_receipt_sha256": "a24aadd5d7136ad5207590f3ad38e91505ca3709d1eabf58cd9b473e8a95d48f",
+    "checked_declaration_rows": 53,
+    "fresh_data_receipt_sha256": "5fc6aa8fe4b1ca7c9da6d3cbf6828161a04afef487467256e975ad7ccd355ce3",
+    "modules": [
+      {
+        "module": "PublicationFormalization.H1053.F05B9U6P7S5Rank",
+        "source": "PublicationFormalization/H1053/F05B9U6P7S5Rank.lean",
+        "source_sha256": "49C66A0C12A42C81510118E9F3B229F72A554500366C2B0FA3274A86E3054DB0",
+        "old_objects_sha256": {
+          "PublicationFormalization/H1053/F05B9U6P7S5Rank.olean": "6B0E0B5D92C6ED308DFA9CCBB25C2FC5E90E16CD555E12C523F1FDB3D7052DEF",
+          "PublicationFormalization/H1053/F05B9U6P7S5Rank.olean.server": "2F5CAB781314956B7F755C60348F12C6459F28447EF60D6509871EEA528C2DCB",
+          "PublicationFormalization/H1053/F05B9U6P7S5Rank.olean.private": "A4FBAA862EFD50B7823B12274C59888191AD2419908B5E8C1127798BA93C7FD8"
+        },
+        "new_objects": {
+          "PublicationFormalization/H1053/F05B9U6P7S5Rank.olean": {
+            "size_bytes": 28544,
+            "sha256": "383c558706f1b9344b0d5ab8d9f9d3492b8caa30ac87ad559618d5dff0821409"
+          },
+          "PublicationFormalization/H1053/F05B9U6P7S5Rank.olean.server": {
+            "size_bytes": 4520,
+            "sha256": "747ca56e852557c83c427c36c4d06cc12a3f15e14cb41c44a789579d23b944a0"
+          },
+          "PublicationFormalization/H1053/F05B9U6P7S5Rank.olean.private": {
+            "size_bytes": 348160,
+            "sha256": "c8317404d44684e0d56376d5c45063d4533c3aea75d6f98204837d00a2547217"
+          }
+        },
+        "setup_sha256": "c5ef3a7dbdeff790c86f1a52a2be51ddedf05d25dedaaa9d996a048f05d6605c",
+        "exit_code": 0,
+        "elapsed_seconds": 40.54699999999866,
+        "command": [
+          "LEAN_BIN/lean.exe",
+          "-j",
+          "1",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "--setup",
+          "OVERLAY/F05B9U6P7S5Rank.setup.json",
+          "-o",
+          "OVERLAY/lib/lean/PublicationFormalization/H1053/F05B9U6P7S5Rank.olean",
+          "PublicationFormalization/H1053/F05B9U6P7S5Rank.lean"
+        ],
+        "transcript": {
+          "log": "logs/v55-rank-repair-F05B9U6P7S5Rank.log",
+          "sha256": "34a45e184929c92a7da15fafe9f524615c7b4d0b9c03e0a923cc37ad54a1f809"
+        }
+      },
+      {
+        "module": "PublicationFormalization.H1053.F05B9U6P8S4Rank",
+        "source": "PublicationFormalization/H1053/F05B9U6P8S4Rank.lean",
+        "source_sha256": "03BDDFA5C868048A58E3ACA24BBD782B555FBFEE5BCB01EEED98D42868C44476",
+        "old_objects_sha256": {
+          "PublicationFormalization/H1053/F05B9U6P8S4Rank.olean": "B4EFED26A77480DDAC6F6BF0BB25273FC0CFF8585C5F9277C8F8E35A5535D944",
+          "PublicationFormalization/H1053/F05B9U6P8S4Rank.olean.server": "BDE3DAC4D9A87D201723D3274A270794B1A916901B7946C3689871FAC37EA947",
+          "PublicationFormalization/H1053/F05B9U6P8S4Rank.olean.private": "2DCA983F193B90B15A9317B000F164DCDB1A5ADAE0612ABFB0076A6B70D6AC2C"
+        },
+        "new_objects": {
+          "PublicationFormalization/H1053/F05B9U6P8S4Rank.olean": {
+            "size_bytes": 25936,
+            "sha256": "c5dc0da463d533f0ed35335175072e24acd3020b84304ac3a25290272791b991"
+          },
+          "PublicationFormalization/H1053/F05B9U6P8S4Rank.olean.server": {
+            "size_bytes": 3208,
+            "sha256": "e085586c45b210dced9f78ac222b1a5999371da39385909b231058a614b0a93f"
+          },
+          "PublicationFormalization/H1053/F05B9U6P8S4Rank.olean.private": {
+            "size_bytes": 197736,
+            "sha256": "9a9100853df97f6a65e429d68415d84f00250c9173542be10969a2e02da0dcd3"
+          }
+        },
+        "setup_sha256": "71e828fab19061c77be04a8733e841201748900955c14f34caf949c952b70bb6",
+        "exit_code": 0,
+        "elapsed_seconds": 41.125,
+        "command": [
+          "LEAN_BIN/lean.exe",
+          "-j",
+          "1",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "--setup",
+          "OVERLAY/F05B9U6P8S4Rank.setup.json",
+          "-o",
+          "OVERLAY/lib/lean/PublicationFormalization/H1053/F05B9U6P8S4Rank.olean",
+          "PublicationFormalization/H1053/F05B9U6P8S4Rank.lean"
+        ],
+        "transcript": {
+          "log": "logs/v55-rank-repair-F05B9U6P8S4Rank.log",
+          "sha256": "c57320c1b0cd8810b01d9a80fefd2ef6698f846214a3234bfa59f265aa1d1764"
+        }
+      }
+    ]
+  },
+  "affected_proof_checks": {
+    "preparation_receipt_sha256": "58f693e7c543d844a9b758c25f7eb64155d2ea0308d28cd48777fb0bca4155a1",
+    "native_receipt_sha256": "c3c9bc0cafe2ff27748f997e50b8d7566b73a53627d19536a5916f516d578265",
+    "checked_proofs": [
+      {
+        "file": "rank-1.ndjson",
+        "sha256": "ab308c56a07211b2d6ef1fc9c603663185d990a7832ee50d7fb613d0306124b3",
+        "size_bytes": 47234597,
+        "root": "_private.PublicationFormalization.H1053.F05B9U6P7S5Rank.0.PublicationFormalization.H1053.squares",
+        "declarations": 10037,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "file": "rank-2.ndjson",
+        "sha256": "99905a8c501fee49c9f9134dd43ad1d78826ffdbc296b4d63a497ed22162916f",
+        "size_bytes": 47227437,
+        "root": "_private.PublicationFormalization.H1053.F05B9U6P8S4Rank.0.PublicationFormalization.H1053.squares",
+        "declarations": 10055,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "runs": [
+      {
+        "file": "rank-1.ndjson",
+        "roots": [
+          "_private.PublicationFormalization.H1053.F05B9U6P7S5Rank.0.PublicationFormalization.H1053.squares"
+        ],
+        "exit_code": 0,
+        "accepted": true,
+        "seconds": 11.56300000000192,
+        "expected_additions": 10034,
+        "input_sha256": "ab308c56a07211b2d6ef1fc9c603663185d990a7832ee50d7fb613d0306124b3",
+        "checker_sha256": "51f6b4098bb0d5b4a4de5c5f8501fac0c53d7236137b3f32d56b7e2717d05853",
+        "mode": "lean-default",
+        "resource_usage": {
+          "peak_private_commit_bytes": 140582912,
+          "peak_working_set_bytes": 165875712,
+          "cpu_seconds": 8.703
+        },
+        "command": [
+          "CHECKER_BIN/leanchecker.exe",
+          "--from-export",
+          "AFFECTED_EXPORTS/rank-1.ndjson"
+        ],
+        "transcript": {
+          "log": "logs/v55-rank-repair-lean-default-rank-1.log",
+          "sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+        }
+      },
+      {
+        "file": "rank-2.ndjson",
+        "roots": [
+          "_private.PublicationFormalization.H1053.F05B9U6P8S4Rank.0.PublicationFormalization.H1053.squares"
+        ],
+        "exit_code": 0,
+        "accepted": true,
+        "seconds": 10.093999999997322,
+        "expected_additions": 10052,
+        "input_sha256": "99905a8c501fee49c9f9134dd43ad1d78826ffdbc296b4d63a497ed22162916f",
+        "checker_sha256": "51f6b4098bb0d5b4a4de5c5f8501fac0c53d7236137b3f32d56b7e2717d05853",
+        "mode": "lean-default",
+        "resource_usage": {
+          "peak_private_commit_bytes": 140468224,
+          "peak_working_set_bytes": 166838272,
+          "cpu_seconds": 9.0
+        },
+        "command": [
+          "CHECKER_BIN/leanchecker.exe",
+          "--from-export",
+          "AFFECTED_EXPORTS/rank-2.ndjson"
+        ],
+        "transcript": {
+          "log": "logs/v55-rank-repair-lean-default-rank-2.log",
+          "sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+        }
+      },
+      {
+        "file": "rank-1.ndjson",
+        "roots": [
+          "_private.PublicationFormalization.H1053.F05B9U6P7S5Rank.0.PublicationFormalization.H1053.squares"
+        ],
+        "exit_code": 0,
+        "accepted": true,
+        "seconds": 13.219000000004598,
+        "expected_additions": 10034,
+        "input_sha256": "ab308c56a07211b2d6ef1fc9c603663185d990a7832ee50d7fb613d0306124b3",
+        "checker_sha256": "fd62cbb629b07e0b6a41d1fca2b3fcdfeb69ee6f69055ec891bb0842396011df",
+        "mode": "lean4lean",
+        "resource_usage": {
+          "peak_private_commit_bytes": 138018816,
+          "peak_working_set_bytes": 142319616,
+          "cpu_seconds": 11.016
+        },
+        "command": [
+          "CHECKER_BIN/lean4lean.exe",
+          "--verbose",
+          "--import",
+          "AFFECTED_EXPORTS/rank-1.ndjson"
+        ],
+        "transcript": {
+          "log": "logs/v55-rank-repair-lean4lean-rank-1.log",
+          "sha256": "498da7e21b181d6ea3040653a0f5cb1db0f3bcf5002343cef07c25ef5c038be1"
+        }
+      },
+      {
+        "file": "rank-2.ndjson",
+        "roots": [
+          "_private.PublicationFormalization.H1053.F05B9U6P8S4Rank.0.PublicationFormalization.H1053.squares"
+        ],
+        "exit_code": 0,
+        "accepted": true,
+        "seconds": 14.31300000000192,
+        "expected_additions": 10052,
+        "input_sha256": "99905a8c501fee49c9f9134dd43ad1d78826ffdbc296b4d63a497ed22162916f",
+        "checker_sha256": "fd62cbb629b07e0b6a41d1fca2b3fcdfeb69ee6f69055ec891bb0842396011df",
+        "mode": "lean4lean",
+        "resource_usage": {
+          "peak_private_commit_bytes": 137977856,
+          "peak_working_set_bytes": 142270464,
+          "cpu_seconds": 11.094
+        },
+        "command": [
+          "CHECKER_BIN/lean4lean.exe",
+          "--verbose",
+          "--import",
+          "AFFECTED_EXPORTS/rank-2.ndjson"
+        ],
+        "transcript": {
+          "log": "logs/v55-rank-repair-lean4lean-rank-2.log",
+          "sha256": "29eb75f3ac1874b530083df8234d58d74bd0314d5cb553b03678ae865b6a0a6b"
+        }
+      }
+    ],
+    "scope": "Only the two changed unconditional proof dependency closures."
+  },
+  "first_repair_reproduction": {
+    "terminal_receipt_sha256": "893e20e853220a06aa4934681bacf8f87ca9513b0fa6b8b7bdcd4f35ddbb0bfa",
+    "output": {
+      "size_bytes": 19649256801,
+      "sha256": "a84d021994eab36bd75a5eab914ad71f78446ba2c2b7c733fc84f22a4cb2912b"
+    },
+    "exit_code": 0,
+    "transcript": {
+      "log": "logs/v55-first-repair-reproduction.log",
+      "sha256": "75d8f47ac3df991e33000f980f15839d4e165da5e1bc40de05015afab16eda78"
+    }
+  },
+  "reproduction": {
+    "script_sha256": "d8093603612dcec75d48e8c15c9dfe3b95a2291a697a5b3da655816a54330323",
+    "first_script_sha256": "1f842b542866f941acc6f4a31b056d3f0f05679339abb49c8b1e5e462455224f",
+    "command": [
+      "python",
+      "-B",
+      "scripts/repair_v55_solution_v2.py",
+      "ORIGINAL/solution.ndjson",
+      "docs/verification/theorem-1-2-v55-repaired-exports-v1.json",
+      "docs/verification/theorem-1-2-v55-repaired-exports-v2.json",
+      "EXPORTS/solution.ndjson"
+    ]
+  }
+}

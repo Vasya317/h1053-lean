@@ -1,0 +1,190 @@
+{
+  "schema": "h1053-bound-reader-application-v1",
+  "results": [
+    "Example 1.3",
+    "Lemma 3.2"
+  ],
+  "scope": "Zero linear radical for the degree-one and degree-two pairing in the three-variable squarefree quotient over Q.",
+  "source": "examples/consumer/ImportSquarefreePairing.lean",
+  "applied_declaration": "PublicationFormalization.H1053.h1053MonomialPerfectPairing",
+  "consequence": "squarefreeLinearRadicalZero",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "examples/consumer/ImportSquarefreePairing.lean"
+  ],
+  "proof_object_provenance": {
+    "PublicationFormalization/H1053/DegreeWindow.lean": {
+      "source_sha256": "6c523315bc84dc562cc62c54fc45ad351ad86e696d8d2eed7e0966c74b2990c3",
+      "olean_sha256": "14009b0a3a3ed24707e891af9a24a5a5d1d5124d2a374cacb960200697860a23"
+    },
+    "PublicationFormalization/H1053/EliminationReplay.lean": {
+      "source_sha256": "43d495cc613e75d917b4a943f99caa3ac81a62307baf8d24f1a23e4b3b40a10f",
+      "olean_sha256": "89e10c387a8492a12b8001581fd4aa88980c6449f4d97502a687c6e571da4926"
+    },
+    "PublicationFormalization/H1053/F03ConormalCount.lean": {
+      "source_sha256": "5bc29ed5b90e3a2803d3441f38ffff20eca67ad498a7e069de9beaa6530ab27f",
+      "olean_sha256": "5e2aa03546bc54b452af63edb823ee874eedea9cccc58b7dfdd14aec4dd02071"
+    },
+    "PublicationFormalization/H1053/F03MinorDifferential.lean": {
+      "source_sha256": "777f6b6b2ff8783027e259f643f190c0b174174f8b2bbdca74a738838893f16f",
+      "olean_sha256": "32c23fcdd1cddba9ffe1d9173728ed704427c389ae0cba11a9970169340d8153"
+    },
+    "PublicationFormalization/H1053/F03MomentEnvelope.lean": {
+      "source_sha256": "81ad8caf433ca8d7dce78fced8d83ae1f874b2a159ba8d717af6e341a3c4f4cf",
+      "olean_sha256": "903a9365cea44fe343af6a4ae8cdb0ad9ca3f526f6db0030fabea3ce069a7b3f"
+    },
+    "PublicationFormalization/H1053/F03SoclePairing.lean": {
+      "source_sha256": "e3460900e5ce1bf5767f0b6175d4cf38ce3f89905191f8d3795fda83d379c39f",
+      "olean_sha256": "dd4c2b9c9986c5c3d1dee56c9c4cd60030fa053fa0eb676ec04633b884dda301"
+    },
+    "PublicationFormalization/H1053/F06AffineKernelCharts.lean": {
+      "source_sha256": "ab9140afeac8eb13379a577a361171781555dc78153ca7c183f725be49c93b04",
+      "olean_sha256": "6872793f8f134f47a204c2e316dfe04370413065b028a54481d271292567c31c"
+    },
+    "PublicationFormalization/H1053/F06AnnihilatorMatrix.lean": {
+      "source_sha256": "43fab88aacee0cefb6ff7f29cdc8c6f711db2495d089ea2f779a322e7135eef9",
+      "olean_sha256": "a66b2b5dace5b77f00f048ad29b83282da471d12a0e76988e488139aae905660"
+    },
+    "PublicationFormalization/H1053/F06AnnihilatorRatio.lean": {
+      "source_sha256": "31e2a19dc85fd5624b015f438ec6e4ec67da34482e611571deb01200ad93fa53",
+      "olean_sha256": "1608e646dbbafb021b18cabecfe8aea1b4d10a687e5d40807b857e274b3e33b1"
+    },
+    "PublicationFormalization/H1053/F06ArchiveRank.lean": {
+      "source_sha256": "97ac8ed83f9a3f732b77b02c297916c6067382a9edc449f2a399afa5cdf61f54",
+      "olean_sha256": "d75d64c7cea6bb1d4b07f40e7e46306e9c56cc638ef4b33df845ca964e0105a6"
+    },
+    "PublicationFormalization/H1053/F06BaseHilbert.lean": {
+      "source_sha256": "5c5e9335dedd670949744414a2e2e9c273aa92baaf6ae3ba8e27f4f8e34af972",
+      "olean_sha256": "613ecf20d8135cac6b47f4a559974ef3f94ed429ed839eae0a585d59a6617a0c"
+    },
+    "PublicationFormalization/H1053/F06BoundaryRanks.lean": {
+      "source_sha256": "c3965800ee08d4a71249b74a5cb72236f5413f39922db237ccc4a0f660ed5c6c",
+      "olean_sha256": "221e013b05b14ea8fdacac3e6ffa986fd85d7433e74f757d410ab0dc708d3cee"
+    },
+    "PublicationFormalization/H1053/F06CommonCoefficients.lean": {
+      "source_sha256": "bcfcea82ab4b3bae8850b123176aef36b092a0a571eb02afe1b832303fa833eb",
+      "olean_sha256": "090543931877a394f57108f69bf7109ab3664bfc8b4438d90910250871af1bf5"
+    },
+    "PublicationFormalization/H1053/F06CoordinateAnnihilator.lean": {
+      "source_sha256": "9acef8d5e8875f014fba5da5088f3d6cfeb47efcd9c693d7031fc4b89e719079",
+      "olean_sha256": "9032c5cc8b7600261a56e9f74c4fc28f52767ce0f1fcd6a80d4a6a7d9773166e"
+    },
+    "PublicationFormalization/H1053/F06CountVector.lean": {
+      "source_sha256": "26986e8bc5057a5d92ac82af73b2652bcb9dc6c894588eed242ecad36a6aeb34",
+      "olean_sha256": "f48d22e14cd0762dc237e281bfef4fbaa04c751b2a1a50cbeb188a014107572e"
+    },
+    "PublicationFormalization/H1053/F06Enumeration.lean": {
+      "source_sha256": "6fd11422882129e926268130527348af2971030ec7c48ebbc39c95188605ff07",
+      "olean_sha256": "c2063d1685ea8601c38b4702464d6f9c9b3e2661cffb3c0c38addd858f216a11"
+    },
+    "PublicationFormalization/H1053/F06GrassmannCharts.lean": {
+      "source_sha256": "6ee990a943a198b8f2f51c884cd53d09dc05dbffe906945d7a83b72658bdaecb",
+      "olean_sha256": "12b26f799cf477fc8f9e6b8f256c3520eee3d29f5aad21668884f1e3df055bd7"
+    },
+    "PublicationFormalization/H1053/F06HilbertSeries.lean": {
+      "source_sha256": "6d8e190c567d5e3a9539f939820a2b1e0569b13b4421ce75800e1753be70edb6",
+      "olean_sha256": "5030d0d7d9ee640d211b2955362b57723868bedb5df05cc30c5c9b03b63b716d"
+    },
+    "PublicationFormalization/H1053/F06HilbertUnimodality.lean": {
+      "source_sha256": "67d3a3d14e2f7e265ff4db54db42a8f9389ae0fb12257f2bc6d7d685f288ad4a",
+      "olean_sha256": "ec3212bd1d04c9ed7bcfbb99a47f8860bbc2fbe84e61618e17db8f565594a6f2"
+    },
+    "PublicationFormalization/H1053/F06IdealLayer.lean": {
+      "source_sha256": "7fcd005a967efbc210c479649fad064e3f6c42b4322606634f413139f0f2ff18",
+      "olean_sha256": "e0d4215b22d2c42b6b42aba5d1eba6a23250f874755d2b34fa52917365c30e1e"
+    },
+    "PublicationFormalization/H1053/F06KernelPivotMinor.lean": {
+      "source_sha256": "2163ce9f182217fede3d967ad73a4539ef8ad4aa7f40106079a8768507e3a877",
+      "olean_sha256": "f913094ec4489f6ef432a59ad8ce3b26f02d679aaaa476b4b610b7ce824c12dc"
+    },
+    "PublicationFormalization/H1053/F06LefschetzOperators.lean": {
+      "source_sha256": "21270d1717d92ee42d6c0681810b158ba0975ddbdd8c02a9985fd818764eddca",
+      "olean_sha256": "1f15f30f40278c80f7ef7b081f59e2444250be9298abe8d9cd41373357894a93"
+    },
+    "PublicationFormalization/H1053/F06LefschetzRanks.lean": {
+      "source_sha256": "650af7ea2b59b565849d334f0054c44ee1ea6ecf7f8f63f067e879da2286ef02",
+      "olean_sha256": "b0ee8f3cd849d78557437dcaf04443c9a321a1dd7f221c57e379e94c11451824"
+    },
+    "PublicationFormalization/H1053/F06LinearAnnihilatorPivot.lean": {
+      "source_sha256": "710f21af3379b54f11cca2c9a12a18dc131b2685f913029ded294602ee0de24b",
+      "olean_sha256": "e6b2c3d0cc76b46ae4ad6fd82b780815278a915f3800c3ce0843ba8986f5fe85"
+    },
+    "PublicationFormalization/H1053/F06LinearLayerBounds.lean": {
+      "source_sha256": "d95b0e57db959da98ce2c8d179100301aa4e12399c9b5ad1338f49869b372aad",
+      "olean_sha256": "db4911d4b5bf5a8a86a8d726c2ccf0cd90dbfc525853ddd84e8c0e0cb88bc41c"
+    },
+    "PublicationFormalization/H1053/F06MonomialMatrices.lean": {
+      "source_sha256": "72a806a75f6c6d5d41fcb9118c240a34867ee0725e8ac3b56d24d920804c77f3",
+      "olean_sha256": "5a99ebbfb5fe7c4e23a5b2291cc937c78c064e8fb85084b9520c15ef09b35e7f"
+    },
+    "PublicationFormalization/H1053/F06MonomialShadow.lean": {
+      "source_sha256": "4aeb8e636f0cbeae519359bc00ddfa412e7580d1546ad02615f5bbd815eb6b4a",
+      "olean_sha256": "11f408ee7e56dcf9a8a8d3edd5b68f9f848b537c7064ec74e2a93804cbe528b3"
+    },
+    "PublicationFormalization/H1053/F06PackedRows.lean": {
+      "source_sha256": "1d1ccd9493d0c2679dd831307070113dc1f0bb192a01b900eeb037c1cc8d3ee8",
+      "olean_sha256": "852676b4395410f5bf5e27ad9d3920467e2018ffcc6ccc6c5e36b99b72fe1111"
+    },
+    "PublicationFormalization/H1053/F06ProjectiveKernelCharts.lean": {
+      "source_sha256": "8cee21b0ce1b27e5bc9a4e6942c84c358a9b0967fc156baaca338c27ce0849ff",
+      "olean_sha256": "40d89124f8d786133b3ad37b761b9298fb5316fa4ba2e17cc0608d680a0096fc"
+    },
+    "PublicationFormalization/H1053/F06RationalIncidence.lean": {
+      "source_sha256": "8647b51e2825f671de4adcb84c1a6040a4b98d160ae67f35a8e03e6ca39593a1",
+      "olean_sha256": "8ed2c66e5e2aa20e8a91065a5f0d5109c501f8c50007996b8ed103d0a4fccf8b"
+    },
+    "PublicationFormalization/H1053/F06SocleConstraintMatrix.lean": {
+      "source_sha256": "98aa0659678137e7cefb50a1fed0a70c87fd3760b82705be1c0b7171751e902b",
+      "olean_sha256": "b672e81cab03e91e933e153a81a4b617c9d2d2da5cb5a8398ffbb74723d3b00f"
+    },
+    "PublicationFormalization/H1053/F06SocleIncidence.lean": {
+      "source_sha256": "9314ce50f0646848ae8b62ae5d52b5ce3a2618a7d8af6cb07c6cbd22924df7f7",
+      "olean_sha256": "36a9d8110cff741cfd5af16310452ce68a8efbf6625f56caa986880851d817be"
+    },
+    "PublicationFormalization/H1053/F06UpperLayerAssembly.lean": {
+      "source_sha256": "1f3844039d41f11d722d9a90c33fdc22e232e6708e369050d4783c300a43e471",
+      "olean_sha256": "a0a61da6b29873aaaf8d5c5d3d778b2d7858a19c8b9abcfb06a1a0cc03913906"
+    },
+    "PublicationFormalization/H1053/GenericRanks.lean": {
+      "source_sha256": "e9deea82368c7137afbe8f68d942931dbced02caa9c566d388599451ae7c0685",
+      "olean_sha256": "9955198c02449ee7dedf039ebde42d190ae74cca1e4d0accf4571831bfa9e995"
+    },
+    "PublicationFormalization/H1053/LateProduct.lean": {
+      "source_sha256": "11a25b559a3a6274d4eb2a1a39e2d83947c6e6e743a8810c596cb1a48f843e35",
+      "olean_sha256": "e4dfaffdbbf3cc42b4e86c8156e81818aed709ed10148b27bfe7d178ee257c04"
+    },
+    "PublicationFormalization/H1053/ModularMinor.lean": {
+      "source_sha256": "a15adcad09bf2ac03a43724a652666cbd9ade9e784f07138e61e169ddd3de322",
+      "olean_sha256": "698d69f08041abd0aa95fe5c1e1f57d187cdeca2fbc7b8f0a9c7ae3cfbc997fd"
+    },
+    "PublicationFormalization/H1053/MonomialPerfectPairingManuscript.lean": {
+      "source_sha256": "9b6bc8f253d6af610fb5e596a41917055195e2972663dd5bccf3ca735efff201",
+      "olean_sha256": "a2d1ede233d101eaeb59009748c0ccf294297fafc36c93908d90ddd96357e3c2"
+    }
+  },
+  "resource_limits": {
+    "cpu_percent": 50,
+    "memory_mib": 4096
+  },
+  "peak_job_commit_mib": 2824.7,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/squarefree-pairing-application-v1.log",
+    "sha256": "18337ae73473cb17e0a2d138f6f635016e886aafa9ba77643d45307a4a1af8c6",
+    "original_log_sha256": "cbd92a702062f3230c91cf601d1d622097bb2c33eb2349a1cfb1d5b87e680153",
+    "inputs_sha256": {
+      "docs/verification/compact-independent-build-v1.json": "e5be5317b7b6350a31ac6de9443a428e4cbc16fdb48f5605abea4da434fa54cd",
+      "examples/consumer/ImportSquarefreePairing.lean": "7dd2a567d36295cdc2a49b7da5989d3f5093b393768a96c370d4655a7f1205b4"
+    }
+  }
+}

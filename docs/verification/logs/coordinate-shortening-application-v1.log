@@ -1,0 +1,27 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 4096 MiB
+{
+  "published_declaration": "PublicationFormalization.H1053.h1053CoordinateShorteningManuscriptR2",
+  "root_receipt_sha256": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+  "verified_closure": {
+    "stage": "h1053-00-coordinate-shortening-manuscript-v30-r2-pinned-v1",
+    "plan_sha256": "C249301F80B9F1B3E063D0DAC4E1D0226C3E43E76A742FCAA0BBB120628870B1",
+    "receipts": [
+      [
+        "CoordinateShorteningManuscriptR2",
+        "1168D6048FBC1E17BECD57475F9A6AC678C9C959E4A5A800BE26F477BD61CC85",
+        "4D39CFA87CC60FB980B07FEA728D790211E901C370249A90A1D9637F8FF1AD0A"
+      ]
+    ],
+    "terminal_manifest_sha256": "F855B65482E8828DBB79044AD542EF3A4EC42027FA2BBCC4C6B93AFB3E431A38",
+    "closure_members": 276
+  },
+  "example_sha256": "5d91f4f10b888cdac4ded136b3a4e0bbb0a832549c4ab9c90c3df5208d6a1b23"
+}
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportCoordinateShortening.lean
+'_private.examples.consumer.ImportCoordinateShortening.0.H1053Consumer.shortenSecondCap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: shortenSecondCap; source SHA-256 5d91f4f10b888cdac4ded136b3a4e0bbb0a832549c4ab9c90c3df5208d6a1b23
+Peak sampled working-set sum: 835.9 MiB; Windows job memory peak counter: 2876.3 MiB

@@ -1,0 +1,27 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 4096 MiB
+{
+  "published_declaration": "PublicationFormalization.H1053.h1053LinearBlocksManuscript",
+  "root_receipt_sha256": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+  "verified_closure": {
+    "stage": "h1053-linear-blocks-v25-r2-pinned-v1",
+    "plan_sha256": "4056DF565B23EA331B517325B54B9B417FF12B3EE19BB777AA262E4AD05A6DF8",
+    "receipts": [
+      [
+        "LinearBlocksManuscript",
+        "092CDC2F5416F222B5ACE1258326356EEF5A956086983CD1AC5C6F325DE6C290",
+        "3D49661F26561D530E8ACC440E691D365FB22073407358C4C05269805E52628A"
+      ]
+    ],
+    "terminal_manifest_sha256": "62CA3DA4C75987486F6D5D4EDB21ABC150C75D4AA09AD09B1D2623440FDDED2D",
+    "closure_members": 198
+  },
+  "example_sha256": "23a0152fb35d49a8d1960e43ccf371f65229b8803839511739742f61eedc5abe"
+}
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportLinearBlocks.lean
+'_private.examples.consumer.ImportLinearBlocks.0.H1053Consumer.linearBlocksRankFive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: linearBlocksRankFive; source SHA-256 23a0152fb35d49a8d1960e43ccf371f65229b8803839511739742f61eedc5abe
+Peak sampled working-set sum: 814.3 MiB; Windows job memory peak counter: 2872.5 MiB

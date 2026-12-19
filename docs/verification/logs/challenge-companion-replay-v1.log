@@ -1,0 +1,33 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 4096 MiB
+PASS: comparator.json, 128 first-party files and no proof-source import
+PASS: comparator/archived/mixed-b9.json, 101 first-party files and no proof-source import
+PASS: comparator/archived/two-late-mixed.json, 176 first-party files and no proof-source import
+PASS: comparator/archived/two-late-v2.json, 176 first-party files and no proof-source import
+PASS: comparator/corollary-6-7.json, 142 first-party files and no proof-source import
+PASS: comparator/series/theorem-9-10.json, 117 first-party files and no proof-source import
+PASS: comparator/series/theorem-9-4-v2.json, 71 first-party files and no proof-source import
+PASS: comparator/series/theorem-9-5.json, 76 first-party files and no proof-source import
+PASS: comparator/series/theorem-9-6.json, 73 first-party files and no proof-source import
+PASS: comparator/series/theorem-9-7.json, 145 first-party files and no proof-source import
+PASS: comparator/series/theorem-9-8.json, 170 first-party files and no proof-source import
+PASS: comparator/series/theorem-9-9.json, 157 first-party files and no proof-source import
+PASS: comparator/theorem-6-3.json, 139 first-party files and no proof-source import
+PASS: comparator/theorem-9-2.json, 58 first-party files and no proof-source import
+PASS: exact archived audit output reproduced by check_challenge_source_imports.py
+PASS: comparator.json, 1 exact wrappers and no named published proof
+PASS: comparator/archived/mixed-b9.json, 1 exact wrappers and no named published proof
+PASS: comparator/archived/two-late-mixed.json, 1 exact wrappers and no named published proof
+PASS: comparator/archived/two-late-v2.json, 2 exact wrappers and no named published proof
+PASS: comparator/corollary-6-7.json, 1 exact wrappers and no named published proof
+PASS: comparator/series/theorem-9-10.json, 1 exact wrappers and no named published proof
+PASS: comparator/series/theorem-9-4-v2.json, 1 exact wrappers and no named published proof
+PASS: comparator/series/theorem-9-5.json, 1 exact wrappers and no named published proof
+PASS: comparator/series/theorem-9-6.json, 1 exact wrappers and no named published proof
+PASS: comparator/series/theorem-9-7.json, 1 exact wrappers and no named published proof
+PASS: comparator/series/theorem-9-8.json, 1 exact wrappers and no named published proof
+PASS: comparator/series/theorem-9-9.json, 1 exact wrappers and no named published proof
+PASS: comparator/theorem-6-3.json, 1 exact wrappers and no named published proof
+PASS: comparator/theorem-9-2.json, 1 exact wrappers and no named published proof
+PASS: exact archived audit output reproduced by check_challenge_independence.py
+Peak sampled working-set sum: 311.0 MiB; Windows job memory peak counter: 287.6 MiB

@@ -1,0 +1,57 @@
+{
+  "schema": "h1053-v55-repaired-solution-axioms-v2",
+  "assembly_sha256": "36dfd8c8b268688433bba4caa21415abaab36772a095808220b7bca9450c396b",
+  "local_receipt_sha256": "fb288df8cb7ae5ce5a1e3fae999a237da8aa9a1055576ac90a190b513cd1ee60",
+  "report": {
+    "input": {
+      "size_bytes": 19649257335,
+      "sha256": "220732792d556fa85b18a13de8bfc02eebb0a384c328244872119b76cd93d5b1"
+    },
+    "name_records": 28136886,
+    "axioms": [
+      {
+        "segments": [
+          "propext"
+        ],
+        "byte_offset": 9897,
+        "permitted": true
+      },
+      {
+        "segments": [
+          "Quot",
+          "sound"
+        ],
+        "byte_offset": 10688,
+        "permitted": true
+      },
+      {
+        "segments": [
+          "Classical",
+          "choice"
+        ],
+        "byte_offset": 12966,
+        "permitted": true
+      }
+    ],
+    "all_exported_axioms_permitted": true,
+    "scope": "Inventory of canonical axiom records only. No kernel, reachability, or Comparator verdict."
+  },
+  "run": {
+    "exit_code": 0,
+    "scanner_sha256": "89d321d9adf7cd713c40443fb3d758b6a025d51f98cef54299d84ae7f1c0407a",
+    "reproducer_sha256": "a8d81b63f15442e94b1e43d9850a2ae678fb95f13eb5bf8903224686a3037ce7",
+    "configuration_sha256": "9dc5003de4cfd6c79a23c491bebe2bf2b204adeb1aa42c036b976baf2a52c7b9",
+    "command": [
+      "python",
+      "-B",
+      "scripts/check_v55_repaired_axioms.py",
+      "EXPORTS/solution.ndjson",
+      "docs/verification/theorem-1-2-v55-repaired-exports-v2.json"
+    ],
+    "original_controller_log_sha256": "72434150d20fdf037ae7178d7e84d974a5cda78545b454dfb622f767e331a068",
+    "transcript": {
+      "log": "logs/v55-final-solution-axioms.log",
+      "sha256": "e8f9b75f4d08644f90f8a85b8de17aedc563140dc91780f718b24e73bfa5bda1"
+    }
+  }
+}

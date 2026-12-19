@@ -1,0 +1,15 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 8192 MiB
+Archived source SHA-256: 32fdd1b14c6079a71b98f070cc6f2a740159a13d15d820686d40ea98a781ca6c
+Derived split source SHA-256: 5487d8ebff00562cf148d5ffd6f196959a384161270a7e0823a7654f508da18d
+'PublicationFormalization.H1053.f05B5BoundaryCoverCounts' does not depend on any axioms
+'PublicationFormalization.H1053.f05B5Boundary_minimalCoverRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PublicationFormalization.H1053.f05B5Boundary_reduceCover' depends on axioms: [propext, Quot.sound]
+PASS: exact archived type for PublicationFormalization.H1053.f05B5BoundaryCoverCounts
+PASS: exact archived type for PublicationFormalization.H1053.f05B5Boundary_minimalCoverRank
+PASS: exact archived type for PublicationFormalization.H1053.f05B5Boundary_reduceCover
+PASS: 18 boundary rows, two theorem types and one definition body
+{"F05B5BoundaryCoverReplay.olean": "70dd8a9f99ff2ec963480851d1a1d3d9c7524cd9bb86b4acf097449b790b2ea1", "F05B5BoundaryCoverReplay.olean.private": "9451910dcab6c252d8e2648a8d893f98cb3253b8c1422f9e591b18189679545e", "F05B5BoundaryCoverReplay.olean.server": "ac4a53d8479852b1fd555b2e18085f84ce401aef49b0a4afc7b9f491f54d5b83"}
+Peak sampled working-set sum: 2251.4 MiB; Windows job memory peak counter: 4171.5 MiB

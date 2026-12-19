@@ -1,0 +1,60 @@
+{
+  "scope": "Exact record permutation for a strict declaration-order kernel. No proof-body, symbol, primitive index, or declaration record changes relative to the repaired Solution.",
+  "status": "record_permutation_verified",
+  "source_sha256": "220732792d556fa85b18a13de8bfc02eebb0a384c328244872119b76cd93d5b1",
+  "source_bytes": 19649257335,
+  "output_sha256": "461a00c445d50684a9a8ba7e2a0057bb8e9497468a39ba84c56b5c87c1452287",
+  "output_bytes": 19649257335,
+  "original_order_source": {
+    "input_sha256": "f54415e45784b7a8a4641824fca468bdaaa82cadc18e8c2545ca9faa2e67b5fc",
+    "primitive_sequence_sha256": "32ad4d4c30e994e589168dc091e45f00665282ebb80eb755e5c6665fcf0ca81c",
+    "unchanged_declaration_sequence_sha256": "e6a698733ffbca7d07b916d2cb8698307da558f1bde0ffcb62da44b258597957",
+    "all_declaration_sequence_sha256": "4c5d2ec949f02a2028ae3203ea916337810b55a5de5128fcb37ba6e9504119c5",
+    "declaration_records": 2787559,
+    "moved_declarations": 6
+  },
+  "repaired_source": {
+    "input_sha256": "220732792d556fa85b18a13de8bfc02eebb0a384c328244872119b76cd93d5b1",
+    "primitive_sequence_sha256": "32ad4d4c30e994e589168dc091e45f00665282ebb80eb755e5c6665fcf0ca81c",
+    "unchanged_declaration_sequence_sha256": "e6a698733ffbca7d07b916d2cb8698307da558f1bde0ffcb62da44b258597957",
+    "all_declaration_sequence_sha256": "3d049c0e4caa84938ffb0f8937daced871e22dd51594328c6be7ad78dcf19c0c",
+    "declaration_records": 2787559,
+    "moved_declarations": 6
+  },
+  "moved_declarations": [
+    {
+      "name_id": 323448,
+      "original_row_sha256": "e71ae270463727ea6c681986968ee4d07a4609b29f47d2a563f0414c5e2bcb9b",
+      "fresh_row_sha256": "5906dd85b389fa70ca2f6d3c6c58fcf55dcd8c7cfd6a17a763fe8d934b8099ff"
+    },
+    {
+      "name_id": 323906,
+      "original_row_sha256": "3ab1ae782fde7992337434b93a53f3143849ece242edbaa4fa7120d22454a728",
+      "fresh_row_sha256": "2ddc9d18d6c6b3aed33da00bf67ce66ac60d94e358b0209a95f8758baf4d400f"
+    },
+    {
+      "name_id": 324290,
+      "original_row_sha256": "c744434f3c6a29f63e3aac12eac90c3f6e39903feebdb9f496f50061dac9e966",
+      "fresh_row_sha256": "4157d61191b2f4322649b5b79814b01e1a553bb4c0564275297e6ef25e6d3227"
+    },
+    {
+      "name_id": 324459,
+      "original_row_sha256": "ae4d9cfd542fbee5b13ee14c97d61ff9d3bb45fba13faa7f6648dd5bd2f85c36",
+      "fresh_row_sha256": "f78e872d5063fbbd4dba0bf9e2b9d25de58c5ae785617cf72793319dc7d66cdd"
+    },
+    {
+      "name_id": 323582,
+      "original_row_sha256": "4bde6deab1c8b2c12fbd01a31f1dd25c8c72efda053532090a0435df1faec448",
+      "fresh_row_sha256": "0ce4afe8895961912e20b01c4d214361cc96c798c0a8933c1faeb0d5dfff39bb"
+    },
+    {
+      "name_id": 324405,
+      "original_row_sha256": "a7ebb1a884b63ca6979d122b4847bb1813b59476009c53c6afac27da5f074f5c",
+      "fresh_row_sha256": "18dc98adda79bcbdc4080515f419375229e8efd398b6ee91205f25b367b489c6"
+    }
+  ],
+  "new_primitive_count": 14,
+  "assembly_sha256": "36dfd8c8b268688433bba4caa21415abaab36772a095808220b7bca9450c396b",
+  "equivalence": "Identical primitive byte sequence and identical unchanged declaration byte sequence, with the six exact repaired declarations restored to their original declaration positions.",
+  "elapsed_seconds": 155.422
+}

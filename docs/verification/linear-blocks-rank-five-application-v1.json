@@ -1,0 +1,52 @@
+{
+  "schema": "h1053-bound-reader-application-v1",
+  "results": [
+    "Proposition 6.2"
+  ],
+  "scope": "Rank five from two forms of degrees four and five on a base of three cubes and one square, at equality in the socle bound.",
+  "source": "examples/consumer/ImportLinearBlocks.lean",
+  "applied_declaration": "PublicationFormalization.H1053.h1053LinearBlocksManuscript",
+  "consequence": "linearBlocksRankFive",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "examples/consumer/ImportLinearBlocks.lean"
+  ],
+  "proof_object_provenance": {
+    "stage": "h1053-linear-blocks-v25-r2-pinned-v1",
+    "plan_sha256": "4056DF565B23EA331B517325B54B9B417FF12B3EE19BB777AA262E4AD05A6DF8",
+    "receipts": [
+      [
+        "LinearBlocksManuscript",
+        "092CDC2F5416F222B5ACE1258326356EEF5A956086983CD1AC5C6F325DE6C290",
+        "3D49661F26561D530E8ACC440E691D365FB22073407358C4C05269805E52628A"
+      ]
+    ],
+    "terminal_manifest_sha256": "62CA3DA4C75987486F6D5D4EDB21ABC150C75D4AA09AD09B1D2623440FDDED2D",
+    "closure_members": 198
+  },
+  "resource_limits": {
+    "cpu_percent": 50,
+    "memory_mib": 4096
+  },
+  "peak_job_commit_mib": 2872.5,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/linear-blocks-rank-five-application-v1.log",
+    "sha256": "68012be636f4a0e47cf0d2de67638ab7ab14518c49f0c764e67db1e48fbc5103",
+    "original_log_sha256": "babaf53d052b436f1d3ac9d6a3002e44d70153b90e6dc6cfbbaacfcb889c068e",
+    "inputs_sha256": {
+      "docs/verification/retained-root-imports-v2.json": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+      "examples/consumer/ImportLinearBlocks.lean": "23a0152fb35d49a8d1960e43ccf371f65229b8803839511739742f61eedc5abe"
+    }
+  }
+}

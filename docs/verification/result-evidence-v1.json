@@ -1,11 +1,69 @@
 {
   "schema": "h1053-evidence-matrix-v1",
+  "manuscript_statement_check": "verification/manuscript-statement-text-v1.json",
+  "local_browser_check": "verification/browser-local-acceptance-v2.json",
+  "expanded_compact_build_attempts": "verification/compact-expanded-attempts-v1.json",
+  "compact_boundary_attempt": "verification/compact-boundary-synchronous-v1.json",
+  "compact_boundary_allocator_attempt": "verification/compact-boundary-allocator-v1.json",
+  "compact_boundary_split_replay": "verification/compact-boundary-split-v1.json",
+  "historical_boundary_source_replay": "verification/historical-boundary-source-replay-v1.json",
+  "independent_compact_source_build": "verification/compact-independent-build-v1.json",
+  "compact_source_build_with_retained_boundary": "verification/compact-retained-boundary-v1.json",
+  "compact_fresh_source_build": "verification/compact-fresh-source-build-v1.json",
+  "independent_challenges": "verification/independent-challenges-v1.json",
+  "definition_dependency_comparison": "verification/definition-dependency-comparison-v1.json",
+  "comparison_coverage": {
+    "target_declarations": 15,
+    "independent_challenges": 15,
+    "negative_controls": 15,
+    "paired_exports": 15,
+    "definition_closures": 15,
+    "sandboxed_comparator": 14,
+    "independent_leck_acceptances": 1,
+    "independent_pair_comparison": 1,
+    "at_least_one_full_kernel": 15,
+    "kernel_acceptances": {
+      "lean-default": 14,
+      "lean-paranoid": 14,
+      "lean4lean": 14,
+      "nanoda": 14,
+      "con-ron": 14,
+      "con-leche": 14
+    },
+    "six_mode_route_acceptances": {
+      "lean-default": 14,
+      "lean-paranoid": 14,
+      "lean4lean": 14,
+      "nanoda": 14,
+      "con-ron": 14,
+      "con-leche": 14
+    }
+  },
   "results": [
     {
       "label": "Theorem 1.1",
       "declarations": [
         "PublicationFormalization.H1053.h1053QuadraticFull"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "A00FD10B87D8AB955779ACA8A580F08F70FDF6E44DE8D6DE52108593EDDE181F",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 2,
+            "destination": "theorem.1.1",
+            "tex_first_line": 139,
+            "tex_last_line": 149
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 2,
+            "destination": "theorem.1.1",
+            "tex_first_line": 143,
+            "tex_last_line": 153
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
@@ -13,8 +71,8 @@
         },
         "arithmetic_certificate": {
           "state": "specialization",
-          "evidence": "../examples/worked_ranks.py",
-          "scope": "Five-variable squarefree multiplication ranks"
+          "evidence": "verification/dense-integer-minors-v1.json",
+          "scope": "Integer minors for the five-variable squarefree multiplication maps"
         }
       }
     },
@@ -23,6 +81,25 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053MixedB9_manuscript"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "0B82BAF0298AD043D40BCD78555F40D4F6FE60F8AB10E5680A5169BE6FEF4D3F",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 2,
+            "destination": "theorem.1.2",
+            "tex_first_line": 151,
+            "tex_last_line": 158
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 3,
+            "destination": "theorem.1.2",
+            "tex_first_line": 159,
+            "tex_last_line": 166
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
@@ -30,8 +107,9 @@
         },
         "arithmetic_certificate": {
           "state": "certificate",
-          "evidence": "THEOREM-1.2.md#replay-the-arithmetic",
-          "scope": "Appendix A.1 witness b9u6_001, one matrix over F_2"
+          "evidence": "verification/mixed-b9-finite-replay-v1.json",
+          "scope": "All 274 rank transcripts replayed and bound to 402 archived obligations across 387 lists",
+          "proof_bindings": "verification/mixed-b9-finite-proof-bindings-v1.json"
         }
       }
     },
@@ -41,6 +119,25 @@
         "PublicationFormalization.H1053.h1053MonomialPerfectPairing",
         "PublicationFormalization.H1053.h1053SmallMixedExampleR3"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "EF2BD26D27E7C7C86918A76A80C208F0D8ECAC5C6AEC9E946F968533ADC77285",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 3,
+            "destination": "theorem.1.3",
+            "tex_first_line": 185,
+            "tex_last_line": 187
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 3,
+            "destination": "theorem.1.3",
+            "tex_first_line": 202,
+            "tex_last_line": 204
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
@@ -61,13 +158,34 @@
         "PublicationFormalization.H1053.h1053LateGradedLayerMap_range",
         "PublicationFormalization.H1053.h1053LateGraded_commonOpen"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "F9D90769355E1BAD1E8843A9DF69C973C1D31F343ACF0411DFD767126CA7C87D",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 12,
+            "destination": "theorem.3.1",
+            "tex_first_line": 647,
+            "tex_last_line": 659
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 12,
+            "destination": "theorem.3.1",
+            "tex_first_line": 720,
+            "tex_last_line": 732
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#lemma-31"
         },
         "arithmetic_certificate": {
-          "state": "unlisted"
+          "state": "calculation",
+          "evidence": "verification/other-reader-results-v2.json",
+          "scope": "Replay the named case or boundary test"
         }
       }
     },
@@ -76,13 +194,34 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053MonomialPerfectPairing"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "865D3E39A2D04F1AD9F7684C5F4AD1F2208D6A945DA5FA34A9BC5082121F0EB1",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 12,
+            "destination": "theorem.3.2",
+            "tex_first_line": 704,
+            "tex_last_line": 707
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 13,
+            "destination": "theorem.3.2",
+            "tex_first_line": 777,
+            "tex_last_line": 780
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#lemma-32"
         },
         "arithmetic_certificate": {
-          "state": "unlisted"
+          "state": "calculation",
+          "evidence": "verification/other-reader-results-v2.json",
+          "scope": "Replay the named case or boundary test"
         }
       }
     },
@@ -91,13 +230,34 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053RankReduction_manuscript"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "000338C87E7E92E07310EBF9EF10D5722A4157026BA08CCD00101DC4B37CB3C3",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 13,
+            "destination": "theorem.4.1",
+            "tex_first_line": 724,
+            "tex_last_line": 730
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 13,
+            "destination": "theorem.4.1",
+            "tex_first_line": 797,
+            "tex_last_line": 803
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#proposition-41"
         },
         "arithmetic_certificate": {
-          "state": "unlisted"
+          "state": "calculation",
+          "evidence": "verification/other-reader-results-v2.json",
+          "scope": "Replay the named case or boundary test"
         }
       }
     },
@@ -106,13 +266,34 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053SubsetAverageAndLefschetzR2"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "19C4E418B346023031DE1CC14F6B7CCC9FC28AD63F73E902CD476C040997EE48",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 18,
+            "destination": "theorem.5.1",
+            "tex_first_line": 1065,
+            "tex_last_line": 1075
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 19,
+            "destination": "theorem.5.1",
+            "tex_first_line": 1144,
+            "tex_last_line": 1154
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#lemma-51"
         },
         "arithmetic_certificate": {
-          "state": "unlisted"
+          "state": "calculation",
+          "evidence": "verification/other-reader-results-v2.json",
+          "scope": "Replay the named case or boundary test"
         }
       }
     },
@@ -121,13 +302,34 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053MonomialLefschetzManuscript"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "FCEF55D8FFB022716714532D6F441CDA0752D1A789A34EF863B8DAA96A066DF9",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 20,
+            "destination": "theorem.6.1",
+            "tex_first_line": 1180,
+            "tex_last_line": 1184
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 21,
+            "destination": "theorem.6.1",
+            "tex_first_line": 1303,
+            "tex_last_line": 1307
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#lemma-61"
         },
         "arithmetic_certificate": {
-          "state": "unlisted"
+          "state": "calculation",
+          "evidence": "verification/other-reader-results-v2.json",
+          "scope": "Replay the named case or boundary test"
         }
       }
     },
@@ -136,6 +338,25 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053LinearBlocksManuscript"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "77F8FB05A4A7C3D351D73AFF40E0376913D82DEF7E5BC0C1B3290A6AF6C7E5CC",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 20,
+            "destination": "theorem.6.2",
+            "tex_first_line": 1225,
+            "tex_last_line": 1229
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 22,
+            "destination": "theorem.6.2",
+            "tex_first_line": 1348,
+            "tex_last_line": 1352
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
@@ -143,7 +364,7 @@
         },
         "arithmetic_certificate": {
           "state": "calculation",
-          "evidence": "../examples/worked_ranks.py",
+          "evidence": "verification/other-reader-results-v2.json",
           "scope": "All 358 bounded-profile dimension margins"
         }
       }
@@ -153,6 +374,25 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053SmallGeneralFactors_manuscript"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "DC3CA01EA18C6D170386A9702BAADCCDA8C0EBE43DED2C751A3D4013A856A554",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 22,
+            "destination": "theorem.6.3",
+            "tex_first_line": 1357,
+            "tex_last_line": 1368
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 24,
+            "destination": "theorem.6.3",
+            "tex_first_line": 1480,
+            "tex_last_line": 1491
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
@@ -160,8 +400,8 @@
         },
         "arithmetic_certificate": {
           "state": "specialization",
-          "evidence": "../examples/worked_ranks.py",
-          "scope": "Maximal-rank specialization over F_101"
+          "evidence": "verification/dense-integer-minors-v1.json",
+          "scope": "Integer minors for the width-four maximal-rank specialization"
         }
       }
     },
@@ -170,13 +410,34 @@
       "declarations": [
         "PublicationFormalization.H1053.f05IdealCoordinateTorsion_manuscript"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "0778C26B0FFCBDC3059C07A6062CDBA55A5050F5114310C45F83E8EC132FE5E5",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 25,
+            "destination": "theorem.6.4",
+            "tex_first_line": 1583,
+            "tex_last_line": 1591
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 27,
+            "destination": "theorem.6.4",
+            "tex_first_line": 1706,
+            "tex_last_line": 1714
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#lemma-64"
         },
         "arithmetic_certificate": {
-          "state": "unlisted"
+          "state": "calculation",
+          "evidence": "verification/other-reader-results-v2.json",
+          "scope": "Replay the named case or boundary test"
         }
       }
     },
@@ -185,13 +446,34 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053CoordinateShorteningManuscriptR2"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "9A9FDFE96217F9BDE94C07A603C670A6A61FF10E371A56BCB199EA2C74F9383E",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 26,
+            "destination": "theorem.6.5",
+            "tex_first_line": 1641,
+            "tex_last_line": 1649
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 27,
+            "destination": "theorem.6.5",
+            "tex_first_line": 1764,
+            "tex_last_line": 1772
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#lemma-65"
         },
         "arithmetic_certificate": {
-          "state": "unlisted"
+          "state": "calculation",
+          "evidence": "verification/other-reader-results-v2.json",
+          "scope": "Replay the named case or boundary test"
         }
       }
     },
@@ -200,13 +482,34 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053CoordinateTailManuscript"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "8EEE8D30CDE6B45F4351149581D723EF0269C33904CBF4198B60DF92064B1AB0",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 30,
+            "destination": "theorem.6.6",
+            "tex_first_line": 1906,
+            "tex_last_line": 1913
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 31,
+            "destination": "theorem.6.6",
+            "tex_first_line": 2029,
+            "tex_last_line": 2036
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#proposition-66"
         },
         "arithmetic_certificate": {
-          "state": "unlisted"
+          "state": "calculation",
+          "evidence": "verification/other-reader-results-v2.json",
+          "scope": "Replay the named case or boundary test"
         }
       }
     },
@@ -215,6 +518,25 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053MonomialVariableB_T1"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "BA84BD4B5D66D53C7F9ED471949E8E0C70EB7F850BE43947D023AA866B0F7584",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 31,
+            "destination": "theorem.6.7",
+            "tex_first_line": 1970,
+            "tex_last_line": 1978
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 32,
+            "destination": "theorem.6.7",
+            "tex_first_line": 2093,
+            "tex_last_line": 2101
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
@@ -222,7 +544,7 @@
         },
         "arithmetic_certificate": {
           "state": "hypotheses",
-          "evidence": "../examples/worked_ranks.py",
+          "evidence": "verification/other-reader-results-v2.json",
           "scope": "Strict variable bound and positive truncation"
         }
       }
@@ -232,13 +554,34 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053AllCubicShadow_manuscript"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "4829FD9ED4BE1E4D9546DE5DCABAE583B3A8ED3D065B2A4199DB7FE24970B57D",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 43,
+            "destination": "theorem.7.1",
+            "tex_first_line": 2850,
+            "tex_last_line": 2861
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 45,
+            "destination": "theorem.7.1",
+            "tex_first_line": 2982,
+            "tex_last_line": 2993
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#proposition-71"
         },
         "arithmetic_certificate": {
-          "state": "unlisted"
+          "state": "calculation",
+          "evidence": "verification/other-reader-results-v2.json",
+          "scope": "Replay the named case or boundary test"
         }
       }
     },
@@ -247,13 +590,34 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053CappedHybrid_chart_dimension"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "CBA75EA8CA8D0B4D1374B3BF63015516B245BA37F300BDFD8E8F39433A57FE9B",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 45,
+            "destination": "theorem.7.2",
+            "tex_first_line": 2944,
+            "tex_last_line": 2965
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 46,
+            "destination": "theorem.7.2",
+            "tex_first_line": 3076,
+            "tex_last_line": 3097
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#proposition-72"
         },
         "arithmetic_certificate": {
-          "state": "unlisted"
+          "state": "calculation",
+          "evidence": "verification/other-reader-results-v2.json",
+          "scope": "Replay the named case or boundary test"
         }
       }
     },
@@ -264,13 +628,34 @@
         "PublicationFormalization.H1053.h1053FixedCokernel_gradedRelationSpace_eq",
         "PublicationFormalization.H1053.h1053FixedCokernel_monomialTheorem"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "4D786C6B0671903428AFFFB55564332BF82CF5F4B04BA2E22CEBD572565A80F7",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 47,
+            "destination": "theorem.8.1",
+            "tex_first_line": 3088,
+            "tex_last_line": 3095
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 48,
+            "destination": "theorem.8.1",
+            "tex_first_line": 3220,
+            "tex_last_line": 3227
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#lemma-81"
         },
         "arithmetic_certificate": {
-          "state": "unlisted"
+          "state": "calculation",
+          "evidence": "verification/other-reader-results-v2.json",
+          "scope": "Replay the named case or boundary test"
         }
       }
     },
@@ -279,13 +664,34 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053FixedCokernel_jointProposition"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "E50511DCA03D8C373F86038FB75D819DE345B5F8CFF0FCE0D1253ED18DBE03C0",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 47,
+            "destination": "theorem.8.2",
+            "tex_first_line": 3161,
+            "tex_last_line": 3176
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 49,
+            "destination": "theorem.8.2",
+            "tex_first_line": 3293,
+            "tex_last_line": 3308
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#proposition-82"
         },
         "arithmetic_certificate": {
-          "state": "unlisted"
+          "state": "calculation",
+          "evidence": "verification/other-reader-results-v2.json",
+          "scope": "Replay the named case or boundary test"
         }
       }
     },
@@ -296,13 +702,34 @@
         "PublicationFormalization.H1053.h1053FixedCokernel_mixedKernelProducts_zero",
         "PublicationFormalization.H1053.h1053FixedCokernel_mixedMinimum"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "9D025E4E7987CEF54D851A09EE7AAAB47C3F9DDC40CEC412AA4F489619EBFBD4",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 48,
+            "destination": "theorem.8.3",
+            "tex_first_line": 3210,
+            "tex_last_line": 3224
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 49,
+            "destination": "theorem.8.3",
+            "tex_first_line": 3342,
+            "tex_last_line": 3356
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#corollary-83"
         },
         "arithmetic_certificate": {
-          "state": "unlisted"
+          "state": "calculation",
+          "evidence": "verification/other-reader-results-v2.json",
+          "scope": "Replay the named case or boundary test"
         }
       }
     },
@@ -311,13 +738,34 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053FixedCokernel_vectorIdeal_floor"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "BF43B7914D7A733B9B2445CD91DC80B3D3318B0DDD9858848E40E7E125378025",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 49,
+            "destination": "theorem.8.4",
+            "tex_first_line": 3260,
+            "tex_last_line": 3270
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 50,
+            "destination": "theorem.8.4",
+            "tex_first_line": 3392,
+            "tex_last_line": 3402
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#corollary-84"
         },
         "arithmetic_certificate": {
-          "state": "unlisted"
+          "state": "calculation",
+          "evidence": "verification/other-reader-results-v2.json",
+          "scope": "Replay the named case or boundary test"
         }
       }
     },
@@ -327,13 +775,34 @@
         "PublicationFormalization.H1053.h1053LowProductsFullFiniteListR2",
         "PublicationFormalization.H1053.h1053LowProductsSurvive_descendsR3"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "00184C97D0CC0A0ABFA69290F093B0AB48015189CEED24DA6B81CFB61631868D",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 50,
+            "destination": "theorem.9.1",
+            "tex_first_line": 3343,
+            "tex_last_line": 3349
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 51,
+            "destination": "theorem.9.1",
+            "tex_first_line": 3475,
+            "tex_last_line": 3481
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#lemma-91"
         },
         "arithmetic_certificate": {
-          "state": "unlisted"
+          "state": "calculation",
+          "evidence": "verification/other-reader-results-v2.json",
+          "scope": "Replay the named case or boundary test"
         }
       }
     },
@@ -342,6 +811,25 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053GeometricallyPrimeWindow_manuscript"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "BD41E185826CAE84188A2FEB99D521EE142FB217D9002A3AC62C572D950DCCDF",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 50,
+            "destination": "theorem.9.2",
+            "tex_first_line": 3379,
+            "tex_last_line": 3385
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 52,
+            "destination": "theorem.9.2",
+            "tex_first_line": 3511,
+            "tex_last_line": 3517
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
@@ -349,8 +837,8 @@
         },
         "arithmetic_certificate": {
           "state": "specialization",
-          "evidence": "../examples/worked_ranks.py",
-          "scope": "One cubic on a base with a geometrically prime comparison ideal"
+          "evidence": "verification/prime-avoidance-application-v1.json",
+          "scope": "Prime comparison ideal, late cubic ranks and quotient coefficients"
         }
       }
     },
@@ -359,13 +847,34 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053JointFreeWindowManuscriptR3"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "D09BE6B57394F528E54FDB68C673F6F101416F9F5B52FC2CD6427F9594E52431",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 51,
+            "destination": "theorem.9.3",
+            "tex_first_line": 3420,
+            "tex_last_line": 3434
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 52,
+            "destination": "theorem.9.3",
+            "tex_first_line": 3552,
+            "tex_last_line": 3566
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#corollary-93"
         },
         "arithmetic_certificate": {
-          "state": "unlisted"
+          "state": "calculation",
+          "evidence": "verification/other-reader-results-v2.json",
+          "scope": "Replay the named case or boundary test"
         }
       }
     },
@@ -374,6 +883,25 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053FixedAvoidProducts_manuscript"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "C5A3BF63C75D2015D30E0BBD205FA910CF0B76FD5D5736B023772666EA58A346",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 51,
+            "destination": "theorem.9.4",
+            "tex_first_line": 3455,
+            "tex_last_line": 3464
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 53,
+            "destination": "theorem.9.4",
+            "tex_first_line": 3587,
+            "tex_last_line": 3596
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
@@ -381,8 +909,8 @@
         },
         "arithmetic_certificate": {
           "state": "specialization",
-          "evidence": "../examples/worked_ranks.py",
-          "scope": "The same cubic on a base with product avoidance"
+          "evidence": "verification/prime-avoidance-application-v1.json",
+          "scope": "Hessian determinant 2 for product avoidance and the late cubic ranks"
         }
       }
     },
@@ -391,6 +919,25 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053OneRelation_manuscript"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "49C57F0AC88D6B50674CF1B3CD332163EC7F6DFA1A566DF324C73E5515023AD0",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 52,
+            "destination": "theorem.9.5",
+            "tex_first_line": 3521,
+            "tex_last_line": 3530
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 54,
+            "destination": "theorem.9.5",
+            "tex_first_line": 3653,
+            "tex_last_line": 3662
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
@@ -398,8 +945,8 @@
         },
         "arithmetic_certificate": {
           "state": "specialization",
-          "evidence": "../examples/worked_ranks.py",
-          "scope": "Maximal-rank specialization with a nonreduced early equation"
+          "evidence": "verification/dense-integer-minors-v1.json",
+          "scope": "Integer minors for the specialization with a nonreduced early equation"
         }
       }
     },
@@ -408,15 +955,34 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053EarlyRelation_manuscript"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "F59456F5372AEA7232461EA55535EA12FD749049253E39502D423C56C6500E6A",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 54,
+            "destination": "theorem.9.6",
+            "tex_first_line": 3688,
+            "tex_last_line": 3701
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 56,
+            "destination": "theorem.9.6",
+            "tex_first_line": 3820,
+            "tex_last_line": 3833
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#theorem-96"
         },
         "arithmetic_certificate": {
-          "state": "hypotheses",
-          "evidence": "../examples/worked_ranks.py",
-          "scope": "Source and central inequalities for offsets 5 and 3"
+          "state": "specialization",
+          "evidence": "verification/dense-integer-minors-v1.json",
+          "scope": "Dimension premises and integer minors for offsets 5 and 3"
         }
       }
     },
@@ -425,15 +991,34 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053ProfileAlpha_manuscript"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "854084D3CB6B76A46D78ED3362EBFA37A531E5287BABCE7D2E1614A103946E89",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 56,
+            "destination": "theorem.9.7",
+            "tex_first_line": 3793,
+            "tex_last_line": 3802
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 57,
+            "destination": "theorem.9.7",
+            "tex_first_line": 3925,
+            "tex_last_line": 3934
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#theorem-97"
         },
         "arithmetic_certificate": {
-          "state": "hypotheses",
-          "evidence": "../examples/worked_ranks.py",
-          "scope": "Equality of the Hilbert functions and the two-step relation profile"
+          "state": "specialization",
+          "evidence": "verification/profile-formula-applications-v1.json",
+          "scope": "Two-step profile, rank-152 sparse minor and degree-83 dimension 3721"
         }
       }
     },
@@ -442,15 +1027,34 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053ProfileThree_manuscript"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "B09E366C5FBD46E4BD1DFD023FCC8A444C1AB3C02FFE505553D2072BBB57AB07",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 58,
+            "destination": "theorem.9.8",
+            "tex_first_line": 3988,
+            "tex_last_line": 3995
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 60,
+            "destination": "theorem.9.8",
+            "tex_first_line": 4120,
+            "tex_last_line": 4127
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#theorem-98"
         },
         "arithmetic_certificate": {
-          "state": "hypotheses",
-          "evidence": "../examples/worked_ranks.py",
-          "scope": "Divided-power contraction support and the three-step dimensions"
+          "state": "specialization",
+          "evidence": "verification/profile-formula-applications-v1.json",
+          "scope": "Three-step profile, rank-2002 sparse minor and degree-151 dimension 51125"
         }
       }
     },
@@ -459,15 +1063,34 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053RegularWindow_manuscript"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "D9D7272E3A063C21EB9D5AD5702C59B0C42EE3D3726D3363BBD9E64D8A244BEC",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 62,
+            "destination": "theorem.9.9",
+            "tex_first_line": 4306,
+            "tex_last_line": 4316
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 64,
+            "destination": "theorem.9.9",
+            "tex_first_line": 4438,
+            "tex_last_line": 4448
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#theorem-99"
         },
         "arithmetic_certificate": {
-          "state": "hypotheses",
-          "evidence": "../examples/worked_ranks.py",
-          "scope": "Variable bound and relation dimensions for two quartics"
+          "state": "specialization",
+          "evidence": "verification/profile-formula-applications-v1.json",
+          "scope": "Regular window, rank-65 sparse minor and degree-50 dimension 648"
         }
       }
     },
@@ -476,15 +1099,35 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053StablePointsManuscriptR2"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "A3F8B115D2E94C90A5AEEBAA4711590E456D48B057D525FC61A5577793A4B285",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 64,
+            "destination": "theorem.9.10",
+            "tex_first_line": 4409,
+            "tex_last_line": 4423
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 65,
+            "destination": "theorem.9.10",
+            "tex_first_line": 4541,
+            "tex_last_line": 4555
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#theorem-910"
         },
         "arithmetic_certificate": {
-          "state": "hypotheses",
-          "evidence": "../examples/worked_ranks.py",
-          "scope": "Grid Hilbert profile and the finite Macaulay inequalities"
+          "state": "specialization",
+          "evidence": "verification/theorem-9-10-pairing-v1.json",
+          "scope": "Explicit grid interpolation gives multiplication ranks 16 and 17 in degree 82",
+          "grid_basis": "verification/theorem-9-10-grid-basis-v1.json"
         }
       }
     },
@@ -494,15 +1137,34 @@
         "PublicationFormalization.H1053.h1053TwoLateManuscript_both_ranks_coefficient_open",
         "PublicationFormalization.H1053.h1053TwoLateManuscript_rank_coefficient_open"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "554743B132CF6993946BDB8FEAACEAA28D9CEFDAE533498A3725A90915E313AE",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 66,
+            "destination": "theorem.9.11",
+            "tex_first_line": 4612,
+            "tex_last_line": 4632
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 68,
+            "destination": "theorem.9.11",
+            "tex_first_line": 4744,
+            "tex_last_line": 4764
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#theorem-911"
         },
         "arithmetic_certificate": {
-          "state": "conditional",
-          "evidence": "../examples/worked_ranks.py",
-          "scope": "Mixed ranks assuming maximal rank for the degree-(N-9) group"
+          "state": "specialization",
+          "evidence": "verification/theorem-9-11-specialization-v1.json",
+          "scope": "Two unit triangular minors verify ranks 7084 and 8239 in degree 150"
         }
       }
     },
@@ -511,21 +1173,45 @@
       "declarations": [
         "PublicationFormalization.H1053.h1053TwoLatePairedManuscript"
       ],
+      "manuscript_locations": {
+        "statement_sha256": "DA0472A730CBC7560FB69C32A64BB08F11E405A5219D982BEC43D420981184A8",
+        "editions": {
+          "v0.1.0": {
+            "doi": "10.5281/zenodo.25042269",
+            "page": 71,
+            "destination": "theorem.9.12",
+            "tex_first_line": 4861,
+            "tex_last_line": 4870
+          },
+          "v0.1.1": {
+            "doi": "10.5281/zenodo.25277287",
+            "page": 72,
+            "destination": "theorem.9.12",
+            "tex_first_line": 4996,
+            "tex_last_line": 5005
+          }
+        }
+      },
       "checks": {
         "mathematical_correspondence": {
           "state": "documented",
           "evidence": "RESULT-NOTES.md#corollary-912"
         },
         "arithmetic_certificate": {
-          "state": "conditional",
-          "evidence": "../examples/worked_ranks.py",
-          "scope": "The common numerical calculation under the paired-base hypotheses"
+          "state": "specialization",
+          "evidence": "verification/corollary-9-12-specialization-v1.json",
+          "scope": "Equal full Hilbert functions and certified degree-150 ranks on two graded-isomorphic bases"
         }
       }
     }
   ],
   "declarations": {
     "PublicationFormalization.H1053.f05IdealCoordinateTorsion_manuscript": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/CoordinateTorsionManuscript.lean",
+        "line": 103,
+        "sha256": "EB46FE02F018A043A82BABB480F35CAA6DC0830863A01E6D268B62189DC8B28F"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -535,14 +1221,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/square-zero-coordinate-torsion-application-v1.json",
+        "scope": "Positive coordinate torsion for a nonzero degree-one layer at c = d = 1 with the stated cap ideal containment."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -550,11 +1248,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053AllCubicShadow_manuscript": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/AllCubicShadowManuscript.lean",
+        "line": 21,
+        "sha256": "EF098C78DD97299E70B477271EFC5F262019195D05E7A331A6F811E360504EBC"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -564,14 +1278,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/all-cubic-shadow-application-v1.json",
+        "scope": "A shadow fraction of three fifths bounds the fraction of degree-two sources by three sevenths in the six-variable all-cubic quotient."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -579,11 +1305,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053CappedHybrid_chart_dimension": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/HybridCappedManuscript.lean",
+        "line": 100,
+        "sha256": "AC412E9BFF1B9D2874C141F9F42094DD15D80EE72D0C5809500A7893AABFB4BB"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -593,14 +1335,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/capped-hybrid-rank-zero-application-v1.json",
+        "scope": "The full-fiber dimension bound excludes a normalized chart of exact rank zero."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -608,11 +1362,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053CoordinateShorteningManuscriptR2": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/CoordinateShorteningManuscriptR2.lean",
+        "line": 12,
+        "sha256": "3099EC980F04CE3D0F15B36F906C410F0EB8B138FB6931DF350555800035F4C0"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -622,14 +1392,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/coordinate-shortening-application-v1.json",
+        "scope": "Shortening the second cap from two to one weakly decreases normalized rank for multiplication by x from degree two to degree three."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -637,11 +1419,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053CoordinateTailManuscript": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/CoordinateTailManuscript.lean",
+        "line": 13,
+        "sha256": "17A18DDF1566230978410A37D173C39D617CC2E23E8F1132747F41F63E9901DA"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -651,14 +1449,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/coordinate-tail-rank-twelve-application-v1.json",
+        "scope": "Rank twelve in degree ten for a form of degree nine on the twelve-variable squarefree quotient."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -666,11 +1476,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053EarlyRelation_manuscript": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/EarlyRelationSeries.lean",
+        "line": 231,
+        "sha256": "FBFC609A5F0FC9B3C8166F667A757467708E9B70F2946D249C3B97BB51AD78A8"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -680,26 +1506,113 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/theorem-9-6-native-proof-replay-v1.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/theorem-9-6-degree20-application-v1.json",
+        "scope": "Degree-20 quotient dimension zero under the explicit reader hypotheses"
       },
       "statement_comparison": {
-        "state": "unlisted"
+        "state": "native_comparison",
+        "evidence": "verification/theorem-9-6-native-proof-replay-v1.json",
+        "scope": "Statement, definitions and allowed solution axioms"
       },
       "comparator": {
-        "state": "unlisted"
+        "state": "sandboxed_comparator",
+        "evidence": "verification/sandboxed-comparator/h1053-theorem-9-6-proof-exports/attempt-001.json",
+        "scope": "Linux sandbox and exact theorem and definition checks on the paired exports",
+        "log": "verification/sandboxed-comparator/h1053-theorem-9-6-proof-exports/attempt-001.log"
+      },
+      "proof_export": {
+        "state": "paired_exports",
+        "evidence": "verification/theorem-9-6-native-proof-replay-v1.json",
+        "scope": "Pinned Challenge and Solution exports"
       },
       "kernel_replay": {
-        "state": "unlisted"
+        "state": "native_kernel_replay",
+        "evidence": "verification/theorem-9-6-native-proof-replay-v1.json",
+        "scope": "Same retained-source Solution export in six modes",
+        "kernels": {
+          "con-leche": 0,
+          "con-ron": 0,
+          "lean-default": 0,
+          "lean-paranoid": 0,
+          "lean4lean": 0,
+          "nanoda": 0
+        }
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "negative_control": {
+        "state": "lean_type_check",
+        "evidence": "verification/theorem-9-6-native-proof-replay-v1.json",
+        "scope": "Altered published type rejected"
+      },
+      "comparison_targets": {
+        "config": "comparator/series/theorem-9-6.json",
+        "config_sha256": "5b7aa199866e84ad9bc30c9ee801a1d50b54c91534deb5cde6868fee206258b1",
+        "challenge_module": "ArchivedTheorem96Challenge",
+        "solution_module": "ArchivedTheorem96Solution",
+        "definitions": [
+          "PublicationFormalization.H1053.h1053WindowBaseSeries",
+          "PublicationFormalization.H1053.h1053LateFamilyFromCoordinates",
+          "PublicationFormalization.H1053.h1053ImageLayer",
+          "PublicationFormalization.H1053.F06IdealLayerQuotient"
+        ],
+        "permitted_solution_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "theorem": "PublicationFormalization.H1053.h1053CompanionTheorem96"
+      },
+      "proof_exports": {
+        "challenge": {
+          "sha256": "c725c5edaa0251904906be7d8089602df614f0833f3e4fdb7223bcbc69a3956d",
+          "size_bytes": 80553636
+        },
+        "solution": {
+          "sha256": "2ee8a27b2ac8a5f6ebfad813dd39d8acda45f24481118246bce0e23408249f5b",
+          "size_bytes": 160634393
+        }
+      },
+      "challenge_independence": {
+        "state": "independent_challenge",
+        "evidence": "verification/independent-challenges-v1.json"
+      },
+      "definition_dependency_comparison": {
+        "state": "definition_closure",
+        "evidence": "verification/definition-dependency-comparison-v1.json",
+        "scope": "Exact theorem type and dependency closure of 4 configured definitions in theorem-9-6"
       }
     },
     "PublicationFormalization.H1053.h1053FixedAvoidProducts_manuscript": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/FixedAvoidProductsManuscript.lean",
+        "line": 20,
+        "sha256": "83537B9AE22FC6E569C174096A6AAB3FAD1D15DD66C95D315DEE7CEB2B5731F7"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -709,26 +1622,114 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/theorem-9-4-v2-native-proof-replay-v1.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/fixed-avoidance-degree-four-application-v1.json",
+        "scope": "Zero degree-four quotient from a cubic with defining degrees 2, 3, 3 and window delta two. Regularity, avoidance and base dimensions are explicit hypotheses."
       },
       "statement_comparison": {
-        "state": "unlisted"
+        "state": "native_comparison",
+        "evidence": "verification/theorem-9-4-v2-native-proof-replay-v1.json",
+        "scope": "Statement, definitions and allowed solution axioms"
       },
       "comparator": {
-        "state": "unlisted"
+        "state": "sandboxed_comparator",
+        "evidence": "verification/sandboxed-comparator/h1053-theorem-9-4-v2-proof-exports/attempt-001.json",
+        "scope": "Linux sandbox and exact theorem and definition checks on the paired exports",
+        "log": "verification/sandboxed-comparator/h1053-theorem-9-4-v2-proof-exports/attempt-001.log"
+      },
+      "proof_export": {
+        "state": "paired_exports",
+        "evidence": "verification/theorem-9-4-v2-native-proof-replay-v1.json",
+        "scope": "Pinned Challenge and Solution exports"
       },
       "kernel_replay": {
-        "state": "unlisted"
+        "state": "native_kernel_replay",
+        "evidence": "verification/theorem-9-4-v2-native-proof-replay-v1.json",
+        "scope": "Same retained-source Solution export in six modes",
+        "kernels": {
+          "con-leche": 0,
+          "con-ron": 0,
+          "lean-default": 0,
+          "lean-paranoid": 0,
+          "lean4lean": 0,
+          "nanoda": 0
+        }
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "negative_control": {
+        "state": "lean_type_check",
+        "evidence": "verification/theorem-9-4-v2-native-proof-replay-v1.json",
+        "scope": "Altered published type rejected"
+      },
+      "comparison_targets": {
+        "config": "comparator/series/theorem-9-4-v2.json",
+        "config_sha256": "50c76b9175e8989ca448271edfa217005b10520a9520316d100ffd522dff1c5e",
+        "challenge_module": "ArchivedTheorem94V2Challenge",
+        "solution_module": "ArchivedTheorem94V2Solution",
+        "definitions": [
+          "PublicationFormalization.H1053.h1053WindowBaseSeries",
+          "PublicationFormalization.H1053.h1053LateFamilyFromCoordinates",
+          "PublicationFormalization.H1053.h1053ImageLayer",
+          "PublicationFormalization.H1053.F06IdealLayerQuotient",
+          "PublicationFormalization.H1053.H1053Comparison94Statement"
+        ],
+        "permitted_solution_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "theorem": "PublicationFormalization.H1053.h1053CompanionTheorem94"
+      },
+      "proof_exports": {
+        "challenge": {
+          "sha256": "18fe6a69258b73d4f2c4681401ae99e2d106f23121127ca2fd25f0adf4a5e4e6",
+          "size_bytes": 140850161
+        },
+        "solution": {
+          "sha256": "57d36fa33fe3dee11665b47d97319bab46f12f618d2ef2c17a004597d86c0256",
+          "size_bytes": 277760872
+        }
+      },
+      "challenge_independence": {
+        "state": "independent_challenge",
+        "evidence": "verification/independent-challenges-v1.json"
+      },
+      "definition_dependency_comparison": {
+        "state": "definition_closure",
+        "evidence": "verification/definition-dependency-comparison-v1.json",
+        "scope": "Exact theorem type and dependency closure of 5 configured definitions in theorem-9-4-v2"
       }
     },
     "PublicationFormalization.H1053.h1053FixedCokernel_gradedProductBudget": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/FixedCokernelGradedBudget.lean",
+        "line": 97,
+        "sha256": "7CD813E6F77E3D87FFF87EBF170DABA8015CDD25BFB7CE14D198F40C9D017E55"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -738,14 +1739,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/cokernel-budget-application-v1.json",
+        "scope": "Coordinatewise relation-space membership and two zero-rank consequences of the graded and monomial product budgets."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -753,11 +1766,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053FixedCokernel_gradedRelationSpace_eq": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/FixedCokernelGradedBudget.lean",
+        "line": 56,
+        "sha256": "7CD813E6F77E3D87FFF87EBF170DABA8015CDD25BFB7CE14D198F40C9D017E55"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -767,14 +1796,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/cokernel-budget-application-v1.json",
+        "scope": "Coordinatewise relation-space membership and two zero-rank consequences of the graded and monomial product budgets."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -782,11 +1823,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053FixedCokernel_jointProposition": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/FixedCokernelJointProposition.lean",
+        "line": 95,
+        "sha256": "D61FF8AEFE67EC9BE50B456CDDE34C8A18803CC69049270021E53E767A4D7FD3"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -796,14 +1853,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/joint-cokernel-zero-application-v1.json",
+        "scope": "Zero quotient product rank forces each joint multiplication map on a fixed tuple to vanish."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -811,11 +1880,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053FixedCokernel_kernelProducts_zero": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/FixedCokernelKernelProducts.lean",
+        "line": 17,
+        "sha256": "5D2EEF41D191AA578BE9F018F830232D12FA5773FD00E34293AABA7561864606"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -825,14 +1910,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/kernel-products-zero-budget-application-v1.json",
+        "scope": "Kernel products vanish when the invariant source equals the kernel or when the coordinate budget is at most the kernel dimension."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -840,11 +1937,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053FixedCokernel_mixedKernelProducts_zero": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/FixedCokernelMixedMinimum.lean",
+        "line": 71,
+        "sha256": "60099C979344E1AC033C1FC589170EA429C509380EFF07D59546366C3F7EDCEA"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -854,14 +1967,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/kernel-products-zero-budget-application-v1.json",
+        "scope": "Kernel products vanish when the invariant source equals the kernel or when the coordinate budget is at most the kernel dimension."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -869,11 +1994,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053FixedCokernel_mixedMinimum": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/FixedCokernelMixedMinimum.lean",
+        "line": 43,
+        "sha256": "60099C979344E1AC033C1FC589170EA429C509380EFF07D59546366C3F7EDCEA"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -883,14 +2024,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/mixed-minimum-rank-two-application-v1.json",
+        "scope": "The minimum rank of multiplication by a nonzero linear form from degree one to degree two is two on the mixed quotient with one cubic and two square generators."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -898,11 +2051,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053FixedCokernel_monomialTheorem": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/FixedCokernelMonomialTheorem.lean",
+        "line": 86,
+        "sha256": "05B1FC9A210DEB893E2A4830F558B1BCF58BC13147EEC31F55EB8F7EBF66A564"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -912,14 +2081,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/cokernel-budget-application-v1.json",
+        "scope": "Coordinatewise relation-space membership and two zero-rank consequences of the graded and monomial product budgets."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -927,11 +2108,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053FixedCokernel_vectorIdeal_floor": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/FixedCokernelVectorIdeal.lean",
+        "line": 27,
+        "sha256": "A2E935E9691B3D6C3928B69DDBF2A7DC26CF1D67BBBD61635273C80DA9D0476A"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -941,14 +2138,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/vector-ideal-proper-application-v1.json",
+        "scope": "The degree-zero floor excludes the unit from each kernel vector ideal when the invariant source equals the kernel and the complementary layer has positive dimension."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -956,11 +2165,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053GeometricallyPrimeWindow_manuscript": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/PrimeEarlyWindowManuscript.lean",
+        "line": 47,
+        "sha256": "42494338F71877B4AA13653B174F15974EE0236F2C8FA171F9D1E6EE48A6A31A"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -970,33 +2195,120 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "targeted_build",
         "evidence": "verification/reader-applications-v2.json",
         "scope": "Compiled the exact source with retained dependencies"
       },
       "lean_import": {
-        "state": "checked",
-        "evidence": "verification/reader-applications-v2.json"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
         "state": "git_consumer",
-        "evidence": "verification/git-reader-applications-v1.json",
+        "evidence": "verification/git-reader-applications-v2.json",
         "scope": "Independent Git consumer at the exact public revision with retained objects"
       },
       "statement_comparison": {
-        "state": "lean_type_check",
-        "evidence": "verification/theorem-9-2-local-check-v1.json",
-        "scope": "Exact type matched and the modified bound was rejected"
+        "state": "native_comparison",
+        "evidence": "verification/theorem-9-2-native-proof-replay-v1.json",
+        "scope": "Statement, definitions and allowed solution axioms"
       },
       "comparator": {
-        "state": "unlisted"
+        "state": "sandboxed_comparator",
+        "evidence": "verification/sandboxed-comparator/h1053-theorem-9-2-proof-exports/attempt-001.json",
+        "scope": "Linux sandbox and exact theorem and definition checks on the paired exports",
+        "log": "verification/sandboxed-comparator/h1053-theorem-9-2-proof-exports/attempt-001.log"
+      },
+      "proof_export": {
+        "state": "paired_exports",
+        "evidence": "verification/theorem-9-2-native-proof-replay-v1.json",
+        "scope": "Pinned Challenge and Solution exports"
       },
       "kernel_replay": {
-        "state": "unlisted"
+        "state": "native_kernel_replay",
+        "evidence": "verification/theorem-9-2-native-proof-replay-v1.json",
+        "scope": "Same retained-source Solution export in six modes",
+        "kernels": {
+          "con-leche": 0,
+          "con-ron": 0,
+          "lean-default": 0,
+          "lean-paranoid": 0,
+          "lean4lean": 0,
+          "nanoda": 0
+        }
+      },
+      "expanded_compact_build": {
+        "state": "fresh_compact_build",
+        "evidence": "verification/compact-fresh-source-build-v1.json",
+        "scope": "Fresh compilation of 209 compact sources and an exact eight-root axiom check"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "negative_control": {
+        "state": "lean_type_check",
+        "evidence": "verification/theorem-9-2-local-check-v1.json",
+        "scope": "Modified bound rejected"
+      },
+      "comparison_targets": {
+        "config": "comparator/theorem-9-2.json",
+        "config_sha256": "f81d9e3d176deb5d4e2064333254c611ac962a12c873e1c6529f06134194cb36",
+        "challenge_module": "PrimeWindowChallenge",
+        "solution_module": "PrimeWindowSolution",
+        "definitions": [
+          "PublicationFormalization.H1053.h1053WindowBaseSeries",
+          "PublicationFormalization.H1053.h1053LateFamilyFromCoordinates",
+          "PublicationFormalization.H1053.h1053ImageLayer",
+          "PublicationFormalization.H1053.F06IdealLayerQuotient"
+        ],
+        "permitted_solution_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "theorem": "PublicationFormalization.H1053.h1053CompanionTheorem92"
+      },
+      "proof_exports": {
+        "challenge": {
+          "sha256": "6bd03223fee6591dd4a4cb95be78783a2ddf62ceda213d6361b6fa44d61cf8d5",
+          "size_bytes": 80700556
+        },
+        "solution": {
+          "sha256": "61a7bee655d3cd2e316a6474676015913fba6154e4204ddc597a43d4a79b0c86",
+          "size_bytes": 174832378
+        }
+      },
+      "challenge_independence": {
+        "state": "independent_challenge",
+        "evidence": "verification/independent-challenges-v1.json"
+      },
+      "definition_dependency_comparison": {
+        "state": "definition_closure",
+        "evidence": "verification/definition-dependency-comparison-v1.json",
+        "scope": "Exact theorem type and dependency closure of 4 configured definitions in theorem-9-2"
       }
     },
     "PublicationFormalization.H1053.h1053HilbertSeries_from_gradedRanks": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/GradedRankToHilbert.lean",
+        "line": 136,
+        "sha256": "D9A72435C9F50D2CDDB160892995C01310284C11810F8343AC447901CEF9725B"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1006,15 +2318,27 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "compact_rebuild",
         "evidence": "verification/compact-clean-rebuild-v1.json"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/graded-consequences-application-v1.json",
+        "scope": "Saturated homogeneous ideal layer and vanishing quotient tail using all four graded rank and Hilbert series declarations."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -1022,11 +2346,32 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "expanded_compact_build": {
+        "state": "fresh_compact_build",
+        "evidence": "verification/compact-fresh-source-build-v1.json",
+        "scope": "Fresh compilation of 209 compact sources and an exact eight-root axiom check"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053HilbertSeries_on_commonRankOpen": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/GradedRankOpen.lean",
+        "line": 151,
+        "sha256": "320FF9C2E4CEC99B1EA7B2763191C3A02E25FA064360685273ED9626D3A5CB79"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1036,14 +2381,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/graded-consequences-application-v1.json",
+        "scope": "Saturated homogeneous ideal layer and vanishing quotient tail using all four graded rank and Hilbert series declarations."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -1051,11 +2408,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053JointFreeWindowManuscriptR3": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/FreeWindowManuscriptScopeR3.lean",
+        "line": 13,
+        "sha256": "E4C3B7EC580AF1B4C93E9B4CD5F1EE443895BECE3AE668AD1E98631F87203D6C"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1065,14 +2438,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/empty-free-window-application-v1.json",
+        "scope": "With no extra forms, the generic base of three quadrics has a one-dimensional cubic layer and a zero quartic layer."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -1080,11 +2465,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053LateGradedLayerMap_range": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/GradedRankToHilbert.lean",
+        "line": 36,
+        "sha256": "D9A72435C9F50D2CDDB160892995C01310284C11810F8343AC447901CEF9725B"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1094,15 +2495,27 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "compact_rebuild",
         "evidence": "verification/compact-clean-rebuild-v1.json"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/graded-consequences-application-v1.json",
+        "scope": "Saturated homogeneous ideal layer and vanishing quotient tail using all four graded rank and Hilbert series declarations."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -1110,11 +2523,32 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "expanded_compact_build": {
+        "state": "fresh_compact_build",
+        "evidence": "verification/compact-fresh-source-build-v1.json",
+        "scope": "Fresh compilation of 209 compact sources and an exact eight-root axiom check"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053LateGraded_commonOpen": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/GradedRankOpen.lean",
+        "line": 110,
+        "sha256": "320FF9C2E4CEC99B1EA7B2763191C3A02E25FA064360685273ED9626D3A5CB79"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1124,14 +2558,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/graded-consequences-application-v1.json",
+        "scope": "Saturated homogeneous ideal layer and vanishing quotient tail using all four graded rank and Hilbert series declarations."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -1139,11 +2585,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053LinearBlocksManuscript": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/LinearBlocksManuscript.lean",
+        "line": 27,
+        "sha256": "4178BA23CB566DF3AAD84A2719AD6A1F341DBE416CE3579F2AAB388DC982FBE2"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1153,14 +2615,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/linear-blocks-rank-five-application-v1.json",
+        "scope": "Rank five from two forms of degrees four and five on a base of three cubes and one square, at equality in the socle bound."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -1168,11 +2642,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053LowProductsFullFiniteListR2": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/LowProductsManuscriptScopeR2.lean",
+        "line": 18,
+        "sha256": "978FD946CD886814EEC2D45A0D50E6B3B235281E9F8B3B23A3E7212344DDFB0D"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1182,14 +2672,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/low-product-window-application-v1.json",
+        "scope": "A late cubic kills degree four under the explicit socle, trace, dimension and surviving-low-product hypotheses."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -1197,11 +2699,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053LowProductsSurvive_descendsR3": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/LowProductsScalarDescentR3.lean",
+        "line": 49,
+        "sha256": "7F0657C56319EB3B181AA847D202390E1169CAD6A042244CAD0B231D376A9C71"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1211,14 +2729,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/low-product-descent-application-v1.json",
+        "scope": "Nonzero linear classes over Q have nonzero product when the low products survive after scalar extension."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -1226,11 +2756,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053MixedB9_manuscript": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/F06MixedB9ManuscriptCheckedV55.lean",
+        "line": 28,
+        "sha256": "65D1EFB70B857ACF1EB3DF614959F1CAE010E96CDF8FBEA08A4A58B652F1A05B"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1240,29 +2786,121 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
         "state": "retained_objects",
-        "evidence": "REPRODUCE.md#c-import-only-theorem-12"
+        "evidence": "verification/theorem-1-2-live-axioms-v1.json",
+        "scope": "Direct import of the verified V55 closure"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/theorem-1-2-reader-application-v1.json",
+        "scope": "Six cubics, seven quadrics and seventeen late forms over the rationals"
       },
       "statement_comparison": {
+        "state": "exported_wrapper_match",
+        "evidence": "verification/theorem-1-2-v55-repaired-definition-closure-v2.json",
+        "scope": "Exact repaired wrapper type and level parameters",
+        "previous_attempt": "verification/theorem-1-2-v55-comparison-attempt-v1.json"
+      },
+      "comparator": {
+        "state": "independent_pair_comparison",
+        "evidence": "verification/theorem-1-2-v55-leck-partitioned-replay-v1.json",
+        "scope": "Exact type, definition and axiom comparisons with the independent Leck replay route"
+      },
+      "proof_export": {
+        "state": "paired_exports",
+        "evidence": "verification/theorem-1-2-v55-repaired-exports-v2.json",
+        "scope": "Exact unchanged Challenge and independently reproduced repaired V55 Solution",
+        "original_transfer": "verification/theorem-1-2-v55-exports-v1.json",
+        "intermediate_repair": "verification/theorem-1-2-v55-repaired-exports-v1.json",
+        "additional_attempt": "verification/theorem-1-2-no-ir-export-v1.json",
+        "reconstruction_reproduction": "verification/theorem-1-2-v55-portable-repair-reproduction-v2.json",
+        "native_inventory": "verification/theorem-1-2-v55-full-native-inventory-v1.json",
+        "challenge_boundary": "verification/theorem-1-2-v55-challenge-boundary-v1.json",
+        "linux_preflight": "verification/theorem-1-2-v55-repaired-linux-preflight-v1.json",
+        "affected_proof_scope": "Two regenerated proof dependency closures checked in Lean and Lean4Lean",
+        "axiom_inventory": {
+          "evidence": "verification/theorem-1-2-v55-repaired-solution-axioms-v2.json",
+          "axioms": [
+            "propext",
+            "Quot.sound",
+            "Classical.choice"
+          ],
+          "scope": "Axiom declarations present in the complete repaired Solution export"
+        }
+      },
+      "kernel_replay": {
+        "state": "independent_leck_kernel",
+        "evidence": "verification/theorem-1-2-v55-leck-partitioned-replay-v1.json",
+        "scope": "Full independent Leck replay of the exact reordered Solution records",
+        "independent_leck_evidence": "verification/theorem-1-2-v55-leck-partitioned-replay-v1.json"
+      },
+      "live_axioms": {
+        "evidence": "verification/theorem-1-2-live-axioms-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "comparison_targets": {
+        "config": "comparator/archived/mixed-b9.json",
+        "config_sha256": "9dc5003de4cfd6c79a23c491bebe2bf2b204adeb1aa42c036b976baf2a52c7b9",
+        "challenge_module": "MixedB9Challenge",
+        "solution_module": "MixedB9Solution",
+        "definitions": [
+          "PublicationFormalization.H1053.MixedB9Statement",
+          "PublicationFormalization.H1053.F06MixedHilbertSumFormula"
+        ],
+        "permitted_solution_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "theorem": "PublicationFormalization.H1053.h1053CompanionTheorem12"
+      },
+      "negative_control": {
         "state": "lean_type_check",
         "evidence": "verification/archived-comparator-local-v1.json",
         "scope": "Reject width ten in the statement-only predicate."
       },
-      "comparator": {
-        "state": "unlisted"
+      "challenge_independence": {
+        "state": "independent_challenge",
+        "evidence": "verification/independent-challenges-v1.json"
       },
-      "kernel_replay": {
-        "state": "unlisted"
+      "proof_exports": {
+        "challenge": {
+          "size_bytes": 35706541,
+          "sha256": "6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c"
+        },
+        "solution": {
+          "size_bytes": 19649257335,
+          "sha256": "220732792d556fa85b18a13de8bfc02eebb0a384c328244872119b76cd93d5b1"
+        }
+      },
+      "definition_dependency_comparison": {
+        "state": "definition_closure",
+        "evidence": "verification/theorem-1-2-v55-repaired-definition-closure-v2.json",
+        "scope": "Exact Lake comparison of configured definitions and theorem-type dependencies in the repaired pair"
       }
     },
     "PublicationFormalization.H1053.h1053MonomialLefschetzManuscript": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/MonomialLefschetzManuscript.lean",
+        "line": 10,
+        "sha256": "C4B0A295828E56C1CFAF09C3914ACCE01E48912A34FCA450FBE559905B60BE69"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1272,14 +2910,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/squarefree-lefschetz-application-v1.json",
+        "scope": "Nonzero quartic from a nonzero linear form multiplied by the cube of the variable sum in the five-variable squarefree quotient over Q."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -1287,11 +2937,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053MonomialPerfectPairing": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/MonomialPerfectPairingManuscript.lean",
+        "line": 10,
+        "sha256": "9B6BC8F253D6AF610FB5E596A41917055195E2972663DD5BCCF3CA735EFFF201"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1301,15 +2967,27 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "compact_rebuild",
         "evidence": "verification/compact-clean-rebuild-v1.json"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "compact_application",
+        "evidence": "verification/squarefree-pairing-application-v1.json",
+        "scope": "Zero linear radical for the degree-one and degree-two pairing in the three-variable squarefree quotient over Q."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -1317,11 +2995,32 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "expanded_compact_build": {
+        "state": "fresh_compact_build",
+        "evidence": "verification/compact-fresh-source-build-v1.json",
+        "scope": "Fresh compilation of 209 compact sources and an exact eight-root axiom check"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053MonomialVariableB_T1": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/MonomialVariableB.lean",
+        "line": 21,
+        "sha256": "296DA5E0D5FBFCDCE3FE50390C8166FF00D972EFB13029E65F1D0A715473FC74"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1331,33 +3030,118 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "targeted_build",
         "evidence": "verification/reader-applications-v2.json",
         "scope": "Compiled the exact source with retained dependencies"
       },
       "lean_import": {
-        "state": "checked",
-        "evidence": "verification/reader-applications-v2.json"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
         "state": "git_consumer",
-        "evidence": "verification/git-reader-applications-v1.json",
+        "evidence": "verification/git-reader-applications-v2.json",
         "scope": "Independent Git consumer at the exact public revision with retained objects"
       },
       "statement_comparison": {
-        "state": "lean_type_check",
-        "evidence": "verification/corollary-6-7-local-check-v1.json",
-        "scope": "Exact type matched and the modified bound was rejected"
+        "state": "native_comparison",
+        "evidence": "verification/corollary-6-7-native-proof-replay-v1.json",
+        "scope": "Statement, definitions and allowed solution axioms"
       },
       "comparator": {
-        "state": "unlisted"
+        "state": "sandboxed_comparator",
+        "evidence": "verification/sandboxed-comparator/h1053-corollary-6-7-proof-exports/attempt-001.json",
+        "scope": "Linux sandbox and exact theorem and definition checks on the paired exports",
+        "log": "verification/sandboxed-comparator/h1053-corollary-6-7-proof-exports/attempt-001.log"
+      },
+      "proof_export": {
+        "state": "paired_exports",
+        "evidence": "verification/corollary-6-7-native-proof-replay-v1.json",
+        "scope": "Pinned Challenge and Solution exports"
       },
       "kernel_replay": {
-        "state": "unlisted"
+        "state": "native_kernel_replay",
+        "evidence": "verification/corollary-6-7-native-proof-replay-v1.json",
+        "scope": "Same retained-source Solution export in six modes",
+        "kernels": {
+          "con-leche": 0,
+          "con-ron": 0,
+          "lean-default": 0,
+          "lean-paranoid": 0,
+          "lean4lean": 0,
+          "nanoda": 0
+        }
+      },
+      "expanded_compact_build": {
+        "state": "fresh_compact_build",
+        "evidence": "verification/compact-fresh-source-build-v1.json",
+        "scope": "Fresh compilation of 209 compact sources and an exact eight-root axiom check"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "negative_control": {
+        "state": "lean_type_check",
+        "evidence": "verification/corollary-6-7-local-check-v2.json",
+        "scope": "Modified bound rejected"
+      },
+      "comparison_targets": {
+        "config": "comparator/corollary-6-7.json",
+        "config_sha256": "b1f3e4ec9b567cbce3d0e74f4da3d9b0c956b57a4e868bb511fe198d18fd0338",
+        "challenge_module": "VariableBoundChallenge",
+        "solution_module": "VariableBoundSolution",
+        "definitions": [
+          "PublicationFormalization.H1053.F06MixedHilbertSumFormula",
+          "PublicationFormalization.H1053.F06JointRegularHilbertFormula"
+        ],
+        "permitted_solution_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "theorem": "H1053Companion.corollary_6_7"
+      },
+      "proof_exports": {
+        "challenge": {
+          "sha256": "a66861d7baa4721bbb9bb94afb21ad0eee51ada27b0215c4aef182f1f4270ac0",
+          "size_bytes": 35799743
+        },
+        "solution": {
+          "sha256": "9e5199bdc0751e39f4a73a057dbb3deeca7c752716278b5d7023380eb6465e1f",
+          "size_bytes": 173731937
+        }
+      },
+      "challenge_independence": {
+        "state": "independent_challenge",
+        "evidence": "verification/independent-challenges-v1.json"
+      },
+      "definition_dependency_comparison": {
+        "state": "definition_closure",
+        "evidence": "verification/definition-dependency-comparison-v1.json",
+        "scope": "Exact theorem type and dependency closure of 2 configured definitions in corollary-6-7"
       }
     },
     "PublicationFormalization.H1053.h1053OneRelation_manuscript": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/OneRelationMain.lean",
+        "line": 266,
+        "sha256": "79B7888A76323F1ABC1550B65BEE6082EC3D2D2085EC194719C2C8CDD5A0E64B"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1367,26 +3151,113 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/theorem-9-5-native-proof-replay-v1.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/theorem-9-5-degree8-application-v1.json",
+        "scope": "Degree-8 quotient dimension zero under the explicit reader hypotheses"
       },
       "statement_comparison": {
-        "state": "unlisted"
+        "state": "native_comparison",
+        "evidence": "verification/theorem-9-5-native-proof-replay-v1.json",
+        "scope": "Statement, definitions and allowed solution axioms"
       },
       "comparator": {
-        "state": "unlisted"
+        "state": "sandboxed_comparator",
+        "evidence": "verification/sandboxed-comparator/h1053-theorem-9-5-proof-exports/attempt-001.json",
+        "scope": "Linux sandbox and exact theorem and definition checks on the paired exports",
+        "log": "verification/sandboxed-comparator/h1053-theorem-9-5-proof-exports/attempt-001.log"
+      },
+      "proof_export": {
+        "state": "paired_exports",
+        "evidence": "verification/theorem-9-5-native-proof-replay-v1.json",
+        "scope": "Pinned Challenge and Solution exports"
       },
       "kernel_replay": {
-        "state": "unlisted"
+        "state": "native_kernel_replay",
+        "evidence": "verification/theorem-9-5-native-proof-replay-v1.json",
+        "scope": "Same retained-source Solution export in six modes",
+        "kernels": {
+          "con-leche": 0,
+          "con-ron": 0,
+          "lean-default": 0,
+          "lean-paranoid": 0,
+          "lean4lean": 0,
+          "nanoda": 0
+        }
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "negative_control": {
+        "state": "lean_type_check",
+        "evidence": "verification/theorem-9-5-native-proof-replay-v1.json",
+        "scope": "Altered published type rejected"
+      },
+      "comparison_targets": {
+        "config": "comparator/series/theorem-9-5.json",
+        "config_sha256": "a2d191094124bc975c82c7b443bc71ab95313b74361d94e371aa4f42428990a5",
+        "challenge_module": "ArchivedTheorem95Challenge",
+        "solution_module": "ArchivedTheorem95Solution",
+        "definitions": [
+          "PublicationFormalization.H1053.h1053WindowBaseSeries",
+          "PublicationFormalization.H1053.h1053LateFamilyFromCoordinates",
+          "PublicationFormalization.H1053.h1053ImageLayer",
+          "PublicationFormalization.H1053.F06IdealLayerQuotient"
+        ],
+        "permitted_solution_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "theorem": "PublicationFormalization.H1053.h1053CompanionTheorem95"
+      },
+      "proof_exports": {
+        "challenge": {
+          "sha256": "efc326ebf30a5140faa0914e28171d262aab9a32a2058dd4ffa32167ce826e91",
+          "size_bytes": 80523563
+        },
+        "solution": {
+          "sha256": "2dca35cec6dc1fc324d261dab5be5e4df50cc4676d61d2a1c886ebe8eeffe92c",
+          "size_bytes": 184594430
+        }
+      },
+      "challenge_independence": {
+        "state": "independent_challenge",
+        "evidence": "verification/independent-challenges-v1.json"
+      },
+      "definition_dependency_comparison": {
+        "state": "definition_closure",
+        "evidence": "verification/definition-dependency-comparison-v1.json",
+        "scope": "Exact theorem type and dependency closure of 4 configured definitions in theorem-9-5"
       }
     },
     "PublicationFormalization.H1053.h1053ProfileAlpha_manuscript": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/ProfileAlphaSeries.lean",
+        "line": 105,
+        "sha256": "1F1E6EF1D5A89BEADF0EC0EF6F87A9E6706B38B733A0E8B9DE7E63DB900151CE"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1396,26 +3267,113 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/theorem-9-7-native-proof-replay-v1.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/two-step-degree83-application-v1.json",
+        "scope": "Degree-83 quotient dimension 3721 at offsets 6 and 5, assuming the two-step profile, stated dimensions and positivity."
       },
       "statement_comparison": {
-        "state": "unlisted"
+        "state": "native_comparison",
+        "evidence": "verification/theorem-9-7-native-proof-replay-v1.json",
+        "scope": "Statement, definitions and allowed solution axioms"
       },
       "comparator": {
-        "state": "unlisted"
+        "state": "sandboxed_comparator",
+        "evidence": "verification/sandboxed-comparator/h1053-theorem-9-7-proof-exports/attempt-001.json",
+        "scope": "Linux sandbox and exact theorem and definition checks on the paired exports",
+        "log": "verification/sandboxed-comparator/h1053-theorem-9-7-proof-exports/attempt-001.log"
+      },
+      "proof_export": {
+        "state": "paired_exports",
+        "evidence": "verification/theorem-9-7-native-proof-replay-v1.json",
+        "scope": "Pinned Challenge and Solution exports"
       },
       "kernel_replay": {
-        "state": "unlisted"
+        "state": "native_kernel_replay",
+        "evidence": "verification/theorem-9-7-native-proof-replay-v1.json",
+        "scope": "Same retained-source Solution export in six modes",
+        "kernels": {
+          "con-leche": 0,
+          "con-ron": 0,
+          "lean-default": 0,
+          "lean-paranoid": 0,
+          "lean4lean": 0,
+          "nanoda": 0
+        }
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "negative_control": {
+        "state": "lean_type_check",
+        "evidence": "verification/theorem-9-7-native-proof-replay-v1.json",
+        "scope": "Altered published type rejected"
+      },
+      "comparison_targets": {
+        "config": "comparator/series/theorem-9-7.json",
+        "config_sha256": "26cd1d363ff41aeedbca14b7bbbb4e39c738b012ef9ac7d2fb78b143bad1d43e",
+        "challenge_module": "ArchivedTheorem97Challenge",
+        "solution_module": "ArchivedTheorem97Solution",
+        "definitions": [
+          "PublicationFormalization.H1053.h1053WindowBaseSeries",
+          "PublicationFormalization.H1053.h1053LateFamilyFromCoordinates",
+          "PublicationFormalization.H1053.h1053ImageLayer",
+          "PublicationFormalization.H1053.F06IdealLayerQuotient"
+        ],
+        "permitted_solution_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "theorem": "PublicationFormalization.H1053.h1053CompanionTheorem97"
+      },
+      "proof_exports": {
+        "challenge": {
+          "sha256": "437656e19e59d412f57e4233d02641f43116c9f63fd080865ab75d18d8ba4ca2",
+          "size_bytes": 80545568
+        },
+        "solution": {
+          "sha256": "a068d6376804ae37ef9894f01ffbf20e03275ca98d2b57d6b8a3955cdab264d2",
+          "size_bytes": 231717661
+        }
+      },
+      "challenge_independence": {
+        "state": "independent_challenge",
+        "evidence": "verification/independent-challenges-v1.json"
+      },
+      "definition_dependency_comparison": {
+        "state": "definition_closure",
+        "evidence": "verification/definition-dependency-comparison-v1.json",
+        "scope": "Exact theorem type and dependency closure of 4 configured definitions in theorem-9-7"
       }
     },
     "PublicationFormalization.H1053.h1053ProfileThree_manuscript": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/ProfileThreeSeries.lean",
+        "line": 105,
+        "sha256": "8EF43B9D0BFAC8527F1521BF336697C01278E33A2A84A6FAB1618A6180B7D0A7"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1425,26 +3383,113 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/theorem-9-8-native-proof-replay-v1.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/three-step-degree151-application-v1.json",
+        "scope": "Degree-151 quotient dimension 51125 at offsets 8 and 7, assuming the three-step profile, stated dimensions and positivity."
       },
       "statement_comparison": {
-        "state": "unlisted"
+        "state": "native_comparison",
+        "evidence": "verification/theorem-9-8-native-proof-replay-v1.json",
+        "scope": "Statement, definitions and allowed solution axioms"
       },
       "comparator": {
-        "state": "unlisted"
+        "state": "sandboxed_comparator",
+        "evidence": "verification/sandboxed-comparator/h1053-theorem-9-8-proof-exports/attempt-001.json",
+        "scope": "Linux sandbox and exact theorem and definition checks on the paired exports",
+        "log": "verification/sandboxed-comparator/h1053-theorem-9-8-proof-exports/attempt-001.log"
+      },
+      "proof_export": {
+        "state": "paired_exports",
+        "evidence": "verification/theorem-9-8-native-proof-replay-v1.json",
+        "scope": "Pinned Challenge and Solution exports"
       },
       "kernel_replay": {
-        "state": "unlisted"
+        "state": "native_kernel_replay",
+        "evidence": "verification/theorem-9-8-native-proof-replay-v1.json",
+        "scope": "Same retained-source Solution export in six modes",
+        "kernels": {
+          "con-leche": 0,
+          "con-ron": 0,
+          "lean-default": 0,
+          "lean-paranoid": 0,
+          "lean4lean": 0,
+          "nanoda": 0
+        }
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "negative_control": {
+        "state": "lean_type_check",
+        "evidence": "verification/theorem-9-8-native-proof-replay-v1.json",
+        "scope": "Altered published type rejected"
+      },
+      "comparison_targets": {
+        "config": "comparator/series/theorem-9-8.json",
+        "config_sha256": "d3464e764499f5c69c7c7e5ade9b73fe4a7ecf4a3086b6bad42e7af5733d77f4",
+        "challenge_module": "ArchivedTheorem98Challenge",
+        "solution_module": "ArchivedTheorem98Solution",
+        "definitions": [
+          "PublicationFormalization.H1053.h1053WindowBaseSeries",
+          "PublicationFormalization.H1053.h1053LateFamilyFromCoordinates",
+          "PublicationFormalization.H1053.h1053ImageLayer",
+          "PublicationFormalization.H1053.F06IdealLayerQuotient"
+        ],
+        "permitted_solution_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "theorem": "PublicationFormalization.H1053.h1053CompanionTheorem98"
+      },
+      "proof_exports": {
+        "challenge": {
+          "sha256": "0e3468c9bef32fc33b6181797a98a4d4932779d19160f737e044523a1b7a95fe",
+          "size_bytes": 80545791
+        },
+        "solution": {
+          "sha256": "e853e3c2b4ce65b4d5c1e7bd42a7327c8ea10a2af1487e67d6d9b305b35bbdc7",
+          "size_bytes": 248411556
+        }
+      },
+      "challenge_independence": {
+        "state": "independent_challenge",
+        "evidence": "verification/independent-challenges-v1.json"
+      },
+      "definition_dependency_comparison": {
+        "state": "definition_closure",
+        "evidence": "verification/definition-dependency-comparison-v1.json",
+        "scope": "Exact theorem type and dependency closure of 4 configured definitions in theorem-9-8"
       }
     },
     "PublicationFormalization.H1053.h1053QuadraticFull": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/QuadLinearHilbertSeries.lean",
+        "line": 102,
+        "sha256": "BC8D554F5152A9891814AECC39C14ED02AA363647439B13C771882787D6C9BEC"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1454,17 +3499,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "compact_rebuild",
         "evidence": "verification/compact-clean-rebuild-v1.json"
       },
       "lean_import": {
-        "state": "checked",
-        "evidence": "verification/compact-clean-rebuild-v1.json"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
         "state": "git_consumer",
-        "evidence": "verification/git-reader-applications-v1.json",
+        "evidence": "verification/git-reader-applications-v2.json",
         "scope": "Independent Git consumer at the exact public revision with retained objects"
       },
       "statement_comparison": {
@@ -1475,13 +3529,84 @@
         "state": "hosted_exports",
         "evidence": "verification/theorem-1-1-hosted-comparator-v1.json"
       },
+      "proof_export": {
+        "state": "paired_exports",
+        "evidence": "verification/historical-evidence-v1.json",
+        "scope": "Pinned Challenge and Solution exports"
+      },
       "kernel_replay": {
         "state": "hosted_exports",
         "evidence": "verification/theorem-1-1-hosted-comparator-v1.json",
-        "scope": "Six recorded kernel checkers"
+        "scope": "Six recorded kernel checkers",
+        "kernels": {
+          "lean-default": 0,
+          "lean-paranoid": 0,
+          "lean4lean": 0,
+          "nanoda": 0,
+          "con-ron": 0,
+          "con-leche": 0
+        }
+      },
+      "expanded_compact_build": {
+        "state": "fresh_compact_build",
+        "evidence": "verification/compact-fresh-source-build-v1.json",
+        "scope": "Fresh compilation of 209 compact sources and an exact eight-root axiom check"
+      },
+      "comparison_targets": {
+        "config": "comparator.json",
+        "config_sha256": "7808d2472429d02a9644d4b17a399088ae5346d62abcbfaa07e0801b1ec4e072",
+        "challenge_module": "Challenge",
+        "solution_module": "Solution",
+        "definitions": [
+          "PublicationFormalization.H1053.F06MixedHilbertSumFormula",
+          "PublicationFormalization.H1053.F06JointRegularHilbertFormula"
+        ],
+        "permitted_solution_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "theorem": "H1053Companion.theorem_1_1"
+      },
+      "proof_exports": {
+        "challenge": {
+          "size_bytes": 35799438,
+          "sha256": "f3f2fbec45d8acd4ca71b806eda20c8a306e352c4fe09801f6962374c7507c07"
+        },
+        "solution": {
+          "size_bytes": 280641905,
+          "sha256": "ce50fdbe776e5f15d5038e28d75df4ccfc0d77eec3f744878d8970a9c34d0322"
+        }
+      },
+      "negative_control": {
+        "state": "lean_type_check",
+        "evidence": "verification/theorem-1-1-strict-bound-v1.json",
+        "scope": "Weakened bound rejected at B = 2 and n = 4"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "challenge_independence": {
+        "state": "independent_challenge",
+        "evidence": "verification/independent-challenges-v1.json"
+      },
+      "definition_dependency_comparison": {
+        "state": "definition_closure",
+        "evidence": "verification/definition-dependency-comparison-v1.json",
+        "scope": "Exact theorem type and dependency closure of 2 configured definitions in theorem-1-1"
       }
     },
     "PublicationFormalization.H1053.h1053RankReduction_manuscript": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/RankReductionManuscript.lean",
+        "line": 16,
+        "sha256": "ADC24055E813615DEFD22EA103779AE58AC685437CEC442879EE57060A784E10"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1491,14 +3616,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/rank-reduction-single-quartic-application-v1.json",
+        "scope": "Rank one in degree four for one quartic over Q, under the explicit algebraic-closure chart inequalities."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -1506,11 +3643,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053RegularWindow_manuscript": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/RegularWindowSeries.lean",
+        "line": 147,
+        "sha256": "7EA4D71A42E1892DDB7EB00B10AD70E47581CDC06742B40D841F0EEF9C604439"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1520,26 +3673,113 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/theorem-9-9-native-proof-replay-v1.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/regular-window-degree50-application-v1.json",
+        "scope": "Degree-50 quotient dimension 648 at offsets 6 and 5, assuming agreement with two regular quartic generators, stated dimensions and positivity."
       },
       "statement_comparison": {
-        "state": "unlisted"
+        "state": "native_comparison",
+        "evidence": "verification/theorem-9-9-native-proof-replay-v1.json",
+        "scope": "Statement, definitions and allowed solution axioms"
       },
       "comparator": {
-        "state": "unlisted"
+        "state": "sandboxed_comparator",
+        "evidence": "verification/sandboxed-comparator/h1053-theorem-9-9-proof-exports/attempt-001.json",
+        "scope": "Linux sandbox and exact theorem and definition checks on the paired exports",
+        "log": "verification/sandboxed-comparator/h1053-theorem-9-9-proof-exports/attempt-001.log"
+      },
+      "proof_export": {
+        "state": "paired_exports",
+        "evidence": "verification/theorem-9-9-native-proof-replay-v1.json",
+        "scope": "Pinned Challenge and Solution exports"
       },
       "kernel_replay": {
-        "state": "unlisted"
+        "state": "native_kernel_replay",
+        "evidence": "verification/theorem-9-9-native-proof-replay-v1.json",
+        "scope": "Same retained-source Solution export in six modes",
+        "kernels": {
+          "con-leche": 0,
+          "con-ron": 0,
+          "lean-default": 0,
+          "lean-paranoid": 0,
+          "lean4lean": 0,
+          "nanoda": 0
+        }
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "negative_control": {
+        "state": "lean_type_check",
+        "evidence": "verification/theorem-9-9-native-proof-replay-v1.json",
+        "scope": "Altered published type rejected"
+      },
+      "comparison_targets": {
+        "config": "comparator/series/theorem-9-9.json",
+        "config_sha256": "816adbefa4dafcb86abe04d0264b347ac02b60d89c068bdb13d8e55c8e78a049",
+        "challenge_module": "ArchivedTheorem99Challenge",
+        "solution_module": "ArchivedTheorem99Solution",
+        "definitions": [
+          "PublicationFormalization.H1053.h1053WindowBaseSeries",
+          "PublicationFormalization.H1053.h1053LateFamilyFromCoordinates",
+          "PublicationFormalization.H1053.h1053ImageLayer",
+          "PublicationFormalization.H1053.F06IdealLayerQuotient"
+        ],
+        "permitted_solution_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "theorem": "PublicationFormalization.H1053.h1053CompanionTheorem99"
+      },
+      "proof_exports": {
+        "challenge": {
+          "sha256": "803eb0c039d2974b75a5870be71468f0849c8db61dfa8ccea86586631fb29109",
+          "size_bytes": 80565979
+        },
+        "solution": {
+          "sha256": "e9c5ec5e4a1fceba6be00ca6b2bda6bd944b979f3c5ec86ecde9e456cc55d7f0",
+          "size_bytes": 228876645
+        }
+      },
+      "challenge_independence": {
+        "state": "independent_challenge",
+        "evidence": "verification/independent-challenges-v1.json"
+      },
+      "definition_dependency_comparison": {
+        "state": "definition_closure",
+        "evidence": "verification/definition-dependency-comparison-v1.json",
+        "scope": "Exact theorem type and dependency closure of 4 configured definitions in theorem-9-9"
       }
     },
     "PublicationFormalization.H1053.h1053SmallGeneralFactors_manuscript": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/SmallGeneralFactorsManuscript.lean",
+        "line": 13,
+        "sha256": "E2A9F4C33AC44A96870AC32AD12CF59C1EDCEB89760F4DBAD5D9387DCA57524C"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1549,33 +3789,122 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "targeted_build",
         "evidence": "verification/reader-applications-v2.json",
         "scope": "Compiled the exact source with retained dependencies"
       },
       "lean_import": {
-        "state": "checked",
-        "evidence": "verification/reader-applications-v2.json"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
         "state": "git_consumer",
-        "evidence": "verification/git-reader-applications-v1.json",
+        "evidence": "verification/git-reader-applications-v2.json",
         "scope": "Independent Git consumer at the exact public revision with retained objects"
       },
       "statement_comparison": {
-        "state": "lean_type_check",
-        "evidence": "verification/theorem-6-3-local-check-v1.json",
-        "scope": "Exact type matched and the modified bound was rejected"
+        "state": "native_comparison",
+        "evidence": "verification/theorem-6-3-native-proof-replay-v1.json",
+        "scope": "Statement, definitions and allowed solution axioms"
       },
       "comparator": {
-        "state": "unlisted"
+        "state": "sandboxed_comparator",
+        "evidence": "verification/sandboxed-comparator/h1053-theorem-6-3-proof-exports/attempt-001.json",
+        "scope": "Linux sandbox and exact theorem and definition checks on the paired exports",
+        "log": "verification/sandboxed-comparator/h1053-theorem-6-3-proof-exports/attempt-001.log"
+      },
+      "proof_export": {
+        "state": "paired_exports",
+        "evidence": "verification/theorem-6-3-native-proof-replay-v1.json",
+        "scope": "Pinned Challenge and Solution exports"
       },
       "kernel_replay": {
-        "state": "unlisted"
+        "state": "native_kernel_replay",
+        "evidence": "verification/theorem-6-3-native-proof-replay-v1.json",
+        "scope": "Same retained-source Solution export in six modes",
+        "kernels": {
+          "con-leche": 0,
+          "con-ron": 0,
+          "lean-default": 0,
+          "lean-paranoid": 0,
+          "lean4lean": 0,
+          "nanoda": 0
+        }
+      },
+      "expanded_compact_build": {
+        "state": "fresh_compact_build",
+        "evidence": "verification/compact-fresh-source-build-v1.json",
+        "scope": "Fresh compilation of 209 compact sources and an exact eight-root axiom check"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "negative_control": {
+        "state": "lean_type_check",
+        "evidence": "verification/theorem-6-3-local-check-v1.json",
+        "scope": "Modified bound rejected"
+      },
+      "comparison_targets": {
+        "config": "comparator/theorem-6-3.json",
+        "config_sha256": "521fdadce663956da2cd9bd403fb4589bbbe3472205aced5a24a00a33e08791b",
+        "challenge_module": "WidthFourChallenge",
+        "solution_module": "WidthFourSolution",
+        "definitions": [
+          "PublicationFormalization.H1053.F06MixedHilbertSumFormula",
+          "PublicationFormalization.H1053.f06JointDegrees",
+          "PublicationFormalization.H1053.f06WideCap",
+          "PublicationFormalization.H1053.f06BaselinePolynomial",
+          "PublicationFormalization.H1053.f06FamilyFromCoefficients",
+          "PublicationFormalization.H1053.F06IdealLayerQuotient"
+        ],
+        "permitted_solution_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "theorem": "H1053Companion.theorem_6_3"
+      },
+      "proof_exports": {
+        "challenge": {
+          "sha256": "eadce5bb4f88a049f3e27fe9131d0885a430a81ef19a998454e54884aa728e7b",
+          "size_bytes": 35810070
+        },
+        "solution": {
+          "sha256": "d1ac6c1e293344db644175e0ac91279746f6b51220070459f11ce1330968abf4",
+          "size_bytes": 182842997
+        }
+      },
+      "challenge_independence": {
+        "state": "independent_challenge",
+        "evidence": "verification/independent-challenges-v1.json"
+      },
+      "definition_dependency_comparison": {
+        "state": "definition_closure",
+        "evidence": "verification/definition-dependency-comparison-v1.json",
+        "scope": "Exact theorem type and dependency closure of 6 configured definitions in theorem-6-3"
       }
     },
     "PublicationFormalization.H1053.h1053SmallMixedExampleR3": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/SmallMixedExampleManuscriptR3.lean",
+        "line": 64,
+        "sha256": "BF6D908E95BAA253FC8662240ED38B1823B40B623BB6FD455B594656B1F3B651"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1585,18 +3914,27 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "targeted_build",
         "evidence": "verification/reader-applications-v2.json",
         "scope": "Compiled the exact source with retained dependencies"
       },
       "lean_import": {
-        "state": "checked",
-        "evidence": "verification/reader-applications-v2.json"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
         "state": "git_consumer",
-        "evidence": "verification/git-reader-applications-v1.json",
+        "evidence": "verification/git-reader-applications-v2.json",
         "scope": "Independent Git consumer at the exact public revision with retained objects"
       },
       "statement_comparison": {
@@ -1605,11 +3943,32 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "expanded_compact_build": {
+        "state": "fresh_compact_build",
+        "evidence": "verification/compact-fresh-source-build-v1.json",
+        "scope": "Fresh compilation of 209 compact sources and an exact eight-root axiom check"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053StablePointsManuscriptR2": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/StablePointsManuscriptScopeR2.lean",
+        "line": 12,
+        "sha256": "583C452D38843A658307E5322ABFE5AC35D2E5D6C2CA99032114E61E536CD50B"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1619,26 +3978,114 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/theorem-9-10-native-proof-replay-v1.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/theorem-9-10-degree82-application-v1.json",
+        "scope": "Degree-82 dimension 53839 under the interpolation and low-profile hypotheses"
       },
       "statement_comparison": {
-        "state": "unlisted"
+        "state": "native_comparison",
+        "evidence": "verification/theorem-9-10-native-proof-replay-v1.json",
+        "scope": "Statement, definitions and allowed solution axioms"
       },
       "comparator": {
-        "state": "unlisted"
+        "state": "sandboxed_comparator",
+        "evidence": "verification/sandboxed-comparator/h1053-theorem-9-10-proof-exports/attempt-001.json",
+        "scope": "Linux sandbox and exact theorem and definition checks on the paired exports",
+        "log": "verification/sandboxed-comparator/h1053-theorem-9-10-proof-exports/attempt-001.log"
+      },
+      "proof_export": {
+        "state": "paired_exports",
+        "evidence": "verification/theorem-9-10-native-proof-replay-v1.json",
+        "scope": "Pinned Challenge and Solution exports"
       },
       "kernel_replay": {
-        "state": "unlisted"
+        "state": "native_kernel_replay",
+        "evidence": "verification/theorem-9-10-native-proof-replay-v1.json",
+        "scope": "Same retained-source Solution export in six modes",
+        "kernels": {
+          "con-leche": 0,
+          "con-ron": 0,
+          "lean-default": 0,
+          "lean-paranoid": 0,
+          "lean4lean": 0,
+          "nanoda": 0
+        }
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "negative_control": {
+        "state": "lean_type_check",
+        "evidence": "verification/theorem-9-10-native-proof-replay-v1.json",
+        "scope": "Altered published type rejected"
+      },
+      "comparison_targets": {
+        "config": "comparator/series/theorem-9-10.json",
+        "config_sha256": "ad914895baf3bb80752ef2f713aff3f80a00c94bef8772052e55e47adc548202",
+        "challenge_module": "ArchivedTheorem910Challenge",
+        "solution_module": "ArchivedTheorem910Solution",
+        "definitions": [
+          "PublicationFormalization.H1053.stablePointsDegreeEvaluation",
+          "PublicationFormalization.H1053.stablePointsApolarIdeal",
+          "PublicationFormalization.H1053.stablePointsBaseHilbert",
+          "PublicationFormalization.H1053.stablePointsProfile",
+          "PublicationFormalization.H1053.F06IdealLayerQuotient"
+        ],
+        "permitted_solution_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "theorem": "PublicationFormalization.H1053.h1053CompanionTheorem910"
+      },
+      "proof_exports": {
+        "challenge": {
+          "sha256": "ba8d00140c2528ce642c173159a22782349dc5e619f0c0b8f5df8cc6ac3047db",
+          "size_bytes": 36342324
+        },
+        "solution": {
+          "sha256": "ff598a718fa26d4500ae63e10d8af1afbf2cfb85941926080daece0fa111a687",
+          "size_bytes": 150396628
+        }
+      },
+      "challenge_independence": {
+        "state": "independent_challenge",
+        "evidence": "verification/independent-challenges-v1.json"
+      },
+      "definition_dependency_comparison": {
+        "state": "definition_closure",
+        "evidence": "verification/definition-dependency-comparison-v1.json",
+        "scope": "Exact theorem type and dependency closure of 5 configured definitions in theorem-9-10"
       }
     },
     "PublicationFormalization.H1053.h1053SubsetAverageAndLefschetzR2": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/SubsetAverageManuscriptR2.lean",
+        "line": 20,
+        "sha256": "71FDCCD1AD3E683321185B30364B76205400A350F48A4ED1B788DB9F19025EE6"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1648,14 +4095,26 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/retained-root-imports-v2.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/subset-average-application-v1.json",
+        "scope": "Centered singleton average on triples of six coordinates with squared-norm contraction by one fifth."
       },
       "statement_comparison": {
         "state": "unlisted"
@@ -1663,11 +4122,27 @@
       "comparator": {
         "state": "unlisted"
       },
+      "proof_export": {
+        "state": "unlisted"
+      },
       "kernel_replay": {
         "state": "unlisted"
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       }
     },
     "PublicationFormalization.H1053.h1053TwoLateManuscript_both_ranks_coefficient_open": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/ConditionalTwoSharedOpenR5.lean",
+        "line": 120,
+        "sha256": "3AE08F26B2D32CC2BBD1BB00F275257D69DC9F243A31A900034F4554CFEF4893"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1677,31 +4152,126 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
         "state": "retained_objects",
-        "evidence": "verification/reader-applications-v2.json"
+        "evidence": "verification/two-late-v2-native-proof-replay-v1.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
         "state": "archive_application",
-        "evidence": "verification/reader-applications-v2.json",
-        "scope": "Applied from a reader file using the restored proof project"
+        "evidence": "verification/theorem-9-11-degree150-application-v1.json",
+        "scope": "Degree-150 application with explicit profile and first-rank premise"
       },
       "statement_comparison": {
+        "state": "native_comparison",
+        "evidence": "verification/two-late-v2-native-proof-replay-v1.json",
+        "scope": "Statement, definitions and allowed solution axioms"
+      },
+      "comparator": {
+        "state": "sandboxed_comparator",
+        "evidence": "verification/sandboxed-comparator/h1053-two-late-v2-proof-exports/attempt-001.json",
+        "scope": "Linux sandbox and exact theorem and definition checks on the paired exports",
+        "log": "verification/sandboxed-comparator/h1053-two-late-v2-proof-exports/attempt-001.log"
+      },
+      "proof_export": {
+        "state": "paired_exports",
+        "evidence": "verification/two-late-v2-native-proof-replay-v1.json",
+        "scope": "Pinned Challenge and Solution exports"
+      },
+      "kernel_replay": {
+        "state": "native_kernel_two_versions",
+        "evidence": "verification/two-late-newer-kernels-v1.json",
+        "scope": "Four Lean 4.36.0 modes and two Lean 4.37.0-rc1 verified checkers accepted the same Solution bytes",
+        "baseline": {
+          "state": "native_kernel_partial",
+          "evidence": "verification/two-late-v2-native-proof-replay-v1.json",
+          "scope": "Four accepted modes and two exhausted reduction-fuel limits on the same export",
+          "kernels": {
+            "con-leche": 3,
+            "con-ron": 3,
+            "lean-default": 0,
+            "lean-paranoid": 0,
+            "lean4lean": 0,
+            "nanoda": 0
+          }
+        },
+        "kernels": {
+          "con-leche": 0,
+          "con-ron": 0,
+          "lean-default": 0,
+          "lean-paranoid": 0,
+          "lean4lean": 0,
+          "nanoda": 0
+        }
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "negative_control": {
         "state": "lean_type_check",
         "evidence": "verification/archived-comparator-local-v1.json",
         "scope": "Reject a joint rank increased by one."
       },
-      "comparator": {
-        "state": "unlisted"
+      "comparison_targets": {
+        "config": "comparator/archived/two-late-v2.json",
+        "config_sha256": "f88a3250a57c8acf63a5563519aeb391cc0f491aafb3048b3b02ec5aebe8c44b",
+        "challenge_module": "TwoLateV2Challenge",
+        "solution_module": "TwoLateSolution",
+        "definitions": [
+          "PublicationFormalization.H1053.H1053HasSecondAdjunctionOpen",
+          "PublicationFormalization.H1053.H1053HasTwoLateRankCoefficientOpen",
+          "PublicationFormalization.H1053.H1053HasTwoLateSharedOpen",
+          "PublicationFormalization.H1053.h1053LateGroupWidth"
+        ],
+        "permitted_solution_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "theorem": "PublicationFormalization.H1053.h1053CompanionTheorem911"
       },
-      "kernel_replay": {
-        "state": "unlisted"
+      "proof_exports": {
+        "challenge": {
+          "sha256": "ed66ec44f16bb141837f9b52b427030f1f75fff524dc1270c9758544f4c5d48f",
+          "size_bytes": 49602331
+        },
+        "solution": {
+          "sha256": "2f07504a288f2697805fc20339b52980abb8ae7a98a1b00d53b5542417020943",
+          "size_bytes": 254878219
+        }
+      },
+      "challenge_independence": {
+        "state": "independent_challenge",
+        "evidence": "verification/independent-challenges-v1.json"
+      },
+      "definition_dependency_comparison": {
+        "state": "definition_closure",
+        "evidence": "verification/definition-dependency-comparison-v1.json",
+        "scope": "Exact theorem type and dependency closure of 4 configured definitions in two-late-v2"
       }
     },
     "PublicationFormalization.H1053.h1053TwoLateManuscript_rank_coefficient_open": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/ConditionalTwoPairedManuscript.lean",
+        "line": 51,
+        "sha256": "C0132B94BC91629A2F444EA358369D574901B105705EF7AFE5C563E808295BD4"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1710,28 +4280,126 @@
       "archived_lean_evidence": {
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
+      },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
       },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
         "state": "retained_objects",
-        "evidence": "verification/reader-applications-v2.json"
+        "evidence": "verification/two-late-mixed-native-proof-replay-v1.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/theorem-9-11-degree150-application-v1.json",
+        "scope": "Degree-150 application with explicit profile and first-rank premise"
       },
       "statement_comparison": {
-        "state": "unlisted"
+        "state": "native_comparison",
+        "evidence": "verification/two-late-mixed-native-proof-replay-v1.json",
+        "scope": "Statement, definitions and allowed solution axioms"
       },
       "comparator": {
-        "state": "unlisted"
+        "state": "sandboxed_comparator",
+        "evidence": "verification/sandboxed-comparator/h1053-two-late-mixed-proof-exports/attempt-001.json",
+        "scope": "Linux sandbox and exact theorem and definition checks on the paired exports",
+        "log": "verification/sandboxed-comparator/h1053-two-late-mixed-proof-exports/attempt-001.log"
+      },
+      "proof_export": {
+        "state": "paired_exports",
+        "evidence": "verification/two-late-mixed-native-proof-replay-v1.json",
+        "scope": "Pinned Challenge and Solution exports"
       },
       "kernel_replay": {
-        "state": "unlisted"
+        "state": "native_kernel_two_versions",
+        "evidence": "verification/two-late-newer-kernels-v1.json",
+        "scope": "Four Lean 4.36.0 modes and two Lean 4.37.0-rc1 verified checkers accepted the same Solution bytes",
+        "baseline": {
+          "state": "native_kernel_partial",
+          "evidence": "verification/two-late-mixed-native-proof-replay-v1.json",
+          "scope": "Four accepted modes and two exhausted reduction-fuel limits on the same export",
+          "kernels": {
+            "con-leche": 3,
+            "con-ron": 3,
+            "lean-default": 0,
+            "lean-paranoid": 0,
+            "lean4lean": 0,
+            "nanoda": 0
+          }
+        },
+        "kernels": {
+          "con-leche": 0,
+          "con-ron": 0,
+          "lean-default": 0,
+          "lean-paranoid": 0,
+          "lean4lean": 0,
+          "nanoda": 0
+        }
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "negative_control": {
+        "state": "lean_type_check",
+        "evidence": "verification/two-late-mixed-native-proof-replay-v1.json",
+        "scope": "Altered published type rejected"
+      },
+      "comparison_targets": {
+        "config": "comparator/archived/two-late-mixed.json",
+        "config_sha256": "e102be1a68b307e1293a530dcc94a2bd4ff09316a52e4d7d2574e229a5c4e1a8",
+        "challenge_module": "TwoLateMixedChallenge",
+        "solution_module": "TwoLateMixedSolution",
+        "definitions": [
+          "PublicationFormalization.H1053.H1053HasSecondAdjunctionOpen",
+          "PublicationFormalization.H1053.H1053HasTwoLateRankCoefficientOpen",
+          "PublicationFormalization.H1053.h1053LateGroupWidth"
+        ],
+        "permitted_solution_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "theorem": "PublicationFormalization.H1053.h1053CompanionTheorem911MixedOnly"
+      },
+      "proof_exports": {
+        "challenge": {
+          "sha256": "b81ab688a8d7593ca299c976329acf245141a8679268563bab93f6f4793427a1",
+          "size_bytes": 49526765
+        },
+        "solution": {
+          "sha256": "0ba08192bcce14e8884a375c0f1b7a3838c766faf61460c0aa3563b17e895cbe",
+          "size_bytes": 253925760
+        }
+      },
+      "challenge_independence": {
+        "state": "independent_challenge",
+        "evidence": "verification/independent-challenges-v1.json"
+      },
+      "definition_dependency_comparison": {
+        "state": "definition_closure",
+        "evidence": "verification/definition-dependency-comparison-v1.json",
+        "scope": "Exact theorem type and dependency closure of 3 configured definitions in two-late-mixed"
       }
     },
     "PublicationFormalization.H1053.h1053TwoLatePairedManuscript": {
+      "source_locator": {
+        "file": "PublicationFormalization/H1053/ConditionalTwoPairedManuscript.lean",
+        "line": 70,
+        "sha256": "C0132B94BC91629A2F444EA358369D574901B105705EF7AFE5C563E808295BD4"
+      },
       "artifact_integrity": {
         "state": "verified_bytes",
         "evidence": "numbered-results.json",
@@ -1741,25 +4409,118 @@
         "state": "archived",
         "evidence": "verification/published-archive-scope-v1.json"
       },
+      "archived_axioms": {
+        "evidence": "verification/historical-evidence-v1.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "source_build": {
         "state": "unlisted"
       },
       "lean_import": {
-        "state": "unlisted"
+        "state": "retained_objects",
+        "evidence": "verification/two-late-v2-native-proof-replay-v1.json",
+        "scope": "Exact archived closure verified"
       },
       "downstream_application": {
-        "state": "unlisted"
+        "state": "archive_application",
+        "evidence": "verification/corollary-9-12-reader-application-v1.json",
+        "scope": "Degree 150 on two bases under identical Hilbert and first-rank hypotheses"
       },
       "statement_comparison": {
+        "state": "native_comparison",
+        "evidence": "verification/two-late-v2-native-proof-replay-v1.json",
+        "scope": "Statement, definitions and allowed solution axioms"
+      },
+      "comparator": {
+        "state": "sandboxed_comparator",
+        "evidence": "verification/sandboxed-comparator/h1053-two-late-v2-proof-exports/attempt-001.json",
+        "scope": "Linux sandbox and exact theorem and definition checks on the paired exports",
+        "log": "verification/sandboxed-comparator/h1053-two-late-v2-proof-exports/attempt-001.log"
+      },
+      "proof_export": {
+        "state": "paired_exports",
+        "evidence": "verification/two-late-v2-native-proof-replay-v1.json",
+        "scope": "Pinned Challenge and Solution exports"
+      },
+      "kernel_replay": {
+        "state": "native_kernel_two_versions",
+        "evidence": "verification/two-late-newer-kernels-v1.json",
+        "scope": "Four Lean 4.36.0 modes and two Lean 4.37.0-rc1 verified checkers accepted the same Solution bytes",
+        "baseline": {
+          "state": "native_kernel_partial",
+          "evidence": "verification/two-late-v2-native-proof-replay-v1.json",
+          "scope": "Four accepted modes and two exhausted reduction-fuel limits on the same export",
+          "kernels": {
+            "con-leche": 3,
+            "con-ron": 3,
+            "lean-default": 0,
+            "lean-paranoid": 0,
+            "lean4lean": 0,
+            "nanoda": 0
+          }
+        },
+        "kernels": {
+          "con-leche": 0,
+          "con-ron": 0,
+          "lean-default": 0,
+          "lean-paranoid": 0,
+          "lean4lean": 0,
+          "nanoda": 0
+        }
+      },
+      "live_axioms": {
+        "evidence": "verification/retained-root-imports-v2.json",
+        "allowed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "negative_control": {
         "state": "lean_type_check",
         "evidence": "verification/archived-comparator-local-v1.json",
         "scope": "Reject replacing full Hilbert agreement with equality at degree zero."
       },
-      "comparator": {
-        "state": "unlisted"
+      "comparison_targets": {
+        "config": "comparator/archived/two-late-v2.json",
+        "config_sha256": "f88a3250a57c8acf63a5563519aeb391cc0f491aafb3048b3b02ec5aebe8c44b",
+        "challenge_module": "TwoLateV2Challenge",
+        "solution_module": "TwoLateSolution",
+        "definitions": [
+          "PublicationFormalization.H1053.H1053HasSecondAdjunctionOpen",
+          "PublicationFormalization.H1053.H1053HasTwoLateRankCoefficientOpen",
+          "PublicationFormalization.H1053.H1053HasTwoLateSharedOpen",
+          "PublicationFormalization.H1053.h1053LateGroupWidth"
+        ],
+        "permitted_solution_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "theorem": "PublicationFormalization.H1053.h1053CompanionCorollary912"
       },
-      "kernel_replay": {
-        "state": "unlisted"
+      "proof_exports": {
+        "challenge": {
+          "sha256": "ed66ec44f16bb141837f9b52b427030f1f75fff524dc1270c9758544f4c5d48f",
+          "size_bytes": 49602331
+        },
+        "solution": {
+          "sha256": "2f07504a288f2697805fc20339b52980abb8ae7a98a1b00d53b5542417020943",
+          "size_bytes": 254878219
+        }
+      },
+      "challenge_independence": {
+        "state": "independent_challenge",
+        "evidence": "verification/independent-challenges-v1.json"
+      },
+      "definition_dependency_comparison": {
+        "state": "definition_closure",
+        "evidence": "verification/definition-dependency-comparison-v1.json",
+        "scope": "Exact theorem type and dependency closure of 4 configured definitions in two-late-v2"
       }
     }
   }

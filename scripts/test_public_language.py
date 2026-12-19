@@ -16,7 +16,17 @@ CYRILLIC = re.compile(
     r"[\u0400-\u052f\u1c80-\u1c8f\u2de0-\u2dff\ua640-\ua69f"
     r"\ufe2e\ufe2f\U0001e030-\U0001e08f]"
 )
-UNICODE_ESCAPE = re.compile(r"(?<!\\)\\u([0-9a-fA-F]{4})")
+UNICODE_ESCAPE = re.compile(r"(?<!\\)((?:\\\\)*)\\u(?:\{([0-9a-fA-F]{1,6})\}|([0-9a-fA-F]{4}))")
+
+
+def decode_unicode_escapes(line):
+    def decode(match):
+        slashes, braced, short = match.groups()
+        code = int(braced or short, 16)
+        return slashes + chr(code) if code <= 0x10ffff else match[0]
+
+    expanded = UNICODE_ESCAPE.sub(decode, line)
+    return expanded.encode("utf-16-le", errors="surrogatepass").decode("utf-16-le", errors="surrogatepass")
 
 
 def violations(name, data):
@@ -44,7 +54,7 @@ def violations(name, data):
         if suffix in {".html", ".md", ".svg", ".xml"}:
             line = html.unescape(line)
         if suffix in {".js", ".mjs", ".cjs", ".json", ".jsonl"}:
-            line = UNICODE_ESCAPE.sub(lambda match: chr(int(match[1], 16)), line)
+            line = decode_unicode_escapes(line)
         if CYRILLIC.search(line):
             yield f"{name}:{number}"
             return
@@ -71,5 +81,10 @@ class PublicLanguageTests(unittest.TestCase):
         self.assertEqual(list(violations("text.md", cyrillic)), ["text.md:1"])
         self.assertEqual(list(violations("index.json", br'"\u0416"')), ["index.json:1"])
         self.assertEqual(list(violations("index.mjs", br'"\u0416"')), ["index.mjs:1"])
+        self.assertEqual(list(violations("index.mjs", br'"\u{416}"')), ["index.mjs:1"])
+        self.assertEqual(list(violations("index.json", br'"\ud838\udc30"')), ["index.json:1"])
+        self.assertEqual(list(violations("index.json", br'"\\\u0416"')), ["index.json:1"])
+        self.assertEqual(list(violations("index.json", br'"\\u0416"')), [])
+        self.assertEqual(list(violations("index.mjs", br'"\u{110000}"')), [])
         self.assertEqual(list(violations("docs.zip", payload.getvalue())), ["docs.zip:index.html:1"])
         self.assertEqual(list(violations("math.md", "ℚ, ℤ, ≤, Fröberg".encode("utf-8"))), [])

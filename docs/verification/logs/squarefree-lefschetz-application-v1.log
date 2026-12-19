@@ -1,0 +1,27 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 4096 MiB
+{
+  "published_declaration": "PublicationFormalization.H1053.h1053MonomialLefschetzManuscript",
+  "root_receipt_sha256": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+  "verified_closure": {
+    "stage": "h1053-monomial-lefschetz-v25-pinned-v1",
+    "plan_sha256": "B221309B306398AF40659B1206281484AEA6970792EC6A5068060ED63126474A",
+    "receipts": [
+      [
+        "MonomialLefschetzManuscript",
+        "3EF8C07868EFD5100BFD38B8F7167ED0456BC8086DA28D6BF489BAF7A3CFD7AC",
+        "366FA50B4BE673AD8AB206A3178813F0A8603A6ED2699289A9B14D6254105DD5"
+      ]
+    ],
+    "terminal_manifest_sha256": "679D6ECD39CDE2B706A5D3CE300352EA10BF8EB4F3596234912B92B34411E7DC",
+    "closure_members": 234
+  },
+  "example_sha256": "d931f9f02b0578d202b589b4dcfdb6458e43fa76a12557ef2474297a24671f5e"
+}
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportSquarefreeLefschetz.lean
+'_private.examples.consumer.ImportSquarefreeLefschetz.0.H1053Consumer.squarefreeCubeNonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: squarefreeCubeNonzero; source SHA-256 d931f9f02b0578d202b589b4dcfdb6458e43fa76a12557ef2474297a24671f5e
+Peak sampled working-set sum: 858.1 MiB; Windows job memory peak counter: 2878.5 MiB

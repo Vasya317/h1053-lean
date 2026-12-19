@@ -1,0 +1,52 @@
+{
+  "schema": "h1053-bound-reader-application-v1",
+  "results": [
+    "Lemma 6.5"
+  ],
+  "scope": "Shortening the second cap from two to one weakly decreases normalized rank for multiplication by x from degree two to degree three.",
+  "source": "examples/consumer/ImportCoordinateShortening.lean",
+  "applied_declaration": "PublicationFormalization.H1053.h1053CoordinateShorteningManuscriptR2",
+  "consequence": "shortenSecondCap",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "examples/consumer/ImportCoordinateShortening.lean"
+  ],
+  "proof_object_provenance": {
+    "stage": "h1053-00-coordinate-shortening-manuscript-v30-r2-pinned-v1",
+    "plan_sha256": "C249301F80B9F1B3E063D0DAC4E1D0226C3E43E76A742FCAA0BBB120628870B1",
+    "receipts": [
+      [
+        "CoordinateShorteningManuscriptR2",
+        "1168D6048FBC1E17BECD57475F9A6AC678C9C959E4A5A800BE26F477BD61CC85",
+        "4D39CFA87CC60FB980B07FEA728D790211E901C370249A90A1D9637F8FF1AD0A"
+      ]
+    ],
+    "terminal_manifest_sha256": "F855B65482E8828DBB79044AD542EF3A4EC42027FA2BBCC4C6B93AFB3E431A38",
+    "closure_members": 276
+  },
+  "resource_limits": {
+    "cpu_percent": 50,
+    "memory_mib": 4096
+  },
+  "peak_job_commit_mib": 2876.3,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/coordinate-shortening-application-v1.log",
+    "sha256": "259153ea1927eef9a0cf3b9ca01cf77ccd064ffcbab0123aadd4dfa78a319879",
+    "original_log_sha256": "4e49ee18924f0bf0c051a83ed5347bb9123a2880524b8b289d58531c2c5c6fbb",
+    "inputs_sha256": {
+      "docs/verification/retained-root-imports-v2.json": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+      "examples/consumer/ImportCoordinateShortening.lean": "5d91f4f10b888cdac4ded136b3a4e0bbb0a832549c4ab9c90c3df5208d6a1b23"
+    }
+  }
+}

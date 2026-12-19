@@ -1,0 +1,326 @@
+{
+  "schema": "h1053-independent-challenges-v1",
+  "scope": "Exact Lean-parsed first-party source imports and byte-pinned Challenge export names.",
+  "archive_sha256": "44a081ab521c28de7fcd1dbcf77f4f3113d5d6ec923f2c3de1de546d4f803b1d",
+  "manifest_sha256": "3576bafd5c69ae4f6cbaad623be15973364c52276d213de861cb48aefc30f8bd",
+  "review_revision": "513b02231dfbe3f4da1d8c8f3f6b350a57f72c24",
+  "lean_version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "lean_sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+  "input_matrix_sha256": "df5fa6d6d710517b704a791e10eba1727414f8a99d4299833febce7e8461a96a",
+  "detailed_source_report_sha256": "76c89759ab85a6cb9dad1c16e9fe9552cf58360e78abff1fb5a2b232c7b78855",
+  "detailed_export_report_sha256": "c943fb31ac84e8bf72ad290010edffab5f4612f14e0c9a228d3ce49b6b124569",
+  "commands": {
+    "source_imports": [
+      "python",
+      "-B",
+      "scripts/check_challenge_source_imports.py",
+      "<review-checkout>",
+      "H1053-Lean-source.zip",
+      "<lean-4.36.0-executable>",
+      "<fresh-source-report>"
+    ],
+    "export_names": [
+      "python",
+      "-B",
+      "scripts/check_challenge_independence.py",
+      "<review-checkout>",
+      "<staged-exports>",
+      "<fresh-export-report>"
+    ]
+  },
+  "run": {
+    "exit_code": 0,
+    "raw_log_sha256": "da6e3ff554f77493c5634103cac0197f6e5fbb04ccb19d69777f9bea256271d0",
+    "sha256": "9e186d5dc9d7e27f7141acba6b0a5867ee0749c823bd4604cb7f977db4e6080e",
+    "log": "logs/challenge-companion-replay-v1.log",
+    "inputs_sha256": {
+      "scripts/check_challenge_source_imports.py": "7a45fbbe78d20800d08d4aea0d7d185d84b53270d3b4737f0f0685db19af9cc2",
+      "scripts/check_challenge_independence.py": "3c4369bbecb2050d8f3fde59aa95efb0bfe0de7e4312193eeb095f5f3513eb2b"
+    }
+  },
+  "configurations": {
+    "comparator.json": {
+      "config_sha256": "7808d2472429d02a9644d4b17a399088ae5346d62abcbfaa07e0801b1ec4e072",
+      "challenge_source": "Challenge.lean",
+      "challenge_source_sha256": "c5e476e6da44b40b4ef03499f55d9d90494390f4735a3184013de5a0b6813c29",
+      "source_files": 128,
+      "source_graph_sha256": "2bd78bc5c52c98effe57f513376270468d078116c16e840443bbdc1fb4469571",
+      "excluded_sources": [
+        "PublicationFormalization/H1053/QuadLinearHilbertSeries.lean"
+      ],
+      "challenge_export": {
+        "size_bytes": 35799438,
+        "sha256": "f3f2fbec45d8acd4ca71b806eda20c8a306e352c4fe09801f6962374c7507c07"
+      },
+      "wrapper_declarations": {
+        "H1053Companion.theorem_1_1": "thm"
+      },
+      "excluded_published_proofs": [
+        "PublicationFormalization.H1053.h1053QuadraticFull"
+      ]
+    },
+    "comparator/archived/mixed-b9.json": {
+      "config_sha256": "9dc5003de4cfd6c79a23c491bebe2bf2b204adeb1aa42c036b976baf2a52c7b9",
+      "challenge_source": "comparator/archived/MixedB9Challenge.lean",
+      "challenge_source_sha256": "8d8b45e4578640ce0161070f4a94e8038e8addbd98d0fbdc896a7948fa4acc2c",
+      "source_files": 101,
+      "source_graph_sha256": "43589342e5375cd4db79ff56bd44b81dc76086ceb86221a4e2815b783301e268",
+      "excluded_sources": [
+        "PublicationFormalization/H1053/F06MixedB9ManuscriptCheckedV55.lean"
+      ],
+      "challenge_export": {
+        "size_bytes": 35706541,
+        "sha256": "6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c"
+      },
+      "wrapper_declarations": {
+        "PublicationFormalization.H1053.h1053CompanionTheorem12": "thm"
+      },
+      "excluded_published_proofs": [
+        "PublicationFormalization.H1053.h1053MixedB9_manuscript"
+      ]
+    },
+    "comparator/archived/two-late-mixed.json": {
+      "config_sha256": "e102be1a68b307e1293a530dcc94a2bd4ff09316a52e4d7d2574e229a5c4e1a8",
+      "challenge_source": "comparator/archived/TwoLateMixedChallenge.lean",
+      "challenge_source_sha256": "54a2bcefcfa0cc9756dc11b0f44afdd0657d60be205e893d6bf234004cbee2a8",
+      "source_files": 176,
+      "source_graph_sha256": "b4b1c46d3d26d84aebc61faa744c975fc176a12fa583b60edac614e731b333f1",
+      "excluded_sources": [
+        "PublicationFormalization/H1053/ConditionalTwoPairedManuscript.lean"
+      ],
+      "challenge_export": {
+        "size_bytes": 49526765,
+        "sha256": "b81ab688a8d7593ca299c976329acf245141a8679268563bab93f6f4793427a1"
+      },
+      "wrapper_declarations": {
+        "PublicationFormalization.H1053.h1053CompanionTheorem911MixedOnly": "thm"
+      },
+      "excluded_published_proofs": [
+        "PublicationFormalization.H1053.h1053TwoLateManuscript_rank_coefficient_open"
+      ]
+    },
+    "comparator/archived/two-late-v2.json": {
+      "config_sha256": "f88a3250a57c8acf63a5563519aeb391cc0f491aafb3048b3b02ec5aebe8c44b",
+      "challenge_source": "comparator/archived/TwoLateV2Challenge.lean",
+      "challenge_source_sha256": "f30e08fcedc5b7e556058199da53d149ac79a6347a256475d896f7cec2f6f800",
+      "source_files": 176,
+      "source_graph_sha256": "37c276dcb8543958a12600e805229872c0902617bd849bdf26282efb9ca4b60a",
+      "excluded_sources": [
+        "PublicationFormalization/H1053/ConditionalTwoPairedManuscript.lean",
+        "PublicationFormalization/H1053/ConditionalTwoSharedOpenR5.lean"
+      ],
+      "challenge_export": {
+        "size_bytes": 49602331,
+        "sha256": "ed66ec44f16bb141837f9b52b427030f1f75fff524dc1270c9758544f4c5d48f"
+      },
+      "wrapper_declarations": {
+        "PublicationFormalization.H1053.h1053CompanionTheorem911": "thm",
+        "PublicationFormalization.H1053.h1053CompanionCorollary912": "thm"
+      },
+      "excluded_published_proofs": [
+        "PublicationFormalization.H1053.h1053TwoLateManuscript_both_ranks_coefficient_open",
+        "PublicationFormalization.H1053.h1053TwoLatePairedManuscript"
+      ]
+    },
+    "comparator/corollary-6-7.json": {
+      "config_sha256": "b1f3e4ec9b567cbce3d0e74f4da3d9b0c956b57a4e868bb511fe198d18fd0338",
+      "challenge_source": "VariableBoundChallenge.lean",
+      "challenge_source_sha256": "cb6adb0563ec8f9f11b8eb3eacd7fa3a2eb440f576b1d1e726b64d693236089a",
+      "source_files": 142,
+      "source_graph_sha256": "92af678ceac0f355fd4ee473267b17243e26c2dacc6cd02d33d65115a80395ca",
+      "excluded_sources": [
+        "PublicationFormalization/H1053/MonomialVariableB.lean"
+      ],
+      "challenge_export": {
+        "size_bytes": 35799743,
+        "sha256": "a66861d7baa4721bbb9bb94afb21ad0eee51ada27b0215c4aef182f1f4270ac0"
+      },
+      "wrapper_declarations": {
+        "H1053Companion.corollary_6_7": "thm"
+      },
+      "excluded_published_proofs": [
+        "PublicationFormalization.H1053.h1053MonomialVariableB_T1"
+      ]
+    },
+    "comparator/series/theorem-9-10.json": {
+      "config_sha256": "ad914895baf3bb80752ef2f713aff3f80a00c94bef8772052e55e47adc548202",
+      "challenge_source": "comparator/series/ArchivedTheorem910Challenge.lean",
+      "challenge_source_sha256": "1c58b6392195e1a713737979dfc62a4594f280dc4a29a25af0c7dcb8a477e459",
+      "source_files": 117,
+      "source_graph_sha256": "6e0339ed81ddb065876ad2cdac3def56ad854dacd6b6dd1f7f82ef24fe10c06d",
+      "excluded_sources": [
+        "PublicationFormalization/H1053/StablePointsManuscriptScopeR2.lean"
+      ],
+      "challenge_export": {
+        "size_bytes": 36342324,
+        "sha256": "ba8d00140c2528ce642c173159a22782349dc5e619f0c0b8f5df8cc6ac3047db"
+      },
+      "wrapper_declarations": {
+        "PublicationFormalization.H1053.h1053CompanionTheorem910": "thm"
+      },
+      "excluded_published_proofs": [
+        "PublicationFormalization.H1053.h1053StablePointsManuscriptR2"
+      ]
+    },
+    "comparator/series/theorem-9-4-v2.json": {
+      "config_sha256": "50c76b9175e8989ca448271edfa217005b10520a9520316d100ffd522dff1c5e",
+      "challenge_source": "comparator/series/ArchivedTheorem94V2Challenge.lean",
+      "challenge_source_sha256": "a99a05a4395f5099b5168ab912d7dfc11ed72241c6bdd8c8eee1bc5891253273",
+      "source_files": 71,
+      "source_graph_sha256": "31906db391542b3121bbc948dad1ebd94a3be98f123cf1f1d69b465983f1582e",
+      "excluded_sources": [
+        "PublicationFormalization/H1053/FixedAvoidProductsManuscript.lean"
+      ],
+      "challenge_export": {
+        "size_bytes": 140850161,
+        "sha256": "18fe6a69258b73d4f2c4681401ae99e2d106f23121127ca2fd25f0adf4a5e4e6"
+      },
+      "wrapper_declarations": {
+        "PublicationFormalization.H1053.h1053CompanionTheorem94": "thm"
+      },
+      "excluded_published_proofs": [
+        "PublicationFormalization.H1053.h1053FixedAvoidProducts_manuscript"
+      ]
+    },
+    "comparator/series/theorem-9-5.json": {
+      "config_sha256": "a2d191094124bc975c82c7b443bc71ab95313b74361d94e371aa4f42428990a5",
+      "challenge_source": "comparator/series/ArchivedTheorem95Challenge.lean",
+      "challenge_source_sha256": "5915c31e9e2252e205473738d1779894ceca08eeedb231491c868954a5f5eed9",
+      "source_files": 76,
+      "source_graph_sha256": "4c1d91ccce62a3661eae94637411ecc4b5db485bde16fb5b59f3aa9270e74f03",
+      "excluded_sources": [
+        "PublicationFormalization/H1053/OneRelationMain.lean"
+      ],
+      "challenge_export": {
+        "size_bytes": 80523563,
+        "sha256": "efc326ebf30a5140faa0914e28171d262aab9a32a2058dd4ffa32167ce826e91"
+      },
+      "wrapper_declarations": {
+        "PublicationFormalization.H1053.h1053CompanionTheorem95": "thm"
+      },
+      "excluded_published_proofs": [
+        "PublicationFormalization.H1053.h1053OneRelation_manuscript"
+      ]
+    },
+    "comparator/series/theorem-9-6.json": {
+      "config_sha256": "5b7aa199866e84ad9bc30c9ee801a1d50b54c91534deb5cde6868fee206258b1",
+      "challenge_source": "comparator/series/ArchivedTheorem96Challenge.lean",
+      "challenge_source_sha256": "6a8e3cd7d08d164113f6ad96795f6c638a7591f6cf4524b4b82b2c2d7d94b831",
+      "source_files": 73,
+      "source_graph_sha256": "e2146f0a3bb0147857d018159b7dc8e142a77001b1dd587a8efb15a860b002b1",
+      "excluded_sources": [
+        "PublicationFormalization/H1053/EarlyRelationSeries.lean"
+      ],
+      "challenge_export": {
+        "size_bytes": 80553636,
+        "sha256": "c725c5edaa0251904906be7d8089602df614f0833f3e4fdb7223bcbc69a3956d"
+      },
+      "wrapper_declarations": {
+        "PublicationFormalization.H1053.h1053CompanionTheorem96": "thm"
+      },
+      "excluded_published_proofs": [
+        "PublicationFormalization.H1053.h1053EarlyRelation_manuscript"
+      ]
+    },
+    "comparator/series/theorem-9-7.json": {
+      "config_sha256": "26cd1d363ff41aeedbca14b7bbbb4e39c738b012ef9ac7d2fb78b143bad1d43e",
+      "challenge_source": "comparator/series/ArchivedTheorem97Challenge.lean",
+      "challenge_source_sha256": "f405c4bbf40ac9b9416ea0b20f9244ee2b0b74ff399f04d9a95ac32a068557a9",
+      "source_files": 145,
+      "source_graph_sha256": "8b750a5f2da1244a96aac3e907fc6da15345c5744099064f3db3f9c254e68e4f",
+      "excluded_sources": [
+        "PublicationFormalization/H1053/ProfileAlphaSeries.lean"
+      ],
+      "challenge_export": {
+        "size_bytes": 80545568,
+        "sha256": "437656e19e59d412f57e4233d02641f43116c9f63fd080865ab75d18d8ba4ca2"
+      },
+      "wrapper_declarations": {
+        "PublicationFormalization.H1053.h1053CompanionTheorem97": "thm"
+      },
+      "excluded_published_proofs": [
+        "PublicationFormalization.H1053.h1053ProfileAlpha_manuscript"
+      ]
+    },
+    "comparator/series/theorem-9-8.json": {
+      "config_sha256": "d3464e764499f5c69c7c7e5ade9b73fe4a7ecf4a3086b6bad42e7af5733d77f4",
+      "challenge_source": "comparator/series/ArchivedTheorem98Challenge.lean",
+      "challenge_source_sha256": "d6e65d7eb69450eee1f85d608532d3a3eda969b3fccb0bd4d9ac99e79ec69126",
+      "source_files": 170,
+      "source_graph_sha256": "689323365b3e1249a36e50fe8cb893d9e86fcbd4a76d98cc2b8bf02069563c89",
+      "excluded_sources": [
+        "PublicationFormalization/H1053/ProfileThreeSeries.lean"
+      ],
+      "challenge_export": {
+        "size_bytes": 80545791,
+        "sha256": "0e3468c9bef32fc33b6181797a98a4d4932779d19160f737e044523a1b7a95fe"
+      },
+      "wrapper_declarations": {
+        "PublicationFormalization.H1053.h1053CompanionTheorem98": "thm"
+      },
+      "excluded_published_proofs": [
+        "PublicationFormalization.H1053.h1053ProfileThree_manuscript"
+      ]
+    },
+    "comparator/series/theorem-9-9.json": {
+      "config_sha256": "816adbefa4dafcb86abe04d0264b347ac02b60d89c068bdb13d8e55c8e78a049",
+      "challenge_source": "comparator/series/ArchivedTheorem99Challenge.lean",
+      "challenge_source_sha256": "c616334bab089a3b340dec57ceeb922ece8ef248c8a5f16489d38d35f0b47868",
+      "source_files": 157,
+      "source_graph_sha256": "93e9271e1f469cb4c2294ef0889b166c60af5b4fc302e17f9b1f8e627d929e4b",
+      "excluded_sources": [
+        "PublicationFormalization/H1053/RegularWindowSeries.lean"
+      ],
+      "challenge_export": {
+        "size_bytes": 80565979,
+        "sha256": "803eb0c039d2974b75a5870be71468f0849c8db61dfa8ccea86586631fb29109"
+      },
+      "wrapper_declarations": {
+        "PublicationFormalization.H1053.h1053CompanionTheorem99": "thm"
+      },
+      "excluded_published_proofs": [
+        "PublicationFormalization.H1053.h1053RegularWindow_manuscript"
+      ]
+    },
+    "comparator/theorem-6-3.json": {
+      "config_sha256": "521fdadce663956da2cd9bd403fb4589bbbe3472205aced5a24a00a33e08791b",
+      "challenge_source": "WidthFourChallenge.lean",
+      "challenge_source_sha256": "f18ed0c8127f831b437af89bffd126556dd65ff12ec03dc0692ed3ed894a018a",
+      "source_files": 139,
+      "source_graph_sha256": "3c49a5095422ab1bb284878b132446ed1608e3189fe0f8e0cadc59025c2d912f",
+      "excluded_sources": [
+        "PublicationFormalization/H1053/SmallGeneralFactorsManuscript.lean"
+      ],
+      "challenge_export": {
+        "size_bytes": 35810070,
+        "sha256": "eadce5bb4f88a049f3e27fe9131d0885a430a81ef19a998454e54884aa728e7b"
+      },
+      "wrapper_declarations": {
+        "H1053Companion.theorem_6_3": "thm"
+      },
+      "excluded_published_proofs": [
+        "PublicationFormalization.H1053.h1053SmallGeneralFactors_manuscript"
+      ]
+    },
+    "comparator/theorem-9-2.json": {
+      "config_sha256": "f81d9e3d176deb5d4e2064333254c611ac962a12c873e1c6529f06134194cb36",
+      "challenge_source": "PrimeWindowChallenge.lean",
+      "challenge_source_sha256": "d362bf905085824ca89c53794b070c2de8ec8b976bb8b185939d2f52a2129e84",
+      "source_files": 58,
+      "source_graph_sha256": "a954051272fdce6896088b0856ec9105ed1398db03e303d0387e3fb821474803",
+      "excluded_sources": [
+        "PublicationFormalization/H1053/PrimeEarlyWindowManuscript.lean"
+      ],
+      "challenge_export": {
+        "size_bytes": 80700556,
+        "sha256": "6bd03223fee6591dd4a4cb95be78783a2ddf62ceda213d6361b6fa44d61cf8d5"
+      },
+      "wrapper_declarations": {
+        "PublicationFormalization.H1053.h1053CompanionTheorem92": "thm"
+      },
+      "excluded_published_proofs": [
+        "PublicationFormalization.H1053.h1053GeometricallyPrimeWindow_manuscript"
+      ]
+    }
+  }
+}

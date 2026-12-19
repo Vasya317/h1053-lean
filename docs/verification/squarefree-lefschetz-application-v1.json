@@ -1,0 +1,52 @@
+{
+  "schema": "h1053-bound-reader-application-v1",
+  "results": [
+    "Lemma 6.1"
+  ],
+  "scope": "Nonzero quartic from a nonzero linear form multiplied by the cube of the variable sum in the five-variable squarefree quotient over Q.",
+  "source": "examples/consumer/ImportSquarefreeLefschetz.lean",
+  "applied_declaration": "PublicationFormalization.H1053.h1053MonomialLefschetzManuscript",
+  "consequence": "squarefreeCubeNonzero",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "examples/consumer/ImportSquarefreeLefschetz.lean"
+  ],
+  "proof_object_provenance": {
+    "stage": "h1053-monomial-lefschetz-v25-pinned-v1",
+    "plan_sha256": "B221309B306398AF40659B1206281484AEA6970792EC6A5068060ED63126474A",
+    "receipts": [
+      [
+        "MonomialLefschetzManuscript",
+        "3EF8C07868EFD5100BFD38B8F7167ED0456BC8086DA28D6BF489BAF7A3CFD7AC",
+        "366FA50B4BE673AD8AB206A3178813F0A8603A6ED2699289A9B14D6254105DD5"
+      ]
+    ],
+    "terminal_manifest_sha256": "679D6ECD39CDE2B706A5D3CE300352EA10BF8EB4F3596234912B92B34411E7DC",
+    "closure_members": 234
+  },
+  "resource_limits": {
+    "cpu_percent": 50,
+    "memory_mib": 4096
+  },
+  "peak_job_commit_mib": 2878.5,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/squarefree-lefschetz-application-v1.log",
+    "sha256": "f7778a32b85e333d189600c3656c67e0d2fbe3ccaeca42a33923584b094f95b6",
+    "original_log_sha256": "d8184a12bb915248139a75ad653645e4bbec3e8051796954398c2ed64e95e289",
+    "inputs_sha256": {
+      "docs/verification/retained-root-imports-v2.json": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+      "examples/consumer/ImportSquarefreeLefschetz.lean": "d931f9f02b0578d202b589b4dcfdb6458e43fa76a12557ef2474297a24671f5e"
+    }
+  }
+}

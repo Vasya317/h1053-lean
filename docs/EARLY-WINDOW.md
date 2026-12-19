@@ -75,17 +75,30 @@ therefore uses the same low-product criterion.
 ## Replay a common specialization
 
 Over $\mathbb Q$, take $A=\mathbb Q[x,y,z]/(xy-z^2,x^3,y^3)$.
-The quotient is finite dimensional since $x^3=y^3=0$ and $z^6=(xy)^3=0$.
-The three homogeneous equations form a system of parameters in the
-three-variable polynomial ring. It is Cohen-Macaulay, so they form a
-regular sequence and give socle degree $N=5$. Take $B=2$ and $J=(xy-z^2)$
-in Theorem 9.2. The map $x\mapsto s^2$, $y\mapsto t^2$, $z\mapsto st$
+Take $B=2$ and $J=(xy-z^2)$ in Theorem 9.2.
+The map $x\mapsto s^2$, $y\mapsto t^2$, $z\mapsto st$
 embeds the quotient by $J$ into $\bar k[s,t]$: the normal monomials
 $x^iy^jz^\epsilon$ with $\epsilon\in\{0,1\}$ have distinct images.
 Thus $J$ is geometrically prime, and the two cubic equations leave the
-agreement window through degree two unchanged. The same quadratic
-generates the first relation space in Theorem 9.4, and its geometric
-primality rules out any factorization into positive-degree factors.
+agreement window through degree two unchanged.
+
+The first equation is a nonzero polynomial in a domain. After quotienting
+by it, $x^3$ is nonzero in the domain identified by the same embedding.
+The quotient by $(xy-z^2,x^3)$ is free on $1,z$ over
+$\mathbb Q[x,y]/(x^3)$, by the monic equation in $z$. In the coefficient
+ring, multiplication by $y^3$ is injective since $y$ is a polynomial
+variable over $\mathbb Q[x]/(x^3)$. This proves regularity of the displayed
+sequence. The normal basis of $A$ has $i,j\le2$ and $\epsilon\le1$.
+Multiplication by each variable sends its surviving basis monomials to
+distinct monomials. The only monomial killed by all three variables is
+$x^2y^2z$. It gives the one-dimensional socle in degree five.
+
+For Theorem 9.4, the first relation space in degree two is spanned by
+$xy-z^2$. Its Hessian has determinant $2$. A product of linear forms
+with coefficient vectors $v,w$ has Hessian $vw^{\mathsf T}+wv^{\mathsf T}$,
+of rank at most two. A nonzero scalar multiple of the first relation has
+Hessian of rank three, even after extending scalars to $\overline{\mathbb Q}$.
+Thus the avoidance hypothesis holds at $\delta=2$.
 
 Adjoin $f=xyz$ in degree 3, with offset $b=2$. In degree 4 its three
 linear multiples are $x^2yz$, $xy^2z$ and $x^2y^2$. They form a basis.
@@ -97,6 +110,9 @@ $(1,3,5,4,0,0)$.
 Run `python -B examples/worked_ranks.py` from the repository root.
 The script counts distinct surviving normal monomial images under
 multiplication by $xyz$. This verifies the displayed specialization.
+The [shared calculation receipt](verification/prime-avoidance-application-v1.json)
+also records the Hessian determinant, the variable actions on the normal
+basis and the first nonpositive coefficient at degree four.
 
 The [Theorem 9.2 Lean application](../examples/consumer/ImportPrimeWindow.lean)
 uses a three-variable quotient with socle degree five and offset two.

@@ -1,0 +1,22 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 12288 MiB
+Checking all source and object members of the pinned V55 terminal closure.
+{
+  "stage": "h1053-19-mixed-b9-manuscript-unconditional-v55-pinned-v1",
+  "plan_sha256": "D932F43B892AD97DD929020A42FDE86C44E2D91CC82A356241BBC5096D421889",
+  "receipts": [
+    [
+      "F06MixedB9ManuscriptCheckedV55",
+      "A863A8ABC240DE8187F60B9FFD83210EECCB277AE5BD820DA06032D2C0055671",
+      "2E1AFFB9EC5E41B8419F281A7B022C859897F421CB85087FC621759989A23C4E"
+    ]
+  ],
+  "terminal_manifest_sha256": "2CF1C724A161BDF496F56CC16B8F30745CE594386BA9F50143E36212A9016316",
+  "closure_members": 1042812
+}
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'_private.examples.consumer.ImportMixedB9Example.0.H1053Companion.mixedB9Example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: Theorem 1.2 on thirteen variables and seventeen late forms.
+Peak sampled working-set sum: 1260.4 MiB; Windows job memory peak counter: 4217.4 MiB

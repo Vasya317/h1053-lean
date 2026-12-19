@@ -1,0 +1,3 @@
+PASS: original Solution SHA-256 f54415e45784b7a8a4641824fca468bdaaa82cadc18e8c2545ca9faa2e67b5fc
+PASS: four exact definition replacements and four application expressions
+PASS: repaired Solution SHA-256 a84d021994eab36bd75a5eab914ad71f78446ba2c2b7c733fc84f22a4cb2912b, 19649256801 bytes

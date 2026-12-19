@@ -1,0 +1,30 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 4096 MiB
+{
+  "published_declaration": "PublicationFormalization.H1053.h1053FixedCokernel_vectorIdeal_floor",
+  "applied_declarations": [
+    "PublicationFormalization.H1053.h1053FixedCokernel_vectorIdeal_floor"
+  ],
+  "root_receipt_sha256": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+  "verified_closure": {
+    "stage": "h1053-16-proof-graph-cokernel-combined-v43-s20-r2-pinned-v1",
+    "plan_sha256": "7AD5ACBE825E9DDB8219EA2CF450B7DB232417F550F307A2C4229182E300E20C",
+    "receipts": [
+      [
+        "FixedCokernelVectorIdeal",
+        "A0BB7A815C3DC69459115993C003B5998D6075E5756CFF091D3D37097F28B392",
+        "CD733E1346E7C5C2B3D616C633424D6F66B84F10F6BF335F553A4C52155089EB"
+      ]
+    ],
+    "terminal_manifest_sha256": "A1D2148F2FD9D30BBCA5F978A2C2D26DDCB47CCBD80A633BE84F6D975DDB7502",
+    "closure_members": 378
+  },
+  "example_sha256": "062e0129da614be0c198d24908dd6aac49b64896770f9ac8d1cc6c3c8c8ec24a"
+}
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportVectorIdeal.lean
+'_private.examples.consumer.ImportVectorIdeal.0.H1053Consumer.vectorIdealProperAtZeroBudget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: vectorIdealProperAtZeroBudget; source SHA-256 062e0129da614be0c198d24908dd6aac49b64896770f9ac8d1cc6c3c8c8ec24a
+Peak sampled working-set sum: 860.4 MiB; Windows job memory peak counter: 2911.3 MiB

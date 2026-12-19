@@ -1,0 +1,57 @@
+H1053 native proof replay for theorem-6-3
+Windows Job CPU cap: 50%; committed-memory cap: 12288 MiB
+Peak committed job memory: 3650.5 MiB
+
+challenge-build exited 0 in 7.45 s.
+Command: lean.exe --root=. -j 1 --trust=0 -o OUTPUT/WidthFourChallenge.olean WidthFourChallenge.lean
+Raw log SHA-256: 5940e183e7a749d1f1566baf066ab9cfd90fbb54d73db741e57cc373ea71ce25
+WidthFourChallenge.lean:14:15: warning: declaration uses `sorry`
+
+solution-build exited 0 in 6.33 s.
+Command: lean.exe --root=. -j 1 --trust=0 -o OUTPUT/WidthFourSolution.olean WidthFourSolution.lean
+Raw log SHA-256: 84bcc41e60b8ff2de958d9b529e89bf158b8fb10b8b613d25cb868e879783dd1
+'H1053Companion.theorem_6_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+challenge-export exited 0 in 5.09 s.
+Command: leanexport.exe WidthFourChallenge -- Quot Quot.mk Quot.lift Quot.ind H1053Companion.theorem_6_3 propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam PublicationFormalization.H1053.F06MixedHilbertSumFormula PublicationFormalization.H1053.f06JointDegrees PublicationFormalization.H1053.f06WideCap PublicationFormalization.H1053.f06BaselinePolynomial PublicationFormalization.H1053.f06FamilyFromCoefficients PublicationFormalization.H1053.F06IdealLayerQuotient
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+solution-export exited 0 in 8.84 s.
+Command: leanexport.exe WidthFourSolution -- Quot Quot.mk Quot.lift Quot.ind H1053Companion.theorem_6_3 propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam PublicationFormalization.H1053.F06MixedHilbertSumFormula PublicationFormalization.H1053.f06JointDegrees PublicationFormalization.H1053.f06WideCap PublicationFormalization.H1053.f06BaselinePolynomial PublicationFormalization.H1053.f06FamilyFromCoefficients PublicationFormalization.H1053.F06IdealLayerQuotient
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+local-comparison exited 0 in 6.91 s.
+Command: lean.exe --load-dynlib libLake_shared.dll --run scripts/compare-proof-exports.lean OUTPUT/challenge.ndjson OUTPUT/solution.ndjson comparator/theorem-6-3.json
+Raw log SHA-256: cf75e37b44879234fd85e54b4ebb577370aab5204f0b46d66e2d314da02beb39
+PASS: exact statement, exact bodies of conclusion definitions and allowed solution axioms
+
+lean-default exited 0 in 25.86 s.
+Command: leanchecker.exe --silent --from-export OUTPUT/solution.ndjson
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+lean-paranoid exited 0 in 33.22 s.
+Command: leanchecker-paranoid.exe --silent --from-export OUTPUT/solution.ndjson
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+lean4lean exited 0 in 38.17 s.
+Command: lean4lean.exe --import OUTPUT/solution.ndjson
+Raw log SHA-256: 638e8bb9a5858ace9fdd32c4836582638c219a19fb9cc4e97e230efd8894b85e
+checked 25153 declarations
+
+nanoda exited 0 in 17.24 s.
+Command: nanoda_bin.exe OUTPUT/nanoda.json
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+con-leche exited 0 in 11.11 s.
+Command: con-leche.exe OUTPUT/solution.ndjson
+Raw log SHA-256: 75ca518aa14cbe15a9281b03ad925160760b2ad4dfcdf0f2801318684ccce4af
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 25152 declarations (--verified)
+
+con-ron exited 0 in 11.06 s.
+Command: con-ron.exe OUTPUT/solution.ndjson
+Raw log SHA-256: 2236b8cb6be5a242d211cece8a713afb2a5d0a47640be5a5991baf4a3bc70300
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 25152 declarations (--verified)
+
+PASS: matching exported conclusions and all six kernel replay modes.

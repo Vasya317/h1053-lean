@@ -1,0 +1,178 @@
+H1053 compact source rebuild of the targets independent of the boundary module.
+The retained Lake outputs and direct source builds cover 167 of the 209 compact sources.
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F03FinitePathCoupling.olean PublicationFormalization/H1053/F03FinitePathCoupling.lean
+Lean exit 0. Object SHA-256: 0aecd6be860538ec657c7752e642653b64a7c688b8c32bd5315a1b6f38b44ebd
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F03ContingencyMass.olean PublicationFormalization/H1053/F03ContingencyMass.lean
+Lean exit 0. Object SHA-256: 4b2cbb265426f2a9660ac70f9190b3b2f6b95462a2afb7af53b39d9972d39193
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05MixedTransportCoordinates.olean PublicationFormalization/H1053/F05MixedTransportCoordinates.lean
+Lean exit 0. Object SHA-256: deff8f103b8746409f7fa31c9cd2125a7b26027368180477f0dd9c3482f8148b
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05CapBoxReindex.olean PublicationFormalization/H1053/F05CapBoxReindex.lean
+Lean exit 0. Object SHA-256: 7b53f2a12897bad2bd6c881ec414d81da8ab551f68c4162c7a84c0987c8bab39
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05SquarefreeNonzeroRank.olean PublicationFormalization/H1053/F05SquarefreeNonzeroRank.lean
+Lean exit 0. Object SHA-256: dbbc748e617e87c5d54900828047738117dee5b56116681f4eab1cc07b368b3c
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/QuadLinearRankPoint.olean PublicationFormalization/H1053/QuadLinearRankPoint.lean
+Lean exit 0. Object SHA-256: 243d53446066f45b2a0992759e3cafed4b399e641a82e8b2cad131cb046a1318
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/QuadLinearBoundary.olean PublicationFormalization/H1053/QuadLinearBoundary.lean
+Lean exit 0. Object SHA-256: 93ed82dbaaae8c7356279ce51f5a6eefd922805639ca4d48cf08543626a8f516
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05IteratedShadows.olean PublicationFormalization/H1053/F05IteratedShadows.lean
+Lean exit 0. Object SHA-256: ef823a995cb87bcc6084e3d0523bc156c185f63241195525817dbada4dd963b2
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05NormalizedRank.olean PublicationFormalization/H1053/F05NormalizedRank.lean
+Lean exit 0. Object SHA-256: 7a51c0b66d61e0d3aa11cdda68d5c609474f781eb2af919505b8d78e5e66d8f3
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05LayerLogConcavity.olean PublicationFormalization/H1053/F05LayerLogConcavity.lean
+Lean exit 0. Object SHA-256: f11f766523b76b8c84bd8bb260fa717a3533a6838061e77f302e41c227888cc8
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05ChainMatching.olean PublicationFormalization/H1053/F05ChainMatching.lean
+Lean exit 0. Object SHA-256: f24893afd6425c2ac6ba556a2a8f59e5e366c1490e7222bc8937e52cd37167b9
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05RankStratumProjection.olean PublicationFormalization/H1053/F05RankStratumProjection.lean
+Lean exit 0. Object SHA-256: 81fb86d4c1c41ccfbde69aa19cdfd1dccc7d9e1b8afaa80611f0c93e659f3bd9
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/F05RankStratumDimension.olean PublicationFormalization/H1053/F05RankStratumDimension.lean
+Lean exit 0. Object SHA-256: 1f1eae7643ee04f2cb26fb3ca946b5f3b50c36d35f5e646dc0e38cf4f97a2a2f
+
+$ lean -j 1 --trust=0 -o <scratch-lib>/PublicationFormalization/H1053/QuadLinearPropagation.olean PublicationFormalization/H1053/QuadLinearPropagation.lean
+Lean exit 0. Object SHA-256: 4e59ba764213fc0673f248e8bad4678ece803576357d05c91725fec6f53cc7b2
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05ArchiveFullRankPoint:olean
+Build completed successfully (4298 jobs).
+Peak Windows job commit: 2994.4 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05B5ArchivePointBridge:olean
+Build completed successfully (4290 jobs).
+Peak Windows job commit: 2987.7 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05B5FiniteCubicCover:olean
+Build completed successfully (4302 jobs).
+Peak Windows job commit: 3117.4 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05B5ResidualLUCase16:olean
+Build completed successfully (3938 jobs).
+Peak Windows job commit: 8303.0 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05B5ResidualLUCase17:olean
+Build completed successfully (3938 jobs).
+Peak Windows job commit: 3378.2 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05B5ResidualLUCase18:olean
+Build completed successfully (3938 jobs).
+Peak Windows job commit: 3446.1 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05B5ResidualLUCase19:olean
+Build completed successfully (3938 jobs).
+Peak Windows job commit: 3548.3 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05B5ResidualLUCase20:olean
+Build completed successfully (3938 jobs).
+Peak Windows job commit: 3614.1 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05B5ResidualLUCase21:olean
+Build completed successfully (3938 jobs).
+Peak Windows job commit: 3911.5 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05B5ResidualLUCase22:olean
+Build completed successfully (3938 jobs).
+Peak Windows job commit: 3918.5 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05B5ResidualLUCase23:olean
+Build completed successfully (3938 jobs).
+Peak Windows job commit: 4382.9 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05B5ResidualLUCase24:olean
+Build completed successfully (3938 jobs).
+Peak Windows job commit: 4402.3 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05B5ResidualLUCase25:olean
+Build completed successfully (3938 jobs).
+Peak Windows job commit: 4393.1 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05B5ResidualPivot07:olean
+Build completed successfully (3936 jobs).
+Peak Windows job commit: 11316.7 MiB. Cap: 12288 MiB and 50% CPU.
+
+PublicationFormalization.H1053.F05B5ResidualPivot08: original build exited with allocation failure.
+Original log SHA-256: 3a273f12405c1e6d0ea80ae2186f4ad518fceb3a16f5909179efc747808e575f
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05B5ResidualPivot08:olean
+Build completed successfully (3936 jobs).
+Peak Windows job commit: 19960.6 MiB. Cap: 24576 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05B5ResidualSelector:olean
+Build completed successfully (3918 jobs).
+Peak Windows job commit: 2927.6 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05B5SquarefreeElevenIncidence:olean
+Build completed successfully (4294 jobs).
+Peak Windows job commit: 3176.6 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05BoundaryShadowReplay:olean
+Build completed successfully (3910 jobs).
+Peak Windows job commit: 1012.6 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05CubicCoverEndpoints:olean
+Build completed successfully (4290 jobs).
+Peak Windows job commit: 2983.5 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05MixedCoverIncidence:olean
+Build completed successfully (5138 jobs).
+Peak Windows job commit: 3066.2 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05QuarticLargeArithmetic:olean
+Build completed successfully (4292 jobs).
+Peak Windows job commit: 3070.9 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F05UniformPairIncidence:olean
+Build completed successfully (4276 jobs).
+Peak Windows job commit: 2983.1 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F06ArbitraryCapB4Small:olean
+Build completed successfully (4250 jobs).
+Peak Windows job commit: 3065.1 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F06MixedPlaneAnnihilatorChart:olean
+Build completed successfully (4246 jobs).
+Peak Windows job commit: 3032.9 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F06PreparedRows:olean
+Build completed successfully (3918 jobs).
+Peak Windows job commit: 2921.6 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.F06ProjectiveSocleAvoidance:olean
+Build completed successfully (4246 jobs).
+Peak Windows job commit: 2964.1 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.GradedRankToHilbert:olean
+Build completed successfully (3918 jobs).
+Peak Windows job commit: 1013.3 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.MonomialCoordinateAvoidance:olean
+Build completed successfully (4264 jobs).
+Peak Windows job commit: 1017.8 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.MonomialLargeDimensionMargin:olean
+Build completed successfully (1718 jobs).
+Peak Windows job commit: 995.9 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.MonomialPerfectPairingManuscript:olean
+Build completed successfully (5110 jobs).
+Peak Windows job commit: 2965.7 MiB. Cap: 12288 MiB and 50% CPU.
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.PrimeEarlyWindowManuscript:olean
+Build completed successfully (4412 jobs).
+Peak Windows job commit: 3181.0 MiB. Cap: 12288 MiB and 50% CPU.
+
+PublicationFormalization.H1053.QuadLinearPropagation: recovered the Lake path error with direct Lean.
+Original Lake log SHA-256: 294a616696fe914b6965fbaf83af34c4d693713808c67afa776d40e0144027e8
+
+$ lake --no-cache --fail-fast --no-ansi build +PublicationFormalization.H1053.SmallMixedExampleManuscriptR3:olean
+Build completed successfully (4264 jobs).
+Peak Windows job commit: 2987.7 MiB. Cap: 12288 MiB and 50% CPU.

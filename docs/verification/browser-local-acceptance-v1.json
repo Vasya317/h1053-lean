@@ -1,0 +1,43 @@
+{
+  "schema": "h1053-browser-local-acceptance-v1",
+  "date": "2026-12-16",
+  "browser": "ChatGPT in-app browser on Windows",
+  "command": ["python", "-B", "-m", "http.server", "51756", "--bind", "127.0.0.1", "--directory", "tools/explorer"],
+  "scope": "Manual browser checks of the local review checkout and rendered navigation.",
+  "inputs_sha256": {
+    "tools/explorer/index.html": "c819d66ea219abd477593d287d5148552b328b6c06c14a3909748b04626a9b6b",
+    "tools/explorer/app.mjs": "5fda940ca5fe681ef512d8e3cdabe943fdc03bf06ed94c2462cd2e6e748f4803",
+    "tools/explorer/math.mjs": "b63886a1d956b443275fd3472f2aa3797ad6d0ce85e6f2d82de4f9203b3f1648",
+    "tools/explorer/certificates.html": "4702fd5d826c53c0e3c05d30c0eb32991e52f5493619d2939ccdcd24d7bece48",
+    "tools/explorer/certificates.mjs": "f9c6412f3b91a0e87d466913987aab1fc4702c8b0e724d1451f904e76d8800ed",
+    "tools/explorer/certificate-data.mjs": "8adb784139dd5f86424d691395766d828d0033593faec0254e6ec8069559e24d",
+    "tools/explorer/data/rank-protocol-index.json": "828968894daf186276301dc2c20b1c7597fd19fabfab480d03ef99ff0bba6dd1",
+    "tools/explorer/data/endpoint-witness-map.json": "ab04cb680462bd52baa3a898555207c63011980cb60892c10de09b4e770d5565",
+    "tools/explorer/proof-path.html": "d77faedf1ddf4676a5c08957762b088c42acb165c00f3973b6026d61623821a8"
+  },
+  "observed": {
+    "theorem_explorer": {
+      "base": "Fixed Artinian Gorenstein quotient",
+      "variables": 3,
+      "socle_degree": 5,
+      "hilbert": [1, 3, 5, 5, 3, 1],
+      "offsets": [2],
+      "window_bound": 2,
+      "regular_sequence_and_product_avoidance": true,
+      "first_relation_degree": 2,
+      "with_first_relation_degree": "Theorem 9.4 applicable",
+      "without_first_relation_degree": "Theorem 9.4 needs evidence",
+      "when_applicable": "The first nonpositive coefficient is 0 in degree 4."
+    },
+    "certificate_explorer": {
+      "endpoint_obligations": 402,
+      "distinct_endpoint_lists": 387,
+      "rank_witnesses": 274,
+      "appendix_record": "b9u6_001",
+      "appendix_matrix_shape": [5531, 5538],
+      "appendix_rank": 5531
+    },
+    "proof_path": "Rendered all four Lemma 3.1 links and the two Theorem 9.11 links plus Corollary 9.12 with their expected source locators."
+  },
+  "status": "passed_local_browser_checks"
+}

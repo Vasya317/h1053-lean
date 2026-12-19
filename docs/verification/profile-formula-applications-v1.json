@@ -1,0 +1,138 @@
+{
+  "schema": "h1053-profile-formula-applications-v1",
+  "scope": "Exact arithmetic replay of a pure-power base and one fixed degree for each of Theorems 9.7-9.9. The calculation does not run Lean.",
+  "command": [
+    "python",
+    "-B",
+    "examples/witnesses/check_profile_formula.py",
+    "--expected",
+    "docs/verification/profile-formula-applications-v1.json"
+  ],
+  "runtime": "Python 3.12.16",
+  "results": {
+    "9.7": {
+      "variables": 16,
+      "first_relation_degree": 4,
+      "window_bound": 6,
+      "socle_degree": 87,
+      "early_generator_coordinate_indices": [
+        0,
+        1,
+        2
+      ],
+      "early_ideal_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        48,
+        408
+      ],
+      "late_degrees": [
+        81,
+        82
+      ],
+      "checked_layer": 83,
+      "base_dimension": 3873,
+      "source_dimensions": [
+        136,
+        16
+      ],
+      "matrix_rank": 152,
+      "quotient_dimension": 3721,
+      "minimum_untruncated_coefficient": 1,
+      "coefficient_prefix_sha256": "56b116d644e54b658edb9faf33947b6dc65a86b344d3f9a215b1fa5a2959aeea",
+      "matrix_sha256": "da097051b3ffea76b1e244325bb9ff480c116e1d80f9a4e9f893fcd74893025d",
+      "pivot_sha256": "7b2fd2b5e92ea79b6d72c9af6d1097da8b74a266b234994b2d9b8703199e554d"
+    },
+    "9.8": {
+      "variables": 21,
+      "first_relation_degree": 5,
+      "window_bound": 8,
+      "socle_degree": 156,
+      "early_generator_coordinate_indices": [
+        0,
+        1,
+        2
+      ],
+      "early_ideal_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        63,
+        693,
+        5313
+      ],
+      "late_degrees": [
+        148,
+        149
+      ],
+      "checked_layer": 151,
+      "base_dimension": 53127,
+      "source_dimensions": [
+        1771,
+        231
+      ],
+      "matrix_rank": 2002,
+      "quotient_dimension": 51125,
+      "minimum_untruncated_coefficient": 1,
+      "coefficient_prefix_sha256": "cf048fc79e93835cc1b2458a5f4e4946e488227a25f6c94f489676a00ff6f884",
+      "matrix_sha256": "e5744910f21c82248331dd90ccf9b43cc31781aec4df2d23bef2a22a98340d09",
+      "pivot_sha256": "f58698ff06342461c263f10d32706902b57fd1b493385194a607f7d0d3b781c5"
+    },
+    "9.9": {
+      "variables": 10,
+      "first_relation_degree": 4,
+      "window_bound": 6,
+      "socle_degree": 54,
+      "early_generator_coordinate_indices": [
+        0,
+        1
+      ],
+      "early_ideal_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        20,
+        110
+      ],
+      "late_degrees": [
+        48,
+        49
+      ],
+      "checked_layer": 50,
+      "base_dimension": 713,
+      "source_dimensions": [
+        55,
+        10
+      ],
+      "matrix_rank": 65,
+      "quotient_dimension": 648,
+      "minimum_untruncated_coefficient": 1,
+      "coefficient_prefix_sha256": "9f8558e02e40fac8b0e45c72df97b58588bcf1318b10fa2ff706bd935ff3ccb0",
+      "matrix_sha256": "2984a4786b091bc87ad6653cb3a657cd0d8b72432c042cc9ad3f824b965de377",
+      "pivot_sha256": "37ebd4c45eba77b1a38e11496e2eda5ff8e25205d58da24debacdf8688c47319"
+    }
+  },
+  "run": {
+    "exit_code": 0,
+    "log": "logs/profile-formula-applications-v1.log",
+    "sha256": "0b0e264ad1e6f6b200b75442c250aa1305951b6ce2f84b7b0803c935d2385471",
+    "inputs_sha256": {
+      "examples/witnesses/check_profile_formula.py": "5e32acf1593daf0524afa34575764962c31ba3fff96f202c63116be52353116d",
+      "examples/witnesses/verify.py": "621f5fc0a2d5082a36b644ac5eade2a3fd790018a33364a88ae73d55a57b8312",
+      "examples/worked_ranks.py": "b4fedf2f4d80fa660f5fb89c5f884e643ed41a3ba25dd47a2459a87f9c0a80d9",
+      "examples/witnesses/cases.json": "22e948f776c7abc1cc198ceda427f1794c07ae797f9893144dfe37efb3212b0f",
+      "examples/witnesses/expected.json": "4723df7b423eba4cf39bf1be3a01d09df041a7a647d81663647a6e12687cbcd8",
+      "docs/lean-sources/PublicationFormalization/H1053/ProfileAlphaSeries.lean": "1f1e6ef1d5a89beadf0ec0ef6f87a9e6706b38b733a0e8b9de7e63db900151ce",
+      "docs/lean-sources/PublicationFormalization/H1053/ProfileThreeSeries.lean": "8ef43b9d0bfac8527f1521bf336697c01278e33a2a84a6fab1618a6180b7d0a7",
+      "docs/lean-sources/PublicationFormalization/H1053/RegularWindowSeries.lean": "7ea4d71a42e1892ddb7eb00b10ad70e47581cdc06742b40d841f0eef9c604439"
+    }
+  }
+}

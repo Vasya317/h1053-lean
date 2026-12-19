@@ -1,0 +1,1140 @@
+{
+  "schema": "h1053-retained-root-imports-v2",
+  "scope": "New imports and axiom inspections of exact published sources with separately verified retained objects.",
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": "python scripts/check_retained_roots.py <archive-workspace> --declaration <exact-name> --lean <pinned-lean>",
+  "command_environment": "LEAN_PATH includes the verified terminal closure and pinned dependency libraries",
+  "declarations": 40,
+  "modules": {
+    "AllCubicShadowManuscript": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/AllCubicShadowManuscript.lean",
+      "source_sha256": "ef098c78dd97299e70b477271efc5f262019195d05e7a331a6f811e360504ebc",
+      "original_log_sha256": "7c3f2dcfbd415487679a047df612c8b51c050147cede077f62d4cf1a2419f344",
+      "verified_closure": {
+        "stage": "h1053-00-all-cubic-shadow-manuscript-v38-pinned-v1",
+        "plan_sha256": "934A28E61CF6264499148CA09E2207D4B6F8D51EE2A1DD9E7899C97D0B2525F6",
+        "receipts": [
+          [
+            "AllCubicShadowManuscript",
+            "5543F8584291C0B57E4F13F058866EF065B59F9AFDC57307D8FA7EB1A1752E39",
+            "40CFD2BF7495304C26809B4E9E22D335EBA0B673B9CF686885D4808E254CFA1D"
+          ]
+        ],
+        "terminal_manifest_sha256": "A0423E565078C9D0A9D77696D3C28AF9AC479AE88E9A7B8B6EBC2811A20B08C4",
+        "closure_members": 480
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053AllCubicShadow_manuscript": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ConditionalTwoPairedManuscript": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/ConditionalTwoPairedManuscript.lean",
+      "source_sha256": "c0132b94bc91629a2f444ea358369d574901b105705ef7afe5c563e808295bd4",
+      "original_log_sha256": "c01e19e68966b0cfaa8b0f6cc13fecbfc7f59c62fa1727df2a283a211d200eff",
+      "verified_closure": {
+        "stage": "h1053-00-conditional-two-paired-manuscript-v32-pinned-v1",
+        "plan_sha256": "4738F2530E7F0B33733D175E624C207F0F2EE7545459C18EBDC07387616F5A74",
+        "receipts": [
+          [
+            "ConditionalTwoPairedManuscript",
+            "1C135DEFFE81877F6FBBF6CFA5840A0661A90A8A7832FB0F81D6FC1F543DA6AC",
+            "1ACC2B13D297F5ECF6CB72377256540D48C87908D613C6C4B0587F9AB8FBBD60"
+          ]
+        ],
+        "terminal_manifest_sha256": "FE904B64D5DA195EBB26060013DADBCF00E1B536606DBAFB7F6A830D36048656",
+        "closure_members": 1050
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053TwoLateManuscript_rank_coefficient_open": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PublicationFormalization.H1053.h1053TwoLatePairedManuscript": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ConditionalTwoSharedOpenR5": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/ConditionalTwoSharedOpenR5.lean",
+      "source_sha256": "3ae08f26b2d32cc2bbd1bb00f275257d69dc9f243a31a900034f4554cfef4893",
+      "original_log_sha256": "75a80aad1d76fc6a3167df18682d00f5d96e0c245e2e2d8f5b862c67d5892cfb",
+      "verified_closure": {
+        "stage": "h1053-19-conditional-two-shared-open-v54-r5-pinned-v1",
+        "plan_sha256": "52CE34803F1A8E0D945351743ECD64F0A9391D9ED3A09B2D9B90BF4327158C59",
+        "receipts": [
+          [
+            "ConditionalTwoSharedOpenR5",
+            "3389AE47D52B89F7A87AC7F0FF3C30F764547A7983FCB1C24CA28997BC6F619E",
+            "50F69AE051EC5A25DCFB97FBFF7D4F29A4976EF365789A5EBDB2DCEF82F5AFBB"
+          ]
+        ],
+        "terminal_manifest_sha256": "3A4AE424F0B7D1AB5AB46C3E1335B801AF025104C782B81E1B5BADA743666FF9",
+        "closure_members": 1056
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053TwoLateManuscript_both_ranks_coefficient_open": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "CoordinateShorteningManuscriptR2": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/CoordinateShorteningManuscriptR2.lean",
+      "source_sha256": "3099ec980f04ce3d0f15b36f906c410f0eb8b138fb6931df350555800035f4c0",
+      "original_log_sha256": "b82459e1230a2b5e642c60b6ad6cc6c68eadfbb39e0961b47c5da52ce43d051a",
+      "verified_closure": {
+        "stage": "h1053-00-coordinate-shortening-manuscript-v30-r2-pinned-v1",
+        "plan_sha256": "C249301F80B9F1B3E063D0DAC4E1D0226C3E43E76A742FCAA0BBB120628870B1",
+        "receipts": [
+          [
+            "CoordinateShorteningManuscriptR2",
+            "1168D6048FBC1E17BECD57475F9A6AC678C9C959E4A5A800BE26F477BD61CC85",
+            "4D39CFA87CC60FB980B07FEA728D790211E901C370249A90A1D9637F8FF1AD0A"
+          ]
+        ],
+        "terminal_manifest_sha256": "F855B65482E8828DBB79044AD542EF3A4EC42027FA2BBCC4C6B93AFB3E431A38",
+        "closure_members": 276
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053CoordinateShorteningManuscriptR2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "CoordinateTailManuscript": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/CoordinateTailManuscript.lean",
+      "source_sha256": "17a18ddf1566230978410a37d173c39d617cc2e23e8f1132747f41f63e9901da",
+      "original_log_sha256": "2b6c33f4cf40a2de09ccc28d91a8a990595882d70e7b3101f8f7a29c6ee4ce90",
+      "verified_closure": {
+        "stage": "h1053-00-coordinate-tail-manuscript-v32-pinned-v1",
+        "plan_sha256": "6CE03A5459BF4E802062BCFCC68184F0B5873146C05964391E339867590C9B8D",
+        "receipts": [
+          [
+            "CoordinateTailManuscript",
+            "6AD107B78448D8AC774C6A58A4F09EDDD126D6318244CDF37CABA471642E2F38",
+            "429AB6983A71DD8D5F2D9C5EDCFCC5885FC1A2271956E4E4FA915443AA366AF9"
+          ]
+        ],
+        "terminal_manifest_sha256": "414F078131A073F9CD0BA4D22ACBB1E535F4F0A5FE3DB76C8BECDE0DB57C0E2E",
+        "closure_members": 774
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053CoordinateTailManuscript": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "CoordinateTorsionManuscript": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/CoordinateTorsionManuscript.lean",
+      "source_sha256": "eb46fe02f018a043a82babb480f35caa6dc0830863a01e6d268b62189dc8b28f",
+      "original_log_sha256": "16f59c53f7002817fa4cc95657c662b5f7e448dc1dc124b1e781de3f0afbc49c",
+      "verified_closure": {
+        "stage": "h1053-00-coordinate-torsion-manuscript-v32-pinned-v1",
+        "plan_sha256": "2C96F570A705B445EFC1F7F1AD4ED94CEE0B4CB0FB25DE8DFD2F5239A2D2060D",
+        "receipts": [
+          [
+            "CoordinateTorsionManuscript",
+            "46F2C2E99FA5D22F7BA24A1024477416793F2A7492878EB61BD855771B26A2E2",
+            "C4AE3B33A1E84CC55EE80CFB09C379A7006829FDE6E3F790E499FE1A9BFD215E"
+          ]
+        ],
+        "terminal_manifest_sha256": "E2DEB7110803F2F9505E89877D8A9810861141AD099ECBBF5538854B59DC0E33",
+        "closure_members": 384
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.f05IdealCoordinateTorsion_manuscript": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "EarlyRelationSeries": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/EarlyRelationSeries.lean",
+      "source_sha256": "fbfc609a5f0fc9b3c8166f667a757467708e9b70f2946d249c3b97bb51ad78a8",
+      "original_log_sha256": "9c8dd2c0e147f82d2aaebdeadf6caf50e13940d68b07efab792e5b2fce068ed6",
+      "verified_closure": {
+        "stage": "h1053-early-relation-v21-r9-pinned-v1",
+        "plan_sha256": "8F4C6E872688FDB4E677E165BCB63D56AB72152868601CDAFB9F518D13D2DCD7",
+        "reused": 3,
+        "receipts": [
+          [
+            "EarlyRelationTraceMargins",
+            "D636B5808B4F472870B1B4056589E4E0831587E5FD04F850E45EB85F235B53DD",
+            "563C856C7CA26837750338C1A3770E257116D84446F8C828673C45E7BDCA4D56"
+          ],
+          [
+            "EarlyRelationSeries",
+            "15AC793B2BAB91723286EB182F9C87A3F737D354C38418DB09824E96140D9DC1",
+            "1C69AE3CBA72F3DC2F1E91D08D0AA60DE9C13789B2BA60A4C9F98D1314C94A6B"
+          ]
+        ],
+        "pending": 0,
+        "terminal_manifest_sha256": "4CD0971B5E8EB34E556D2DC645E1D93BBE37FD4D628FF07ADEC3E5E8CDC7642F",
+        "closure_members": 3190
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053EarlyRelation_manuscript": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FixedAvoidProductsManuscript": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/FixedAvoidProductsManuscript.lean",
+      "source_sha256": "83537b9ae22fc6e569c174096a6aab3fad1d15dd66c95d315dee7ceb2b5731f7",
+      "original_log_sha256": "3f64648170ba589a301b2096a73ca257dbde881e0e0d042ad9c6346d703a2ec1",
+      "verified_closure": {
+        "stage": "h1053-00-fixed-avoid-products-manuscript-v39-r3-pinned-v1",
+        "plan_sha256": "2548CF175DB966C1B739A1B06CAADF79942F29B9EB245AB8684AE0121879E592",
+        "receipts": [
+          [
+            "FixedAvoidProductsManuscript",
+            "F3BF7A6CA31C543A0880C130F4CA15ED3EF5CD4C1A1F7764187F2864F87C0CA6",
+            "ABB71DB0B567E61C1D6F672447A14DC9F4D6EFAEA699E4AD321F56E966413C20"
+          ]
+        ],
+        "terminal_manifest_sha256": "AA2F9B2CD7A14437B620D860AFE2469C7560A023E2BA8F3675761E2E95FD9F06",
+        "closure_members": 420
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053FixedAvoidProducts_manuscript": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FreeWindowManuscriptScopeR3": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/FreeWindowManuscriptScopeR3.lean",
+      "source_sha256": "e4c3b7ec580af1b4c93e9b4cd5f1ee443895bece3ae668ad1e98631f87203d6c",
+      "original_log_sha256": "f0032d3690847ce693cdd52d171bb2bd5da431804cfe6ce3c6db4e5f20f84c06",
+      "verified_closure": {
+        "stage": "h1053-00-free-window-manuscript-v26-r3-pinned-v1",
+        "plan_sha256": "B64A22C76E88E4CDC1B92918CD534F3D0A8D0C9FF3ADEE51ECA7C528111C2D15",
+        "receipts": [
+          [
+            "FreeWindowManuscriptScopeR3",
+            "DDF79FBD183C0293A1C38E1E43F6A548BBABDE6130DAF65A08EAE1415B0D5CED",
+            "BD45272C64DF91DE2B7A060B5329E666E5AAD75DD2A111E300694CAD379FD93D"
+          ]
+        ],
+        "terminal_manifest_sha256": "70A132E49792D64918F14C526FBBA0D507CFA408DB0397C1DCB0A671F226CF5E",
+        "closure_members": 810
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053JointFreeWindowManuscriptR3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "HybridCappedManuscript": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/HybridCappedManuscript.lean",
+      "source_sha256": "ac412e9bff1b9d2874c141f9f42094dd15d80ee72d0c5809500a7893aabfb4bb",
+      "original_log_sha256": "7e2fd210867910299f3320aea5aee76cf52482bb64f9b5e6057159a7f618006a",
+      "verified_closure": {
+        "stage": "h1053-00-hybrid-capped-manuscript-v37-r2-pinned-v1",
+        "plan_sha256": "BC0E4A00071C27D2240FF029ECFA4F247C2A42F894B47CE9801DB584E63EC021",
+        "receipts": [
+          [
+            "HybridCappedManuscript",
+            "ACF33C2C495D6510CFD6085101102A94FA7244FB3CF9C3B01D19CFAE3684B6B9",
+            "BE2994E00E3452CB0954B67B912A38DDCFF2AF787867F952A687566885AC564A"
+          ]
+        ],
+        "terminal_manifest_sha256": "731BC854C3CF3EA063D4F85A392C1CB70ABA91B957F8ED5C9FEF7EA9D7936A9B",
+        "closure_members": 552
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053CappedHybrid_chart_dimension": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "LinearBlocksManuscript": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/LinearBlocksManuscript.lean",
+      "source_sha256": "4178ba23cb566df3aad84a2719ad6a1f341dbe416ce3579f2aab388dc982fbe2",
+      "original_log_sha256": "2a27e7d977c6a578be32a1a02fe8abb28dccb9bdf5b80a51839edb56ef1e297b",
+      "verified_closure": {
+        "stage": "h1053-linear-blocks-v25-r2-pinned-v1",
+        "plan_sha256": "4056DF565B23EA331B517325B54B9B417FF12B3EE19BB777AA262E4AD05A6DF8",
+        "receipts": [
+          [
+            "LinearBlocksManuscript",
+            "092CDC2F5416F222B5ACE1258326356EEF5A956086983CD1AC5C6F325DE6C290",
+            "3D49661F26561D530E8ACC440E691D365FB22073407358C4C05269805E52628A"
+          ]
+        ],
+        "terminal_manifest_sha256": "62CA3DA4C75987486F6D5D4EDB21ABC150C75D4AA09AD09B1D2623440FDDED2D",
+        "closure_members": 198
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053LinearBlocksManuscript": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "LowProductsManuscriptScopeR2": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/LowProductsManuscriptScopeR2.lean",
+      "source_sha256": "978fd946cd886814eec2d45a0d50e6b3b235281e9f8b3b23a3e7212344ddfb0d",
+      "original_log_sha256": "d9425f9327760354a6ef2ca2428a7bc91be0630a285cb99a1b04b833a4e04601",
+      "verified_closure": {
+        "stage": "h1053-00-low-products-manuscript-v27-r2-pinned-v1",
+        "plan_sha256": "9404BA4DECB1EF8F3BD4E0C7F5E1A1836336B5306E1E57DE327498EEBE99BE86",
+        "receipts": [
+          [
+            "LowProductsManuscriptScopeR2",
+            "26D06B89BBF1233B64771C0C8B2316A3479FA99843DD97F42AFEAF3E9349F744",
+            "0A8441C59BDA68208212F1F9C9DA4316E9A44A11EA32CE57DAEE614D351B1022"
+          ]
+        ],
+        "terminal_manifest_sha256": "326E0EC438FF3F06CDE7E206760F248E84135122E91B2293A7B22F40835578DB",
+        "closure_members": 222
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053LowProductsFullFiniteListR2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "LowProductsScalarDescentR3": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/LowProductsScalarDescentR3.lean",
+      "source_sha256": "7f0657c56319eb3b181aa847d202390e1169cad6a042244cad0b231d376a9c71",
+      "original_log_sha256": "980a646fcaebae7660229c66a199159013ea7bb45995c799f4b2b61daa326a0c",
+      "verified_closure": {
+        "stage": "h1053-00-low-products-scalar-descent-v27-r3-pinned-v1",
+        "plan_sha256": "660F4895788EBB5B25A01B994675A4634EF20B9F6F4F4F48DE4792735F834CCA",
+        "receipts": [
+          [
+            "LowProductsScalarDescentR3",
+            "63DEBBE42B3D43797E8F918D2A552574C1838B9672464C8C34E9492D665835F8",
+            "0442CE3C8B0B8D844458241BC3BA5303243CE1E986638123E30B632D275EC6FB"
+          ]
+        ],
+        "terminal_manifest_sha256": "724BEA26CB3BC0BC92C6AE04A39AE1F9B89BE2C502E74EC4F5E5086D5BA6C97C",
+        "closure_members": 390
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053LowProductsSurvive_descendsR3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "MonomialLefschetzManuscript": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/MonomialLefschetzManuscript.lean",
+      "source_sha256": "c4b0a295828e56c1cfaf09c3914acce01e48912a34fca450fbe559905b60be69",
+      "original_log_sha256": "05a19b4f2307b3fde9dd9e650eb50d961e159c91ddb8a1173a45647021950bef",
+      "verified_closure": {
+        "stage": "h1053-monomial-lefschetz-v25-pinned-v1",
+        "plan_sha256": "B221309B306398AF40659B1206281484AEA6970792EC6A5068060ED63126474A",
+        "receipts": [
+          [
+            "MonomialLefschetzManuscript",
+            "3EF8C07868EFD5100BFD38B8F7167ED0456BC8086DA28D6BF489BAF7A3CFD7AC",
+            "366FA50B4BE673AD8AB206A3178813F0A8603A6ED2699289A9B14D6254105DD5"
+          ]
+        ],
+        "terminal_manifest_sha256": "679D6ECD39CDE2B706A5D3CE300352EA10BF8EB4F3596234912B92B34411E7DC",
+        "closure_members": 234
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053MonomialLefschetzManuscript": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "MonomialPerfectPairingManuscript": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/MonomialPerfectPairingManuscript.lean",
+      "source_sha256": "9b6bc8f253d6af610fb5e596a41917055195e2972663dd5bccf3ca735efff201",
+      "original_log_sha256": "3c385507f281b10c8ce80ab2d6c13d7c8f707ea7fc8497bf76f0fb2ef0b85a13",
+      "verified_closure": {
+        "stage": "h1053-monomial-pairing-v24-pinned-v1",
+        "plan_sha256": "3076F7E92C9DE4DC0F03175FCAF3672D5AEA7A3E9EFDD2E8365E73B5173C0091",
+        "receipts": [
+          [
+            "MonomialPerfectPairingManuscript",
+            "F6002FD28A0D924A6E06D2A380288CDF13B3C4252D27E875FE2C79FD0317F931",
+            "7E1331F5ED599F805325B229E438C76006A839CF31B6C58F8C52FB316BC91CC6"
+          ]
+        ],
+        "terminal_manifest_sha256": "1C410FCEFE1D5F000D7E6DD6BF976A86CA22AD19060FEC071E1F4E023D378BA7",
+        "closure_members": 222
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053MonomialPerfectPairing": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "MonomialVariableB": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/MonomialVariableB.lean",
+      "source_sha256": "296da5e0d5fbfcdce3fe50390c8166ff00d972efb13029e65f1d0a715473fc74",
+      "original_log_sha256": "959909a75d9b0c35f2e11a66f2733fcd3e699940fa2fcb07aab22e579217bd4a",
+      "verified_closure": {
+        "stage": "h1053-monomial-variable-b-v21-pinned-v1",
+        "plan_sha256": "15737E3176A1E1F610896D69C608A1C838C20E8B105B0870042E98C1F1BA53BB",
+        "receipts": [
+          [
+            "MonomialVariableB",
+            "D16A5ADF84AE963263F588595472ED64B5B9C1999A67F6A434022AF22305B31E",
+            "4934719C1392B37C9EB27F0997F684704319FF5F875ADA6BEF8314B20DF2AC3C"
+          ]
+        ],
+        "terminal_manifest_sha256": "4F235AF0E7D8F1413F0DE9D9EAC5F6EB672C547D6131162911CA1D58C9309EA9",
+        "closure_members": 3166
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053MonomialVariableB_T1": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "OneRelationMain": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/OneRelationMain.lean",
+      "source_sha256": "79b7888a76323f1abc1550b65bee6082ec3d2d2085ec194719c2c8cdd5a0e64b",
+      "original_log_sha256": "e8f194c455b8817f141d2a5f5b669d08d308cd23101a1c719d665735dd12cc7a",
+      "verified_closure": {
+        "stage": "h1053-one-relation-v20-pinned-v1",
+        "plan_sha256": "378E746420FF18F1D9A75E400FD22D16A912CF5AB8D203991E688B9497B4B346",
+        "receipts": [
+          [
+            "OneRelationMain",
+            "A6E7497ACC34A6F65FA555E890EE5F47EFCDA18237F4E8847E3899AFACE90DAC",
+            "DBFC483D4698CD85A4E876B48F2EFDF259F12174417AF26DB07F318376DB5911"
+          ]
+        ],
+        "terminal_manifest_sha256": "B1D06F077C3A2C3E0B6B8E73889DC7AFF201264279B2DAA9FBF8167914956E31",
+        "closure_members": 2728
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053OneRelation_manuscript": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "PrimeEarlyWindowManuscript": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/PrimeEarlyWindowManuscript.lean",
+      "source_sha256": "42494338f71877b4aa13653b174f15974ee0236f2c8fa171f9d1e6ee48a6a31a",
+      "original_log_sha256": "c4c4bc5fb370f86a91fdbcba32bebb630e8b63ffb0b002f051d5f80d5021f7b7",
+      "verified_closure": {
+        "stage": "h1053-prime-early-window-v21-pinned-v1",
+        "plan_sha256": "9F97175E003A6CF0891BC5DFEA4DFBF803B817CF54A18FD2386977C80B65C3AF",
+        "receipts": [
+          [
+            "PrimeEarlyWindowManuscript",
+            "2FA87CD3F8BE85809BE703FA95E938C38022F89ADF0C231E937F350C69E65C64",
+            "96B2D05785685022E8EBCC1849CE952C62AB792DB5F14F0583B46615CE66FC97"
+          ]
+        ],
+        "terminal_manifest_sha256": "B1D06F077C3A2C3E0B6B8E73889DC7AFF201264279B2DAA9FBF8167914956E31",
+        "closure_members": 2728
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053GeometricallyPrimeWindow_manuscript": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ProfileAlphaSeries": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/ProfileAlphaSeries.lean",
+      "source_sha256": "1f1e6ef1d5a89beadf0ec0ef6f87a9e6706b38b733a0e8b9de7e63db900151ce",
+      "original_log_sha256": "5a228f662e841c839432f897949579cd37b5a003dabb39b7c853e06b256b9fbd",
+      "verified_closure": {
+        "stage": "h1053-profile-alpha-v24-pinned-v1",
+        "plan_sha256": "3EAA34C80A794F55F0EE3061C2D611560D04A0EBEFCEF1B5FB2D1C7AA4270604",
+        "receipts": [
+          [
+            "ProfileAlphaSeries",
+            "829387E1E397F89DBF4FADF9C566FF7EB138CD06F17856FAF3FABDFE5665D800",
+            "DEDD2AD601B69F33127D0D628DA895B4810E48AF3EB7CCAA6C623C4D5F93301B"
+          ]
+        ],
+        "terminal_manifest_sha256": "96D693C0CE88E23BBEDE0A7EF421EE33C88713DA479642099EA3E33DB899033A",
+        "closure_members": 870
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053ProfileAlpha_manuscript": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ProfileThreeSeries": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/ProfileThreeSeries.lean",
+      "source_sha256": "8ef43b9d0bfac8527f1521bf336697c01278e33a2a84a6fab1618a6180b7d0a7",
+      "original_log_sha256": "14fce9995c752de070dfa2add7003c7c513a870eec0348b389a531ea1937732b",
+      "verified_closure": {
+        "stage": "h1053-profile-three-v21-pinned-v1",
+        "plan_sha256": "78E16311545C78DA256B8815B564256B389B0B8D925007CEE71BA446D3B7594B",
+        "receipts": [
+          [
+            "ProfileThreeHardMargins",
+            "C314B47CB1FA479440A6FA88EB0CB4A13742C60F8A390C07E61658765028A36E",
+            "60C46CEB88781462D0F40FCD744E284832913CF36BC45CBC9E6118753A875EC9"
+          ],
+          [
+            "ConditionalTwoMacaulayRows",
+            "5EBDA8125A8EECEB24C54C283ADB6442B8DE4936588E2081C6CC3219E117122A",
+            "0466D977E2B2DE6C060764804A1194C5B9EB74EF30D9E3D7E87E695C596B75CF"
+          ],
+          [
+            "StablePointsBounds",
+            "0B2D7C740E2E9AF60CA007AB394A230DFE2248F660E1C3AE64122650C46D0323",
+            "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+          ],
+          [
+            "ConditionalTwoMacaulayLift",
+            "7FC8D64393669594C290B03A033470E0DE2C120AE8BF23E9F1F478C1C0FB3C7D",
+            "601B76D34515393F4AED12C0A5EB06FE4DBE3E7F6C6DE9467B4FF60381B15DEB"
+          ],
+          [
+            "ConditionalTwoMacaulayOrder",
+            "5F79BE018548AD311B998413DDD3E3F79828852E029F6ECAFE19676FC6B1BC10",
+            "5A9EFE3474C138C930A4C1ABE2852F0230A0CC68EA9C73B50EF637C15D530D6B"
+          ],
+          [
+            "ConditionalTwoMacaulayCanonical",
+            "57980B78BDB31ED5425304E226FBC56B33E66326B16CACC08A1D51AA4F604121",
+            "0C4DDF28001CEF2A4FEFA3D8FC8D60B789844FA984CBFB09D0D961BC482C2F0F"
+          ],
+          [
+            "ConditionalTwoMacaulayDown",
+            "95DD28952D371739AB18D1013E17123E7EEF1E21E2606F8A1FCF66BD7461A566",
+            "620BE45FEC93ECC745338F91CBB55C0324D172546FF229B784A307382D3B4C73"
+          ],
+          [
+            "ConditionalTwoMacaulayCarries",
+            "A22EE146842F2EBFC83300821E601C4BFAA6BBA97053C9C62ADDE1B556309226",
+            "944108CF2B349C90F182E6986AFBCCE0524CD3AF98A35CB2790FC8E1B7C50CFC"
+          ],
+          [
+            "ConditionalTwoMacaulayPadded",
+            "B321EE773E0B83C3F314DC3B38D6ECD0F5D9F876701E20B5B3D84519454557D3",
+            "DEE6AFA2E7AA6382D56ABC74562FF5ABCA629162949188F1088D8CE07FAE81C4"
+          ],
+          [
+            "ConditionalTwoMultisetShadow",
+            "75B5B644A8658C3C8DB5608F3822F363A4E8C5BD80F7BF6BC997C79732E65C86",
+            "CF43E4AD6F3A3FCDABA30CF5C033D4D665CC67D65CBEE4102C490359D5BAD326"
+          ],
+          [
+            "ConditionalTwoStandardShadow",
+            "430A9355E2DD7E2732E85922A6987978BD48AFD6F7F2C3A4CD9D59DCF4C53796",
+            "BFC9AAFF0AD510AB914FB464E81C201DF2291B72257C34A740A414CD98D06746"
+          ],
+          [
+            "ConditionalTwoMacaulayReduction",
+            "7F7D2F049C18F4CD9F6876D458AC1D03C9BAE30A71DF618572D2F88A5C935045",
+            "A3B3964D0CF52F406ACAE3430A9D3F30CDA7DD0BD05810BDAAABE9FCFE138A5D"
+          ],
+          [
+            "ConditionalTwoMacaulayFinal",
+            "69107E206F71FEEA8691EB874F492AD612E96C17B6A180E58C2F825C11C80A8F",
+            "7C0ACC99B5D5BBB7D6DC5D5A8C22A615F4236891AA9A04F09147849E6E6BEB82"
+          ],
+          [
+            "ConditionalTwoIdealMacaulay",
+            "EC6CE4634ABBACEC239F24CBB3780BD6D848C6977030B515509A73EC1F8595D4",
+            "6CCC5ED84B790AE812265399130D41502014ADC8F38DE8669A853603CE4D9773"
+          ],
+          [
+            "ConditionalTwoMacaulayConsequences",
+            "CF5AF79A944331336FBC00FEAE6B76CAC6AF9B3EA1FD41520C1371655A3714D2",
+            "302128F43A1F5306F585A28D0C918E4D3A34A180929721F7B1E2C2650BAF8052"
+          ],
+          [
+            "ConditionalTwoSocleBounds",
+            "918A2100359F3F4BFE28876E30B44B243B787D5BF869C812472A72EF3B257C96",
+            "5D7A77191292C2B164B0B93562008B2488E8386F01C541A68AE4D2DDE26CE12B"
+          ],
+          [
+            "ConditionalTwoLinearShadow",
+            "FCF04EAF33DAB3949DC612A04C810412AE415F01788D057C3ECA7B625C7580B7",
+            "3EE96E9CD52111EE7DC55498BECA95B811E13358A41FED8B709A0004BBA196B0"
+          ],
+          [
+            "ConditionalTwoPrincipalBounds",
+            "9FF5477EBADA096110002FD2A7CDA22B1BF3C4764C02DEDD1B4B677C6E560DF2",
+            "8C3865BEA8D5564E812406F4B464C6B566F035B7FE871AAD9B45C192C4C2521A"
+          ],
+          [
+            "ProfileThreeReverseRank",
+            "31A6ACFE95769BC71760252CC2A5FDE26E9F9C7C8A2236A1F9A8848712B9246C",
+            "AE98B627512BDB3B3D76E8766676A219B6F55024C4020DFDFB43BEEB7D74E1E7"
+          ],
+          [
+            "ProfileThreeHardLayer",
+            "DF7CBB0D2BF331342001FF1B65747EFA48AA7A80E55097E50E4F5B298BE5A6FC",
+            "F5E125283C500E91BA73E6736D793069B6930FC23EF0F8D3CBD8EAC9DAB39720"
+          ],
+          [
+            "ProfileThreeHardOpen",
+            "B13AB64C8D0CF2AF0B9C29C56C2A220A0AA8735667B4272CA5A6AA8E840594A7",
+            "DFE2B4F5813027A54E30D965EBDB0D68AD832141330D683F9B5596EAA71C09C6"
+          ],
+          [
+            "ProfileThreeOtherMargins",
+            "C179BD482E098621916197905A1F7BCD6888DAA32ECCBD8E9B99744A7C0EC8AE",
+            "BC328120E9935975E30A94DDBED7FAFF4C9EA309994EF65E9DE918519FB7C833"
+          ],
+          [
+            "ProfileThreeActualMargins",
+            "B7AECE292975458D8F7169414DA1DDF15EFE54B6ACDA35A8EC6C9A0E21C38143",
+            "8DF3C5FA4A755ADF907BD5795FE32F384A33F6F84EA8E41A1594B99F08B6A495"
+          ],
+          [
+            "ProfileThreeOpen",
+            "F713D27CDC153F7934D2A2C2263B8E59461B616978BDB433A3A8977C3313E31C",
+            "9664C9F9B22FB2B3302538015F9DFC1B68FCBB5234ABB8C68B25E7555C5ED38A"
+          ],
+          [
+            "ProfileThreeSeries",
+            "E332517C5E630EAEDD22E9120ED6810423D1A10FC9945E892ED97EC3EEB0DDB0",
+            "3B86DA3B4AB06AC44D907310DC4D7A2AE14EB0B47BB4762080EF4FFB75A7608F"
+          ]
+        ],
+        "terminal_manifest_sha256": "84B356A784943A8B4CF1FBDEBF5E4BCCFEF7C075B7475F35E1D911CE1C6618A1",
+        "closure_members": 3310
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053ProfileThree_manuscript": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "QuadLinearHilbertSeries": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/QuadLinearHilbertSeries.lean",
+      "source_sha256": "bc8d554f5152a9891814aecc39c14ed02aa363647439b13c771882787d6c9bec",
+      "original_log_sha256": "5dfda964d6ad96e8cc1da9e90bbe27481193aa819dcd4f5609ab20043d7c6705",
+      "verified_closure": {
+        "stage": "h1053-14-proof-graph-quadratic-main-v43-s1-r2-pinned-v1",
+        "plan_sha256": "C2827FADB6F7C0AE6BE5DD66CA271AA229E23CE8C18C43041B37C5D2452B75C6",
+        "receipts": [
+          [
+            "QuadLinearHilbertSeries",
+            "C25458E3757EDAB1294AACAE4A4426EBC1B872872D985BB0256C32162658E75D",
+            "01270DF89F3C6758F3BB85C386086B403BB45D30800852029CCDFD3AAF4370ED"
+          ]
+        ],
+        "terminal_manifest_sha256": "B55C5B1016060D58EA99E4E7120E083074A234A39A2A5BF4D733092D7EF04940",
+        "closure_members": 1056
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053QuadraticFull": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "RankReductionManuscript": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/RankReductionManuscript.lean",
+      "source_sha256": "adc24055e813615defd22ea103779ae58ac685437cec442879ee57060a784e10",
+      "original_log_sha256": "23f34ea932e1cfb78eaa36112c30f4a6eab4d3e9d46e976bef82d5e24d3e7c5a",
+      "verified_closure": {
+        "stage": "h1053-00-rank-reduction-manuscript-v35-r4-pinned-v1",
+        "plan_sha256": "B4A4597DCAF88F4AA5A8D17CD236E78086B9F4A2C2C11EBC884AC2C68AE6DBA1",
+        "receipts": [
+          [
+            "RankReductionManuscript",
+            "56992744FCF0ACFE1C217C7DF453B2641BAA5A2684603C7B4A7396FBD557D87C",
+            "F1C81CB494979825D2998D47858DE7D5F07C2380FEBF47AD49C38965F99DF00F"
+          ]
+        ],
+        "terminal_manifest_sha256": "4CE16D08A2F30570928E40FBD7CFD1A5C0E0B5AAE5FE312CD7E94328BE089268",
+        "closure_members": 990
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053RankReduction_manuscript": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "RegularWindowSeries": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/RegularWindowSeries.lean",
+      "source_sha256": "7ea4d71a42e1892ddb7eb00b10ad70e47581cdc06742b40d841f0eef9c604439",
+      "original_log_sha256": "0b7abc307eba33f01e8194210f4e2b5c8785c2107901787e5d359c28aceeda18",
+      "verified_closure": {
+        "stage": "h1053-profile-regular-v20-pinned-v1",
+        "plan_sha256": "4BD5C904015931AA4BFA34E961DB276704A452465C3E0B1DD1F1954B7836706B",
+        "receipts": [
+          [
+            "F05HomogeneousIdealColon",
+            "C3BA9FB73F13B8D8B76C7853F6D7E25DF40C25407B03D8C05E06F91A9B4CDCB4",
+            "0B29F098BB4EE695C08FF2F55A5AF0D73A0B658602A3114106AADB2838E84779"
+          ],
+          [
+            "ProfileBlockRank",
+            "6711C1F3CD2877DE6EBC3356F10195BFCDC5D370D76535083C724FA4B93C4331",
+            "2B416100919A7C5B896769D4DA5F4ED83256E36432E654BA77474D86ECB508CD"
+          ],
+          [
+            "ProfileAlphaActualMargins",
+            "7F26DAFD61F2EABA2360E6F8A25B6609C628343B03DC8CA6A0D430DC6548577C",
+            "BC77902E609F532F8227E8807FF27629D4904606F22FCE8A86F76212889ECFA2"
+          ],
+          [
+            "F03GradedSocleDuality",
+            "56624FDB770122CBBB84F257E33C5159A4BE678561FAE4E85CA9B6C5967467BA",
+            "6E116EC46EF8708D098C1972BF675B1A10F6E71EA0461A25E51AF9B0892021B5"
+          ],
+          [
+            "ConditionalTwoSocleVariableMatrix",
+            "F76E8D82066C68469A97CC4DBBEEC73A1354EE6472DB52119CDF3578389B0DC8",
+            "73D3D0B067DD623B0C59761961D31D9887778E23A2624F27125C4F37003482E7"
+          ],
+          [
+            "ProfileAlphaFullLayer",
+            "BABFA341E913B4F2D09AEC5487C324901862E791EF2C8933ED072E27379A80A6",
+            "52162B4F077C22E8B512DED53E8E5E3949E8D42FE82A2D9843377EADC76B898B"
+          ],
+          [
+            "ProfileAlphaTraceBridge",
+            "75F9B63C08652A766ED0FB29D83DD539AB7A5812BDB7B89E641D5642C94E379E",
+            "0A194C318FD54CAE55038099F60265E33E472CA28AC40B9BE24C773D5E7A276E"
+          ],
+          [
+            "ProfileAlphaPrefix",
+            "C8E3A0181CF408F58BCC85DB43581BF2115E7B908FD322AE223C5E12C9674975",
+            "09764A007F174684EFAC73A5D785F3437D3B06FB6177C31E1F96487F1ACE1635"
+          ],
+          [
+            "ProfileAlphaSeries",
+            "80112DDBFAD9AF8B7FBB3CE2E9DBAE99D9D5CBD05A127FF39195F7CE1E45F835",
+            "DEDD2AD601B69F33127D0D628DA895B4810E48AF3EB7CCAA6C623C4D5F93301B"
+          ],
+          [
+            "RegularWindowMappedBlocks",
+            "691D24C225AD54B00A27BA21C660D11E304407D986FB0636816CAB0B9D8F60D3",
+            "B14BB75BF66D3B5A9D6AA6F100CE048C564E5C9D1352BBEDF679C88DCEC3DC46"
+          ],
+          [
+            "RegularWindowActualMargins",
+            "D2E483A2C82094A798651040E7F5768EAD461D9598669FC8DE77F9BBA66E60AC",
+            "85FE21B73CCDACF75CCE71DFA014942018E905DB3B7F8A9A184C88EA9D6F0BAD"
+          ],
+          [
+            "RegularWindowOpen",
+            "973FBD7742A207913DBAE362482D7DB40EC0ACCE3C1A7B00CAF7E3AB6947158F",
+            "C2EEA2F90C3519D65CD19CDE7883F4BE98147681E68E2EBD2212303E21C03493"
+          ],
+          [
+            "RegularWindowSeries",
+            "8D50CC652D03EBDDDB3277234DB05790E6C4E9792C05B1C735B389B7D258147B",
+            "E60ABF22ED93E8B2054D1D9E69E2C4E1F69C40E1CDAFB738DD2032102C2C9DC3"
+          ]
+        ],
+        "terminal_manifest_sha256": "67CC52E447B9C9A2D44EF743F5F99825268B3BA004F58AB53B5716473D4E094F",
+        "closure_members": 3160
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053RegularWindow_manuscript": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "SmallGeneralFactorsManuscript": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/SmallGeneralFactorsManuscript.lean",
+      "source_sha256": "e2a9f4c33ac44a96870ac32ad12cf59c1edceb89760f4dbad5d9387dca57524c",
+      "original_log_sha256": "f2143bb6e661b00220c6ff3d0ad7bab8b1370dfcdcdb4793dafce5526d18fb04",
+      "verified_closure": {
+        "stage": "h1053-14-proof-graph-small-general-v43-s1-r2-pinned-v1",
+        "plan_sha256": "1155E4BF601F0E5B59F77FDB0FAF1A7D0F6A02AB704E89C25B530E5B567BEA97",
+        "receipts": [
+          [
+            "SmallGeneralFactorsManuscript",
+            "C0C0EFC63D322E798A5DE2455CB2DE587BFD8268F928245E19EE9547C11D82B3",
+            "91123847964A2B619A08B316764B20FD71D1533F3C816CBBEBA958342E2DCF1C"
+          ]
+        ],
+        "terminal_manifest_sha256": "682E24A53B82A3B9FF3A8FFAEC594A9486E8CA031DE6B337FFC65635CEE79219",
+        "closure_members": 834
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053SmallGeneralFactors_manuscript": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "SmallMixedExampleManuscriptR3": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/SmallMixedExampleManuscriptR3.lean",
+      "source_sha256": "bf6d908e95baa253fc8662240ed38b1823b40b623bb6fd455b594656b1f3b651",
+      "original_log_sha256": "8a189d63800bc7a0d9b1d7664eb08d9fc2b9970b782d0878895792957acdcd56",
+      "verified_closure": {
+        "stage": "h1053-small-mixed-example-v25-r3-pinned-v1",
+        "plan_sha256": "60A992C51D3DCEC64DBE93E3298AE83E17064AEE1C7F8D4CDEA5A5B946001050",
+        "receipts": [
+          [
+            "SmallMixedExampleManuscriptR3",
+            "AB6A54922204AD8B49C54517AEA7C088F09FA14A4BCA89DE76F4F96952FB1D7E",
+            "C3C7F69DADE3CCB7C0951419934B50C0197133C4D507DB5A133B39B1770DC478"
+          ]
+        ],
+        "terminal_manifest_sha256": "BE8D31F0DD9A0CD60CCA7819381C5294A36949C63867273D99C0D82FBB96D598",
+        "closure_members": 216
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053SmallMixedExampleR3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "StablePointsManuscriptScopeR2": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/StablePointsManuscriptScopeR2.lean",
+      "source_sha256": "583c452d38843a658307e5322abfe5ac35d2e5d6c2ca99032114e61e536cd50b",
+      "original_log_sha256": "9b59566f5dc06feb2a8d818f59696ea4f3e08053c4c5a22db632739ff6561686",
+      "verified_closure": {
+        "stage": "h1053-00-stable-points-manuscript-v26-r2-pinned-v1",
+        "plan_sha256": "BEFE24B3FC6BC63520E58A048E7227D7BFF10F2B38B436CB8F78834348BF66FC",
+        "receipts": [
+          [
+            "StablePointsManuscriptScopeR2",
+            "EAFEC51A0BBA8DAA4C316875BBD6800BBFBE4A5E4942F8D15A1E76835FAA41E6",
+            "D6A6A1DF6C4D726BA745FFA4CD13EFF750AE7971A97F988BE1B9776AA6720C56"
+          ]
+        ],
+        "terminal_manifest_sha256": "D86BD5B99EA78A32ED7B5173559E7E020E4D118E706F3EF66854E28E1F636FD9",
+        "closure_members": 702
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053StablePointsManuscriptR2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "SubsetAverageManuscriptR2": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/SubsetAverageManuscriptR2.lean",
+      "source_sha256": "71fdccd1ad3e683321185b30364b76205400a350f48a4ed1b788db9f19025ee6",
+      "original_log_sha256": "4e4545cc05db2188dbee04be26839818cd8e27b08611dc9d3deef31bfe5dab84",
+      "verified_closure": {
+        "stage": "h1053-00-subset-average-v27-r2-pinned-v1",
+        "plan_sha256": "86117BF3781D374261207B9237E7D5613C1E2D73FA19AF835507EA5FC218BFEC",
+        "receipts": [
+          [
+            "SubsetAverageManuscriptR2",
+            "EC58AD387B705F2C979B60E4AFCC10E004A4B9241AEEF277A048DBDE28CBA5BD",
+            "A70C522892236931200AA08ED67C40C4523120A8EB598EEB3D33562C92BD7F4E"
+          ]
+        ],
+        "terminal_manifest_sha256": "9E5E7D553FBC0B2FB18F0CD41E6D1ADEDA91C06ABE1855F0919F078119CD6D60",
+        "closure_members": 254
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053SubsetAverageAndLefschetzR2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FixedCokernelGradedBudget": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/FixedCokernelGradedBudget.lean",
+      "source_sha256": "7cd813e6f77e3d87fff87ebf170daba8015cdd25bfb7ce14d198f40c9d017e55",
+      "original_log_sha256": "ae8bb1bff06c102aae9a797bc71d52d4fe879e29780e88437384391969e3cffe",
+      "verified_closure": {
+        "stage": "h1053-16-proof-graph-cokernel-combined-v43-s12-r2-pinned-v1",
+        "plan_sha256": "086695AC0829DF0FC66F71EAF2A230E135359FC1C7E6DB4CC12E2BABAF98B5B5",
+        "receipts": [
+          [
+            "FixedCokernelGradedBudget",
+            "DC70D13543BD5652D22E26FBEEC3D5F2B6D6980334BF55CF3A1B79BDE54818F6",
+            "71E447F32025F222AFACCFA19015177D217BB7E03013FE9DA0A1E9774A7B3237"
+          ]
+        ],
+        "terminal_manifest_sha256": "F1042681950AFFF5A935B4146E4E66A1838BDDF601C0C4FE3F4A2E2A254C8D67",
+        "closure_members": 126
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053FixedCokernel_gradedProductBudget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PublicationFormalization.H1053.h1053FixedCokernel_gradedRelationSpace_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FixedCokernelJointProposition": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/FixedCokernelJointProposition.lean",
+      "source_sha256": "d61ff8aefe67ec9be50b456cdde34c8a18803cc69049270021e53e767a4d7fd3",
+      "original_log_sha256": "8cc400740f539205fe6fee57395546d4ee3d5ddcff5646ca6b8a2adf4eaa6b88",
+      "verified_closure": {
+        "stage": "h1053-16-proof-graph-cokernel-combined-v43-s17-r2-pinned-v1",
+        "plan_sha256": "8EABF17E39B6FEEE6530B7649BEEFA8E1695B5BFAAB29F91D1C6DD93030D0FB8",
+        "receipts": [
+          [
+            "FixedCokernelJointProposition",
+            "602BDD093F4A3C2AD91B9AE8E8354AC13D5C8F06DE03163AC5A76F7AEF9C2873",
+            "F801A906F571C23119858F1AC7394FD899364867905B6D65E952377D9453CD27"
+          ]
+        ],
+        "terminal_manifest_sha256": "AB4FA8C579402C17798FE009A17C38CF776ACFA226CCB9FF349BB773A6C674F3",
+        "closure_members": 72
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053FixedCokernel_jointProposition": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FixedCokernelKernelProducts": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/FixedCokernelKernelProducts.lean",
+      "source_sha256": "5d2eef41d191aa578be9f018f830232d12fa5773fd00e34293aaba7561864606",
+      "original_log_sha256": "5431f35ff80a75917cff3911aa69b4739de1b3b7a5dc3143b04da508e55a5e53",
+      "verified_closure": {
+        "stage": "h1053-16-proof-graph-cokernel-combined-v43-s21-r2-pinned-v1",
+        "plan_sha256": "4649316B21E382C0622B219EB7EB3C7212304A928AE4192DD2132355D2D5C809",
+        "receipts": [
+          [
+            "FixedCokernelKernelProducts",
+            "95C0FF06E4123FDC42F31AD1B0A159C9AC1CE1F9B2B732B1AF26C6A850ABC754",
+            "5A75B1041BBBA741B92D35EDB5B612F0686EF61238861EB82971652F0EC51052"
+          ]
+        ],
+        "terminal_manifest_sha256": "C470B8EBDBB0A2060ADBC75B61502FA5FD2B9B6E4C983B214C2648A73263487F",
+        "closure_members": 378
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053FixedCokernel_kernelProducts_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FixedCokernelMixedMinimum": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/FixedCokernelMixedMinimum.lean",
+      "source_sha256": "60099c979344e1ac033c1fc589170ea429c509380eff07d59546366c3f7edcea",
+      "original_log_sha256": "adab4c102ae78c46ca1afa05e5bee7dc7560dd959f63d579a2ce4a4e912c806d",
+      "verified_closure": {
+        "stage": "h1053-16-proof-graph-cokernel-combined-v43-s28-r2-pinned-v1",
+        "plan_sha256": "97E9DDF43736B7900FD801464824F0C3025C7ED204F16545AB0AF1CA7EC528C3",
+        "receipts": [
+          [
+            "FixedCokernelMixedMinimum",
+            "8B8FA0FECED7FA9DCA22C30ADF8F920BC4F31AA9DEC243749B110C9A79A81372",
+            "39C17EE7C233F0054A8CBDB891CAA12F3EDDFCFF0857553C0D7937C526FC83FC"
+          ]
+        ],
+        "terminal_manifest_sha256": "4E063A388537050B0EFD4C35BA0894E706A9EFF68784A959524A4AB27B50A248",
+        "closure_members": 552
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053FixedCokernel_mixedKernelProducts_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PublicationFormalization.H1053.h1053FixedCokernel_mixedMinimum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FixedCokernelMonomialTheorem": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/FixedCokernelMonomialTheorem.lean",
+      "source_sha256": "05b1fc9a210deb893e2a4830f558b1bcf58bc13147eec31f55eb8f7ebf66a564",
+      "original_log_sha256": "4ad3d4197cbd3d88fcb5fe23262ad8e2b68542c6ac2866bd4e62a73d3f216697",
+      "verified_closure": {
+        "stage": "h1053-16-proof-graph-cokernel-combined-v43-s14-r2-pinned-v1",
+        "plan_sha256": "39DA5DBF04E41794C91473C093525C8B859F2BBA48BD80CAA02BCFEBEBA5459C",
+        "receipts": [
+          [
+            "FixedCokernelMonomialTheorem",
+            "22C04E44F9E45002CCCD2D8D891729280200AB0F1813408E3A987E1D349C7F80",
+            "7F1B045CE04EE1A15C75764AEAAEDF3F6576B61805735DC2597F3F1606267286"
+          ]
+        ],
+        "terminal_manifest_sha256": "96652AB519FD52B2C5066D4949D659E668627B366D08AF78B1EA6FB52045AA86",
+        "closure_members": 366
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053FixedCokernel_monomialTheorem": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FixedCokernelVectorIdeal": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/FixedCokernelVectorIdeal.lean",
+      "source_sha256": "a2e935e9691b3d6c3928b69ddbf2a7dc26cf1d67bbbd61635273c80da9d0476a",
+      "original_log_sha256": "2def01b1e6c5d33a2d6894d5d585e1a41866a1b382b9adfa53ee0611d5340a2d",
+      "verified_closure": {
+        "stage": "h1053-16-proof-graph-cokernel-combined-v43-s20-r2-pinned-v1",
+        "plan_sha256": "7AD5ACBE825E9DDB8219EA2CF450B7DB232417F550F307A2C4229182E300E20C",
+        "receipts": [
+          [
+            "FixedCokernelVectorIdeal",
+            "A0BB7A815C3DC69459115993C003B5998D6075E5756CFF091D3D37097F28B392",
+            "CD733E1346E7C5C2B3D616C633424D6F66B84F10F6BF335F553A4C52155089EB"
+          ]
+        ],
+        "terminal_manifest_sha256": "A1D2148F2FD9D30BBCA5F978A2C2D26DDCB47CCBD80A633BE84F6D975DDB7502",
+        "closure_members": 378
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053FixedCokernel_vectorIdeal_floor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "GradedRankOpen": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/GradedRankOpen.lean",
+      "source_sha256": "320ff9c2e4cec99b1ea7b2763191c3a02e25fa064360685273ed9626d3a5cb79",
+      "original_log_sha256": "a8932de7500fa7cf4ce5e52f3a184cb149cc5c162baba003fed81ada94f2f7bf",
+      "verified_closure": {
+        "stage": "h1053-15-proof-graph-graded-series-v43-s3-r2-pinned-v1",
+        "plan_sha256": "DC3A6B984F3010A71DBC00A4CD1F3E226007F739C6F3C26CF5D74BD7DA060E6C",
+        "receipts": [
+          [
+            "GradedRankOpen",
+            "0CABFD17C539E052A948D2B626A9E957C40B4475C696EAA46587994327116493",
+            "82FB406374D05DC11DCFC52667580F24A7F6AD7EB7AFDF755B1F39D11104D590"
+          ]
+        ],
+        "terminal_manifest_sha256": "95773A3E07DB5F21AC2D968074D51645120D39F0A264B507FAE67B0BCA324845",
+        "closure_members": 78
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053HilbertSeries_on_commonRankOpen": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PublicationFormalization.H1053.h1053LateGraded_commonOpen": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "GradedRankToHilbert": {
+      "exit_code": 0,
+      "source": "PublicationFormalization/H1053/GradedRankToHilbert.lean",
+      "source_sha256": "d9a72435c9f50d2cddb160892995c01310284c11810f8343ac447901cef9725b",
+      "original_log_sha256": "1ad816e4c650ce9e8098b636748296c3fb0e918540166f23f74ca9334a56353a",
+      "verified_closure": {
+        "stage": "h1053-15-proof-graph-graded-series-v43-s2-r2-pinned-v1",
+        "plan_sha256": "4577C4E7932F313BB979E7FB84CAB214138B8C92297F41D3B74CBD300E0AF143",
+        "receipts": [
+          [
+            "GradedRankToHilbert",
+            "B1AE32DCE05BB18012FBF2CA1B80495E6CF47502D1684AF9CAE1F98499F53DF2",
+            "9A9461346764F30CAE0676AC28BBCA3D3F102ABC3D98313F702973C107D30E49"
+          ]
+        ],
+        "terminal_manifest_sha256": "8496459D3B7742AECE2691BB22AE36433E18BF30CFF04BAED08C8CAD145E9ECA",
+        "closure_members": 66
+      },
+      "live_axioms": {
+        "PublicationFormalization.H1053.h1053HilbertSeries_from_gradedRanks": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PublicationFormalization.H1053.h1053LateGradedLayerMap_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  },
+  "log": "logs/retained-root-imports-v2.log",
+  "sha256": "60228d27a866a25d61c8b6ae9467a4e886a6c1073bf777394e6d7dad84545d79",
+  "inputs_sha256": {
+    "docs/numbered-results.json": "5f5098c79ff0ea48c67a8d671903bcfc42da200bf7edb9a7df4a16e7f1141974",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "lake-manifest.json": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b",
+    "scripts/check_retained_roots.py": "fd906ee1d308c29bd4dc697e6bec5ee4c248bc18a7e8b1127049dfb3672a246f"
+  }
+}

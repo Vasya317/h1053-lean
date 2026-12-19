@@ -1,0 +1,30 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 4096 MiB
+{
+  "published_declaration": "PublicationFormalization.H1053.h1053JointFreeWindowManuscriptR3",
+  "applied_declarations": [
+    "PublicationFormalization.H1053.h1053JointFreeWindowManuscriptR3"
+  ],
+  "root_receipt_sha256": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+  "verified_closure": {
+    "stage": "h1053-00-free-window-manuscript-v26-r3-pinned-v1",
+    "plan_sha256": "B64A22C76E88E4CDC1B92918CD534F3D0A8D0C9FF3ADEE51ECA7C528111C2D15",
+    "receipts": [
+      [
+        "FreeWindowManuscriptScopeR3",
+        "DDF79FBD183C0293A1C38E1E43F6A548BBABDE6130DAF65A08EAE1415B0D5CED",
+        "BD45272C64DF91DE2B7A060B5329E666E5AAD75DD2A111E300694CAD379FD93D"
+      ]
+    ],
+    "terminal_manifest_sha256": "70A132E49792D64918F14C526FBBA0D507CFA408DB0397C1DCB0A671F226CF5E",
+    "closure_members": 810
+  },
+  "example_sha256": "93da50e74708c0960b62ef79c70897ddda3f1624e00d0e0bb87bc9a1e24eb0b9"
+}
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportEmptyFreeWindow.lean
+'_private.examples.consumer.ImportEmptyFreeWindow.0.H1053Consumer.emptyFreeWindowTopAndAbove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: emptyFreeWindowTopAndAbove; source SHA-256 93da50e74708c0960b62ef79c70897ddda3f1624e00d0e0bb87bc9a1e24eb0b9
+Peak sampled working-set sum: 853.2 MiB; Windows job memory peak counter: 3039.0 MiB

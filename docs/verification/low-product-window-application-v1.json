@@ -1,0 +1,52 @@
+{
+  "schema": "h1053-bound-reader-application-v1",
+  "results": [
+    "Lemma 9.1"
+  ],
+  "scope": "A late cubic kills degree four under the explicit socle, trace, dimension and surviving-low-product hypotheses.",
+  "source": "examples/consumer/ImportLowProductWindow.lean",
+  "applied_declaration": "PublicationFormalization.H1053.h1053LowProductsFullFiniteListR2",
+  "consequence": "lowProductsFourthLayer",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "examples/consumer/ImportLowProductWindow.lean"
+  ],
+  "proof_object_provenance": {
+    "stage": "h1053-00-low-products-manuscript-v27-r2-pinned-v1",
+    "plan_sha256": "9404BA4DECB1EF8F3BD4E0C7F5E1A1836336B5306E1E57DE327498EEBE99BE86",
+    "receipts": [
+      [
+        "LowProductsManuscriptScopeR2",
+        "26D06B89BBF1233B64771C0C8B2316A3479FA99843DD97F42AFEAF3E9349F744",
+        "0A8441C59BDA68208212F1F9C9DA4316E9A44A11EA32CE57DAEE614D351B1022"
+      ]
+    ],
+    "terminal_manifest_sha256": "326E0EC438FF3F06CDE7E206760F248E84135122E91B2293A7B22F40835578DB",
+    "closure_members": 222
+  },
+  "resource_limits": {
+    "cpu_percent": 50,
+    "memory_mib": 4096
+  },
+  "peak_job_commit_mib": 2883.4,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/low-product-window-application-v1.log",
+    "sha256": "d713fe91500ca4b332de5f2fd33918d94313c92d6c13dacfca921bf408a2b75c",
+    "original_log_sha256": "f97ee8fc2d66db1ca5623f6838c9e22108fbce0f078db41e74440a70e9a4382e",
+    "inputs_sha256": {
+      "docs/verification/retained-root-imports-v2.json": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+      "examples/consumer/ImportLowProductWindow.lean": "01061cbf4bf657d78a21c03d4afe432eb07aec94d418d2d5c2e227bed3161606"
+    }
+  }
+}

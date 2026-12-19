@@ -1,8 +1,13 @@
-import { evaluateTheorems, hilbertBase, integerList, lateSeries, layerConclusion } from "./math.mjs";
+import {
+  TWO_LATE_WITNESS, evaluateTheorems, hasCertifiedFirstRank, hilbertBase, integerList, lateSeries, layerConclusion,
+} from "./math.mjs";
 
 const byId = (id) => document.getElementById(id);
 const form = byId("parameters");
 const PREMISES = ["prime", "regularDefining", "avoidance", "oneEquation", "earlyRegular", "points", "firstRank"];
+const RANK_PREMISE_FIELDS = new Set([
+  "base", "degrees", "variables", "socle", "dimensions", "offsets", "bound", "character", "infinite", "layer",
+]);
 const SERIES_LIMIT = 5000;
 const PARAMETER_LIMIT = 10000;
 
@@ -146,9 +151,13 @@ function displaySeries(values, applicable) {
   layer.hidden = true;
   if (applicable.some((result) => result.formula === "layer")) {
     const outcome = layerConclusion(values);
+    const qualification = hasCertifiedFirstRank(values)
+      ? "The first group has certified rank " + TWO_LATE_WITNESS.firstRank + ". "
+      : "Under the supplied first-group rank premise, ";
     layer.hidden = false;
     layer.textContent = outcome
-      ? "Theorem 9.11 gives rank " + outcome.rank + " and quotient dimension " + outcome.quotient + " in degree " + outcome.degree + "."
+      ? qualification + "Theorem 9.11 gives combined rank " + outcome.rank
+        + " and quotient dimension " + outcome.quotient + " in degree " + outcome.degree + "."
       : "Theorem 9.11 applies under the supplied premises. The entered Hilbert dimensions do not determine the numeric rank.";
   }
   if (socle == null || h.length !== socle + 1) {
@@ -210,10 +219,8 @@ const presets = {
   cubics: { base: "monomial", degrees: "2, 2, 3", offsets: "1, 1", bound: "1" },
   bound: { base: "monomial", degrees: Array(20).fill("4").join(", "), offsets: "5, 4", bound: "5" },
   paired: {
-    base: "fixed", variables: "21", socle: "19", layer: "5", bound: "9",
-    offsets: "9, 9, 9, 9, 8, 8, 8, 8, 8",
-    dimensions: "1, 21, 231, 1771, 10626, 53127, 230167, 887337, 3102792",
-    firstRank: true,
+    base: "monomial", degrees: TWO_LATE_WITNESS.degrees.join(", "), bound: "9",
+    offsets: TWO_LATE_WITNESS.offsets.join(", "), layer: String(TWO_LATE_WITNESS.layer),
   },
 };
 
@@ -233,6 +240,11 @@ form.addEventListener("submit", (event) => {
   event.preventDefault();
   showBase();
   evaluate();
+});
+form.addEventListener("input", (event) => {
+  const id = event.target.id;
+  if (RANK_PREMISE_FIELDS.has(id)) byId("firstRank").checked = false;
+  if (id === "firstRank" || RANK_PREMISE_FIELDS.has(id)) byId("layer-summary").hidden = true;
 });
 byId("base").addEventListener("change", showBase);
 showBase();

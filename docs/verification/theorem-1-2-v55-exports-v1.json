@@ -1,0 +1,63 @@
+{
+  "schema": "h1053-v55-proof-transfer-v1",
+  "scope": "Exact byte transport for the assembled V55 pair",
+  "original_attempt_sha256": "d1ae59941ffc8f76c80825650d4ea01e4c0acd7ba0d08d7d4eaf8a378ab9cab4",
+  "assembly_sha256": "15fae62c646680d1bff243f50b5124d7769c2908595c5dbbb4ef0ae23dad771f",
+  "archive": {
+    "file": "h1053-theorem-1-2-proof-exports.tar.gz",
+    "bytes": 4596169621,
+    "sha256": "fb6386d85aefee29391bad00be39e4fe8ac876b50a29c8fdc782c7ee4be1aa4a"
+  },
+  "parts_manifest": "parts/proof-export-parts-v1.json",
+  "parts_manifest_sha256": "da246e5acc7b482386eb23077ab1bdeb44934d86143cf67cc2032fd78b4be4e7",
+  "join_script_sha256": "bcf69018c26a5811f7d747694710f8b884c59551db9586b006240cd562a26650",
+  "join_command": [
+    "python",
+    "-B",
+    "proof_bundle_parts.py",
+    "join",
+    "parts/proof-export-parts-v1.json",
+    "<fresh-output>/h1053-theorem-1-2-proof-exports.tar.gz",
+    "--manifest-sha256",
+    "da246e5acc7b482386eb23077ab1bdeb44934d86143cf67cc2032fd78b4be4e7"
+  ],
+  "exports": {
+    "challenge": {
+      "size_bytes": 35706541,
+      "sha256": "6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c"
+    },
+    "solution": {
+      "size_bytes": 19649256597,
+      "sha256": "f54415e45784b7a8a4641824fca468bdaaa82cadc18e8c2545ca9faa2e67b5fc"
+    }
+  },
+  "sandboxed_comparator": "not_run",
+  "assembly_lineage": {
+    "target_plan_sha256": "9da213bbc50363d99b4736b8b6e5202ac21d7e65823e39cb4262427aad20b2f3",
+    "ordered_export_receipt_sha256": "4ea29bee1c8452f1939765b44d6f636a57fbeb01aee8eb117b12026a7ae297df",
+    "frame_order_sha256": "be9c36cb445c874640dfa56ab54b3c563fe50704621aa524fbd9c20dcd67cc72",
+    "validated_frames": 173792,
+    "merge_checkpoint": {
+      "bytes": 19649256597,
+      "sha256": "f54415e45784b7a8a4641824fca468bdaaa82cadc18e8c2545ca9faa2e67b5fc",
+      "cursor": 173793
+    }
+  },
+  "verification": {
+    "exit_code": 0,
+    "log": "logs/theorem-1-2-v55-exports-v1.log",
+    "sha256": "2fa7bd0e6dab9d71a483240363f40957e20bf3d0d0667c6725eed08290650f9a",
+    "original_log_sha256": "403d027f4ebc6fbee2fb5b8bd017a4a4b0d1e05fd5b0115c9d1b60ba365bb433",
+    "transfer_receipt_sha256": "cdb4586abaf8fbfe624776ff0108632cfae593c994499b58d7f822ccc9d7396b",
+    "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "command": [
+      "python",
+      "-B",
+      "scripts/replay_comparator.py",
+      "h1053-theorem-1-2-proof-exports.tar.gz",
+      "--v55-transfer",
+      "docs/verification/theorem-1-2-v55-exports-v1.json",
+      "--verify-only"
+    ]
+  }
+}

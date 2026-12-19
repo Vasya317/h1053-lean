@@ -1,0 +1,69 @@
+H1053 native proof replay for two-late-mixed
+Windows Job CPU cap: 50%; committed-memory cap: 12288 MiB
+Peak committed job memory: 4359.2 MiB
+
+TwoLateDefinitionsChallenge exited 0 in 9.01 s.
+Command: lean.exe --root=comparator/archived -j 1 --trust=0 -o OUTPUT/TwoLateDefinitionsChallenge.olean comparator/archived/TwoLateDefinitionsChallenge.lean
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+challenge-build exited 0 in 9.33 s.
+Command: lean.exe --root=comparator/archived -j 1 --trust=0 -o OUTPUT/TwoLateMixedChallenge.olean comparator/archived/TwoLateMixedChallenge.lean
+Raw log SHA-256: f6cceb150769a942b27dc379818ff1e5e46de73a3f4e1eeb60ee48eb923b6694
+comparator/archived/TwoLateMixedChallenge.lean:13:15: warning: declaration uses `sorry`
+
+solution-build exited 0 in 8.72 s.
+Command: lean.exe --root=comparator/archived -j 1 --trust=0 -o OUTPUT/TwoLateMixedSolution.olean comparator/archived/TwoLateMixedSolution.lean
+Raw log SHA-256: feeac02fcb60672e17268308c038dfd01ea4b5e8ab213ceb6824415dd4a56820
+'PublicationFormalization.H1053.h1053CompanionTheorem911MixedOnly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+challenge-export exited 0 in 28.17 s.
+Command: leanexport.exe TwoLateMixedChallenge -- Quot Quot.mk Quot.lift Quot.ind PublicationFormalization.H1053.h1053CompanionTheorem911MixedOnly propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam PublicationFormalization.H1053.H1053HasSecondAdjunctionOpen PublicationFormalization.H1053.H1053HasTwoLateRankCoefficientOpen PublicationFormalization.H1053.h1053LateGroupWidth
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+solution-export exited 0 in 18.45 s.
+Command: leanexport.exe TwoLateMixedSolution -- Quot Quot.mk Quot.lift Quot.ind PublicationFormalization.H1053.h1053CompanionTheorem911MixedOnly propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam PublicationFormalization.H1053.H1053HasSecondAdjunctionOpen PublicationFormalization.H1053.H1053HasTwoLateRankCoefficientOpen PublicationFormalization.H1053.h1053LateGroupWidth
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+local-comparison exited 0 in 13.28 s.
+Command: lean.exe --load-dynlib libLake_shared.dll --run scripts/compare-proof-exports.lean OUTPUT/challenge.ndjson OUTPUT/solution.ndjson comparator/archived/two-late-mixed.json
+Raw log SHA-256: cf75e37b44879234fd85e54b4ebb577370aab5204f0b46d66e2d314da02beb39
+PASS: exact statement, exact bodies of conclusion definitions and allowed solution axioms
+
+lean-default exited 0 in 60.88 s.
+Command: leanchecker.exe --silent --from-export OUTPUT/solution.ndjson
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+lean-paranoid exited 0 in 67.47 s.
+Command: leanchecker-paranoid.exe --silent --from-export OUTPUT/solution.ndjson
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+lean4lean exited 0 in 70.39 s.
+Command: lean4lean.exe --import OUTPUT/solution.ndjson
+Raw log SHA-256: cac84420c6e771c5e7447631eb05af62a54c09f8ad678adb6753f5dbb27ec707
+[anonymous]:thmDecl _private.PublicationFormalization.H1053.ConditionalTwoMacaulayLift.0.PublicationFormalization.H1053.h1053TwoGroupMacaulayFiniteTail._proof_1_1: lean4lean took 7924
+checked 30857 declarations
+
+nanoda exited 0 in 30.5 s.
+Command: nanoda_bin.exe OUTPUT/nanoda.json
+Raw log SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+con-leche exited 3 in 68.95 s.
+Command: con-leche.exe OUTPUT/solution.ndjson
+Raw log SHA-256: af4aef847cf63f57cbfc239b8748d14a0ebb0913455a7d20706d4caf600e3fb9
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: internal error: fuel exhausted: whnf loop [at theorem PublicationFormalization.H1053.h1053TwoLateManuscript_middle, fold position 30847] (--verified) t=68.6s
+
+con-ron exited 3 in 23.39 s.
+Command: con-ron.exe OUTPUT/solution.ndjson
+Raw log SHA-256: 4ee355bd46e10e8bc6576cfe641a4b3e8df173c9d8bd4ef85ea318604a9b5234
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: error: fuel exhausted: whnf loop [at thm PublicationFormalization.H1053.h1053TwoLateManuscript_middle, fold position 30847] (--verified) t=23.034s
+
+boundary-check exited 0 in 13.24 s.
+Command: lean.exe -j 1 --trust=0 -DwarningAsError=true comparator/archived/CheckTwoLateMixed.lean
+Raw log SHA-256: c65daeb9d1960dd186c41667d4149e4f2e57d8bc2f29a84a15b8722eafbcd6f3
+PASS: the mixed-only Theorem 9.11 declaration rejects a rank increased by one.
+
+PARTIAL: matching exported conclusions, four accepted modes, and two fuel limits.

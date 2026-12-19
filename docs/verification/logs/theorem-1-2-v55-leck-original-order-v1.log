@@ -1,0 +1,50 @@
+Leck job: 28 workers; CPU cap 87.50%; commitment cap 46.28 GiB
+Windows hard caps active: CPU 50%, committed job memory 47391 MiB
+H1053 job I/O: {"executable": "leck-kernel.exe", "elapsed_seconds": 0.516, "cpu_seconds": 0.469, "job_read_operations": 738, "job_read_bytes": 716830118, "working_set_bytes": 232263680, "exit_code": null}
+H1053 job I/O: {"executable": "leck-kernel.exe", "elapsed_seconds": 15.688, "cpu_seconds": 15.484, "job_read_operations": 16098, "job_read_bytes": 16822957478, "working_set_bytes": 4540227584, "exit_code": null}
+decoded 2789555 declarations, 247807434 expressions in 18.995s
+#0 Eq
+#3111 Lean.Data.AC.eval
+#6222 Fin.fintype
+#9333 eq_bot_iff
+#18666 _private.Mathlib.RingTheory.UniqueFactorizationDomain.FactorSet.0.Associates.FactorSet.sup_add_inf_eq_add.match_1_1
+#12444 nsmul_one
+#3112 Lean.Data.AC.instEvalInformationContext
+#15555 AdjoinRoot.isIntegral_root
+#3113 Lean.Data.AC.evalList.match_1
+#1 Quot
+#21777 Set.apply_rangeSplitting
+#68442 PublicationFormalization.H1053.B7Archive031Split.luRows27
+#24888 Algebra.IsIntegral.isAlgebraic
+#9334 AddSubmonoid.addSubmonoid_smul_bot
+#68443 _private.PublicationFormalization.H1053.H1053ArchiveB7Case031SplitLU024To031.0.PublicationFormalization.H1053.B7Archive031Split.luRows28._proof_1_1
+#15556 AdjoinRoot.powerBasisAux._proof_3
+#34221 NormedField.toNormedDivisionRing
+#71553 _private.PublicationFormalization.H1053.H1053ArchiveB7Case036SplitCachedRows072To079.0.PublicationFormalization.H1053.B7Archive036Split.caseRows73._proof_1_1
+#77775 _private.PublicationFormalization.H1053.F05B6EndpointCase11.0.luRows18
+#83997 _private.PublicationFormalization.H1053.F05B6EndpointCase45.0.caseRows11._proof_1_1
+#46665 _private.PublicationFormalization.H1053.F06LinearLayerBounds.0.PublicationFormalization.H1053.capsAboveOnes
+#49776 PublicationFormalization.H1053.f05LayerEmbedOfLE
+#52887 _private.PublicationFormalization.H1053.F05B9U6P9S1Data.0.PublicationFormalization.H1053.f05P9S1VerifiedFinite._proof_1_17
+#55998 PublicationFormalization.H1053.B7Archive006Split.luRows43
+#6223 true_equivalence
+#59109 _private.PublicationFormalization.H1053.H1053ArchiveB7Case017SplitLU072To079.0.PublicationFormalization.H1053.B7Archive017Split.luRows77._proof_1_1
+#12445 AddSubmonoid.one_eq_closure
+#18667 WithTop.coe_sup
+#62220 PublicationFormalization.H1053.B7Archive022Split.luRows156
+#3114 Lean.Data.AC.EvalInformation.arbitrary
+#2 Quot.mk
+#65331 _private.PublicationFormalization.H1053.H1053ArchiveB7Case026SplitCachedRows120To127.0.PublicationFormalization.H1053.B7Archive026Split.caseRows123._proof_1_1
+#27999 CauSeq.lt_irrefl
+#31110 SnakeLemma.δ._proof_2
+#37332 NNReal.instFloorSemiring._proof_5
+#74664 PublicationFormalization.H1053.B7Archive041RowBenchmark.cols1
+#40443 ContinuousLinearMap.one
+#21778 Set.comp_rangeSplitting
+#24889 Algebra.IsIntegral.of_finite
+#80886 _private.PublicationFormalization.H1053.F05B6EndpointCase31.0.caseRows5
+#43554 LinearMap.dualMap_comp_dualMap
+#77776 _private.PublicationFormalization.H1053.F05B6EndpointCase11.0.luRows19._proof_1_1
+invalid: _private.PublicationFormalization.H1053.F05B9U6P9S1Data.0.PublicationFormalization.H1053.f05P9S1VerifiedFinite._proof_1_17: unavailable constant PublicationFormalization.H1053.f05P9S1Spec
+H1053 job I/O: {"executable": "leck-kernel.exe", "elapsed_seconds": 19.375, "cpu_seconds": 19.547, "job_read_operations": 18795, "job_read_bytes": 19649910045, "working_set_bytes": 3428691968, "exit_code": 1}
+Peak sampled working-set sum: 4999.3 MiB; Windows job memory peak counter: 5549.6 MiB

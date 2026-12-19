@@ -1,0 +1,212 @@
+{
+  "kind": "exact proof export transfer bundles",
+  "input_plan_sha256": "5d742a1c81f9ad9d8d9c98c970b53d25dd47f78097c0acd218c9692f0db5514a",
+  "bundle_count": 12,
+  "bundles": [
+    {
+      "file": "h1053-corollary-6-7-proof-exports.tar.gz",
+      "bytes": 43266865,
+      "sha256": "dc5c530b7a67df893f46fd070558c7a52d2d0a2944445a87addf28916c27fb39",
+      "receipt": "docs/verification/corollary-6-7-native-proof-replay-v1.json",
+      "receipt_sha256": "eaeb1617808f968b11efdc63356018b8c68682355582453d6fa707100bd3943d",
+      "command": [
+        "python3",
+        "-B",
+        "scripts/replay_comparator.py",
+        "h1053-corollary-6-7-proof-exports.tar.gz",
+        "--native-receipt",
+        "docs/verification/corollary-6-7-native-proof-replay-v1.json",
+        "--kernel-mode",
+        "paranoid"
+      ]
+    },
+    {
+      "file": "h1053-theorem-6-3-proof-exports.tar.gz",
+      "bytes": 45103730,
+      "sha256": "4baadb38e2cf94e171815b6bc6ac8b34fa0134097b1ff2a35bff714a0cc40859",
+      "receipt": "docs/verification/theorem-6-3-native-proof-replay-v1.json",
+      "receipt_sha256": "da07225ffe0c0a627e8c4cd863ced1c1f2258e8accd5042103dc2d7b40da68d8",
+      "command": [
+        "python3",
+        "-B",
+        "scripts/replay_comparator.py",
+        "h1053-theorem-6-3-proof-exports.tar.gz",
+        "--native-receipt",
+        "docs/verification/theorem-6-3-native-proof-replay-v1.json",
+        "--kernel-mode",
+        "paranoid"
+      ]
+    },
+    {
+      "file": "h1053-theorem-9-10-proof-exports.tar.gz",
+      "bytes": 38591004,
+      "sha256": "874fba00f0c3a4eeecfd1319f599a1fedfc07f98554956dabb9e8831a9e4146a",
+      "receipt": "docs/verification/theorem-9-10-native-proof-replay-v1.json",
+      "receipt_sha256": "8447d22dac1e0da9859f4f58c7c67716a26919d33aec09c836435e98d8ce3500",
+      "command": [
+        "python3",
+        "-B",
+        "scripts/replay_comparator.py",
+        "h1053-theorem-9-10-proof-exports.tar.gz",
+        "--native-receipt",
+        "docs/verification/theorem-9-10-native-proof-replay-v1.json",
+        "--kernel-mode",
+        "paranoid"
+      ]
+    },
+    {
+      "file": "h1053-theorem-9-2-proof-exports.tar.gz",
+      "bytes": 52611812,
+      "sha256": "b62ef83846a6d19007dc5f1c2e9aca53d59d7522868a99ad7509755f60fa3191",
+      "receipt": "docs/verification/theorem-9-2-native-proof-replay-v1.json",
+      "receipt_sha256": "aef6ea318a4ffd8c749785e1f62b6ae39fab0cbdc29dbca37aa1cf7666710db0",
+      "command": [
+        "python3",
+        "-B",
+        "scripts/replay_comparator.py",
+        "h1053-theorem-9-2-proof-exports.tar.gz",
+        "--native-receipt",
+        "docs/verification/theorem-9-2-native-proof-replay-v1.json",
+        "--kernel-mode",
+        "paranoid"
+      ]
+    },
+    {
+      "file": "h1053-theorem-9-4-v2-proof-exports.tar.gz",
+      "bytes": 85394915,
+      "sha256": "aa56dad286074e0077971126527f9a7bb6c285c16f49ac7de7171d05c6cf593e",
+      "receipt": "docs/verification/theorem-9-4-v2-native-proof-replay-v1.json",
+      "receipt_sha256": "0e4fb88fff11fb03d3ac013d9b0ac93c97f2c4cd469d3dac766c939f570eaa28",
+      "command": [
+        "python3",
+        "-B",
+        "scripts/replay_comparator.py",
+        "h1053-theorem-9-4-v2-proof-exports.tar.gz",
+        "--native-receipt",
+        "docs/verification/theorem-9-4-v2-native-proof-replay-v1.json",
+        "--kernel-mode",
+        "paranoid"
+      ]
+    },
+    {
+      "file": "h1053-theorem-9-5-proof-exports.tar.gz",
+      "bytes": 54720384,
+      "sha256": "5809035826ed069038d21a923ffea3cf7fc298c36f014e06765c887c2a519733",
+      "receipt": "docs/verification/theorem-9-5-native-proof-replay-v1.json",
+      "receipt_sha256": "dc7eef8dd53f4f51d018c1e9b831bef7d59b97928513f39a74c14ca293f6685e",
+      "command": [
+        "python3",
+        "-B",
+        "scripts/replay_comparator.py",
+        "h1053-theorem-9-5-proof-exports.tar.gz",
+        "--native-receipt",
+        "docs/verification/theorem-9-5-native-proof-replay-v1.json",
+        "--kernel-mode",
+        "paranoid"
+      ]
+    },
+    {
+      "file": "h1053-theorem-9-6-proof-exports.tar.gz",
+      "bytes": 49828843,
+      "sha256": "c2fcd5ca2004fa700c2c224180ade87b8ffc8aaee1f2ad56f966073cdbe0e8bd",
+      "receipt": "docs/verification/theorem-9-6-native-proof-replay-v1.json",
+      "receipt_sha256": "3bc1dba822d42825bfd53a2a1a228f2a99dd0aced88a864ce68b4ffa2457bcec",
+      "command": [
+        "python3",
+        "-B",
+        "scripts/replay_comparator.py",
+        "h1053-theorem-9-6-proof-exports.tar.gz",
+        "--native-receipt",
+        "docs/verification/theorem-9-6-native-proof-replay-v1.json",
+        "--kernel-mode",
+        "paranoid"
+      ]
+    },
+    {
+      "file": "h1053-theorem-9-7-proof-exports.tar.gz",
+      "bytes": 64285718,
+      "sha256": "2d932f97979faae185992cb85177bb363c696b897c6109bff5b5695aed4ba954",
+      "receipt": "docs/verification/theorem-9-7-native-proof-replay-v1.json",
+      "receipt_sha256": "a0ade54fe7f766abafe0a8c858bc6cd0a2b1cae30c25bbc0d1dd2c360641e7fb",
+      "command": [
+        "python3",
+        "-B",
+        "scripts/replay_comparator.py",
+        "h1053-theorem-9-7-proof-exports.tar.gz",
+        "--native-receipt",
+        "docs/verification/theorem-9-7-native-proof-replay-v1.json",
+        "--kernel-mode",
+        "paranoid"
+      ]
+    },
+    {
+      "file": "h1053-theorem-9-8-proof-exports.tar.gz",
+      "bytes": 67643391,
+      "sha256": "6167b04bd75043c8bff80e35ba868e4e169cfe5635eb3795dd69eb56cb3d4c9d",
+      "receipt": "docs/verification/theorem-9-8-native-proof-replay-v1.json",
+      "receipt_sha256": "4b0b2640ce8aa1200994c091f9dfcf9d61c010dcd5b2205dd720e77ec20675eb",
+      "command": [
+        "python3",
+        "-B",
+        "scripts/replay_comparator.py",
+        "h1053-theorem-9-8-proof-exports.tar.gz",
+        "--native-receipt",
+        "docs/verification/theorem-9-8-native-proof-replay-v1.json",
+        "--kernel-mode",
+        "paranoid"
+      ]
+    },
+    {
+      "file": "h1053-theorem-9-9-proof-exports.tar.gz",
+      "bytes": 63717582,
+      "sha256": "9e67e392d355449a12d1bcba075588b505f60daa8c8312025fd0b3c21903ad5f",
+      "receipt": "docs/verification/theorem-9-9-native-proof-replay-v1.json",
+      "receipt_sha256": "ba27a561bf917822bf675b23cd4c0912222c84e9dc257fd8a5d6f0a02806ed73",
+      "command": [
+        "python3",
+        "-B",
+        "scripts/replay_comparator.py",
+        "h1053-theorem-9-9-proof-exports.tar.gz",
+        "--native-receipt",
+        "docs/verification/theorem-9-9-native-proof-replay-v1.json",
+        "--kernel-mode",
+        "paranoid"
+      ]
+    },
+    {
+      "file": "h1053-two-late-mixed-proof-exports.tar.gz",
+      "bytes": 62304868,
+      "sha256": "92c24345a7d2cd41d8a0def6c1d2d28d9f26b72ca33a1ac7d84efbaeeb1ef2c2",
+      "receipt": "docs/verification/two-late-mixed-native-proof-replay-v1.json",
+      "receipt_sha256": "25c94077af5304a11f658ab2988cb587daa9995405ece7e76e1ac38b845b2b7c",
+      "command": [
+        "python3",
+        "-B",
+        "scripts/replay_comparator.py",
+        "h1053-two-late-mixed-proof-exports.tar.gz",
+        "--native-receipt",
+        "docs/verification/two-late-mixed-native-proof-replay-v1.json",
+        "--kernel-mode",
+        "lean"
+      ]
+    },
+    {
+      "file": "h1053-two-late-v2-proof-exports.tar.gz",
+      "bytes": 62512074,
+      "sha256": "932e2cc55902c24ad9d4a2536c9fe44d188d09799188ece2025a5d2fd979d548",
+      "receipt": "docs/verification/two-late-v2-native-proof-replay-v1.json",
+      "receipt_sha256": "e1db85a6ca01c2e6b22eac476d07a7808dc7d30f4715d9099b4c1ca3b84cea5e",
+      "command": [
+        "python3",
+        "-B",
+        "scripts/replay_comparator.py",
+        "h1053-two-late-v2-proof-exports.tar.gz",
+        "--native-receipt",
+        "docs/verification/two-late-v2-native-proof-replay-v1.json",
+        "--kernel-mode",
+        "lean"
+      ]
+    }
+  ],
+  "linux_comparator_verdict": "pending"
+}

@@ -1,0 +1,40 @@
+Windows hard caps active: CPU 50%, committed job memory 4096 MiB
+PASS: challenge.ndjson SHA-256, 35706541 bytes
+PASS: solution.ndjson SHA-256, 19649256597 bytes
+PASS: 9 parts; manifest SHA-256 da246e5acc7b482386eb23077ab1bdeb44934d86143cf67cc2032fd78b4be4e7
+{
+  "schema": "h1053-v55-proof-transfer-v1",
+  "scope": "Exact byte transport for the assembled V55 pair",
+  "original_attempt_sha256": "d1ae59941ffc8f76c80825650d4ea01e4c0acd7ba0d08d7d4eaf8a378ab9cab4",
+  "assembly_sha256": "15fae62c646680d1bff243f50b5124d7769c2908595c5dbbb4ef0ae23dad771f",
+  "archive": {
+    "file": "h1053-theorem-1-2-proof-exports.tar.gz",
+    "bytes": 4596169621,
+    "sha256": "fb6386d85aefee29391bad00be39e4fe8ac876b50a29c8fdc782c7ee4be1aa4a"
+  },
+  "parts_manifest": "parts/proof-export-parts-v1.json",
+  "parts_manifest_sha256": "da246e5acc7b482386eb23077ab1bdeb44934d86143cf67cc2032fd78b4be4e7",
+  "join_script_sha256": "bcf69018c26a5811f7d747694710f8b884c59551db9586b006240cd562a26650",
+  "join_command": [
+    "python",
+    "-B",
+    "proof_bundle_parts.py",
+    "join",
+    "parts/proof-export-parts-v1.json",
+    "<fresh-output>/h1053-theorem-1-2-proof-exports.tar.gz",
+    "--manifest-sha256",
+    "da246e5acc7b482386eb23077ab1bdeb44934d86143cf67cc2032fd78b4be4e7"
+  ],
+  "exports": {
+    "challenge": {
+      "size_bytes": 35706541,
+      "sha256": "6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c"
+    },
+    "solution": {
+      "size_bytes": 19649256597,
+      "sha256": "f54415e45784b7a8a4641824fca468bdaaa82cadc18e8c2545ca9faa2e67b5fc"
+    }
+  },
+  "sandboxed_comparator": "not_run"
+}
+Peak sampled working-set sum: 39.5 MiB; Windows job memory peak counter: 26.5 MiB

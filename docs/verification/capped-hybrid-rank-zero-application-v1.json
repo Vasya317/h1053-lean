@@ -1,0 +1,52 @@
+{
+  "schema": "h1053-bound-reader-application-v1",
+  "results": [
+    "Proposition 7.2"
+  ],
+  "scope": "The full-fiber dimension bound excludes a normalized chart of exact rank zero.",
+  "source": "examples/consumer/ImportCappedHybrid.lean",
+  "applied_declaration": "PublicationFormalization.H1053.h1053CappedHybrid_chart_dimension",
+  "consequence": "cappedHybridRankZeroEmpty",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "examples/consumer/ImportCappedHybrid.lean"
+  ],
+  "proof_object_provenance": {
+    "stage": "h1053-00-hybrid-capped-manuscript-v37-r2-pinned-v1",
+    "plan_sha256": "BC0E4A00071C27D2240FF029ECFA4F247C2A42F894B47CE9801DB584E63EC021",
+    "receipts": [
+      [
+        "HybridCappedManuscript",
+        "ACF33C2C495D6510CFD6085101102A94FA7244FB3CF9C3B01D19CFAE3684B6B9",
+        "BE2994E00E3452CB0954B67B912A38DDCFF2AF787867F952A687566885AC564A"
+      ]
+    ],
+    "terminal_manifest_sha256": "731BC854C3CF3EA063D4F85A392C1CB70ABA91B957F8ED5C9FEF7EA9D7936A9B",
+    "closure_members": 552
+  },
+  "resource_limits": {
+    "cpu_percent": 50,
+    "memory_mib": 4096
+  },
+  "peak_job_commit_mib": 3061.9,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/capped-hybrid-rank-zero-application-v1.log",
+    "sha256": "d727c35cce46a81500abbc1e5fa9bf964fa1f1d0fd3f1cbaa21c1d9c9580edbb",
+    "original_log_sha256": "832aadff3aadb1a42b566808da7bc3bc0edb75586e7eb7a27cda99ed941ce2a5",
+    "inputs_sha256": {
+      "docs/verification/retained-root-imports-v2.json": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+      "examples/consumer/ImportCappedHybrid.lean": "ebb9d0907fa8e77aa62f27275c82455e133446842b223257fe56d96b15413b5b"
+    }
+  }
+}

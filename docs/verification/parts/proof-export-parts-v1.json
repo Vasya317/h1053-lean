@@ -1,0 +1,55 @@
+{
+  "schema": "proof-export-parts-v1",
+  "archive": {
+    "file": "h1053-theorem-1-2-proof-exports.tar.gz",
+    "bytes": 4596169621,
+    "sha256": "fb6386d85aefee29391bad00be39e4fe8ac876b50a29c8fdc782c7ee4be1aa4a"
+  },
+  "parts": [
+    {
+      "file": "h1053-theorem-1-2-proof-exports.tar.gz.part0001",
+      "bytes": 536870912,
+      "sha256": "1e2fa74f7adf64debfaf47cb8c62f6290bef11c1b1c2fe62cbce40443063196e"
+    },
+    {
+      "file": "h1053-theorem-1-2-proof-exports.tar.gz.part0002",
+      "bytes": 536870912,
+      "sha256": "39ffee6d27058c02670341431e1ba7e334fed135ab478ed54937e6f9ea2547f5"
+    },
+    {
+      "file": "h1053-theorem-1-2-proof-exports.tar.gz.part0003",
+      "bytes": 536870912,
+      "sha256": "1f64010211bd6c537f027864c4a71673c6ad2946d02fcd2276e18b23792e73d1"
+    },
+    {
+      "file": "h1053-theorem-1-2-proof-exports.tar.gz.part0004",
+      "bytes": 536870912,
+      "sha256": "6c722fa70c32d2cfc2db1acecda5d72b6b68f9418d984274ed6291efe1435ef7"
+    },
+    {
+      "file": "h1053-theorem-1-2-proof-exports.tar.gz.part0005",
+      "bytes": 536870912,
+      "sha256": "13593a0ccddc592c340ffd414feae3dd4b31f2a22d7134135ad5af793e6a9a18"
+    },
+    {
+      "file": "h1053-theorem-1-2-proof-exports.tar.gz.part0006",
+      "bytes": 536870912,
+      "sha256": "9d74315badd07a0614460ebb54533c2eae5ca009ccef976ccfb15507d56ace91"
+    },
+    {
+      "file": "h1053-theorem-1-2-proof-exports.tar.gz.part0007",
+      "bytes": 536870912,
+      "sha256": "e101cc7483728ec3305521f518dffb53bf74a7a8edece6cacdad182c2b3a87ad"
+    },
+    {
+      "file": "h1053-theorem-1-2-proof-exports.tar.gz.part0008",
+      "bytes": 536870912,
+      "sha256": "81932895772a511f56f2d8bd840b43c7bff6ef187e71a98663894626e2120efd"
+    },
+    {
+      "file": "h1053-theorem-1-2-proof-exports.tar.gz.part0009",
+      "bytes": 301202325,
+      "sha256": "0d48eb6bdc708a8a1f6a8c935dc5ef69adb3d12011ba76914816d7a7e73ce6a5"
+    }
+  ]
+}

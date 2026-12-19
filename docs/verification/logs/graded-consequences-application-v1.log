@@ -1,0 +1,39 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 4096 MiB
+{
+  "published_declaration": "PublicationFormalization.H1053.h1053HilbertSeries_on_commonRankOpen",
+  "applied_declarations": [
+    "PublicationFormalization.H1053.h1053HilbertSeries_on_commonRankOpen",
+    "PublicationFormalization.H1053.h1053HilbertSeries_from_gradedRanks",
+    "PublicationFormalization.H1053.h1053LateGradedLayerMap_range",
+    "PublicationFormalization.H1053.h1053LateGraded_commonOpen"
+  ],
+  "root_receipt_sha256": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+  "verified_closure": {
+    "stage": "h1053-15-proof-graph-graded-series-v43-s3-r2-pinned-v1",
+    "plan_sha256": "DC3A6B984F3010A71DBC00A4CD1F3E226007F739C6F3C26CF5D74BD7DA060E6C",
+    "receipts": [
+      [
+        "GradedRankOpen",
+        "0CABFD17C539E052A948D2B626A9E957C40B4475C696EAA46587994327116493",
+        "82FB406374D05DC11DCFC52667580F24A7F6AD7EB7AFDF755B1F39D11104D590"
+      ]
+    ],
+    "terminal_manifest_sha256": "95773A3E07DB5F21AC2D968074D51645120D39F0A264B507FAE67B0BCA324845",
+    "closure_members": 78
+  },
+  "example_sha256": "8e9c295030ee0f53a2ede73b15a0607ed895361a09864d82d9c9a69d89496ea9"
+}
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportGradedConsequences.lean
+'_private.examples.consumer.ImportGradedConsequences.0.H1053Consumer.commonRankWitnessFillsLayer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.examples.consumer.ImportGradedConsequences.0.H1053Consumer.maximalRanksGiveVanishingTail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.examples.consumer.ImportGradedConsequences.0.H1053Consumer.commonHilbertOpenGivesVanishingTail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: commonRankWitnessFillsLayer, maximalRanksGiveVanishingTail, commonHilbertOpenGivesVanishingTail; source SHA-256 8e9c295030ee0f53a2ede73b15a0607ed895361a09864d82d9c9a69d89496ea9
+Peak sampled working-set sum: 834.3 MiB; Windows job memory peak counter: 2756.5 MiB

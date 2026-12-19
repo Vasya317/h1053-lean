@@ -1,0 +1,50 @@
+{
+  "status": "accepted",
+  "binary_sha256": "b160182a772506613714f26837d508df89102d1ee93ba6efe78d2f9477729626",
+  "source_patch_sha256": "b5f7fbb06a018b6df72c8fc0c648c7f7790a32559e0032a738f035c9eb417eee",
+  "outcomes": {
+    "positive": {
+      "exit": 0,
+      "selected_groups": 1,
+      "input_sha256": "8592ac01ef458298a8009a2d8431f075c0b8fb857724346ecebb90e4b6c229cb",
+      "ids_sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "log_sha256": "01484e2e4704c91ab246934286d554ce101319e052504032ffb2b4acf37c985f"
+    },
+    "negative": {
+      "exit": 1,
+      "selected_groups": 1,
+      "input_sha256": "9a9143b3f5136a02d5cb8d8cdecbd0e839ab1ad26d112152f7415dfef03105a1",
+      "ids_sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "log_sha256": "d353d3f9313951bc346441dc6b114e12fe185d3e545511b71f3b0b0f713ab276"
+    },
+    "duplicate": {
+      "exit": 2,
+      "selected_groups": 2,
+      "input_sha256": "8592ac01ef458298a8009a2d8431f075c0b8fb857724346ecebb90e4b6c229cb",
+      "ids_sha256": "1b65b6b25638d3319fe371d1443f075eb1ba0aba97f1050d620c88aad483bad2",
+      "log_sha256": "0190df580c2f00a7a1439916cce38fc2232d8b40e5656a5199416f25c3cb4451"
+    },
+    "outside": {
+      "exit": 2,
+      "selected_groups": 1,
+      "input_sha256": "8592ac01ef458298a8009a2d8431f075c0b8fb857724346ecebb90e4b6c229cb",
+      "ids_sha256": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+      "log_sha256": "0190df580c2f00a7a1439916cce38fc2232d8b40e5656a5199416f25c3cb4451"
+    },
+    "even": {
+      "exit": 0,
+      "selected_groups": 11445,
+      "input_sha256": "ff598a718fa26d4500ae63e10d8af1afbf2cfb85941926080daece0fa111a687",
+      "ids_sha256": "875ef20a16be159dce1c3cf32e836b43cdc5ef3ea29faca4813b816bfc3957e1",
+      "log_sha256": "9255aaacc4bcd6c71d89a4d0c8d16f2a6bb3ed79bd6365b98682cc47b21e8c23"
+    },
+    "odd": {
+      "exit": 0,
+      "selected_groups": 11444,
+      "input_sha256": "ff598a718fa26d4500ae63e10d8af1afbf2cfb85941926080daece0fa111a687",
+      "ids_sha256": "dc48fb969666d0bfcc72241025bdb8fbeea2c1c646fba9585fbc66d762f76fde",
+      "log_sha256": "d27f0afed0945da76b6707a385e25a6ae1c182d253dcaf8447c99467662c4b71"
+    }
+  },
+  "known_full_reference_groups": 22889
+}

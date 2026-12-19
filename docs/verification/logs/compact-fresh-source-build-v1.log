@@ -1,0 +1,185 @@
+H1053 compact source build from verified local source bytes on Windows.
+
+Independent source build receipt: e5be5317b7b6350a31ac6de9443a428e4cbc16fdb48f5605abea4da434fa54cd
+Fresh boundary transcript SHA-256: b0ec60f09af3753eac6e1847a60f2af4472258cd58a1cd2a924053c776c6d249
+Dependent build transcript SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+Boundary resource record
+H1053 adaptive memory: {"available_commit_bytes": 57639256064, "available_physical_bytes": 57972666368, "limit_percent": 70, "reserve_mib": 4096, "total_physical_bytes": 68384485376}
+Windows hard caps active: CPU 50%, committed job memory 45651 MiB
+Peak sampled working-set sum: 23698.1 MiB; Windows job memory peak counter: 26184.9 MiB
+Exact module SHA-256: 32fdd1b14c6079a71b98f070cc6f2a740159a13d15d820686d40ea98a781ca6c
+lake env lean -j 1 --trust=0 -DwarningAsError=true -DElab.async=false -o <isolated-output>/PublicationFormalization/H1053/F05B5BoundaryCoverReplay.olean PublicationFormalization/H1053/F05B5BoundaryCoverReplay.lean
+PASS: synchronous Lean build of PublicationFormalization/H1053/F05B5BoundaryCoverReplay.lean; object SHA-256 3f70a79df3b4aaeff700033298a9a1a9e88283862f933f8275713633eea4e090
+
+Dependent resource record
+H1053 adaptive memory: {"available_commit_bytes": 59737133056, "available_physical_bytes": 57295200256, "limit_percent": 70, "reserve_mib": 4096, "total_physical_bytes": 68384485376}
+Windows hard caps active: CPU 50%, committed job memory 45651 MiB
+Peak sampled working-set sum: 12027.4 MiB; Windows job memory peak counter: 14082.2 MiB
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B5BoundaryMaxRank.olean PublicationFormalization/H1053/F05B5BoundaryMaxRank.lean
+PASS: PublicationFormalization/H1053/F05B5BoundaryMaxRank.lean; object SHA-256 b5fbff529e97a3fac878b876356aa18d47346afd636b1c0e032e79256e21513f
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B5SquarefreeElevenReplay.olean PublicationFormalization/H1053/F05B5SquarefreeElevenReplay.lean
+PASS: PublicationFormalization/H1053/F05B5SquarefreeElevenReplay.lean; object SHA-256 393434ec1664491803b16c11ce10b57e5eb2f7812bc19c3580056b26490a7fba
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B5SquarefreeElevenHilbertSeries.olean PublicationFormalization/H1053/F05B5SquarefreeElevenHilbertSeries.lean
+PASS: PublicationFormalization/H1053/F05B5SquarefreeElevenHilbertSeries.lean; object SHA-256 734ab46ca036490f06295b534d529a66d0bfcb375fba517a8d435de6dc8b77ca
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B5SevenReplay.olean PublicationFormalization/H1053/F05B5SevenReplay.lean
+PASS: PublicationFormalization/H1053/F05B5SevenReplay.lean; object SHA-256 92046fe922d67124961c0c4a28a36499cd70609a36648b0b03cae5d99e4d39fa
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B5SevenHilbertSeries.olean PublicationFormalization/H1053/F05B5SevenHilbertSeries.lean
+PASS: PublicationFormalization/H1053/F05B5SevenHilbertSeries.lean; object SHA-256 d708c3677b9dd24366084097f376e914c4c2b717a73be33d5babcc622d7fe9e9
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B5FiniteCubicMaxRank.olean PublicationFormalization/H1053/F05B5FiniteCubicMaxRank.lean
+PASS: PublicationFormalization/H1053/F05B5FiniteCubicMaxRank.lean; object SHA-256 1ed5e8083e3b7441889845bb126e15690d1cbafdcfaf6d818b35219a2312cce1
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B5ResidualAssembly.olean PublicationFormalization/H1053/F05B5ResidualAssembly.lean
+PASS: PublicationFormalization/H1053/F05B5ResidualAssembly.lean; object SHA-256 681081028643f1649a1e0534b0fd1be45fcc4de566840e3bebe077922f87f11d
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B5ResidualLUAssembly.olean PublicationFormalization/H1053/F05B5ResidualLUAssembly.lean
+PASS: PublicationFormalization/H1053/F05B5ResidualLUAssembly.lean; object SHA-256 53a96afbce08f4f9b31bbd5bfc2ab3232b0bc9c5e85dc7668fb60dec8a2ebe16
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B5LargeHilbertSeries.olean PublicationFormalization/H1053/F05B5LargeHilbertSeries.lean
+PASS: PublicationFormalization/H1053/F05B5LargeHilbertSeries.lean; object SHA-256 e7bcba12575149b04cecf5bd385c97d198d14881ceb58b90bab05435d35e46b8
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B5FullHilbertSeries.olean PublicationFormalization/H1053/F05B5FullHilbertSeries.lean
+PASS: PublicationFormalization/H1053/F05B5FullHilbertSeries.lean; object SHA-256 dce408b9dc1e874ddbdcbf7ec155e0fe38ec62d33ec165bd812516a5c4ce9920
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05QuarticIncidence.olean PublicationFormalization/H1053/F05QuarticIncidence.lean
+PASS: PublicationFormalization/H1053/F05QuarticIncidence.lean; object SHA-256 b1d950df2242941efaddc7809e26df521402dbff5514e6d18d04a3ef5c325a94
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B6LargeHilbertSeries.olean PublicationFormalization/H1053/F05B6LargeHilbertSeries.lean
+PASS: PublicationFormalization/H1053/F05B6LargeHilbertSeries.lean; object SHA-256 af012bc901cb8b65b42c0a0794b6d2b8d161dea7ada1d429ccf50d07944eb1fe
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B6MidReplay.olean PublicationFormalization/H1053/F05B6MidReplay.lean
+PASS: PublicationFormalization/H1053/F05B6MidReplay.lean; object SHA-256 5220934b40e1d697ab17c28ebf9d20ce6babad4dd847c3e9c6ca10bff3501665
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B6SmallReplay.olean PublicationFormalization/H1053/F05B6SmallReplay.lean
+PASS: PublicationFormalization/H1053/F05B6SmallReplay.lean; object SHA-256 c6038935d84d7426c7117e102c602ebb42a48985c91e609327f884318b2e512d
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B6EndpointReplay.olean PublicationFormalization/H1053/F05B6EndpointReplay.lean
+PASS: PublicationFormalization/H1053/F05B6EndpointReplay.lean; object SHA-256 a55bb6110540e5c7bbb7ddfbce34adc5d3a3aa8d53c9981ce81fd86cdb8d03d9
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B6EndpointAssembly.olean PublicationFormalization/H1053/F05B6EndpointAssembly.lean
+PASS: PublicationFormalization/H1053/F05B6EndpointAssembly.lean; object SHA-256 6287d2dd412f5bdcb113605c7c325e120f32550578b8b77b67e7af81d9241f3c
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B6EndpointCase46.olean PublicationFormalization/H1053/F05B6EndpointCase46.lean
+PASS: PublicationFormalization/H1053/F05B6EndpointCase46.lean; object SHA-256 b722f008267628815ae82602c5cfb577b52ec3732046e85531e68de00ec0905d
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B6EndpointCase47.olean PublicationFormalization/H1053/F05B6EndpointCase47.lean
+PASS: PublicationFormalization/H1053/F05B6EndpointCase47.lean; object SHA-256 856e13824b4c298c3540517f3bf4cd707105eed945a14548c2863c9b86e03d88
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B6EndpointCase48.olean PublicationFormalization/H1053/F05B6EndpointCase48.lean
+PASS: PublicationFormalization/H1053/F05B6EndpointCase48.lean; object SHA-256 89cc700171f1c2ea5ad9cb2f3b306910561b0ab25140a707d2691f71a3a684e9
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B6EndpointCase49.olean PublicationFormalization/H1053/F05B6EndpointCase49.lean
+PASS: PublicationFormalization/H1053/F05B6EndpointCase49.lean; object SHA-256 6dc0a28545910d0d79bffd9f775df43423e325ef4422b73279bb9c82f4914980
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B6EndpointCase50.olean PublicationFormalization/H1053/F05B6EndpointCase50.lean
+PASS: PublicationFormalization/H1053/F05B6EndpointCase50.lean; object SHA-256 e695a7c37e3f47531242578011459a651d3d64a0adb93928f78cf12aed70f17d
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B6EndpointCase51.olean PublicationFormalization/H1053/F05B6EndpointCase51.lean
+PASS: PublicationFormalization/H1053/F05B6EndpointCase51.lean; object SHA-256 a5d114e68f6ef9b6452b0af5078475bcaa29a22111f6fb258c90b7f5c83ac2f6
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B6EndpointCase52.olean PublicationFormalization/H1053/F05B6EndpointCase52.lean
+PASS: PublicationFormalization/H1053/F05B6EndpointCase52.lean; object SHA-256 f4e0de3b1ea5ed0188d107cd9ab54676ecff3508fce9dd75894edfec9822f36c
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B6EndpointCase53.olean PublicationFormalization/H1053/F05B6EndpointCase53.lean
+PASS: PublicationFormalization/H1053/F05B6EndpointCase53.lean; object SHA-256 49280701da06f536c8d14c8e5202d79d3f6c9dd3571b6bab4cbb83084d85a0db
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B6EndpointCase54.olean PublicationFormalization/H1053/F05B6EndpointCase54.lean
+PASS: PublicationFormalization/H1053/F05B6EndpointCase54.lean; object SHA-256 2b42791c2e26e01f770183b502994f61c8fcbb39879a8dd395f60adeb6af954d
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B6EndpointCase55.olean PublicationFormalization/H1053/F05B6EndpointCase55.lean
+PASS: PublicationFormalization/H1053/F05B6EndpointCase55.lean; object SHA-256 9ef81ac003a4f1a70811156b346618c38204071b1db1e155cf2e0d8aef03bf3e
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05B6EndpointDimension12.olean PublicationFormalization/H1053/F05B6EndpointDimension12.lean
+PASS: PublicationFormalization/H1053/F05B6EndpointDimension12.lean; object SHA-256 bb1132575d22bf383db6ec2e7babdb289e8ba8b0d95144d1435ed95bfa5eeeca
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05CubicCoverGrid.olean PublicationFormalization/H1053/F05CubicCoverGrid.lean
+PASS: PublicationFormalization/H1053/F05CubicCoverGrid.lean; object SHA-256 873f5a7bdfcbcbf36653cbb5fd56b0d2a1f5ea9ecb7c164aaed0cffa1944b135
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05CubicArchivePoint.olean PublicationFormalization/H1053/F05CubicArchivePoint.lean
+PASS: PublicationFormalization/H1053/F05CubicArchivePoint.lean; object SHA-256 6f5f2cdbcf5a1c7a3b694169311fde1b36aec5f09f99f6483300657f796fe2ff
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05CoverLateRank.olean PublicationFormalization/H1053/F05CoverLateRank.lean
+PASS: PublicationFormalization/H1053/F05CoverLateRank.lean; object SHA-256 15569dfb1a593c8bc95c60bbf8df1b6a21f5ef9de2f0f2ab4ce1b30eb96e014a
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F05LargeDimensionLateRank.olean PublicationFormalization/H1053/F05LargeDimensionLateRank.lean
+PASS: PublicationFormalization/H1053/F05LargeDimensionLateRank.lean; object SHA-256 7441adea316a8e839e3e092ac8507d3f2a6125cd75643221a4d98de25899feac
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F06JointAtLargeDimension.olean PublicationFormalization/H1053/F06JointAtLargeDimension.lean
+PASS: PublicationFormalization/H1053/F06JointAtLargeDimension.lean; object SHA-256 5a9739d4bf5e6c30a845a2c924235723df8f4190a3ceac5f6d3f495ae4fe27dd
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F06JointRegularLargeDimension.olean PublicationFormalization/H1053/F06JointRegularLargeDimension.lean
+PASS: PublicationFormalization/H1053/F06JointRegularLargeDimension.lean; object SHA-256 1ffe9dadf0901241b6e5e6f9a97d6affaba44d0e3b54465843c5af0107ffae8e
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F06ArbitraryCapB4Assembly.olean PublicationFormalization/H1053/F06ArbitraryCapB4Assembly.lean
+PASS: PublicationFormalization/H1053/F06ArbitraryCapB4Assembly.lean; object SHA-256 ac1204e79540a0efb42386ed547897f48c323e0be8e6b987f5b3b4e667bf8100
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F06SmallB4Rank.olean PublicationFormalization/H1053/F06SmallB4Rank.lean
+PASS: PublicationFormalization/H1053/F06SmallB4Rank.lean; object SHA-256 fe02c884380b28df5f538b873a6c0d0b67157648ee836a228ee92262d43a5371
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F06SmallB3Rank.olean PublicationFormalization/H1053/F06SmallB3Rank.lean
+PASS: PublicationFormalization/H1053/F06SmallB3Rank.lean; object SHA-256 310eba25ff086b9b82dc58b2d504d5206cedd6d37abfcdba82e2c3a561976d1d
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F06B4LowDimension.olean PublicationFormalization/H1053/F06B4LowDimension.lean
+PASS: PublicationFormalization/H1053/F06B4LowDimension.lean; object SHA-256 d8748544799ea3ef6869cbb47747528b2e83789e0900546f5cd168d167e030e3
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/F06JointFiniteVerifiedRanges.olean PublicationFormalization/H1053/F06JointFiniteVerifiedRanges.lean
+PASS: PublicationFormalization/H1053/F06JointFiniteVerifiedRanges.lean; object SHA-256 21902613c31daecc6e97d07ca3fcfa8d62d1048ddf48cc9e3a7d0766a893dac3
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/MonomialVariableB.olean PublicationFormalization/H1053/MonomialVariableB.lean
+PASS: PublicationFormalization/H1053/MonomialVariableB.lean; object SHA-256 3207f52f1293bb1f2e070113b0baf299f91211cc19e5e46ece43ea9d61d630f2
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/QuadLinearHilbertSeries.olean PublicationFormalization/H1053/QuadLinearHilbertSeries.lean
+PASS: PublicationFormalization/H1053/QuadLinearHilbertSeries.lean; object SHA-256 13a10a6d46dc6a60450ea80960cd5ef7c89033abb28e7c8642826cd03c2f19b1
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true -o <fresh-library>/PublicationFormalization/H1053/SmallGeneralFactorsManuscript.olean PublicationFormalization/H1053/SmallGeneralFactorsManuscript.lean
+PASS: PublicationFormalization/H1053/SmallGeneralFactorsManuscript.lean; object SHA-256 9a8d84c4b5e3936864368630227b2020fdd51809efb7cc3c5c268516bf4d46b0
+Build attempt SHA-256: ce7d4b9329f519fec50a888b14d367c4d01ed1bfc24850fa07331fac4a67d8e6
+
+$ lean -j 1 --trust=0 -DwarningAsError=true --root=<root-check-dir> <root-check-dir>/CompactProofRoots.lean
+PASS: 209 fresh compact sources and eight exact roots.

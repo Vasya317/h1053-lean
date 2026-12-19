@@ -1,0 +1,47 @@
+{
+  "schema": "h1053-theorem-9-11-degree150-application-v1",
+  "declarations": [
+    "PublicationFormalization.H1053.h1053TwoLateManuscript_rank_coefficient_open",
+    "PublicationFormalization.H1053.h1053TwoLateManuscript_both_ranks_coefficient_open"
+  ],
+  "source": "examples/consumer/ImportTwoLateWitness.lean",
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "verified_closure": {
+    "stage": "h1053-19-conditional-two-shared-open-v54-r5-pinned-v1",
+    "plan_sha256": "52CE34803F1A8E0D945351743ECD64F0A9391D9ED3A09B2D9B90BF4327158C59",
+    "receipts": [
+      [
+        "ConditionalTwoSharedOpenR5",
+        "3389AE47D52B89F7A87AC7F0FF3C30F764547A7983FCB1C24CA28997BC6F619E",
+        "50F69AE051EC5A25DCFB97FBFF7D4F29A4976EF365789A5EBDB2DCEF82F5AFBB"
+      ]
+    ],
+    "terminal_manifest_sha256": "3A4AE424F0B7D1AB5AB46C3E1335B801AF025104C782B81E1B5BADA743666FF9",
+    "closure_members": 1056
+  },
+  "resources": {
+    "cpu_hard_cap_percent": 50,
+    "memory_hard_cap_mib": 8192,
+    "peak_commit_mib": 3007.0
+  },
+  "command": "lake env lean -j 1 --trust=0 -DwarningAsError=true ../../../examples/consumer/ImportTwoLateWitness.lean",
+  "run": {
+    "exit_code": 0,
+    "sha256": "8453f3236af8dfb289424562e35914a2bb75f5cb9014cba7c062d3ecd6ae3bba",
+    "original_log_sha256": "68af92fc82f1f2ee5aeb5434ad03f0be2d89ec1823102224e049689ec19c2bb8",
+    "log": "logs/theorem-9-11-degree150-application-v1.log",
+    "inputs_sha256": {
+      "examples/consumer/ImportTwoLateWitness.lean": "7b6b2a2ab8d3cba451dc90daa33ee11c1c3ecbfccec2e6a718d0cdaa43673a65",
+      "docs/lean-sources/PublicationFormalization/H1053/ConditionalTwoPairedManuscript.lean": "c0132b94bc91629a2f444ea358369d574901b105705ef7afe5c563e808295bd4",
+      "docs/lean-sources/PublicationFormalization/H1053/ConditionalTwoSharedOpenR5.lean": "3ae08f26b2d32cc2bbd1bb00f275257d69dc9f243a31a900034f4554cfef4893",
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "lake-manifest.json": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b"
+    }
+  },
+  "observed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "The issued Lean types specialize both declarations to degree 150. The base profile, dimensions and first-group rank are explicit hypotheses."
+}

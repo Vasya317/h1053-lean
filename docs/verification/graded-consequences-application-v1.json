@@ -1,0 +1,65 @@
+{
+  "schema": "h1053-bound-reader-application-v1",
+  "results": [
+    "Lemma 3.1"
+  ],
+  "scope": "Saturated homogeneous ideal layer and vanishing quotient tail using all four graded rank and Hilbert series declarations.",
+  "source": "examples/consumer/ImportGradedConsequences.lean",
+  "applied_declaration": "PublicationFormalization.H1053.h1053HilbertSeries_on_commonRankOpen",
+  "consequence": "commonRankWitnessFillsLayer",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "examples/consumer/ImportGradedConsequences.lean"
+  ],
+  "proof_object_provenance": {
+    "stage": "h1053-15-proof-graph-graded-series-v43-s3-r2-pinned-v1",
+    "plan_sha256": "DC3A6B984F3010A71DBC00A4CD1F3E226007F739C6F3C26CF5D74BD7DA060E6C",
+    "receipts": [
+      [
+        "GradedRankOpen",
+        "0CABFD17C539E052A948D2B626A9E957C40B4475C696EAA46587994327116493",
+        "82FB406374D05DC11DCFC52667580F24A7F6AD7EB7AFDF755B1F39D11104D590"
+      ]
+    ],
+    "terminal_manifest_sha256": "95773A3E07DB5F21AC2D968074D51645120D39F0A264B507FAE67B0BCA324845",
+    "closure_members": 78
+  },
+  "resource_limits": {
+    "cpu_percent": 50,
+    "memory_mib": 4096
+  },
+  "peak_job_commit_mib": 2756.5,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/graded-consequences-application-v1.log",
+    "sha256": "fb466a42c7310b92e976a6b4de30d1ea1fe2de7e1834f5595bad94bd92589ea6",
+    "original_log_sha256": "60b286809e1ddac68e66195262c2192eb68b907f8d0aa4ec81910abf27e88b5d",
+    "inputs_sha256": {
+      "docs/verification/retained-root-imports-v2.json": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+      "examples/consumer/ImportGradedConsequences.lean": "8e9c295030ee0f53a2ede73b15a0607ed895361a09864d82d9c9a69d89496ea9",
+      "docs/lean-sources/PublicationFormalization/H1053/GradedRankOpen.lean": "320ff9c2e4cec99b1ea7b2763191c3a02e25fa064360685273ed9626d3a5cb79",
+      "PublicationFormalization/H1053/GradedRankToHilbert.lean": "d9a72435c9f50d2cddb160892995c01310284c11810f8343ac447901cef9725b"
+    }
+  },
+  "applied_declarations": [
+    "PublicationFormalization.H1053.h1053HilbertSeries_on_commonRankOpen",
+    "PublicationFormalization.H1053.h1053HilbertSeries_from_gradedRanks",
+    "PublicationFormalization.H1053.h1053LateGradedLayerMap_range",
+    "PublicationFormalization.H1053.h1053LateGraded_commonOpen"
+  ],
+  "consequences": [
+    "commonRankWitnessFillsLayer",
+    "maximalRanksGiveVanishingTail",
+    "commonHilbertOpenGivesVanishingTail"
+  ]
+}

@@ -3,7 +3,9 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import { archiveIndexes, filterIndex, replayCommand } from "./certificate-data.mjs";
-import { evaluateTheorems, hilbertBase, lateSeries, layerConclusion } from "./math.mjs";
+import {
+  TWO_LATE_WITNESS, evaluateTheorems, hasCertifiedFirstRank, hilbertBase, lateSeries, layerConclusion,
+} from "./math.mjs";
 
 function monomial(degrees, offsets, extras = {}) {
   const h = hilbertBase(degrees);
@@ -44,6 +46,18 @@ test("strict variable bound and an independently tabulated early window", () => 
   assert.equal(outcome({ ...input, h: input.h.slice(0, 3) }, "Theorem 9.6"), "needs evidence");
 });
 
+test("Theorem 9.4 uses the supplied minimum degree for a fixed base", () => {
+  const input = {
+    base: "fixed", degrees: [], offsets: [2], n: 3, socle: 5, bound: 2,
+    h: [1n, 3n, 5n, 5n, 3n, 1n], delta: 2, character: 0, infinite: true,
+    premises: { regularDefining: true, avoidance: true },
+  };
+  assert.equal(outcome(input, "Theorem 9.4"), "applicable");
+  assert.equal(outcome({ ...input, delta: null }, "Theorem 9.4"), "needs evidence");
+  assert.equal(outcome({ ...input, delta: 1, offsets: [1], bound: 1 }, "Theorem 9.4"), "outside");
+  assert.equal(outcome({ ...input, socle: 4, h: [1n, 3n, 5n, 3n, 1n] }, "Theorem 9.4"), "outside");
+});
+
 test("one-layer conclusion requires the independent first-group premise", () => {
   const input = {
     base: "fixed", degrees: [], offsets: [9, 9, 9, 9, 8, 8, 8, 8, 8],
@@ -54,6 +68,26 @@ test("one-layer conclusion requires the independent first-group premise", () => 
   assert.equal(outcome({ ...input, premises: { firstRank: true } }, "Theorem 9.11"), "applicable");
   assert.deepEqual(layerConclusion(input), { degree: 14, rank: 51359n, quotient: 1768n });
   assert.equal(outcome({ ...input, h: input.h.slice(0, 7), premises: { firstRank: true } }, "Theorem 9.11"), "needs evidence");
+});
+
+test("the degree-150 rank evidence applies only to its certified fixture", () => {
+  const { degrees, offsets, layer, firstRank } = TWO_LATE_WITNESS;
+  const input = monomial(degrees, offsets, { layer });
+  const receipt = JSON.parse(readFileSync(
+    new URL("../../docs/verification/theorem-9-11-specialization-v1.json", import.meta.url), "utf-8",
+  )).result;
+  assert.deepEqual(degrees, receipt.base_degrees);
+  assert.equal(firstRank, BigInt(receipt.first_minor.size));
+  assert.equal(hasCertifiedFirstRank(input), true);
+  assert.equal(outcome(input, "Theorem 9.11"), "applicable");
+  assert.deepEqual(layerConclusion(input), {
+    degree: receipt.target_degree, rank: BigInt(receipt.combined_minor.size),
+    quotient: BigInt(receipt.quotient_dimension),
+  });
+  for (const change of [{ layer: 5 }, { base: "fixed" }, { offsets: offsets.slice(1) }]) {
+    assert.equal(hasCertifiedFirstRank({ ...input, ...change }), false);
+    assert.equal(outcome({ ...input, ...change }, "Theorem 9.11"), "needs evidence");
+  }
 });
 
 test("the exact published indexes preserve counts, transfers and the replay command", () => {

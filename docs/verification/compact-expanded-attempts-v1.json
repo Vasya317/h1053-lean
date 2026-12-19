@@ -1,0 +1,61 @@
+{
+  "schema": "h1053-compact-expanded-attempts-v1",
+  "date": "2026-12-16",
+  "platform": "Windows",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "inputs_sha256": {
+    "lake-manifest.json": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b",
+    "docs/compact-sources.json": "07e857765fe650db1ad131055a2a958a607f31f8918ddde2d34dc1445d628ebc"
+  },
+  "scope": {
+    "h1053_source_modules": 209,
+    "target_named_roots": 8,
+    "clean_build_verdict": "incomplete",
+    "initial_h1053_prebuilt_objects_used": false,
+    "pinned_third_party_objects_used": true,
+    "isolated_builds_reused_scratch_outputs": true
+  },
+  "log": "logs/compact-expanded-attempts-v1.log",
+  "sha256": "8dfffa491ef76a7a39b28e8ebacaaf81da196a6d2badec64f9d4ed7c44b0a075",
+  "attempts": [
+    {
+      "target": "PublicationFormalization",
+      "reproduce": ["python", "scripts/verify.py"],
+      "lake_build": ["lake", "build", "PublicationFormalization"],
+      "exit_code": 1,
+      "status": "allocation_failure",
+      "errors": ["INTERNAL PANIC: out of memory", "std::bad_alloc"],
+      "cpu_hard_cap_percent": 50,
+      "memory_hard_cap_mib": 12288,
+      "peak_sampled_working_set_mib": 10638.1,
+      "peak_job_commit_mib": 12496.2,
+      "full_transcript_sha256": "9ac10e54fd9af7cb46b496e6f68e47ad41c533c49f8896867f29524ef0a9418b"
+    },
+    {
+      "target": "PublicationFormalization.H1053.F05MixedDirectPadding",
+      "reproduce": ["lake", "build", "+PublicationFormalization.H1053.F05MixedDirectPadding:olean"],
+      "exit_code": 0,
+      "status": "target_built",
+      "cpu_hard_cap_percent": 50,
+      "memory_hard_cap_mib": 24576,
+      "peak_sampled_working_set_mib": 1265.8,
+      "peak_job_commit_mib": 2989.3,
+      "full_transcript_sha256": "3e15cecab69670f9ef815a179ef2095348f0a3acf4b682dd3f86e542f42563fd"
+    },
+    {
+      "target": "PublicationFormalization.H1053.F05B5BoundaryCoverReplay",
+      "reproduce": ["lake", "build", "+PublicationFormalization.H1053.F05B5BoundaryCoverReplay:olean"],
+      "exit_code": 1,
+      "lean_exit_code": 3221226505,
+      "status": "allocation_failure",
+      "errors": ["std::bad_alloc"],
+      "cpu_hard_cap_percent": 50,
+      "memory_hard_cap_mib": 24576,
+      "peak_sampled_working_set_mib": 22853.6,
+      "peak_job_commit_mib": 24579.8,
+      "full_transcript_sha256": "8cb5546dfc6e95adac8af9f941e17f4e19c0ae291d26edaa4e2340f061fdebb7"
+    }
+  ]
+}

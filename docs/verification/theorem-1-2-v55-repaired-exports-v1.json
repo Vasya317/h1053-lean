@@ -1,0 +1,523 @@
+{
+  "schema": "h1053-v55-transport-export-repair-v1",
+  "scope": "Four stale transport definition values were regenerated from unchanged, pinned Lean sources. This receipt reproduces the corrected exact export bytes. Kernel and sandboxed Comparator verdicts remain pending.",
+  "original_transfer_receipt_sha256": "44700c47c718cefc9d24809434d35721897d6cffffe2ffbf9f97e45b91d5da11",
+  "original_assembly_sha256": "15fae62c646680d1bff243f50b5124d7769c2908595c5dbbb4ef0ae23dad771f",
+  "repaired_assembly_sha256": "7675fe53bfbcffcaf8c4a5a411f8b665ede5c08e1fae62a1ddade8cf5ae78582",
+  "original_solution": {
+    "size_bytes": 19649256597,
+    "sha256": "f54415e45784b7a8a4641824fca468bdaaa82cadc18e8c2545ca9faa2e67b5fc"
+  },
+  "exports": {
+    "challenge": {
+      "size_bytes": 35706541,
+      "sha256": "6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c"
+    },
+    "solution": {
+      "size_bytes": 19649256801,
+      "sha256": "a84d021994eab36bd75a5eab914ad71f78446ba2c2b7c733fc84f22a4cb2912b"
+    }
+  },
+  "original_next_expression_id": 247807420,
+  "repaired_next_expression_id": 247807424,
+  "new_expressions": [
+    {
+      "app": {
+        "arg": 2520,
+        "fn": 8283343
+      },
+      "ie": 247807420
+    },
+    {
+      "app": {
+        "arg": 2520,
+        "fn": 8302582
+      },
+      "ie": 247807421
+    },
+    {
+      "app": {
+        "arg": 2520,
+        "fn": 8317257
+      },
+      "ie": 247807422
+    },
+    {
+      "app": {
+        "arg": 2520,
+        "fn": 8325317
+      },
+      "ie": 247807423
+    }
+  ],
+  "replaced_definitions": [
+    {
+      "name_id": 323448,
+      "original_row_sha256": "e71ae270463727ea6c681986968ee4d07a4609b29f47d2a563f0414c5e2bcb9b",
+      "repaired_row_sha256": "5906dd85b389fa70ca2f6d3c6c58fcf55dcd8c7cfd6a17a763fe8d934b8099ff",
+      "original": {
+        "def": {
+          "all": [
+            323448
+          ],
+          "hints": {
+            "regular": 18
+          },
+          "levelParams": [],
+          "name": 323448,
+          "safety": "safe",
+          "type": 8198376,
+          "value": 8283343
+        }
+      },
+      "repaired": {
+        "def": {
+          "all": [
+            323448
+          ],
+          "hints": {
+            "regular": 18
+          },
+          "levelParams": [],
+          "name": 323448,
+          "safety": "safe",
+          "type": 8198376,
+          "value": 247807420
+        }
+      }
+    },
+    {
+      "name_id": 323906,
+      "original_row_sha256": "3ab1ae782fde7992337434b93a53f3143849ece242edbaa4fa7120d22454a728",
+      "repaired_row_sha256": "2ddc9d18d6c6b3aed33da00bf67ce66ac60d94e358b0209a95f8758baf4d400f",
+      "original": {
+        "def": {
+          "all": [
+            323906
+          ],
+          "hints": {
+            "regular": 18
+          },
+          "levelParams": [],
+          "name": 323906,
+          "safety": "safe",
+          "type": 8198376,
+          "value": 8302582
+        }
+      },
+      "repaired": {
+        "def": {
+          "all": [
+            323906
+          ],
+          "hints": {
+            "regular": 18
+          },
+          "levelParams": [],
+          "name": 323906,
+          "safety": "safe",
+          "type": 8198376,
+          "value": 247807421
+        }
+      }
+    },
+    {
+      "name_id": 324290,
+      "original_row_sha256": "c744434f3c6a29f63e3aac12eac90c3f6e39903feebdb9f496f50061dac9e966",
+      "repaired_row_sha256": "4157d61191b2f4322649b5b79814b01e1a553bb4c0564275297e6ef25e6d3227",
+      "original": {
+        "def": {
+          "all": [
+            324290
+          ],
+          "hints": {
+            "regular": 18
+          },
+          "levelParams": [],
+          "name": 324290,
+          "safety": "safe",
+          "type": 8198376,
+          "value": 8317257
+        }
+      },
+      "repaired": {
+        "def": {
+          "all": [
+            324290
+          ],
+          "hints": {
+            "regular": 18
+          },
+          "levelParams": [],
+          "name": 324290,
+          "safety": "safe",
+          "type": 8198376,
+          "value": 247807422
+        }
+      }
+    },
+    {
+      "name_id": 324459,
+      "original_row_sha256": "ae4d9cfd542fbee5b13ee14c97d61ff9d3bb45fba13faa7f6648dd5bd2f85c36",
+      "repaired_row_sha256": "f78e872d5063fbbd4dba0bf9e2b9d25de58c5ae785617cf72793319dc7d66cdd",
+      "original": {
+        "def": {
+          "all": [
+            324459
+          ],
+          "hints": {
+            "regular": 18
+          },
+          "levelParams": [],
+          "name": 324459,
+          "safety": "safe",
+          "type": 8198376,
+          "value": 8325317
+        }
+      },
+      "repaired": {
+        "def": {
+          "all": [
+            324459
+          ],
+          "hints": {
+            "regular": 18
+          },
+          "levelParams": [],
+          "name": 324459,
+          "safety": "safe",
+          "type": 8198376,
+          "value": 247807423
+        }
+      }
+    }
+  ],
+  "source_rebuild": {
+    "lean_version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "original_stage": "h1053-19-mixed-b9-manuscript-unconditional-v55-pinned-v1",
+    "original_terminal_manifest_sha256": "2CF1C724A161BDF496F56CC16B8F30745CE594386BA9F50143E36212A9016316",
+    "original_source_build_receipt_sha256": "5fc6aa8fe4b1ca7c9da6d3cbf6828161a04afef487467256e975ad7ccd355ce3",
+    "original_constructor_arity_audit_sha256": "2d491167beb3d5587f631e0b6eb18d50fa7c3acb785b4267ba5c01c5d82d07c8",
+    "dependency_revisions": {
+      "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "plausible": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+      "LeanSearchClient": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+      "importGraph": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+      "proofwidgets": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+      "aesop": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+      "Qq": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+      "batteries": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "Cli": "50810f72af7618bee62fe9800dc26e806c188703"
+    },
+    "modules": [
+      {
+        "module": "PublicationFormalization.H1053.F05B9U6P7S5Data",
+        "source": "PublicationFormalization/H1053/F05B9U6P7S5Data.lean",
+        "source_sha256": "829D1FE2B5B8F8F24268A93D1C40E48BE96579905DF7DC8AD14F3920BCC2EDB9",
+        "old_objects_sha256": {
+          "PublicationFormalization/H1053/F05B9U6P7S5Data.olean": "C6ED458F7990D4A98F745FBD3B7BFA63499A6800FC18A4DEA72EE8D3C41E4DDE",
+          "PublicationFormalization/H1053/F05B9U6P7S5Data.olean.server": "331A7CEF5BBFAAC027BA9578753CC71D8C4E452EEFC735F76AD59A73A53840BF",
+          "PublicationFormalization/H1053/F05B9U6P7S5Data.olean.private": "73BFFB9928CA9D563EA75AD63D8E2FD6CBF2F1F40B559338B412932425AE02C7"
+        },
+        "new_objects": {
+          "PublicationFormalization/H1053/F05B9U6P7S5Data.olean": {
+            "size_bytes": 67856,
+            "sha256": "7aef1f2d8b74c1ce1183c8fe6cf566e2bd7c182d41a9d278a7ea69a36e26eee2"
+          },
+          "PublicationFormalization/H1053/F05B9U6P7S5Data.olean.server": {
+            "size_bytes": 1864,
+            "sha256": "f39c54db263cb8d9a5ee7c26c43c8bf1c8f6b502f1102aaad60d1078ec41f7e0"
+          },
+          "PublicationFormalization/H1053/F05B9U6P7S5Data.olean.private": {
+            "size_bytes": 613992,
+            "sha256": "d5a4652ad1b65c135970edd49e2250adb16aeec469dfc2ecd284dd0ccbc43fa2"
+          }
+        },
+        "exit_code": 0,
+        "elapsed_seconds": 108.32800000000134,
+        "command": [
+          "LEAN_BIN/lean.exe",
+          "-j",
+          "1",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-o",
+          "OVERLAY/lib/lean/PublicationFormalization/H1053/F05B9U6P7S5Data.olean",
+          "PublicationFormalization/H1053/F05B9U6P7S5Data.lean"
+        ],
+        "transcript": {
+          "log": "logs/v55-repair-F05B9U6P7S5Data.log",
+          "sha256": "a3491314ce7c815305b18f35b8619c97e9bc214365446ae91c03335576c6e676"
+        }
+      },
+      {
+        "module": "PublicationFormalization.H1053.F05B9U6P8S3Data",
+        "source": "PublicationFormalization/H1053/F05B9U6P8S3Data.lean",
+        "source_sha256": "00AFAC268C78BC4A1A0277C5BDDC935140C9A79026595BDC17AD5A20E66D7A04",
+        "old_objects_sha256": {
+          "PublicationFormalization/H1053/F05B9U6P8S3Data.olean": "5F8C23058D46672776631352355DF894A402A2D6E8F1B5D8CEF5B784C6819B39",
+          "PublicationFormalization/H1053/F05B9U6P8S3Data.olean.server": "29A565BAC62F4175812848A8B5E418B36F99CC3C5DB0026C9F1BA25163CDEC1B",
+          "PublicationFormalization/H1053/F05B9U6P8S3Data.olean.private": "20447817A6B43D221A81C9B0C8397D461F794338BD8209D99F49D70B724305BD"
+        },
+        "new_objects": {
+          "PublicationFormalization/H1053/F05B9U6P8S3Data.olean": {
+            "size_bytes": 52944,
+            "sha256": "5f7839b7778297551dbb6fcec23b8c647f3b915d5fca1fcec4a0c7c8a0af420e"
+          },
+          "PublicationFormalization/H1053/F05B9U6P8S3Data.olean.server": {
+            "size_bytes": 1632,
+            "sha256": "4952540aee2c3cc573ec9b83552694fa32bd58cede275145452ca61b36a51b10"
+          },
+          "PublicationFormalization/H1053/F05B9U6P8S3Data.olean.private": {
+            "size_bytes": 486008,
+            "sha256": "2245ce3d130843a94030f513a7081ed93c22d9ffdad3561a08aaf9236fc48619"
+          }
+        },
+        "exit_code": 0,
+        "elapsed_seconds": 94.68800000000192,
+        "command": [
+          "LEAN_BIN/lean.exe",
+          "-j",
+          "1",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-o",
+          "OVERLAY/lib/lean/PublicationFormalization/H1053/F05B9U6P8S3Data.olean",
+          "PublicationFormalization/H1053/F05B9U6P8S3Data.lean"
+        ],
+        "transcript": {
+          "log": "logs/v55-repair-F05B9U6P8S3Data.log",
+          "sha256": "c84fe0f618bca708fd1948cc287f3fa4fc5ad82158d1405abf916da725b5dfb8"
+        }
+      },
+      {
+        "module": "PublicationFormalization.H1053.F05B9U6P8S4Data",
+        "source": "PublicationFormalization/H1053/F05B9U6P8S4Data.lean",
+        "source_sha256": "9F47F90BB09FED8ECC13612A6DCA8102D28662E1BB39082795D42B923019689B",
+        "old_objects_sha256": {
+          "PublicationFormalization/H1053/F05B9U6P8S4Data.olean": "E09C05483FD6DF63BB635FE7444A0BB9B99D1FC6837BAD0BD21C72829880512A",
+          "PublicationFormalization/H1053/F05B9U6P8S4Data.olean.server": "1F448D08630E8DFFA8383B00D917EFA5FC4B54803C9BE746D4E65C0857EB27D4",
+          "PublicationFormalization/H1053/F05B9U6P8S4Data.olean.private": "B5475AEF230B4C0F72F8C07DC15AB78E1F11137D7BC35D7268224D93D2318F25"
+        },
+        "new_objects": {
+          "PublicationFormalization/H1053/F05B9U6P8S4Data.olean": {
+            "size_bytes": 64640,
+            "sha256": "dc44c74b060cc822456639cd6b291835cfd6d64934b6c3e962f281e4fd61eab7"
+          },
+          "PublicationFormalization/H1053/F05B9U6P8S4Data.olean.server": {
+            "size_bytes": 2160,
+            "sha256": "46e45399ba435bc512bde1e01edbbed5dba9b5a606baa58f03a5b0e849be537b"
+          },
+          "PublicationFormalization/H1053/F05B9U6P8S4Data.olean.private": {
+            "size_bytes": 561496,
+            "sha256": "458489cab7247e27550983b781b01951a61ea30f752fb01cd8d6c4c0b624e858"
+          }
+        },
+        "exit_code": 0,
+        "elapsed_seconds": 102.90699999999924,
+        "command": [
+          "LEAN_BIN/lean.exe",
+          "-j",
+          "1",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-o",
+          "OVERLAY/lib/lean/PublicationFormalization/H1053/F05B9U6P8S4Data.olean",
+          "PublicationFormalization/H1053/F05B9U6P8S4Data.lean"
+        ],
+        "transcript": {
+          "log": "logs/v55-repair-F05B9U6P8S4Data.log",
+          "sha256": "9e532a16ba9f0efa904e719cc242db14e293724f0c18394cc74150c88785a4ba"
+        }
+      },
+      {
+        "module": "PublicationFormalization.H1053.F05B9U6P9S1Data",
+        "source": "PublicationFormalization/H1053/F05B9U6P9S1Data.lean",
+        "source_sha256": "134645E66CBAEFFC61E831D68B03E80C02A61FF2383D82F3A32EC45B9B204EFE",
+        "old_objects_sha256": {
+          "PublicationFormalization/H1053/F05B9U6P9S1Data.olean": "1C4F2AA46BF8639C1DA0D92914940CAC8B193CAE139727E788E784C65B586AA8",
+          "PublicationFormalization/H1053/F05B9U6P9S1Data.olean.server": "A63B1313510C0B62DBA3FBD5EB634AE8B9294C7C4EF1A530D72670465E83C522",
+          "PublicationFormalization/H1053/F05B9U6P9S1Data.olean.private": "DF677F2E870600D2C6E675BBE963F86F1B619E5031F7BE3C9204FDC9269A204B"
+        },
+        "new_objects": {
+          "PublicationFormalization/H1053/F05B9U6P9S1Data.olean": {
+            "size_bytes": 36168,
+            "sha256": "9fc0afb3025fc24018fbd4220e9a3eb3d73ebbb1fd31dcd11f75517a00c66c22"
+          },
+          "PublicationFormalization/H1053/F05B9U6P9S1Data.olean.server": {
+            "size_bytes": 1880,
+            "sha256": "0fd3f627a852917b677d459450fb4652cc08f4b9a91682e586c40f8c3149a0fe"
+          },
+          "PublicationFormalization/H1053/F05B9U6P9S1Data.olean.private": {
+            "size_bytes": 295776,
+            "sha256": "1cdd4f907a848ff1e536af9030d5f6d297646313d6d06f5b267e453c4252f759"
+          }
+        },
+        "exit_code": 0,
+        "elapsed_seconds": 83.0,
+        "command": [
+          "LEAN_BIN/lean.exe",
+          "-j",
+          "1",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-o",
+          "OVERLAY/lib/lean/PublicationFormalization/H1053/F05B9U6P9S1Data.olean",
+          "PublicationFormalization/H1053/F05B9U6P9S1Data.lean"
+        ],
+        "transcript": {
+          "log": "logs/v55-repair-F05B9U6P9S1Data.log",
+          "sha256": "67e8e0077299c1832ee5f90b3ce0e7a67a9ad57a4a768bab6e57b5578d1cf385"
+        }
+      }
+    ],
+    "fresh_export_receipt_sha256": "be341b924b8ea679ff123006276b07d901de34347b3beda4661960f136e5ea11",
+    "fresh_export_sha256": "77df8fed8148b40dc82c05f50db0d6ff7065a2b94a944e9ffb8f26f6f1286e2c",
+    "object_encoder_sha256": "446d03305c068a01cd1d379a47d21627c7c22c8aa67f7c39027c89caeeb456df",
+    "repaired_applications": [
+      {
+        "object_id": 248,
+        "definition": "PublicationFormalization.H1053.f05P7S5Spec",
+        "old_arguments": 12,
+        "fresh_arguments": 13,
+        "old_frame_sha256": "efce7f3a1ec9d43f0f2126397b0ceabdc8302fb0426016f9f3adc4cad9dab0f6",
+        "fresh_frame_sha256": "157735fd4488c0424cda0a4918b7db4de3913ab63bec349114e3bb5ff2f16449"
+      },
+      {
+        "object_id": 255,
+        "definition": "PublicationFormalization.H1053.f05P8S3Spec",
+        "old_arguments": 12,
+        "fresh_arguments": 13,
+        "old_frame_sha256": "91ade328b9b6306111af54f98fa4409ef2d90edabf92234116b1ee9bb10a1799",
+        "fresh_frame_sha256": "f78b4602bf738fb4d1bacc2430b6f4320a891182e79639ab898c4a90f1643d73"
+      },
+      {
+        "object_id": 261,
+        "definition": "PublicationFormalization.H1053.f05P8S4Spec",
+        "old_arguments": 12,
+        "fresh_arguments": 13,
+        "old_frame_sha256": "e90397c25b87d7994f64afe44bb16ec98260a38dadc279d593e63c1455751f70",
+        "fresh_frame_sha256": "df22011681b61046221c2141da05cbbd210e8f57a855ed726863961b8c2131b9"
+      },
+      {
+        "object_id": 264,
+        "definition": "PublicationFormalization.H1053.f05P9S1Spec",
+        "old_arguments": 12,
+        "fresh_arguments": 13,
+        "old_frame_sha256": "a470b441a78dec264d1b75aa692a2bc2b10ebfc41dd5248faabad2f2d4349221",
+        "fresh_frame_sha256": "a398fcfc385313d60b58b128a18c7dda1d33b70378ca12c6dd2f66bb765f695d"
+      }
+    ]
+  },
+  "definition_and_type_comparison": {
+    "original_comparison_receipt_sha256": "749e46062d73a7548173090babef2950e18586d8725ac0814ed71b842e0fd25a",
+    "exact_repaired_comparison_receipt_sha256": "0b8995a6e58a3d7ef2ca1e02545665f7690409d0bddefc4439771c324c930660",
+    "challenge_closure_sha256": "fdc6faa26624f9a5c96216ba120793e1c970545a0f89ba2f24443f55771224c2",
+    "unchanged_exact_records": 8156,
+    "prefix": {
+      "size_bytes": 383257601,
+      "sha256": "fdaf205b27f79a2610a58648f8938cc7dbf3d6a1b08dddd7f348fad36a61014a",
+      "matched_records": 8156
+    },
+    "wrapper": {
+      "scope": "Exact exported wrapper type and level parameter structure",
+      "exports": {
+        "challenge": {
+          "size_bytes": 35706541,
+          "sha256": "6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c"
+        },
+        "solution": {
+          "size_bytes": 19649256801,
+          "sha256": "a84d021994eab36bd75a5eab914ad71f78446ba2c2b7c733fc84f22a4cb2912b"
+        }
+      },
+      "wrapper": {
+        "name": "PublicationFormalization.H1053.h1053CompanionTheorem12",
+        "levels": [
+          "8e3ec35ef1dd5b4aee2af55961a6b8870336bd68c645aede77a1840b71f21012",
+          "92d608296930d6b86646cdf83016e3a5debc897ea8c2483fe3f610bf5dc54f9a"
+        ],
+        "type": "a24d8024936960574652c1015b68e167628a593c6b98425430e0ed3d404210ed"
+      },
+      "kind": "thm",
+      "declaration_sha256": {
+        "challenge": "4b6098546a55cb5e5e30d1a47939afe42afa2977eedf6a7c7550659db076388f",
+        "solution": "be0b930c8a79025f11080c4c8a6aa1e160517c7ee70b82cc51f33389429e6b2c"
+      }
+    },
+    "lean_version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "lean_sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+    "lake_dll_sha256": "8ccb7a741c3a45a64cacce0427e8a025f9074a688c91529702f881b923b6d04b",
+    "configuration_sha256": "9dc5003de4cfd6c79a23c491bebe2bf2b204adeb1aa42c036b976baf2a52c7b9",
+    "comparison_script_sha256": "e172215532e78d1f160684bef52e1fd1e71b4ddfa7eff12736731f2015e781d2",
+    "command": [
+      "lean",
+      "-j",
+      "1",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "--load-dynlib",
+      "CHECKER_BIN/libLake_shared.dll",
+      "--run",
+      "scripts/compare-v55-definition-prefix.lean",
+      "EXPORTS/challenge.ndjson",
+      "EXPORTS/solution-prefix.ndjson",
+      "comparator/archived/mixed-b9.json"
+    ],
+    "exit_code": 0,
+    "transcript": {
+      "log": "logs/theorem-1-2-v55-repaired-definition-closure-v1.log",
+      "sha256": "ccd28282ee3935ee69ec1f78e35ff11608f140aa40cb0d4f10f2bb6a910c5069"
+    }
+  },
+  "axiom_inventory": {
+    "raw_receipt_sha256": "726718f3f01b957c7c382640871e1058c1fd0c5e790cfe3a4ee1a88796081702",
+    "scanner_sha256": "89d321d9adf7cd713c40443fb3d758b6a025d51f98cef54299d84ae7f1c0407a",
+    "configuration_sha256": "9dc5003de4cfd6c79a23c491bebe2bf2b204adeb1aa42c036b976baf2a52c7b9",
+    "report": {
+      "input": {
+        "size_bytes": 19649256801,
+        "sha256": "a84d021994eab36bd75a5eab914ad71f78446ba2c2b7c733fc84f22a4cb2912b"
+      },
+      "name_records": 28136886,
+      "axioms": [
+        {
+          "segments": [
+            "propext"
+          ],
+          "byte_offset": 9897,
+          "permitted": true
+        },
+        {
+          "segments": [
+            "Quot",
+            "sound"
+          ],
+          "byte_offset": 10688,
+          "permitted": true
+        },
+        {
+          "segments": [
+            "Classical",
+            "choice"
+          ],
+          "byte_offset": 12966,
+          "permitted": true
+        }
+      ],
+      "all_exported_axioms_permitted": true,
+      "scope": "Inventory of canonical axiom records only. No kernel, reachability, or Comparator verdict."
+    }
+  },
+  "reproduction": {
+    "script_sha256": "1f842b542866f941acc6f4a31b056d3f0f05679339abb49c8b1e5e462455224f",
+    "command": [
+      "python",
+      "-B",
+      "scripts/repair_v55_solution.py",
+      "ORIGINAL/solution.ndjson",
+      "docs/verification/theorem-1-2-v55-repaired-exports-v1.json",
+      "EXPORTS/solution.ndjson"
+    ]
+  }
+}

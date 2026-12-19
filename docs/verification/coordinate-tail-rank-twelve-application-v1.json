@@ -1,0 +1,52 @@
+{
+  "schema": "h1053-bound-reader-application-v1",
+  "results": [
+    "Proposition 6.6"
+  ],
+  "scope": "Rank twelve in degree ten for a form of degree nine on the twelve-variable squarefree quotient.",
+  "source": "examples/consumer/ImportCoordinateTail.lean",
+  "applied_declaration": "PublicationFormalization.H1053.h1053CoordinateTailManuscript",
+  "consequence": "coordinateTailRankTwelve",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "examples/consumer/ImportCoordinateTail.lean"
+  ],
+  "proof_object_provenance": {
+    "stage": "h1053-00-coordinate-tail-manuscript-v32-pinned-v1",
+    "plan_sha256": "6CE03A5459BF4E802062BCFCC68184F0B5873146C05964391E339867590C9B8D",
+    "receipts": [
+      [
+        "CoordinateTailManuscript",
+        "6AD107B78448D8AC774C6A58A4F09EDDD126D6318244CDF37CABA471642E2F38",
+        "429AB6983A71DD8D5F2D9C5EDCFCC5885FC1A2271956E4E4FA915443AA366AF9"
+      ]
+    ],
+    "terminal_manifest_sha256": "414F078131A073F9CD0BA4D22ACBB1E535F4F0A5FE3DB76C8BECDE0DB57C0E2E",
+    "closure_members": 774
+  },
+  "resource_limits": {
+    "cpu_percent": 50,
+    "memory_mib": 4096
+  },
+  "peak_job_commit_mib": 3267.7,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/coordinate-tail-rank-twelve-application-v1.log",
+    "sha256": "8daaf89161c6484218736eb9dfc20089a6897e2eccb6c1f88c119c682d343181",
+    "original_log_sha256": "3284d7a8cd4bf6f519815a40722b19cf7199ec0f655a84c374f84cccc74d5058",
+    "inputs_sha256": {
+      "docs/verification/retained-root-imports-v2.json": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+      "examples/consumer/ImportCoordinateTail.lean": "5282113e618ed1e4592b3fad0bf791b5154bf60cf43a6124f073362076e4f981"
+    }
+  }
+}

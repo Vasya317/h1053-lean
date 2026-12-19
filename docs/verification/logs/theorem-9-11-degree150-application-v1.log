@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'_private.examples.consumer.ImportTwoLateWitness.0.H1053Consumer.twoLateDegree150' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: both Theorem 9.11 declarations applied in degree 150; source SHA-256 7b6b2a2ab8d3cba451dc90daa33ee11c1c3ecbfccec2e6a718d0cdaa43673a65
+Peak sampled working-set sum: 868.2 MiB; Windows job memory peak counter: 3007.0 MiB

@@ -1,0 +1,256 @@
+{
+  "schema": "h1053-native-proof-replay-v1",
+  "platform": "Windows",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "lean_version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "dependency_objects": "retained",
+  "config": "comparator/corollary-6-7.json",
+  "wrapper_declarations": [
+    "H1053Companion.corollary_6_7"
+  ],
+  "prior_source_receipt": "corollary-6-7-local-check-v2.json",
+  "scope": "Native export comparison and six kernel modes on the identical Solution export.",
+  "sandboxed_comparator": "not_run",
+  "resource_limits": {
+    "cpu_hard_cap_percent": 50,
+    "memory_hard_cap_mib": 12288,
+    "peak_commit_mib": 3702.8
+  },
+  "inputs_sha256": {
+    "PublicationFormalization/H1053/MonomialVariableB.lean": "296da5e0d5fbfcdce3fe50390c8166ff00d972efb13029e65f1d0a715473fc74",
+    "VariableBoundChallenge.lean": "cb6adb0563ec8f9f11b8eb3eacd7fa3a2eb440f576b1d1e726b64d693236089a",
+    "VariableBoundSolution.lean": "750b14004cc8ff0ec72b5bdb0dc908ec515c95b409e9ba06e25c6b1d0371dade",
+    "comparator/corollary-6-7.json": "b1f3e4ec9b567cbce3d0e74f4da3d9b0c956b57a4e868bb511fe198d18fd0338",
+    "lake-manifest.json": "78ee72f69d8062e4ac32f6d2aa3975a4accc0ca2576b1cfe9d033134e605247b",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "scripts/check-variable-bound-type-v2.lean": "d299b71f816e899dc812aa668f9ac88d77916620b75060f69022393e009b7199",
+    "scripts/check-variable-bound-type.lean": "b6c8482a841ff3be6819ed253c55e96e9a845d04020bd88dde01c088718b8615",
+    "scripts/comparator_export.py": "9094123e136d10b7b20c3ad037bb760ac18a884cc624946fb606258b25b05c02",
+    "scripts/compare-proof-exports.lean": "5924fbcb0ce65afd80cc075dad7e47576613cd28bb802fe01bb4be6d2a02491a"
+  },
+  "binary_sha256": {
+    "con-leche.exe": "5dc6d10f2608e217464b92fbcf823dbff3fc82f80f2610654da5d0b5f58e8538",
+    "con-ron.exe": "d9cfda21442da3b5151da9387cecf7ab64ff6a82cede8f6689a36ab92d204f74",
+    "lean.exe": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+    "lean4lean.exe": "fd62cbb629b07e0b6a41d1fca2b3fcdfeb69ee6f69055ec891bb0842396011df",
+    "leanchecker-paranoid.exe": "982581199b1b464b227d78eabcd3ff840aa365a15b264afc9a87448eb2b46c37",
+    "leanchecker.exe": "51f6b4098bb0d5b4a4de5c5f8501fac0c53d7236137b3f32d56b7e2717d05853",
+    "leanexport.exe": "9e5cbe27d714a7c16dc3e35881a6a66c871ec4339c1bb15f640f8998aa0ddcc5",
+    "nanoda_bin.exe": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b"
+  },
+  "exports": {
+    "challenge": {
+      "exit_code": 0,
+      "seconds": 4.5,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "leanexport.exe",
+        "VariableBoundChallenge",
+        "--",
+        "Quot",
+        "Quot.mk",
+        "Quot.lift",
+        "Quot.ind",
+        "H1053Companion.corollary_6_7",
+        "propext",
+        "Quot.sound",
+        "Classical.choice",
+        "Nat.add",
+        "Nat.sub",
+        "Nat.mul",
+        "Nat.pow",
+        "Nat.gcd",
+        "Nat.div",
+        "Nat.mod",
+        "Nat.beq",
+        "Nat.ble",
+        "Nat.land",
+        "Nat.lor",
+        "Nat.xor",
+        "Nat.shiftLeft",
+        "Nat.shiftRight",
+        "String.ofList",
+        "Char.ofNat",
+        "List",
+        "eagerReduce",
+        "Nat",
+        "String",
+        "String.mk",
+        "Char",
+        "optParam",
+        "autoParam",
+        "semiOutParam",
+        "outParam",
+        "PublicationFormalization.H1053.F06MixedHilbertSumFormula",
+        "PublicationFormalization.H1053.F06JointRegularHilbertFormula"
+      ],
+      "sha256": "a66861d7baa4721bbb9bb94afb21ad0eee51ada27b0215c4aef182f1f4270ac0",
+      "size_bytes": 35799743
+    },
+    "solution": {
+      "exit_code": 0,
+      "seconds": 8.91,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "leanexport.exe",
+        "VariableBoundSolution",
+        "--",
+        "Quot",
+        "Quot.mk",
+        "Quot.lift",
+        "Quot.ind",
+        "H1053Companion.corollary_6_7",
+        "propext",
+        "Quot.sound",
+        "Classical.choice",
+        "Nat.add",
+        "Nat.sub",
+        "Nat.mul",
+        "Nat.pow",
+        "Nat.gcd",
+        "Nat.div",
+        "Nat.mod",
+        "Nat.beq",
+        "Nat.ble",
+        "Nat.land",
+        "Nat.lor",
+        "Nat.xor",
+        "Nat.shiftLeft",
+        "Nat.shiftRight",
+        "String.ofList",
+        "Char.ofNat",
+        "List",
+        "eagerReduce",
+        "Nat",
+        "String",
+        "String.mk",
+        "Char",
+        "optParam",
+        "autoParam",
+        "semiOutParam",
+        "outParam",
+        "PublicationFormalization.H1053.F06MixedHilbertSumFormula",
+        "PublicationFormalization.H1053.F06JointRegularHilbertFormula"
+      ],
+      "sha256": "9e5199bdc0751e39f4a73a057dbb3deeca7c752716278b5d7023380eb6465e1f",
+      "size_bytes": 173731937
+    }
+  },
+  "local_comparison": {
+    "exit_code": 0,
+    "seconds": 6.28,
+    "log_sha256": "cf75e37b44879234fd85e54b4ebb577370aab5204f0b46d66e2d314da02beb39",
+    "command": [
+      "lean.exe",
+      "--load-dynlib",
+      "libLake_shared.dll",
+      "--run",
+      "scripts/compare-proof-exports.lean",
+      "OUTPUT/challenge.ndjson",
+      "OUTPUT/solution.ndjson",
+      "comparator/corollary-6-7.json"
+    ]
+  },
+  "kernels": {
+    "lean-default": {
+      "exit_code": 0,
+      "seconds": 19.94,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "leanchecker.exe",
+        "--silent",
+        "--from-export",
+        "OUTPUT/solution.ndjson"
+      ]
+    },
+    "lean-paranoid": {
+      "exit_code": 0,
+      "seconds": 24.5,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "leanchecker-paranoid.exe",
+        "--silent",
+        "--from-export",
+        "OUTPUT/solution.ndjson"
+      ]
+    },
+    "lean4lean": {
+      "exit_code": 0,
+      "seconds": 25.73,
+      "log_sha256": "3290da97c54276e4849c8014df964d475cf7145dee1c9a017e2e20cba4e8d68a",
+      "command": [
+        "lean4lean.exe",
+        "--import",
+        "OUTPUT/solution.ndjson"
+      ]
+    },
+    "nanoda": {
+      "exit_code": 0,
+      "seconds": 11.25,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "nanoda_bin.exe",
+        "OUTPUT/nanoda.json"
+      ]
+    },
+    "con-leche": {
+      "exit_code": 0,
+      "seconds": 8.2,
+      "log_sha256": "9d64ed9f80e032aa089ef4f5ca6aa0d3dcbad79f56e32f2e5cfd6ac2592485ec",
+      "command": [
+        "con-leche.exe",
+        "OUTPUT/solution.ndjson"
+      ]
+    },
+    "con-ron": {
+      "exit_code": 0,
+      "seconds": 10.92,
+      "log_sha256": "9a07ab3162310cb54bc4c5f8bd539a5093bf367ba4d3b527c06cb5cb24b6d36c",
+      "command": [
+        "con-ron.exe",
+        "OUTPUT/solution.ndjson"
+      ]
+    }
+  },
+  "source_builds": {
+    "challenge-build": {
+      "exit_code": 0,
+      "seconds": 6.16,
+      "log_sha256": "fbe52d6c7841859af0b750cc3e394cb4d8855bd36855927542eb4f3e82b0060c",
+      "command": [
+        "lean.exe",
+        "--root=.",
+        "-j",
+        "1",
+        "--trust=0",
+        "-o",
+        "OUTPUT/VariableBoundChallenge.olean",
+        "VariableBoundChallenge.lean"
+      ]
+    },
+    "solution-build": {
+      "exit_code": 0,
+      "seconds": 7.24,
+      "log_sha256": "479a1e3133d3626c1b0612fcb8114e468e4b65be8f52037cfa217321604e6eb4",
+      "command": [
+        "lean.exe",
+        "--root=.",
+        "-j",
+        "1",
+        "--trust=0",
+        "-o",
+        "OUTPUT/VariableBoundSolution.olean",
+        "VariableBoundSolution.lean"
+      ]
+    }
+  },
+  "run": {
+    "exit_code": 0,
+    "sha256": "2ff566108ed6dd548c7941d78d753ca193298eac7e0918c76babda7e24bdd3d9",
+    "log": "logs/corollary-6-7-native-proof-replay.log"
+  },
+  "published_declarations": [
+    "PublicationFormalization.H1053.h1053MonomialVariableB_T1"
+  ]
+}

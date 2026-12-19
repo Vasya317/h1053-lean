@@ -1,0 +1,53 @@
+{
+  "schema": "h1053-theorem-1-2-no-ir-export-v1",
+  "date": "2026-12-16",
+  "platform": "Windows",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "export_format": "3.1.0",
+  "baseline_attempt": "theorem-1-2-export-attempt-v1.json",
+  "method": "Lean.importModules with public, server and private object parts, followed by LeanExport.Basic.dumpEnv. Compiler IR is omitted for the designated H1053 modules only.",
+  "verified_members_manifest_sha256": "2cf1c724a161bdf496f56cc16b8f30745ce594386ba9f50143e36212a9016316",
+  "artifacts_entries": 173806,
+  "probe_sha256": {
+    "export_without_ir.lean": "760b578be26d0ac2257f3c89deb0f21ec7990ddd47d7119b6937cf8bab813101",
+    "run_export_without_ir.py": "82a5c8edb2fc9adef3d078976cf70c32660b83006d08a030d0b17abf88beea15"
+  },
+  "command": ["lean", "-j1", "--trust=0", "--run", "export_without_ir.lean", "<artifact-index>", "<comparison-module>", "<exact-comparator-targets>"],
+  "config": "comparator/archived/mixed-b9.json",
+  "challenge": {
+    "exit_code": 0,
+    "size_bytes": 35706541,
+    "sha256": "6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c",
+    "matches_stock_export": true,
+    "memory_cap_mib": 8192,
+    "peak_job_commit_mib": 5488.7,
+    "raw_log_sha256": "c273379cdde9ee3079cd7b913749c4825dd7671ca13304c42070dfecf66ded11"
+  },
+  "solution": {
+    "exit_code": 1,
+    "size_bytes": 0,
+    "memory_cap_mib": 24576,
+    "peak_job_commit_mib": 24576.0,
+    "peak_sampled_working_set_mib": 3869.5,
+    "diagnostic": "failed to read file",
+    "file": "PublicationFormalization/H1053/H1053ArchiveB9u5Case069SharedRowR20008To0015.olean.private",
+    "file_follow_up_bytes": 114360,
+    "file_follow_up_sha256": "bc0eb32903e214423afea2b3401309e77cb8a52fb0fbf585cc8c434d04180601",
+    "file_follow_up_matches_pinned_member": true,
+    "raw_log_sha256": "347f0275fbc2e5d5d99c96dd14ec8c1a9a14279c7e5db9bdfccb4a9089eb8bd7"
+  },
+  "cpu_hard_cap_percent": 50,
+  "comparison": "not_run",
+  "comparator": "not_run",
+  "kernel_replay": "not_run",
+  "run": {
+    "exit_code": 1,
+    "log": "logs/theorem-1-2-no-ir-export-v1.log",
+    "sha256": "d818c22f1d51813013168164a54c174fdd106d3e18ea75279f647e150f8cdbd4",
+    "inputs_sha256": {
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "comparator/archived/mixed-b9.json": "9dc5003de4cfd6c79a23c491bebe2bf2b204adeb1aa42c036b976baf2a52c7b9"
+    }
+  }
+}

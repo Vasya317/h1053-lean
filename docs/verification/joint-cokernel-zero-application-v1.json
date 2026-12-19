@@ -1,0 +1,52 @@
+{
+  "schema": "h1053-bound-reader-application-v1",
+  "results": [
+    "Proposition 8.2"
+  ],
+  "scope": "Zero quotient product rank forces each joint multiplication map on a fixed tuple to vanish.",
+  "source": "examples/consumer/ImportJointCokernel.lean",
+  "applied_declaration": "PublicationFormalization.H1053.h1053FixedCokernel_jointProposition",
+  "consequence": "jointMapsVanishAtRankZero",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "examples/consumer/ImportJointCokernel.lean"
+  ],
+  "proof_object_provenance": {
+    "stage": "h1053-16-proof-graph-cokernel-combined-v43-s17-r2-pinned-v1",
+    "plan_sha256": "8EABF17E39B6FEEE6530B7649BEEFA8E1695B5BFAAB29F91D1C6DD93030D0FB8",
+    "receipts": [
+      [
+        "FixedCokernelJointProposition",
+        "602BDD093F4A3C2AD91B9AE8E8354AC13D5C8F06DE03163AC5A76F7AEF9C2873",
+        "F801A906F571C23119858F1AC7394FD899364867905B6D65E952377D9453CD27"
+      ]
+    ],
+    "terminal_manifest_sha256": "AB4FA8C579402C17798FE009A17C38CF776ACFA226CCB9FF349BB773A6C674F3",
+    "closure_members": 72
+  },
+  "resource_limits": {
+    "cpu_percent": 50,
+    "memory_mib": 4096
+  },
+  "peak_job_commit_mib": 2759.1,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/joint-cokernel-zero-application-v1.log",
+    "sha256": "5b604968a5b291d8af01f0a43c6822786bd79868768223e19073a0adbbb37199",
+    "original_log_sha256": "1a1f488e24706bd8eafb882a2baeb72bc70a89a745d2e6aac13d1b48c6fd6e28",
+    "inputs_sha256": {
+      "docs/verification/retained-root-imports-v2.json": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+      "examples/consumer/ImportJointCokernel.lean": "d15791f59fa8c5f2bc27457a2b80ed5bba859ce0c513142197f384cb45dc3477"
+    }
+  }
+}

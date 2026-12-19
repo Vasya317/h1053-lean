@@ -1,0 +1,52 @@
+{
+  "schema": "h1053-bound-reader-application-v1",
+  "results": [
+    "Theorem 9.7"
+  ],
+  "scope": "Degree-83 quotient dimension 3721 at offsets 6 and 5, assuming the two-step profile, stated dimensions and positivity.",
+  "source": "examples/consumer/ImportTwoStepProfile.lean",
+  "applied_declaration": "PublicationFormalization.H1053.h1053ProfileAlpha_manuscript",
+  "consequence": "twoStepDegree83",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "runtime": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "examples/consumer/ImportTwoStepProfile.lean"
+  ],
+  "proof_object_provenance": {
+    "stage": "h1053-profile-alpha-v24-pinned-v1",
+    "plan_sha256": "3EAA34C80A794F55F0EE3061C2D611560D04A0EBEFCEF1B5FB2D1C7AA4270604",
+    "receipts": [
+      [
+        "ProfileAlphaSeries",
+        "829387E1E397F89DBF4FADF9C566FF7EB138CD06F17856FAF3FABDFE5665D800",
+        "DEDD2AD601B69F33127D0D628DA895B4810E48AF3EB7CCAA6C623C4D5F93301B"
+      ]
+    ],
+    "terminal_manifest_sha256": "96D693C0CE88E23BBEDE0A7EF421EE33C88713DA479642099EA3E33DB899033A",
+    "closure_members": 870
+  },
+  "resource_limits": {
+    "cpu_percent": 50,
+    "memory_mib": 4096
+  },
+  "peak_job_commit_mib": 3113.8,
+  "run": {
+    "exit_code": 0,
+    "log": "logs/two-step-degree83-application-v1.log",
+    "sha256": "11f4fb3c7c6e361daa279d9c85668dfc5e1059c55a672e9f933a75177aded1ba",
+    "original_log_sha256": "d61b6f0cef528a81bc8ea38708a419ec7d1c867d12c365df04e99c053479a2de",
+    "inputs_sha256": {
+      "docs/verification/retained-root-imports-v2.json": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+      "examples/consumer/ImportTwoStepProfile.lean": "1b664e3e6edbd96d480c9684b59a9da0693d3dd8a3c51a571e8a3239fc4ed21e"
+    }
+  }
+}

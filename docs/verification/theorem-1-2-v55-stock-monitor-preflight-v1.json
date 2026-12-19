@@ -1,0 +1,18 @@
+{
+  "schema": "h1053-stock-comparator-monitor-v1",
+  "scope": "Read-only Linux uprobe counters; unchanged checker and Comparator command",
+  "assembly_sha256": "36dfd8c8b268688433bba4caa21415abaab36772a095808220b7bca9450c396b",
+  "original_seed_sha256": "bf4813eaa5e84c901d1fb35839b131629e2e51c21f7ead9f231fcb445c79937b",
+  "monitored_seed_sha256": "8b032f34afb2fb0f5a0dc0be5684dd2a15ba6ea3c4a3c1cce4850536ad9961de",
+  "original_preflight_sha256": "9f64b17a8af2b7de70e987176e7e7066ce868d51d1dd76f81b808cebd1ad907f",
+  "monitored_preflight_sha256": "aa2d2af404214e96a1849ac8cd82090de2a134774d0bf6f221709231284bbfa0",
+  "monitor_script_sha256": "612552e55fe4940cdb02a36a397abfabb06e31edd73dc989d46e458084c8eca9",
+  "checker_sha256": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798",
+  "library_sha256": "e2c403b411497bbc325d0a26bf57ba0132271750bf6d84e32cd61a9db4777252",
+  "expected_additions": 2787556,
+  "probe_offsets": {
+    "replay": "0x992ec50",
+    "kernel": "0x9a34740"
+  },
+  "counter_smoke_sha256": "1222f1abec7fce28c2372b720dc78b0bb99a18224cb6bbad49bd540512497bdc"
+}

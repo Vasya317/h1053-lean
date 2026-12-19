@@ -75,6 +75,39 @@ incidences gives one mixed minor of the required size. Its nonvanishing
 open intersects the first-group open at that point, yielding the common
 open for both ranks.
 
+## A specialization with both ranks computed
+
+Take a monomial complete intersection with three fifth powers and eighteen ninth powers.
+Then the socle degree is 156. In degree 150, the group of four forms has rank 7084, and
+adjoining five forms raises the rank to 8239 and leaves quotient dimension 221928.
+The [specialization check](verification/theorem-9-11-specialization-v1.json)
+reconstructs multiplication in the monomial quotient from the fixed rational
+coefficients. The first map has four sets of degree-three multipliers, each
+of dimension 1771. The second group adds five sets of degree-two multipliers,
+each of dimension 231. The check finds a unit triangular minor in the first
+map and a unit triangular minor in the combined map. Their sizes give the
+maximal ranks 7084 and 8239. The added rank modulo the first image is 1155.
+Subtracting 8239 from the target dimension 230167 gives 221928.
+
+The base ideal has generators of degree five and nine. Below degree five its
+graded pieces vanish. Through degree eight the ideal is the direct sum of
+the multiples of the three fifth powers, since no monomial of those degrees
+can be divisible by two of them. The common annihilator of the coordinate
+variables is spanned by the top monomial of degree 156. These facts give
+the required early dimensions and socle for the fixed base.
+
+With the same monomial bases, the entries of each multiplication map
+are linear in the form coefficients. The product of the two identified
+minors defines a rank open and evaluates to 1 at the explicit tuple.
+Thus the first-group rank premise and both maximal ranks hold on this open.
+Run the [coefficient and minor replay](../examples/witnesses/README.md#replay-the-two-late-degrees).
+
+The [Lean reader](../examples/consumer/ImportTwoLateWitness.lean) specializes
+both published declarations to these dimensions. It takes the base profile,
+first-group rank and dimensions as hypotheses. The
+[application receipt](verification/theorem-9-11-degree150-application-v1.json)
+records the run and its exact source and archive closure.
+
 ## Conditional numerical example
 
 At $u=5$, $h_3=1771$ and $h_4=10626$ because $I_3=I_4=0$.
@@ -104,15 +137,17 @@ first-group rank premises and equality of Hilbert functions hold.
 | Both ranks on one open | [`h1053TwoLateManuscript_both_ranks_coefficient_open`](lean-sources/PublicationFormalization/H1053/ConditionalTwoSharedOpenR5.lean#L120) takes the same premise as `hfirst`. It matches the coefficient coordinates and intersects the appropriate two nonvanishing loci. |
 | Two fixed bases | [`h1053TwoLatePairedManuscript`](lean-sources/PublicationFormalization/H1053/ConditionalTwoPairedManuscript.lean#L70) takes equality of the full Hilbert functions as `hHilbert` and takes a first-group rank premise on each base. |
 
+The [second-adjunction predicate](lean-sources/PublicationFormalization/H1053/ConditionalTwoSecondOpen.lean#L19) gives the rank condition used by the paired formal target.
+
 The Lean sources let `s` denote $N$ and the notation `q(J,u)` denote
 the degree-$u$ quotient dimension. In the paper's Gorenstein setting it
 equals the dimension in degree $N-u$. The expression
-`h1053LateGroupWidth J 9 u` uses degree $9-u$ when $u\le9$ and zero
+[`h1053LateGroupWidth J 9 u`](lean-sources/PublicationFormalization/H1053/ConditionalTwoManuscriptTheorem.lean#L22) uses degree $9-u$ when $u\le9$ and zero
 otherwise. The label `hsecond` in the mixed-rank declaration refers to
 the group indexed second in the formal family, namely the paper's
-first-stage group of degree $N-9$. The archived signatures above use
-the premises displayed in their source files. This guide applies them
-under the assumptions of the published paper.
+first-stage group of degree $N-9$. The shared-open Lean declaration assumes an infinite field and allows
+an empty additional group. The paper's characteristic-zero field and
+positive group size $a\ge1$ give the corresponding specialization.
 
 ## Corollary 9.12: compare two bases
 
@@ -125,6 +160,29 @@ its own coefficient space and open locus.
 
 Use the [paper-to-Lean map](RESULTS.md) for all coordinates and the
 [archive restore route](REPRODUCE.md) for the corresponding dependencies.
+
+### A paired-base specialization in degree 150
+
+Take the pure-power ideal from the degree-150 example as $J$. Form $J'$
+by the graded rational substitution $x_0\mapsto x_0+x_1$ that fixes the
+other variables. Its inverse sends $x_0$ to $x_0-x_1$. The ideals are
+distinct because $(x_0+x_1)^5$ has coefficient 5 at $x_0^4x_1$,
+a monomial that survives modulo $J$.
+
+The substitution induces an isomorphism on every graded piece. This
+gives the full equality required by `hHilbert`, including dimension 1
+in degree zero. Apply the same substitution to the nine fixed late forms.
+The images of the source and target monomial bases are bases on $J'$.
+In these transported bases the multiplication matrices have exactly the
+same entries. The first-group and joint ranks are therefore 7084 and
+8239 on both bases, and both quotients have dimension 221928 in
+degree 150. The nonzero minors give a rank open on each base.
+
+The [paired specialization check](verification/corollary-9-12-specialization-v1.json)
+expands every transported generator and late form over the rationals
+and checks the inverse substitution. The separate Lean application
+uses the full equality of Hilbert functions and both first-rank
+premises explicitly.
 
 ## Apply the conditional result in Lean
 
@@ -141,6 +199,7 @@ python -B scripts/restore.py .restore/h1053 --lean
 python -B scripts/verify.py --full-project .restore/h1053/lean --bootstrap --result "Theorem 9.11"
 cd .restore/h1053/lean
 lake env lean ../../../examples/consumer/ImportTwoLateDegrees.lean
+lake env lean -j 1 --trust=0 -DwarningAsError=true ../../../examples/consumer/ImportTwoLateWitness.lean
 ```
 
 The [local application receipt](verification/reader-applications-v1.json)

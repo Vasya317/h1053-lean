@@ -1,0 +1,82 @@
+{
+  "schema": "h1053-v55-leck-partitioned-replay-v1",
+  "status": "accepted",
+  "scope": "Independent Leck replay of every group of the exact ordered full Solution export via two disjoint verified group sets, with the separate exact type, definition and permitted-axiom comparisons.",
+  "verification_route": "independent_leck_with_exact_pair_comparison",
+  "exports": {
+    "challenge": {
+      "size_bytes": 35706541,
+      "sha256": "6cb88d9925dde70cc6c67dc133c97aa02bd4e1b50f16acb7ef31eea85dbe439c"
+    },
+    "solution": {
+      "size_bytes": 19649257335,
+      "sha256": "220732792d556fa85b18a13de8bfc02eebb0a384c328244872119b76cd93d5b1"
+    }
+  },
+  "checker_solution": {
+    "size_bytes": 19649257335,
+    "sha256": "461a00c445d50684a9a8ba7e2a0057bb8e9497468a39ba84c56b5c87c1452287"
+  },
+  "ordering_sha256": "a3296144cd11a3301375ac9538943ad7d0b846009915b9ac492067af4d57fc66",
+  "supporting_evidence": {
+    "theorem-1-2-v55-repaired-definition-closure-v2.json": "0c64f803aedf7668f7535c7af8f92054826612ef8051e730d16457e2a2408457",
+    "theorem-1-2-v55-repaired-solution-axioms-v2.json": "76b5440f8e1b11b9ab7d5cce84ffa26e963768e1e411c00835304972e30775a2",
+    "theorem-1-2-v55-leck-ordering-reproduction-v1.json": "01cf8dabaafd7e0dee27ba62203447be3c952eee98bdf62a1a7159e6b63c793a"
+  },
+  "coverage": {
+    "groups": 2787559,
+    "original_completed": 2761516,
+    "selected_completed": 26043
+  },
+  "partitioned_evidence": {
+    "selection_receipt": {
+      "path": "theorem-1-2-leck-selection-v1.json",
+      "sha256": "833e4b495c2dd855a1b80de2af99d046dafd1d884eba2bfa18fa8cc3a55d6aa9"
+    },
+    "selection_ids": {
+      "path": "theorem-1-2-leck-selected-groups-v1.txt",
+      "sha256": "8d3aa06646e5850307742a48a3801de42e88afcf9baef0d36a91185038dca74d"
+    },
+    "selected_build": {
+      "path": "theorem-1-2-leck-selected-build-v1.json",
+      "sha256": "ad768710324cc2f0c06493803af6678a533d4ac89cc5530d951b80334098546b"
+    },
+    "source_audit": {
+      "path": "theorem-1-2-leck-selected-source-audit-v1.json",
+      "sha256": "5ce97269c719ec02d76f9f14ea6848a2a92593ff55b5ea1e8cdda4cb7ca77481"
+    },
+    "original_scheduler": {
+      "path": "theorem-1-2-leck-original-scheduler-v1.json",
+      "sha256": "fface593e81ab5a461a2dd299db04f4bf7616d3a0d109233631b063193dd5c67"
+    },
+    "controls": {
+      "path": "theorem-1-2-leck-selected-controls-v1.json",
+      "sha256": "f6b9bafb3b54cf969ee453a8ea04e5cb8cda4c95fe46a0fad0c05c3402a2b805"
+    },
+    "selected_run": {
+      "path": "theorem-1-2-leck-selected-run-v1.json",
+      "sha256": "724082fb205084282213c7f698de0cb4a53d1a34f8056301444ac2cd18450f1b"
+    },
+    "terminal_log": {
+      "path": "logs/theorem-1-2-leck-selected-terminal-v1.log",
+      "sha256": "8c41dfe4031b0478accd20ffecaddaa3b5910154f0de9dc0b89172a167effe56"
+    }
+  },
+  "original_trace": {
+    "file": "h1053-theorem-1-2-leck-original-prefix-v1.log.gz",
+    "sha256": "93d03fdf525884ce7f1a2b8b090d83d1a2d91854c1f85c33909d4248d894d7e4",
+    "compressed_sha256": "ae6e1c14e076cfa75ba008a2282a350ff0628ec40b92ead28029a43940f5986b",
+    "compressed_bytes": 27552879
+  },
+  "selected_trace": {
+    "file": "h1053-theorem-1-2-leck-selected-trace-v1.log.gz",
+    "sha256": "a466f6feea6b2d0c9d2c3648b3bab176644403f46000e5d635e1cf168dea81fa",
+    "compressed_sha256": "b5bc13fe5009433cc21d8ffbeb43f91cb71846f4b905ff0cfadd2badab82fa9a",
+    "compressed_bytes": 416842
+  },
+  "control_archive": {
+    "file": "h1053-theorem-1-2-leck-selected-controls-v1.tar.gz",
+    "compressed_bytes": 375093,
+    "compressed_sha256": "430ee8d0b53e0b928565925cd55ffef67cbe48e1f2d0bfa76dafc9be7af58e6a"
+  }
+}

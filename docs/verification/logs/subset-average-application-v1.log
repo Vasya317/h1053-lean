@@ -1,0 +1,27 @@
+Waiting for the shared Lean resource slot
+Windows hard caps active: CPU 50%, committed job memory 4096 MiB
+{
+  "published_declaration": "PublicationFormalization.H1053.h1053SubsetAverageAndLefschetzR2",
+  "root_receipt_sha256": "91f3dcbf2c1c03135b1dc9885a27f73fabe85468fbd3b1c8a4a7b2e9ade0d7a4",
+  "verified_closure": {
+    "stage": "h1053-00-subset-average-v27-r2-pinned-v1",
+    "plan_sha256": "86117BF3781D374261207B9237E7D5613C1E2D73FA19AF835507EA5FC218BFEC",
+    "receipts": [
+      [
+        "SubsetAverageManuscriptR2",
+        "EC58AD387B705F2C979B60E4AFCC10E004A4B9241AEEF277A048DBDE28CBA5BD",
+        "A70C522892236931200AA08ED67C40C4523120A8EB598EEB3D33562C92BD7F4E"
+      ]
+    ],
+    "terminal_manifest_sha256": "9E5E7D553FBC0B2FB18F0CD41E6D1ADEDA91C06ABE1855F0919F078119CD6D60",
+    "closure_members": 254
+  },
+  "example_sha256": "e6778ec5f492a0ef8c39808207392f2fc7722a97bc7e2d55b7cdcf60e8b94c33"
+}
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lean -j 1 --trust=0 -DwarningAsError=true examples/consumer/ImportSubsetAverage.lean
+'_private.examples.consumer.ImportSubsetAverage.0.H1053Consumer.centeredSingletonAverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: centeredSingletonAverage; source SHA-256 e6778ec5f492a0ef8c39808207392f2fc7722a97bc7e2d55b7cdcf60e8b94c33
+Peak sampled working-set sum: 838.6 MiB; Windows job memory peak counter: 2880.7 MiB
