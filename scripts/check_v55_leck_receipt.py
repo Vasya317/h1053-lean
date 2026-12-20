@@ -134,20 +134,23 @@ def main():
     parser.add_argument("--trace", type=Path)
     parser.add_argument("--original-trace", type=Path)
     parser.add_argument("--selected-trace", type=Path)
+    parser.add_argument("--controls", type=Path)
     args = parser.parse_args()
+    partitioned_args = (args.original_trace, args.selected_trace, args.controls)
+    if any(partitioned_args) and (not all(partitioned_args) or args.trace):
+        parser.error("Provide both partitioned traces and --controls, or a single full trace")
     receipt = verify_receipt(args.receipt, verify_v55_repaired_exports(args.repaired_receipt))
-    print("PASS: independent Leck receipt and exact repaired export binding")
-    if args.original_trace or args.selected_trace:
-        if not (args.original_trace and args.selected_trace) or args.trace:
-            parser.error("Provide both partitioned traces, or a single full trace")
+    if all(partitioned_args):
         if receipt["schema"] != "h1053-v55-leck-partitioned-replay-v1":
             parser.error("This receipt describes a single whole-export replay")
-        verify_trace_assets(receipt, args.receipt.parent, args.original_trace, args.selected_trace)
+        verify_trace_assets(receipt, args.receipt.parent, args.original_trace, args.selected_trace, args.controls)
+        print(f"PASS_UNION: {GROUPS}/{GROUPS} groups verified")
     elif args.trace:
         if receipt["schema"] != "h1053-v55-leck-full-replay-v1":
             parser.error("This receipt requires both partitioned traces")
         verify_trace(args.trace, receipt)
-
+    else:
+        print("PASS_RECEIPT_ONLY: Raw trace coverage was not evaluated.")
 
 if __name__ == "__main__":
     main()

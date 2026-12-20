@@ -1,7 +1,7 @@
 {
   "schema": "h1053-evidence-matrix-v1",
   "manuscript_statement_check": "verification/manuscript-statement-text-v1.json",
-  "local_browser_check": "verification/browser-local-acceptance-v2.json",
+  "local_browser_check": "verification/browser-local-acceptance-v3.json",
   "expanded_compact_build_attempts": "verification/compact-expanded-attempts-v1.json",
   "compact_boundary_attempt": "verification/compact-boundary-synchronous-v1.json",
   "compact_boundary_allocator_attempt": "verification/compact-boundary-allocator-v1.json",
@@ -17,6 +17,7 @@
     "independent_challenges": 15,
     "negative_controls": 15,
     "paired_exports": 15,
+    "distinct_export_pairs": 14,
     "definition_closures": 15,
     "sandboxed_comparator": 14,
     "independent_leck_acceptances": 1,

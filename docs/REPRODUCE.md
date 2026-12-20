@@ -344,7 +344,10 @@ directly from the original archive member.
 
 Choose a disk-backed temporary directory with space for both the original and
 restored members (about 36.7 GiB combined, plus filesystem overhead). The
-compressed archive occupies another 4,596,169,621 bytes wherever it is stored.
+ordering step requires space for a further 19,649,257,335-byte output,
+temporary declaration data and filesystem overhead. Use a filesystem
+supporting hard links. Budget separately for compressed transfer files;
+the joined archive occupies another 4,596,169,621 bytes.
 
 If using the nine numbered transfer parts, put all nine files in a directory
 named `parts`. Copy the
@@ -431,13 +434,17 @@ python -B scripts/check_v55_leck_receipt.py \
   docs/verification/theorem-1-2-v55-leck-partitioned-replay-v1.json \
   docs/verification/theorem-1-2-v55-repaired-exports-v2.json \
   --original-trace h1053-theorem-1-2-leck-original-prefix-v1.log.gz \
-  --selected-trace h1053-theorem-1-2-leck-selected-trace-v1.log.gz
+  --selected-trace h1053-theorem-1-2-leck-selected-trace-v1.log.gz \
+  --controls h1053-theorem-1-2-leck-selected-controls-v1.tar.gz
 ```
 
 The verifier reconstructs the original successful group set from the raw
 prefix, checks that the roster is its exact complement, and checks every
 start and successful completion in the selected trace. The union must
-contain all 2,787,559 groups exactly once.
+contain all 2,787,559 accepted groups exactly once. The raw traces overlap
+at the conservative boundary starts. The command also verifies the control
+archive size and SHA-256. Receipt-only and prefix-only checks report their
+limited scope explicitly; only the full union check emits PASS_UNION.
 
 For a new selected-group replay, obtain the source archive contained in
 the official [Leck v0.5.6 release](https://github.com/Goldbach-Proofs/leck/releases/tag/v0.5.6).
@@ -462,7 +469,20 @@ LECK_KERNEL_TRACE=1 LECK_KERNEL_STATS=1 LECK_KERNEL_BIGINT_MIB=12288 \
   /absolute/path/to/ORDERED/solution.ndjson > selected-replay.log 2>&1
 ```
 
-The selected check must exit zero with 26,043 unique completion markers.
+Require exit code zero, then validate every selected start and completion,
+the exact roster and the terminal count:
+
+```sh
+python -B "$COMPANION/scripts/check_leck_partitioned_trace.py" \
+  "$COMPANION/docs/verification/theorem-1-2-leck-selection-v1.json" \
+  /absolute/path/to/h1053-theorem-1-2-leck-original-prefix-v1.log.gz \
+  "$COMPANION/docs/verification/theorem-1-2-leck-selected-groups-v1.txt" \
+  --fresh-trace selected-replay.log
+```
+
+This checks the new trace structure against the original roster. A fresh
+run must separately retain the checker and ordered-input hashes, exit code,
+and control results.
 On Windows, use the corresponding executable and environment variables
 in PowerShell. The exact reference Windows build uses the GNU toolchain,
 LLVM-MinGW and the release-profile flags recorded in the build receipt.
@@ -626,9 +646,12 @@ The recorded inventory expects 2,787,556 additions from Lean4Lean,
 declarations from NanoDa. The stock Lean modes report their terminal
 kernel verdict. Every accepted replay must also preserve the exact input
 hashes. The [verification matrix](VERIFICATION.md#evidence-theorem-12)
-reports the actual terminal status for each checker. Public transcripts
+reports the retained accepted verdicts and separates expected inventory
+counts from independently completed replay evidence. Public transcripts
 use portable paths and UTF-8; their receipts retain the SHA-256 of the
 original local transcript as well as that of the reader-visible copy.
+
+### Supplemental two-late kernel replays
 
 For the [supplemental Theorem 9.11 and Corollary 9.12 replay](verification/two-late-newer-kernels-v1.json),
 verify each pair with its original receipt and use the exact con-leche and

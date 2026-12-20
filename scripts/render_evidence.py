@@ -999,10 +999,14 @@ def catalogue():
                 },
             }
         )
-    browser_path = "verification/browser-local-acceptance-v2.json"
+    browser_path = "verification/browser-local-acceptance-v3.json"
     browser_check = json.loads((docs / browser_path).read_bytes())
     browser_late = browser_check["observed"]["certified_two_late_degrees"]
-    if (browser_check["schema"] != "h1053-browser-local-acceptance-v2"
+    if (browser_check["schema"] != "h1053-browser-local-acceptance-v3"
+            or browser_check["previous_receipt"]["sha256"] != sha(docs / "verification/browser-local-acceptance-v2.json")
+            or browser_late["input_invalidation"] != {"changed_layer": 5, "prior_theorem_results_removed": True,
+                "prior_series_hidden": True, "prior_layer_summary_hidden": True, "manual_rank_unchecked": True,
+                "recalculation_message": "Inputs changed. Recalculate to evaluate the theorems."}
             or browser_check["status"] != "passed_local_browser_checks"
             or (browser_late["first_group_rank"], browser_late["combined_rank"],
                 browser_late["quotient_dimension"], browser_late["degree"])
@@ -1030,11 +1034,19 @@ def catalogue():
 def comparison_coverage(declarations):
     targets = [row for row in declarations.values() if "comparison_targets" in row]
     six_mode_targets = [row for row in targets if row["comparator"]["state"] != "independent_pair_comparison"]
+    pairs = set()
+    for row in targets:
+        proof_export = row["proof_export"]
+        if proof_export["state"] == "paired_exports":
+            receipt = json.loads((ROOT / "docs" / proof_export["evidence"]).read_bytes())
+            exports = receipt.get("exports", receipt.get("theorem_1_1_exports"))
+            pairs.add((exports["challenge"]["sha256"], exports["solution"]["sha256"]))
     return {
         "target_declarations": len(targets),
         "independent_challenges": sum("challenge_independence" in row for row in targets),
         "negative_controls": sum(row["negative_control"]["state"] == "lean_type_check" for row in targets),
         "paired_exports": sum(row["proof_export"]["state"] == "paired_exports" for row in targets),
+        "distinct_export_pairs": len(pairs),
         "definition_closures": sum("definition_dependency_comparison" in row for row in targets),
         "sandboxed_comparator": sum(row["comparator"]["state"] in {"hosted_exports", "sandboxed_comparator"} for row in targets),
         "independent_leck_acceptances": sum("independent_leck_evidence" in row["kernel_replay"] for row in targets),
@@ -1386,14 +1398,16 @@ def render(data):
         "checked transitive first-party imports, and each pinned export contains its",
         "configured wrapper without the corresponding published proof name.",
         f"Recorded comparisons cover {coverage['negative_controls']}/{total} negative controls, "
-        f"{coverage['paired_exports']}/{total} export pairs, "
+        f"{coverage['paired_exports']}/{total} targets with paired exports, "
         f"{coverage['definition_closures']}/{total} definition closures.",
+        f"There are {coverage['distinct_export_pairs']} distinct Challenge/Solution export pairs. "
+        "The shared-rank declaration of Theorem 9.11 and Corollary 9.12 share one pair.",
         f"The sandboxed Comparator route covers {coverage['sandboxed_comparator']}/{native_route_total} assigned targets.",
-        f"The six-mode route records these full-export acceptances: {kernel_acceptances}.",
+        f"The six-mode route records {sum(coverage['six_mode_route_acceptances'].values())} accepted target-mode combinations: {kernel_acceptances}.",
         *([
             f"Theorem 1.2 has a separate [independent Leck route]({leck_evidence}) "
             "with the exact paired comparison and a full kernel acceptance.",
-            f"At least one full kernel has accepted {coverage['at_least_one_full_kernel']}/{total} targets."
+            f"All {coverage['at_least_one_full_kernel']} comparison targets have complete kernel coverage through their assigned verification routes."
         ] if coverage.get("independent_leck_acceptances") else []),
         "",
         "The [definition-dependency check](verification/definition-dependency-comparison-v1.json)",

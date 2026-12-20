@@ -194,6 +194,14 @@ function displaySeries(values, applicable) {
   chart(h, coefficients, truncated, firstNonpositive);
 }
 
+function invalidateResults(message) {
+  byId("result-summary").textContent = message;
+  byId("theorem-results").replaceChildren();
+  byId("series-summary").textContent = "";
+  byId("layer-summary").hidden = true;
+  byId("series-output").hidden = true;
+}
+
 function evaluate() {
   try {
     const values = input();
@@ -201,11 +209,7 @@ function evaluate() {
     displaySeries(values, theoremRows(evaluateTheorems(values)));
   } catch (error) {
     byId("input-error").textContent = error.message;
-    byId("result-summary").textContent = "Correct the input to evaluate the theorems.";
-    byId("theorem-results").replaceChildren();
-    byId("series-summary").textContent = "";
-    byId("layer-summary").hidden = true;
-    byId("series-output").hidden = true;
+    invalidateResults("Correct the input to evaluate the theorems.");
   }
 }
 
@@ -244,7 +248,7 @@ form.addEventListener("submit", (event) => {
 form.addEventListener("input", (event) => {
   const id = event.target.id;
   if (RANK_PREMISE_FIELDS.has(id)) byId("firstRank").checked = false;
-  if (id === "firstRank" || RANK_PREMISE_FIELDS.has(id)) byId("layer-summary").hidden = true;
+  invalidateResults("Inputs changed. Recalculate to evaluate the theorems.");
 });
 byId("base").addEventListener("change", showBase);
 showBase();

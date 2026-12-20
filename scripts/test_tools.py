@@ -228,6 +228,7 @@ class IndexTests(unittest.TestCase):
         self.assertEqual(mixed["statement_comparison"]["state"], "exported_wrapper_match")
         self.assertEqual(mixed["definition_dependency_comparison"]["state"], "definition_closure")
         self.assertEqual(data["comparison_coverage"]["paired_exports"], 15)
+        self.assertEqual(data["comparison_coverage"]["distinct_export_pairs"], 14)
         self.assertEqual(data["comparison_coverage"]["definition_closures"], 15)
         self.assertEqual((docs / "VERIFICATION.md").read_text(encoding="utf-8"), render_evidence(data))
         machine = docs / "verification" / "result-evidence-v1.json"

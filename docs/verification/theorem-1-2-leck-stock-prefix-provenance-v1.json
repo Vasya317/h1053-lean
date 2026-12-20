@@ -1,0 +1,34 @@
+{
+  "schema": "h1053-leck-stock-prefix-provenance-v1",
+  "scope": "Provenance of completed-group evidence from the original stock invocation. Its whole-export exit was unaccepted.",
+  "terminal_record_sha256": "74eb78ed56db7e7cfef8008ea28aacf284ae428660415b9dcba6cc9a2b4edf2d",
+  "tool": "leck-kernel 0.5.0",
+  "commit": "091210930832fdd5ee3df20ffb74b290037abb38",
+  "command": [
+    "leck-kernel.exe",
+    "-j",
+    "28",
+    "--stats",
+    "solution.ndjson"
+  ],
+  "environment": {
+    "LECK_KERNEL_TRACE": "1"
+  },
+  "workers": 28,
+  "binary_sha256": "6f7afccc7e558a70b6e93ac1c8d21252eb9f80a0deb69ebae5544612ddb66188",
+  "scheduler_source_sha256": "675ac87c8195e00431186c96485636cd473b635e2cf5706163a9d1114489216e",
+  "ordered_input": {
+    "size_bytes": 19649257335,
+    "sha256": "461a00c445d50684a9a8ba7e2a0057bb8e9497468a39ba84c56b5c87c1452287"
+  },
+  "input_binding": "windows_read_share_and_sha256",
+  "sha256_postcheck": true,
+  "exit_code": 4294967295,
+  "whole_export_status": "unaccepted",
+  "trace_starts": 2762413,
+  "prefix_sha256": "93d03fdf525884ce7f1a2b8b090d83d1a2d91854c1f85c33909d4248d894d7e4",
+  "prefix_bytes": 431905078,
+  "full_log_sha256": "55f6a59ab66ee451b37d63bbb19987de8eec985941d5c6d8c93c52ce2be5f168",
+  "established_groups": 2761516,
+  "selection_receipt_sha256": "833e4b495c2dd855a1b80de2af99d046dafd1d884eba2bfa18fa8cc3a55d6aa9"
+}
