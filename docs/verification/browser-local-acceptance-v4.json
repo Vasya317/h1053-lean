@@ -1,0 +1,106 @@
+{
+  "schema": "h1053-browser-local-acceptance-v4",
+  "date": "2026-12-20",
+  "browser": "ChatGPT in-app browser on Windows",
+  "command": [
+    "python",
+    "-B",
+    "-m",
+    "http.server",
+    "51760",
+    "--bind",
+    "127.0.0.1",
+    "--directory",
+    "tools/explorer"
+  ],
+  "scope": "Browser verification of the v0.1.2 manuscript and published-index links. The earlier theorem/explorer observations remain bound to the exact v3 receipt. Only two HTML URL literals changed.",
+  "inputs_sha256": {
+    "tools/explorer/index.html": "b5847895e7bde3feffe8ff749ffe01efadc7b174491f02cd549bea4d72effc1b",
+    "tools/explorer/app.mjs": "5830b3faba3e4fd30b0fd6a3169f4501b8bd6254db021e293d9109220b11e2a8",
+    "tools/explorer/math.mjs": "b33893ed89b1d046adf57aa5adb2ca426967377a6f50e8da6e49c974ae348120",
+    "tools/explorer/certificates.html": "cf5a038e0a2ef5a79b0a7b289d4353a730ec5bb739891b4a8c43067082eabc31",
+    "tools/explorer/certificates.mjs": "f9c6412f3b91a0e87d466913987aab1fc4702c8b0e724d1451f904e76d8800ed",
+    "tools/explorer/certificate-data.mjs": "8adb784139dd5f86424d691395766d828d0033593faec0254e6ec8069559e24d",
+    "tools/explorer/data/rank-protocol-index.json": "828968894daf186276301dc2c20b1c7597fd19fabfab480d03ef99ff0bba6dd1",
+    "tools/explorer/data/endpoint-witness-map.json": "ab04cb680462bd52baa3a898555207c63011980cb60892c10de09b4e770d5565",
+    "tools/explorer/proof-path.html": "d77faedf1ddf4676a5c08957762b088c42acb165c00f3973b6026d61623821a8",
+    "tools/explorer/style.css": "1c4678e7f4f94900046a5dd498dccd0c37d9f07c7f88540904725013f73f79ec",
+    "docs/verification/theorem-9-11-specialization-v1.json": "ede148290923f1be98102f9489fe7aab6209fbe354d2edbd71c989f07b608738"
+  },
+  "observed": {
+    "theorem_explorer": {
+      "base": "Fixed Artinian Gorenstein quotient",
+      "variables": 3,
+      "socle_degree": 5,
+      "hilbert": [
+        1,
+        3,
+        5,
+        5,
+        3,
+        1
+      ],
+      "offsets": [
+        2
+      ],
+      "window_bound": 2,
+      "regular_sequence_and_product_avoidance": true,
+      "first_relation_degree": 2,
+      "with_first_relation_degree": "Theorem 9.4 applicable",
+      "without_first_relation_degree": "Theorem 9.4 needs evidence",
+      "when_applicable": "The first nonpositive coefficient is 0 in degree 4."
+    },
+    "certified_two_late_degrees": {
+      "base": "Fixed monomial complete intersection",
+      "socle_degree": 156,
+      "layer_offset": 6,
+      "degree": 150,
+      "first_group_rank": 7084,
+      "combined_rank": 8239,
+      "quotient_dimension": 221928,
+      "manual_first_rank_selected_on_preset": false,
+      "after_layer_change": {
+        "layer_offset": 5,
+        "manual_first_rank_cleared": true,
+        "result": "Theorem 9.11 needs evidence"
+      },
+      "with_explicit_hypothesis": {
+        "layer_offset": 5,
+        "degree": 151,
+        "combined_rank": 51359,
+        "quotient_dimension": 1768,
+        "message": "Under the supplied first-group rank premise, Theorem 9.11 gives combined rank 51359 and quotient dimension 1768 in degree 151."
+      },
+      "input_invalidation": {
+        "changed_layer": 5,
+        "prior_theorem_results_removed": true,
+        "prior_series_hidden": true,
+        "prior_layer_summary_hidden": true,
+        "manual_rank_unchecked": true,
+        "recalculation_message": "Inputs changed. Recalculate to evaluate the theorems."
+      }
+    },
+    "certificate_explorer": {
+      "endpoint_obligations": 402,
+      "distinct_endpoint_lists": 387,
+      "appendix_record": "b9u6_001",
+      "appendix_matrix_shape": [
+        5531,
+        5538
+      ],
+      "appendix_rank": 5531
+    },
+    "proof_path": "Rendered all four Lemma 3.1 links and the two Theorem 9.11 links plus Corollary 9.12 with their expected source locators.",
+    "edition_links": {
+      "manuscript": "https://doi.org/10.5281/zenodo.25433184",
+      "published_indexes": "https://zenodo.org/records/25433184/files/H1053-v0.1.2.zip",
+      "endpoint_obligations_visible": 402,
+      "distinct_endpoint_lists_visible": 387
+    }
+  },
+  "status": "passed_local_browser_checks",
+  "previous_receipt": {
+    "path": "browser-local-acceptance-v3.json",
+    "sha256": "e438373c6ea35ad4388e0ac8937a0cf39292f9b3cb689f3affce6a85bad6ea46"
+  }
+}

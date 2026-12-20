@@ -4,7 +4,8 @@ What happens to the Hilbert series when we add several general forms near the
 socle degree? The paper gives formulas under explicit hypotheses on the base,
 the degrees of the new forms and, in some cases, the first relations of the base.
 
-[Read the current paper (v0.1.1)](https://zenodo.org/records/25277287/files/H1053-v0.1.1.pdf)
+[Read the current paper (v0.1.2)](https://zenodo.org/records/25433184/files/H1053-v0.1.2.pdf)
+· [Previous editorial edition (v0.1.1)](https://doi.org/10.5281/zenodo.25277287)
 · [Original paper and Lean proof archive (v0.1.0)](https://doi.org/10.5281/zenodo.25042269)
 · [Map of all 32 results](docs/RESULTS.md)
 
