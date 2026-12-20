@@ -8,6 +8,7 @@ from verify import ROOT, sha, unique_roots
 
 
 EDITORIAL_INDEX_SHA256 = "01d50b4d026c5df41d23236b2f0529094a8b0081e9e04e9ecc12275de498ef34"
+CURRENT_INDEX_SHA256 = "51064e4ff492c1ce13890697c17cd0e398d6eaaebb0e378e791d9ee68ddb6e58"
 
 
 
@@ -46,6 +47,15 @@ def render():
             or edition["tex_sha256"] != navigation[f"{key}_tex_sha256"].lower()
             or edition["locations_verified"] != len(rows)):
             raise ValueError(f"The location check differs from the {key} manuscript")
+    current_bytes = (docs / "numbered-results-navigation-v0.1.2.json").read_bytes()
+    if hashlib.sha256(current_bytes).hexdigest() != CURRENT_INDEX_SHA256:
+        raise ValueError("The v0.1.2 navigation differs from the published archive")
+    current = json.loads(current_bytes)
+    current_rows = current["results"]
+    if current["version"] != "0.1.2" or [
+        {k: v for k, v in row.items() if k != "v0_1_2_location"} for row in current_rows
+    ] != editorial_rows:
+        raise ValueError("The current navigation must preserve all earlier statement and Lean identifiers")
     titles = json.loads((docs / "result-titles.json").read_bytes())
     if set(titles) != {row["label"] for row in rows}:
         raise ValueError("Every numbered result must have one display title")
@@ -69,6 +79,7 @@ def render():
     record = json.loads((ROOT / "release.json").read_bytes())["record"]
     archive_paper = f"https://zenodo.org/records/{record}/preview/manuscript.pdf?include_deleted=0#page="
     editorial_paper = "https://zenodo.org/records/25277287/preview/H1053-v0.1.1.pdf?include_deleted=0#page="
+    current_paper = "https://zenodo.org/records/25433184/preview/H1053-v0.1.2.pdf?include_deleted=0#page="
     walkthroughs = {
         "Theorem 1.1": "[Paper to Lean](THEOREM-1.1.md)",
         "Theorem 1.2": "[Proof and matrix replay](THEOREM-1.2.md)",
@@ -118,7 +129,7 @@ def render():
     uses = {name: [] for name in roots}
     out = [
         "# Paper-to-Lean map", "",
-        "All **32 numbered results** link to the current manuscript (v0.1.1), "
+        "All **32 numbered results** link to the current manuscript (v0.1.2), the preceding editorial edition (v0.1.1), "
         "the proof edition (v0.1.0), and the **41 distinct Lean declarations** "
         "recorded with v0.1.0. Use the individual notes for hypotheses, conclusions "
         "and the role of each result in the proof. "
@@ -130,17 +141,20 @@ def render():
         "specific arithmetic and boundary checks.",
         "- The **verification** column links to the recorded Comparator, native export, and "
         "kernel evidence. [Read what each check establishes](ASSURANCE.md).",
-        "- Machine-readable locators: [v0.1.1 navigation](numbered-results-navigation.json) "
+        "- Machine-readable locators: [v0.1.2 navigation](numbered-results-navigation-v0.1.2.json), [v0.1.1 navigation](numbered-results-navigation.json) "
         "and [original v0.1.0 index](numbered-results.json).",
         f"- The [location receipt]({receipt_path}) records the PDF destinations and "
-        "TeX statement boundaries checked against both exact manuscript editions.",
+        "TeX statement boundaries checked against the first two manuscript editions. The current v0.1.2 index is copied from the versioned release archive.",
         "",
-        "| Result and subject | v0.1.1 PDF | v0.1.0 PDF | Lean declaration and access | Walkthrough | Application | Verification |",
-        "| --- | --- | --- | --- | --- | --- | --- |",
+        "| Result and subject | v0.1.2 PDF | v0.1.1 PDF | v0.1.0 PDF | Lean declaration and access | Walkthrough | Application | Verification |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- |",
     ]
-    for row, editorial_row in zip(rows, editorial_rows, strict=True):
+    for row, editorial_row, current_row in zip(rows, editorial_rows, current_rows, strict=True):
         label, page = row["label"], row["pdf_page"]
         editorial_page = editorial_row["editorial_location"]["page"]
+        current_page = current_row["v0_1_2_location"]["page"]
+        if type(current_page) is not int or current_page < 1:
+            raise ValueError(f"Invalid v0.1.2 page for {label}")
         if type(editorial_page) is not int or editorial_page < 1:
             raise ValueError(f"Invalid v0.1.1 page for {label}")
         anchor = label.lower().replace(" ", "-").replace(".", "")
@@ -150,7 +164,8 @@ def render():
             path, line = entry["file"], entry["line"]
             declaration = f"`{entry['name']}`"
             uses[entry["name"]].append(
-                f"{name} ([v0.1.1 p. {editorial_page}]({editorial_paper}{editorial_page}), "
+                f"{name} ([v0.1.2 p. {current_page}]({current_paper}{current_page}), "
+                f"[v0.1.1 p. {editorial_page}]({editorial_paper}{editorial_page}), "
                 f"[v0.1.0 p. {page}]({archive_paper}{page}))"
             )
             if path in compact:
@@ -162,7 +177,8 @@ def render():
             if label == "Theorem 1.1" else f"[Evidence](VERIFICATION.md#evidence-{anchor})"
         )
         out.append(
-            f"| <a name=\"result-{anchor}\"></a>{name}: {titles[label]} | [p. {editorial_page}]({editorial_paper}{editorial_page}) "
+            f"| <a name=\"result-{anchor}\"></a>{name}: {titles[label]} | [p. {current_page}]({current_paper}{current_page}) "
+            f"| [p. {editorial_page}]({editorial_paper}{editorial_page}) "
             f"| [p. {page}]({archive_paper}{page}) | {'<br>'.join(entries)} "
             f"| {walkthroughs.get(label, 'See result note')} | {applications.get(label, fallback)} "
             f"| {verification} |"

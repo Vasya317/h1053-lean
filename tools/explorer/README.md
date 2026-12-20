@@ -34,6 +34,8 @@ same server and links each node to its Lean source on GitHub.
 The two certificate data files are byte-identical members of
 [H1053 v0.1.1 on Zenodo](https://zenodo.org/records/25277287/files/H1053-v0.1.1.zip)
 (SHA-256 `443955b112c33cc67da1b0b54993c52564458a1f53c2a96e528b3b8fcf9209db`).
+The same files are included in [the current v0.1.2 archive](https://zenodo.org/records/25433184/files/H1053-v0.1.2.zip)
+(SHA-256 `5ed6bd5fd1558d935b88f0d9d41b453e2b8db22dac94dfd06a6e69f05ec28150`).
 They point into
 [`B9_CERTIFICATES.zip`](https://zenodo.org/records/25042269/files/B9_CERTIFICATES.zip)
 from the original record

@@ -999,11 +999,14 @@ def catalogue():
                 },
             }
         )
-    browser_path = "verification/browser-local-acceptance-v3.json"
+    browser_path = "verification/browser-local-acceptance-v4.json"
     browser_check = json.loads((docs / browser_path).read_bytes())
     browser_late = browser_check["observed"]["certified_two_late_degrees"]
-    if (browser_check["schema"] != "h1053-browser-local-acceptance-v3"
-            or browser_check["previous_receipt"]["sha256"] != sha(docs / "verification/browser-local-acceptance-v2.json")
+    if (browser_check["schema"] != "h1053-browser-local-acceptance-v4"
+            or browser_check["previous_receipt"]["sha256"] != sha(docs / "verification/browser-local-acceptance-v3.json")
+            or browser_check["observed"]["edition_links"] != {"manuscript": "https://doi.org/10.5281/zenodo.25433184",
+                "published_indexes": "https://zenodo.org/records/25433184/files/H1053-v0.1.2.zip",
+                "endpoint_obligations_visible": 402, "distinct_endpoint_lists_visible": 387}
             or browser_late["input_invalidation"] != {"changed_layer": 5, "prior_theorem_results_removed": True,
                 "prior_series_hidden": True, "prior_layer_summary_hidden": True, "manual_rank_unchecked": True,
                 "recalculation_message": "Inputs changed. Recalculate to evaluate the theorems."}

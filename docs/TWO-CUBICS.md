@@ -1,6 +1,6 @@
 # Two cubics on a small mixed base
 
-[Example 1.3, p. 3 of v0.1.1](https://zenodo.org/records/25277287/preview/H1053-v0.1.1.pdf?include_deleted=0#page=3)
+[Example 1.3, p. 3 of v0.1.2](https://zenodo.org/records/25433184/preview/H1053-v0.1.2.pdf?include_deleted=0#page=3)
 illustrates [Theorem 1.2](THEOREM-1.2.md) over the rationals. Work in
 $A=\mathbb{Q}[x,y,z]/(x^2,y^2,z^3)$ with the grading by total degree. The
 surviving monomials have exponents between zero and $(1,1,2)$, so the top

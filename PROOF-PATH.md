@@ -1,6 +1,6 @@
 # Proof path
 
-Start with the [current manuscript](https://doi.org/10.5281/zenodo.25277287)
+Start with the [current manuscript](https://doi.org/10.5281/zenodo.25433184)
 and the [paper-to-Lean map](docs/RESULTS.md). The routes below follow the
 mathematical arguments. The [Lean dependency diagram](#lean-dependency-diagram)
 shows direct references recorded in the original proof archive.

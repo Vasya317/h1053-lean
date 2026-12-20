@@ -305,6 +305,7 @@ class IndexTests(unittest.TestCase):
                     line for line in reverse_rows.splitlines() if line.startswith(f"| `{name}` |")
                 )
                 self.assertIn(reverse_link, reverse_row)
+                self.assertIn("v0.1.2 p.", reverse_row)
                 self.assertIn("v0.1.1 p.", reverse_row)
                 self.assertIn("v0.1.0 p.", reverse_row)
 

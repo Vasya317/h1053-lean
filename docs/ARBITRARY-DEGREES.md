@@ -1,8 +1,8 @@
 # Arbitrary defining degrees: Theorem 6.3 and Corollary 6.7
 
-[Theorem 6.3, v0.1.1 p. 24](https://zenodo.org/records/25277287/preview/H1053-v0.1.1.pdf?include_deleted=0#page=24)
+[Theorem 6.3, v0.1.2 p. 24](https://zenodo.org/records/25433184/preview/H1053-v0.1.2.pdf?include_deleted=0#page=24)
 · [v0.1.0 p. 22](https://zenodo.org/records/25042269/preview/manuscript.pdf?include_deleted=0#page=22)
-· [Corollary 6.7, v0.1.1 p. 32](https://zenodo.org/records/25277287/preview/H1053-v0.1.1.pdf?include_deleted=0#page=32)
+· [Corollary 6.7, v0.1.2 p. 32](https://zenodo.org/records/25433184/preview/H1053-v0.1.2.pdf?include_deleted=0#page=32)
 · [v0.1.0 p. 31](https://zenodo.org/records/25042269/preview/manuscript.pdf?include_deleted=0#page=31)
 
 Let $k$ have characteristic zero and set
